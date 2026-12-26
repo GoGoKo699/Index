@@ -1,0 +1,15 @@
+# Scientific index
+
+Start with index.json. All paths are relative to this directory. Read only the files needed for the question.
+
+- Known repository → projects/{exact repository name}.json. Preserve capitalization and omit the owner.
+- Topic → choose a subject and read its small alphabetical pages. A project can appear under several subjects.
+- Scientific question → choose a theme or a narrower question. Each map file gives a check to make before comparing results.
+- Sister projects → open the project's sisters file or sisters/index.json. Each source URL points to the projects that its README actually cites within that group. The citation can be one-way.
+- Similar claims → open a comparison. Match the model and units, then check the cited lines. A comparison can connect independent projects.
+
+Project cards give discovery terms and links to the public repository, a recorded release and its README. Check the source for the exact theorem, assumptions and proof. Follow its internal paths at the same revision. Cite the scientific source. If a newer version matters, check its changes.
+
+Shared subjects, map entries and citations serve different purposes. None implies that a proof transfers or that two results are independent. Count shared results once. A missing connection leaves the question open.
+
+For local text search, run python3 lookup.py "dark memory" or python3 lookup.py --subject sensing "time bin". Use --project with the exact repository name to open a single card. No installation or network access is required.
