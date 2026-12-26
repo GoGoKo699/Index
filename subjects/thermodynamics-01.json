@@ -24,11 +24,11 @@
   "projects/Noise-Limited-Work-Extraction.json": "Work under local noise during extraction",
   "projects/Non-Clifford-Work-Extraction.json": "Reversible majority and T cost of parity-to-work conversion",
   "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
+  "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
   "projects/Quantum-Clock-Calibration-Cost.json": "Finite-reference autonomous timing",
   "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults",
   "projects/Quantum-Clock-Thermal-Reset.json": "Does a finite-rate thermal reset preserve useful quantum clock accuracy under a whole-device activity budget?",
   "projects/Quantum-Coherence-Reuse.json": "What initial mean energy must a reusable phase reference contain for globally accurate preparation of many independent coherent qubits?",
   "projects/Quantum-Control-Coherence.json": "Coherence resources for conserving gates",
-  "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations",
-  "projects/Quantum-Energy-Teleportation-Limits.json": "Energy unlocked by remote information"
+  "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations"
 }

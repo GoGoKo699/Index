@@ -32,5 +32,8 @@
   },
   "referenced_by": [
     "projects/Gibbs-Cancellation-Obstruction.json"
+  ],
+  "map": [
+    "map/local-targets.json"
   ]
 }

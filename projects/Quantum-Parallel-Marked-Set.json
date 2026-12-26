@@ -54,5 +54,8 @@
   "joint_result": {
     "text": "Two protected checksums recover the lost address and response labels without measuring the parity mask, yielding a finite optimization.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md#L11-L11"
-  }
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ]
 }

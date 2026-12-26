@@ -19,18 +19,43 @@
     "false alarms",
     "transmission"
   ],
-  "release": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/430266c4a0c33bd968ce1e3e441d0f8698b25c38/README.md",
+  "release": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md",
   "aliases": [
     "distinguishable photon",
     "two photon interference"
   ],
   "scope": {
     "text": "At transmission at most 2 − √2, balanced pairs maximize zero-false-alarm detection of a random orthogonal photon in an even batch among fixed passive networks with vacuum auxiliaries.",
-    "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/430266c4a0c33bd968ce1e3e441d0f8698b25c38/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md#L3-L9"
+  },
+  "result": {
+    "text": "With six inputs and transmission 0.9, a uniformly relabeled Fourier network detects about 0.562788 per unit symmetry deficit in the worst case, outperforming the 0.486 balanced-pair benchmark.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md#L29-L33"
   },
   "open_question": {
     "text": "For zero false alarms and any finite even photon batch, at what transmission probability do balanced pairs cease to be optimal among fixed passive networks?",
-    "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/430266c4a0c33bd968ce1e3e441d0f8698b25c38/README.md#L15-L22"
-  }
+    "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md#L15-L22"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Photon-Indistinguishability-Certification.json",
+      "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md#L33-L33"
+    }
+  ],
+  "referenced_by": [
+    "projects/Photon-Indistinguishability-Certification.json"
+  ],
+  "sisters": "sisters/six-port-photon-mismatch.json",
+  "joint_result": {
+    "text": "Computes the six-photon guarantee of 0.562788 against 0.486 for random pairs. Retaining incomplete detection records is essential to the advantage.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md#L29-L33"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ],
+  "comparisons": [
+    "comparisons/six-port-photon-mismatch.json"
+  ]
 }

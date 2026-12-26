@@ -1,0 +1,57 @@
+{
+  "id": "Quantum-Erasure-Converse",
+  "title": "How many qubits survive independent erasures?",
+  "repository": "https://github.com/GoGoKo699/Quantum-Erasure-Converse",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Finite-block erasure coding",
+  "methods": [
+    "Bell projector comparison",
+    "disjoint subset averaging"
+  ],
+  "platforms": [
+    "flagged erasure channels"
+  ],
+  "resources": [
+    "erased carriers",
+    "logical dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Erasure-Converse/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Erasure-Converse/blob/1882031e87316637e8fe802f8241d671ae308f0c/README.md",
+  "aliases": [
+    "erasure dispersion",
+    "finite block length",
+    "normal approximation"
+  ],
+  "result": {
+    "text": "For fixed independent flagged erasure probability strictly between zero and one half and fixed nonzero error below one, the optimal logical size in qubits is within a bounded additive term of the normal approximation.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Converse/blob/1882031e87316637e8fe802f8241d671ae308f0c/README.md#L3-L32"
+  },
+  "open_question": {
+    "text": "Can general encoders beat the 0.308538 limiting benchmark by a constant for even k logical qubits, k² carriers and survival 1/2+1/(4k)?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Converse/blob/1882031e87316637e8fe802f8241d671ae308f0c/README.md#L9-L11"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Erasure-Crossover.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Converse/blob/1882031e87316637e8fe802f8241d671ae308f0c/README.md#L9-L9"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Erasure-Crossover.json"
+  ],
+  "sisters": "sisters/growing-message-erasure-window.json",
+  "joint_result": {
+    "text": "Compares many Bell tests on the same encoded state. The benchmark remains optimal for stabilizer encoders with o(k) extra Pauli rotations and arbitrary decoding.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Converse/blob/1882031e87316637e8fe802f8241d671ae308f0c/README.md#L7-L11"
+  },
+  "map": [
+    "map/composition-reuse.json"
+  ],
+  "comparisons": [
+    "comparisons/growing-message-erasure-window.json"
+  ]
+}

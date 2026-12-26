@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Flag-Memory-Capacity.json": "Capacity with compressed quantum error flags",
+  "projects/Quantum-Interface-Cost.json": "Compressed memory for delayed measurements",
+  "projects/Quantum-Label-Parity-Memory.json": "Quantum training memory for late label-parity prediction",
+  "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
   "projects/Quantum-Local-Syndrome-Compression.json": "Local syndrome extraction and sparse-report compression",
   "projects/Quantum-Logical-Y-Readout.json": "Terminal logical Y computation with a fixed-fold report-noise threshold",
   "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
@@ -14,6 +18,7 @@
   "projects/Quantum-Phase-Gate-Erasure.json": "Delayed phase gates under visible and hidden preparation layouts",
   "projects/Quantum-Polarization-Loss-Coding.json": "Orientation-independent coding under polarization-selective loss",
   "projects/Quantum-Predictive-Work-Hierarchy.json": "Predictive work extraction",
+  "projects/Quantum-Purification-Memory.json": "Purifying a stream with finite memory",
   "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
   "projects/Quantum-Repeater-Memory-Limits.json": "How much can arbitrary causal scheduling, noisy buffering and collective endpoint distillation improve the rate of an unencoded Bell-swap repeater chain?",
   "projects/Quantum-Repeater-Purification.json": "Finite-chain purification with phase errors",
@@ -25,10 +30,5 @@
   "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
   "projects/Quantum-Syndrome-Memory.json": "Retained information under early syndrome advice",
   "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
-  "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags",
-  "projects/Quantum-Weak-Swap-Purification.json": "One-register streaming purity amplification",
-  "projects/Qutrit-Environment-Memory.json": "Exact recovery using sequential qutrit environment memory",
-  "projects/Reference-Free-Erasure-Coding.json": "Frame-independent quantum communication through flagged erasures",
-  "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
-  "projects/Schur-Sampling-Memory.json": "Memory for approximate Schur labels"
+  "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags"
 }

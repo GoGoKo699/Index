@@ -74,10 +74,16 @@
     "map/reversible-access.json": "Reversal and replay as inference resources"
   },
   "comparisons": {
+    "comparisons/causal-spectrum-memory.json": "Can recording the memory level preserve the estimate while damaging the returned state?",
+    "comparisons/common-path-pair-budget.json": "When does a limit on group size leave a gap in optical discrimination?",
     "comparisons/dark-memory-loss-crossover.json": "If collective emission vanishes on the code, what can still limit dark memory?",
+    "comparisons/growing-message-erasure-window.json": "How does the near-half-survival Bell test change when the message grows?",
     "comparisons/hidden-bin-visibility.json": "Does it help to spend one Bell pair jointly on two photons? What changes if messages can travel both ways?",
     "comparisons/inverse-access.json": "Does the same tradeoff between forward calls and inverse calls apply to both of these unitary tests?",
     "comparisons/noisy-shor-comparisons.json": "Does learning the detector errors make the logical majority failure probability cheap to estimate?",
+    "comparisons/one-qubit-purification-noise.json": "Can changing the operation on one stored qubit lower the error beyond the restart floor?",
+    "comparisons/shuffled-spin-purity.json": "When does retaining the slot labels let the yield grow with the batch size?",
+    "comparisons/six-port-photon-mismatch.json": "Does a single orthogonal photon represent the hardest defect for a Fourier receiver?",
     "comparisons/two-oscillator-dephasing.json": "How does a two-use quantum memory compare with the communication capacity of the same dephasing channel?"
   },
   "sisters": "sisters/index.json"

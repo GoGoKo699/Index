@@ -1,0 +1,36 @@
+{
+  "id": "Lossy-Phase-Conversion",
+  "title": "Lossy Phase Conversion",
+  "repository": "https://github.com/GoGoKo699/Lossy-Phase-Conversion",
+  "subjects": [
+    "communication",
+    "sensing",
+    "storage"
+  ],
+  "focus": "Converting phase channels into clocks",
+  "methods": [
+    "charge matching",
+    "coherent channel programming"
+  ],
+  "platforms": [
+    "flagged phase channels"
+  ],
+  "resources": [
+    "clock qubits",
+    "parallel calls",
+    "retained levels"
+  ],
+  "release": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/7865dbac1847da98a9440731f1fc782ca890c475/README.md",
+  "aliases": [
+    "clock distillation",
+    "phase gates"
+  ],
+  "result": {
+    "text": "At fixed survival η strictly between zero and one with flagged erasures, parallel phase gates exchange reversibly with η/(1−η) pure clock qubits per use.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/7865dbac1847da98a9440731f1fc782ca890c475/README.md#L3-L16"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

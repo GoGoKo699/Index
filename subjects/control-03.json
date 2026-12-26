@@ -1,4 +1,5 @@
 {
+  "projects/Interaction-Free-Discrimination-Rates.json": "Can a fixed pair of known lossy devices be discriminated with exponentially falling absorption, and what safe-input/output geometry controls inverse-query bounds?",
   "projects/Intervention-Reuse-Limits.json": "Effective models reused under interventions",
   "projects/Ising-Annealing-Control-Threshold.json": "Inhomogeneous annealing",
   "projects/Landauer-Bath-Threshold.json": "Reversible erasure with bounded thermal gaps",
@@ -29,6 +30,5 @@
   "projects/Photon-Distillation-Yield-Limits.json": "Photonic resource-state purification",
   "projects/Photonic-Swapping-Fidelity.json": "Resource-resolved hidden-mode-blind swapping and qutrit relay restriction",
   "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
-  "projects/QAOA-Disorder-Relaxation.json": "Disorder-limited QAOA relaxation",
-  "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives"
+  "projects/QAOA-Disorder-Relaxation.json": "Disorder-limited QAOA relaxation"
 }

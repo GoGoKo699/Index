@@ -1,0 +1,58 @@
+{
+  "id": "Superresolution-Block-Size",
+  "title": "How many photons should a telescope measure together?",
+  "repository": "https://github.com/GoGoKo699/Superresolution-Block-Size",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Group size for moving-source discrimination",
+  "methods": [
+    "Poisson decisions",
+    "temporal contrast modes"
+  ],
+  "platforms": [
+    "Gaussian photon registers"
+  ],
+  "resources": [
+    "classical feedback",
+    "photons per group"
+  ],
+  "release": "https://github.com/GoGoKo699/Superresolution-Block-Size/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Superresolution-Block-Size/blob/fd5088bb5d96d8b5bcd71e1f8cfdd543e76097b7/README.md",
+  "aliases": [
+    "Brownian centroid",
+    "collective imaging",
+    "photon groups"
+  ],
+  "result": {
+    "text": "Under Brownian motion with known positive diffusion and equally spaced arrivals, every fixed group cap leaves a strict gap in limiting success. Arbitrarily slow growth of the cap suffices.",
+    "evidence": "https://github.com/GoGoKo699/Superresolution-Block-Size/blob/fd5088bb5d96d8b5bcd71e1f8cfdd543e76097b7/README.md#L3-L20"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Moving-Source-Superresolution.json",
+      "evidence": "https://github.com/GoGoKo699/Superresolution-Block-Size/blob/fd5088bb5d96d8b5bcd71e1f8cfdd543e76097b7/README.md#L28-L28"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Imaging-Timing.json",
+      "evidence": "https://github.com/GoGoKo699/Superresolution-Block-Size/blob/fd5088bb5d96d8b5bcd71e1f8cfdd543e76097b7/README.md#L36-L36"
+    }
+  ],
+  "referenced_by": [
+    "projects/Moving-Source-Superresolution.json"
+  ],
+  "sisters": "sisters/common-path-pair-budget.json",
+  "joint_result": {
+    "text": "Bounds the information from each pair by one useful count channel. Using the singles to choose distant partners cannot improve the limiting success.",
+    "evidence": "https://github.com/GoGoKo699/Superresolution-Block-Size/blob/fd5088bb5d96d8b5bcd71e1f8cfdd543e76097b7/README.md#L24-L28"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ],
+  "comparisons": [
+    "comparisons/common-path-pair-budget.json"
+  ]
+}

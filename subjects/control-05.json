@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Gauge-Reconstruction.json": "How can temporary Gauss reconstruction preserve local simulation gates while reducing permanent gauge-register width?",
   "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations",
   "projects/Quantum-Hidden-Cycle-Filters.json": "Query complexity and coherent synthesis of hidden-cycle walk filters",
   "projects/Quantum-Holonomy-Readout.json": "Photonic readout of non-Abelian loop relations",
@@ -25,10 +26,9 @@
   "projects/Quantum-Postselection-Reflection.json": "Exact controlled reflection about the range of a postselected source",
   "projects/Quantum-Precision-Heat-Tradeoff.json": "Heat cost of accurate transformations",
   "projects/Quantum-Probe-Design.json": "Coherent specimen-to-probe conversion for one detector use",
+  "projects/Quantum-Purification-Memory.json": "Purifying a stream with finite memory",
   "projects/Quantum-Recurrence-Clock-Correlations.json": "Clock-order and dark-mode leakage in monitored quantum recurrence",
   "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout",
   "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
-  "projects/Quantum-Repeater-Cut-Law.json": "Heralded entanglement and conditional fidelity with a helper",
-  "projects/Quantum-Routing-Bandwidth.json": "Quantum bus bandwidth",
-  "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling"
+  "projects/Quantum-Repeater-Cut-Law.json": "Heralded entanglement and conditional fidelity with a helper"
 }

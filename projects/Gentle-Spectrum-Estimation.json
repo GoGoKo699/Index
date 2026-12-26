@@ -1,0 +1,53 @@
+{
+  "id": "Gentle-Spectrum-Estimation",
+  "title": "Gentle spectrum estimation",
+  "repository": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation",
+  "subjects": [
+    "learning",
+    "storage"
+  ],
+  "focus": "Learning spectra while preserving entanglement",
+  "methods": [
+    "coherent Schur readout",
+    "spectral optimization"
+  ],
+  "platforms": [
+    "identically prepared qudits"
+  ],
+  "resources": [
+    "excess Pearson risk",
+    "memory levels"
+  ],
+  "release": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md",
+  "aliases": [
+    "measurement disturbance",
+    "nondestructive spectrum estimation",
+    "purification fidelity"
+  ],
+  "result": {
+    "text": "For identical states with fixed positive spectral gaps and eigenvalues bounded away from zero, the optimal purification fidelity has a linear interval above minimum risk exactly from six levels onward.",
+    "evidence": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md#L22-L40"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Schur-Sampling-Memory.json",
+      "evidence": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md#L9-L9"
+    }
+  ],
+  "referenced_by": [
+    "projects/Schur-Sampling-Memory.json"
+  ],
+  "sisters": "sisters/causal-spectrum-memory.json",
+  "joint_result": {
+    "text": "Uses one pointer across both batches. For larger eigenvalue between 0.6 and 0.8 and scaled risk at most 33/32 + o(1), classical records alone give limiting fidelity at most 0.145762.",
+    "evidence": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md#L7-L20"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ],
+  "comparisons": [
+    "comparisons/causal-spectrum-memory.json"
+  ]
+}

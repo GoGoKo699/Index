@@ -1,0 +1,34 @@
+{
+  "id": "Lossy-Oscillator-Readout",
+  "title": "How many detector settings recover an observable after photon loss?",
+  "repository": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout",
+  "subjects": [
+    "learning",
+    "sensing"
+  ],
+  "focus": "Detector settings after bosonic attenuation",
+  "methods": [
+    "binary effects",
+    "inverse loss map"
+  ],
+  "platforms": [
+    "truncated oscillators"
+  ],
+  "resources": [
+    "copies",
+    "detector settings"
+  ],
+  "release": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/blob/9299f10e9b8820f7a07c51533965f03d32dff845/README.md",
+  "aliases": [
+    "binary detector settings",
+    "bosonic attenuation"
+  ],
+  "result": {
+    "text": "At half transmission, three binary settings match the collective copy order for a chosen bounded observable of the input oscillator. Two settings cost exponentially more.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/blob/9299f10e9b8820f7a07c51533965f03d32dff845/README.md#L3-L17"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

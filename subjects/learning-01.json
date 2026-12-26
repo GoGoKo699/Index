@@ -5,6 +5,7 @@
   "projects/Bounded-Unbiased-Amplitude-Estimation.json": "Bounded unbiased amplitude estimation",
   "projects/Chiral-Index-Under-Noise.json": "Local chiral-index reconstruction from noisy transfer measurements",
   "projects/Classical-Cost-of-Quantum-Clicks.json": "Entropy production from waiting times",
+  "projects/Clifford-Calibration-Shot-Cost.json": "Cost of predicting noisy circuit outputs",
   "projects/Coherent-Block-Process-Tomography.json": "Process tomography in coherent blocks",
   "projects/Coherent-Replay-Hamiltonian-Learning.json": "Learning time-dependent local Hamiltonians",
   "projects/Coherent-Syndrome-Calibration.json": "Coherent-error calibration through a code's native syndrome",
@@ -18,6 +19,7 @@
   "projects/Entangled-Causal-Witnesses.json": "How much initial entanglement produces a dimension-independent strong temporal negativity witness under a noisy reported bit?",
   "projects/Entanglement-Assisted-Swap-Test.json": "Distributed SWAP statistics and overlap estimation with a finite shared pair",
   "projects/Entanglement-Breaking-Query-Threshold.json": "Unknown-frame entanglement-breaking channel testing threshold",
+  "projects/Entanglement-Depth-Under-Erasure.json": "Certifying entanglement depth with missing outcomes",
   "projects/Erasure-Hedged-Quantum-Readout.json": "Haar-state comparison with visible or hidden memory resets",
   "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
   "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
@@ -26,9 +28,7 @@
   "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning",
   "projects/Forward-Only-Quantum-Discrimination.json": "Forward-only oracle discrimination",
   "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates",
+  "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
   "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations",
-  "projects/Hidden-Vacancy-Spectroscopy.json": "Inference from hidden vacancies",
-  "projects/Interaction-Free-Discrimination-Rates.json": "Can a fixed pair of known lossy devices be discriminated with exponentially falling absorption, and what safe-input/output geometry controls inverse-query bounds?",
-  "projects/Inverse-Query-Tradeoffs.json": "Forward and inverse oracle query tradeoffs",
-  "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory"
+  "projects/Hidden-Vacancy-Spectroscopy.json": "Inference from hidden vacancies"
 }

@@ -54,5 +54,8 @@
   "joint_result": {
     "text": "Gives a streaming decoder for pure repetition flags and distinguishes exact optimality from small excess error under phase noise.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L3-L17"
-  }
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
 }

@@ -9,10 +9,16 @@
   ],
   "projects": {
     "projects/Approximate-Degradability-Separation.json": "Stability of channel simulation",
+    "projects/Clifford-Calibration-Shot-Cost.json": "Cost of predicting noisy circuit outputs",
     "projects/Discrete-Phase-Loss-Capacity.json": "Assisted and unassisted capacities under cyclic phase noise and loss",
+    "projects/Entanglement-Depth-Under-Erasure.json": "Certifying entanglement depth with missing outcomes",
     "projects/Fourier-Measurement-Compression.json": "Preserving measurement incompatibility",
+    "projects/Histogram-Bell-Nonlocality.json": "Bell nonlocality of exact counts",
     "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records",
+    "projects/Lossy-Oscillator-Readout.json": "Detector settings after bosonic attenuation",
     "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
+    "projects/Photon-Indistinguishability-Certification.json": "Certifying multiphoton symmetry under loss",
+    "projects/Photon-Mismatch-Under-Loss.json": "Photon distinguishability",
     "projects/Quantum-Fluorescence-Markov-Cost.json": "Classical memory needed to reproduce photon arrival times",
     "projects/Quantum-Illumination-Noise-Tails.json": "Illumination under uncertain brightness",
     "projects/Quantum-Learning-Correspondence.json": "Does erasing input-output correspondence destroy learnability of native quantum demonstrations even with unlimited joint readout?",
@@ -20,6 +26,7 @@
     "projects/Quantum-Logical-Y-Readout.json": "Terminal logical Y computation with a fixed-fold report-noise threshold",
     "projects/Quantum-Parity-Under-Erasure.json": "Shallow parity readout with imperfect erasure records",
     "projects/Quantum-Training-Robustness.json": "Channel certification from training probes",
-    "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts"
+    "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
+    "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels"
   }
 }

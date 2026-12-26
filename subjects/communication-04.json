@@ -1,4 +1,11 @@
 {
+  "projects/Quantum-Memory-Record-Capacity.json": "Quantum storage with delayed records and previews",
+  "projects/Quantum-Monitoring-Thresholds.json": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?",
+  "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return",
+  "projects/Quantum-Noise-Masking.json": "Exact and approximate two-share channel masking",
+  "projects/Quantum-Observer-Redundancy.json": "Receiver-dependent observer redundancy",
+  "projects/Quantum-Order-Distillation.json": "Channel recovery through coherent order",
+  "projects/Quantum-Order-Entanglement.json": "Entanglement from coherent channel order",
   "projects/Quantum-Permutation-Noise-Limits.json": "Communication without positional labels",
   "projects/Quantum-Phase-Drift-Capacity.json": "Selected-channel diagnostics and capacity limits for matched phase laws",
   "projects/Quantum-Phase-Reference-Lifetime.json": "Lifetime of a phase reference",
@@ -23,12 +30,5 @@
   "projects/Raw-Bell-Erasure-Activation.json": "Encoder-free CHSH activation under flagged erasure",
   "projects/Reciprocal-Lossy-Quantum-Transfer.json": "State transfer through reciprocal chains with lossy intermediate sites",
   "projects/Reference-Free-Erasure-Coding.json": "Frame-independent quantum communication through flagged erasures",
-  "projects/Remote-Entanglement-Delay-Limits.json": "Receiver-universal stationary entanglement frontier under propagation delay",
-  "projects/Remote-Gate-Entanglement-Cost.json": "Distributed quantum-gate implementation",
-  "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
-  "projects/Sequential-Bell-Limits.json": "Sequential nonlocality and evidence",
-  "projects/Shamir-Network-Leakage.json": "Shamir Network Leakage",
-  "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance",
-  "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
-  "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion"
+  "projects/Remote-Entanglement-Delay-Limits.json": "Receiver-universal stationary entanglement frontier under propagation delay"
 }

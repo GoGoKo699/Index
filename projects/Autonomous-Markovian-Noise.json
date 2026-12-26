@@ -40,8 +40,5 @@
       "project": "projects/Markovian-Resolution-Limit.json",
       "evidence": "https://github.com/GoGoKo699/Autonomous-Markovian-Noise/blob/3d743d7a740fff773b9b95a4bbc4f3a2afcc3785/README.md#L43-L43"
     }
-  ],
-  "map": [
-    "map/composition-reuse.json"
   ]
 }

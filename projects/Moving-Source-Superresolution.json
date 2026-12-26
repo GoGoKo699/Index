@@ -1,0 +1,53 @@
+{
+  "id": "Moving-Source-Superresolution",
+  "title": "Moving-source superresolution",
+  "repository": "https://github.com/GoGoKo699/Moving-Source-Superresolution",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Resolution with bounded centroid motion",
+  "methods": [
+    "local alignment",
+    "pair interference"
+  ],
+  "platforms": [
+    "Gaussian photon registers"
+  ],
+  "resources": [
+    "coherent admissions",
+    "photons"
+  ],
+  "release": "https://github.com/GoGoKo699/Moving-Source-Superresolution/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md",
+  "aliases": [
+    "centroid drift",
+    "random arrival times",
+    "two source resolution"
+  ],
+  "result": {
+    "text": "At bounded speed and random arrival times, separation scales as N^(−1/4) with position detection, N^(−2/5) with adaptive individual measurements and N^(−1/2) with pairs.",
+    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md#L13-L29"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Superresolution-Block-Size.json",
+      "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md#L11-L11"
+    }
+  ],
+  "referenced_by": [
+    "projects/Superresolution-Block-Size.json"
+  ],
+  "sisters": "sisters/common-path-pair-budget.json",
+  "joint_result": {
+    "text": "Compares adjacent arrivals and declares two emitters on an antisymmetric outcome. Provides a common distribution of allowed paths for the two hypotheses.",
+    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md#L7-L11"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ],
+  "comparisons": [
+    "comparisons/common-path-pair-budget.json"
+  ]
+}

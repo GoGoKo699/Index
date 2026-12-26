@@ -1,0 +1,39 @@
+{
+  "id": "Ramsey-Pattern-Readout",
+  "title": "Ramsey Pattern Readout",
+  "repository": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout",
+  "subjects": [
+    "sensing",
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Reading a Ramsey sign pattern",
+  "methods": [
+    "adaptive alignment",
+    "reversible weight scans"
+  ],
+  "platforms": [
+    "Ramsey qubit arrays"
+  ],
+  "resources": [
+    "exposures",
+    "work qubits"
+  ],
+  "release": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md",
+  "aliases": [
+    "random common phase",
+    "relative signs"
+  ],
+  "result": {
+    "text": "Two exposures suffice for vanishing joint error on the whole relative sign pattern. Separate sites have limiting success at most one quarter with two exposures, but three suffice for vanishing error.",
+    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md#L3-L10"
+  },
+  "open_question": {
+    "text": "Are the two-exposure upper bounds attainable for sites partitioned into groups of bounded size?",
+    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md#L10-L10"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

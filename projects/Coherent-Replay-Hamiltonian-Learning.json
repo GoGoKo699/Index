@@ -28,8 +28,5 @@
   "scope": {
     "text": "Replaying coherent prefixes of a finite-range Pauli drive with known interaction pattern and polynomial waveforms enables reconstruction in time proportional to inverse precision.",
     "evidence": "https://github.com/GoGoKo699/Coherent-Replay-Hamiltonian-Learning/blob/d8e24a59685414f264f2f7ca3939da17c108fa75/README.md#L3-L5"
-  },
-  "map": [
-    "map/reversible-access.json"
-  ]
+  }
 }

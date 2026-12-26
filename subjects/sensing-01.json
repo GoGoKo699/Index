@@ -25,10 +25,10 @@
   "projects/Lattice-Hidden-Metrology.json": "Lattice Hidden Metrology",
   "projects/Loss-Aware-Optical-Reading.json": "Loss-aware optical reading",
   "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference",
+  "projects/Lossy-Oscillator-Readout.json": "Detector settings after bosonic attenuation",
+  "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
   "projects/Markovian-Resolution-Limit.json": "Operational resolution of Markovian dynamics",
-  "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM",
-  "projects/Noise-Rate-Activated-Sensing.json": "Noise-rate control for sensing",
-  "projects/Noisy-Readout-Depth.json": "Metrological readout with noise after each layer",
-  "projects/NOON-Threshold-Readout.json": "Passive threshold-detector NOON sign sensitivity and cycle-score comparison",
-  "projects/Parallel-Rydberg-Phase-Crosstalk.json": "Joint phase from simultaneous Rydberg gates"
+  "projects/Monitored-Sensing-Communication.json": "Communicating the timing of monitored flips",
+  "projects/Moving-Source-Superresolution.json": "Resolution with bounded centroid motion",
+  "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM"
 }

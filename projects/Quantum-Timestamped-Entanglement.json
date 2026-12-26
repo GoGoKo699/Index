@@ -53,5 +53,8 @@
   "joint_result": {
     "text": "For the matched three-herald example, shows that four heralds reveal different clocks and derives distinct long-stream distillation losses.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/d5f33cc20b9e74f85641489830b40c5d382d5170/README.md#L34-L38"
-  }
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
 }

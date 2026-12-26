@@ -1,0 +1,36 @@
+{
+  "id": "Purity-Limited-Quantum-Readout",
+  "title": "Purity-limited quantum readout",
+  "repository": "https://github.com/GoGoKo699/Purity-Limited-Quantum-Readout",
+  "subjects": [
+    "sensing",
+    "learning",
+    "thermodynamics"
+  ],
+  "focus": "Purity as a resource for noisy spin readout",
+  "methods": [
+    "reversible coding",
+    "spin windows"
+  ],
+  "platforms": [
+    "weakly polarized spin ensembles"
+  ],
+  "resources": [
+    "detector contrast",
+    "helper purity"
+  ],
+  "release": "https://github.com/GoGoKo699/Purity-Limited-Quantum-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Purity-Limited-Quantum-Readout/blob/ecac7fab017beacf9874413aed22fec5ea1e837b/README.md",
+  "aliases": [
+    "detector bit flips",
+    "noisy spin readout",
+    "weak polarization"
+  ],
+  "result": {
+    "text": "For vanishing polarization s, k clean helpers and readout flip probability p bounded away from zero, full local sensitivity in all three directions is possible exactly when (1−2p)²(k+ns²) diverges.",
+    "evidence": "https://github.com/GoGoKo699/Purity-Limited-Quantum-Readout/blob/ecac7fab017beacf9874413aed22fec5ea1e837b/README.md#L3-L21"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

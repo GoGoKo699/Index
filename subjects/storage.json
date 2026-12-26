@@ -3,21 +3,21 @@
   "pages": [
     {
       "first": "Anonymous-Bell-Distillation",
-      "last": "Locally-Thermal-Memory",
+      "last": "Locally-Thermal-Correlation-Cooling",
       "file": "subjects/storage-01.json"
     },
     {
-      "first": "Logical-Error-Calibration-Threshold",
-      "last": "Quantum-Learning-Under-Drift",
+      "first": "Locally-Thermal-Memory",
+      "last": "Quantum-Erasure-Recovery-Compiler",
       "file": "subjects/storage-02.json"
     },
     {
-      "first": "Quantum-Local-Syndrome-Compression",
-      "last": "Schur-Sampling-Memory",
+      "first": "Quantum-Flag-Memory-Capacity",
+      "last": "Quantum-Trine-Flag-Capacity",
       "file": "subjects/storage-03.json"
     },
     {
-      "first": "Shareable-Remote-State-Preparation",
+      "first": "Quantum-Weak-Swap-Purification",
       "last": "Werner-Parity-Readout",
       "file": "subjects/storage-04.json"
     }

@@ -1,7 +1,7 @@
 {
   "projects/Anonymous-Bell-Distillation.json": {
     "text": "With no encoder and a fixed positive mean number of replacements, what is the optimal limiting two-way distillation yield per anonymous batch?",
-    "evidence": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/5edafc4700a29580f87958a2e389642909b26087/README.md#L13-L23"
+    "evidence": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/48150f3c1530e0550b836bb5e5201c9979851392/README.md#L19-L29"
   },
   "projects/Approximate-Degradability-Separation.json": {
     "text": "What is the best dimension-uniform lower bound on the full diamond distance from the ring channel to exactly degradable channels on the same spaces?",
@@ -75,9 +75,17 @@
     "text": "What is the optimal communication rate for the qubit splitter when the helper can measure two collected outputs jointly?",
     "evidence": "https://github.com/GoGoKo699/Partial-Monitoring-Capacity/blob/8d1970ffa3dd0b3e5b4cf661911e8b5c1ea5549e/README.md#L164-L169"
   },
+  "projects/Partial-Shuffle-Entanglement.json": {
+    "text": "What is the optimal entanglement distribution rate above the positive-rate threshold for a hidden partial permutation?",
+    "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/87387c520b9f10b0daa886e5c139656469088a07/README.md#L11-L30"
+  },
   "projects/Quantum-Channel-Coherentization.json": {
     "text": "How does the optimal ordinary-channel query count for coherent Liouville evolution of an unknown unital channel depend jointly on dimension, time and diamond error?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization/blob/3d31c13979eb52055afa052f1f8c0f70c9077e71/README.md#L23-L29"
+  },
+  "projects/Quantum-Compression-Fluctuations.json": {
+    "text": "What is the exact optimal block success probability at a fixed positive offset on the cube-root scale?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Compression-Fluctuations/blob/a633d1e2ae4845ea13f36c1cdc841809fc21df31/README.md#L11-L19"
   },
   "projects/Quantum-Deletion-Capacity.json": {
     "text": "What is the exact transmission capacity at general positive deletion probability when output length is known but deleted positions and timing labels are unavailable?",
@@ -87,9 +95,13 @@
     "text": "For affine Gaussian detuning of scale a n^(−3/2), what is the asymptotic dimension relative to the middle-weight dimension at fidelities above Λ(a)?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L34-L34"
   },
+  "projects/Quantum-Erasure-Converse.json": {
+    "text": "Can general encoders beat the 0.308538 limiting benchmark by a constant for even k logical qubits, k² carriers and survival 1/2+1/(4k)?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Converse/blob/1882031e87316637e8fe802f8241d671ae308f0c/README.md#L9-L11"
+  },
   "projects/Quantum-Erasure-Crossover.json": {
     "text": "For one logical qubit with independent survival probability 1/2 + c/√n and flagged survivor positions, what is the exact asymptotic Bell fidelity curve at fixed positive c?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/2c6e6c19f72173a89a70dd72072bbf06765293c0/README.md#L29-L29"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/0f79e97e0d818a1b5eec18ac11a85def758623e0/README.md#L7-L29"
   },
   "projects/Quantum-Exchange-Measurement-Cost.json": {
     "text": "How many shared Bell pairs per four-level register pair are asymptotically necessary to return every exchange sign and preserve the projected state with uniformly vanishing error?",
@@ -151,13 +163,13 @@
     "text": "What is the exact minimum entanglement of formation for a remote controlled phase gradient at finite half-diamond error with one simultaneous classical exchange?",
     "evidence": "https://github.com/GoGoKo699/Remote-Gate-Entanglement-Cost/blob/05f0640ea0705df1261a0501f9ae1c356adc1034/README.md#L5-L16"
   },
-  "projects/Sequential-Bell-Limits.json": {
-    "text": "What polynomial correction accompanies the exponential base 1/2 in the optimal common CHSH gap for sequential quantum observers?",
-    "evidence": "https://github.com/GoGoKo699/Sequential-Bell-Limits/blob/bd0319d4c3e07393af8ff98577aa3e2365d6f0e8/README.md#L19-L22"
+  "projects/Sequential-Bell-Memory.json": {
+    "text": "What is the smallest classical alphabet that improves sharing beyond a qubit alone?",
+    "evidence": "https://github.com/GoGoKo699/Sequential-Bell-Memory/blob/ebb5109c8d70a92a36438484a717daa6b20256be/README.md#L20-L29"
   },
   "projects/Shuffled-Qubit-Purity-Threshold.json": {
     "text": "What is the exact positive distillation rate above the clean-qubit threshold with phase-flip probability 1/8 and unflagged replacement probability 1/5?",
-    "evidence": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/018ec675298e26dccbbb1adc54b077cedcf9bcf0/README.md#L9-L13"
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/2272f1209c7e2bbdbc6672677ae0f025d13ede3a/README.md#L9-L13"
   },
   "projects/Spin-Diffusion-Classicalization.json": {
     "text": "For rank-two spin diffusion, is divergence of n^(2/3)t sufficient for the whole channel to approach the entanglement-breaking set?",

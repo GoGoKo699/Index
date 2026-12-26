@@ -1,21 +1,30 @@
 {
-  "topic": "Clean qubits for distillation after shuffling",
-  "shared": "Traveling qubits lose their labels after independent phase flips of probability 1/8 and unflagged replacement of probability 1/5.",
-  "boundary": "The critical clean fraction rounds to 14.759482% with zero yield at equality. The exact positive rate above threshold remains open.",
+  "topic": "Clean qubits and hidden routing in Bell distillation",
+  "shared": "Each qubit undergoes a phase flip with probability 1/8 and unflagged replacement with probability 1/5. With one clean slot in five, a hidden fraction of positions stays fixed and the rest are uniformly permuted.",
+  "boundary": "The transition near 48.0894% pinned positions concerns growth in ebits per supplied batch. The 14.759482% clean-qubit threshold under complete loss of order concerns whether any positive yield survives.",
   "members": {
-    "projects/Anonymous-Bell-Distillation.json": "A two-level recovery on a polarized spin yields a positive distillation rate above the clean-qubit threshold.",
-    "projects/Shuffled-Qubit-Purity-Threshold.json": "The spin preparation cost and converse apply to every encoder even if the receiver uses all output spin information."
+    "projects/Anonymous-Bell-Distillation.json": "Deliberately randomizing all positions gives a positive constant yield at 45% pinned. At 49%, keeping some Bell pairs untouched and biasing the other travellers toward zero gives a linear yield.",
+    "projects/Partial-Shuffle-Entanglement.json": "Uses relative entropy to exclude even logarithmic growth of the whole batch yield below and at the threshold, including correlations with the retained reference.",
+    "projects/Shuffled-Qubit-Purity-Threshold.json": "Bounds the polarization the encoder can prepare. With one clean slot in five the yield stays bounded through the exact routing threshold and grows linearly above it."
   },
   "evidence": {
-    "projects/Anonymous-Bell-Distillation.json": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/5edafc4700a29580f87958a2e389642909b26087/README.md#L9-L11",
-    "projects/Shuffled-Qubit-Purity-Threshold.json": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/018ec675298e26dccbbb1adc54b077cedcf9bcf0/README.md#L11-L13"
+    "projects/Anonymous-Bell-Distillation.json": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/48150f3c1530e0550b836bb5e5201c9979851392/README.md#L13-L17",
+    "projects/Partial-Shuffle-Entanglement.json": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/87387c520b9f10b0daa886e5c139656469088a07/README.md#L32-L38",
+    "projects/Shuffled-Qubit-Purity-Threshold.json": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/2272f1209c7e2bbdbc6672677ae0f025d13ede3a/README.md#L11-L19"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/5edafc4700a29580f87958a2e389642909b26087/README.md": [
+    "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/48150f3c1530e0550b836bb5e5201c9979851392/README.md": [
+      "projects/Partial-Shuffle-Entanglement.json",
       "projects/Shuffled-Qubit-Purity-Threshold.json"
     ],
-    "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/018ec675298e26dccbbb1adc54b077cedcf9bcf0/README.md": [
-      "projects/Anonymous-Bell-Distillation.json"
+    "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/87387c520b9f10b0daa886e5c139656469088a07/README.md": [
+      "projects/Anonymous-Bell-Distillation.json",
+      "projects/Shuffled-Qubit-Purity-Threshold.json"
+    ],
+    "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/2272f1209c7e2bbdbc6672677ae0f025d13ede3a/README.md": [
+      "projects/Anonymous-Bell-Distillation.json",
+      "projects/Partial-Shuffle-Entanglement.json"
     ]
-  }
+  },
+  "comparison": "comparisons/shuffled-spin-purity.json"
 }

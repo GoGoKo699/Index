@@ -20,13 +20,38 @@
     "one persistent data register",
     "restart accounting"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/168aea5db6b964568afa762ffc7290dc34d405fe/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/4e77099caa1c48669186f20e4469690c18a155cf/README.md",
   "aliases": [
     "streaming purification"
   ],
   "scope": {
     "text": "For fixed signal weight above half, a weak SWAP filter retains one data register and uses expected copies proportional to inverse target infidelity uniformly in dimension.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/168aea5db6b964568afa762ffc7290dc34d405fe/README.md#L3-L7"
-  }
+    "evidence": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/4e77099caa1c48669186f20e4469690c18a155cf/README.md#L3-L7"
+  },
+  "result": {
+    "text": "For qubit populations 3/4 and 1/4, replacement probability N^(−3/2) in each gap gives the restart filter an infidelity floor asymptotic to N^(−3/4)/√2.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/4e77099caa1c48669186f20e4469690c18a155cf/README.md#L16-L20"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Purification-Memory.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/4e77099caa1c48669186f20e4469690c18a155cf/README.md#L20-L20"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Purification-Memory.json"
+  ],
+  "sisters": "sisters/one-qubit-purification-noise.json",
+  "joint_result": {
+    "text": "Derives a restart-filter infidelity floor asymptotic to N^(−3/4)/√2 at λ = N^(−3/2), even when retries are allowed without a fixed cap.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/4e77099caa1c48669186f20e4469690c18a155cf/README.md#L16-L20"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ],
+  "comparisons": [
+    "comparisons/one-qubit-purification-noise.json"
+  ]
 }

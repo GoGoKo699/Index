@@ -1,0 +1,22 @@
+{
+  "topic": "Fourier six-ports for certifying photon mismatch under loss",
+  "shared": "At 90% transmission and no dark counts, a single batch is randomly wired into balanced pairs or Fourier blocks of six. The internal state is fixed before wiring and may have arbitrary correlations.",
+  "boundary": "The guarantee is the minimum probability of a conclusive flag divided by the nonsymmetric weight. The comparison leaves open the best passive network for one mismatched photon at high transmission.",
+  "members": {
+    "projects/Photon-Indistinguishability-Certification.json": "Extends the six-port response to correlated batches. For multiples of six starting at twelve inputs the sharp guarantee is 0.5194125 n/(n−1) for Fourier blocks and 0.405 n/(n−1) for pairs.",
+    "projects/Photon-Mismatch-Under-Loss.json": "Computes the six-photon guarantee of 0.562788 against 0.486 for random pairs. Retaining incomplete detection records is essential to the advantage."
+  },
+  "evidence": {
+    "projects/Photon-Indistinguishability-Certification.json": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/d0095607af4265fb59e0c7d7795cf6cf082370be/README.md#L7-L18",
+    "projects/Photon-Mismatch-Under-Loss.json": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md#L29-L33"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/d0095607af4265fb59e0c7d7795cf6cf082370be/README.md": [
+      "projects/Photon-Mismatch-Under-Loss.json"
+    ],
+    "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md": [
+      "projects/Photon-Indistinguishability-Certification.json"
+    ]
+  },
+  "comparison": "comparisons/six-port-photon-mismatch.json"
+}

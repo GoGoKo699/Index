@@ -1,4 +1,11 @@
 {
+  "projects/Quantum-Delayed-Syndrome-Decoder.json": "Streaming quantum flags across delayed syndrome",
+  "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations",
+  "projects/Quantum-Detector-Memory.json": "Simultaneous detector calibration with delayed settings and bounded memory",
+  "projects/Quantum-Echo-Memory-Cost.json": "Memory and confidence for detecting intermittent inverse pairs",
+  "projects/Quantum-Ergotropy-Copy-Cost.json": "Ergotropy testing with banded energy coherence",
+  "projects/Quantum-Example-Entropy.json": "Coherent learning examples with noisy labels",
+  "projects/Quantum-Exclusion-Noise-Limits.json": "Robust quantum state exclusion under preparation corruption",
   "projects/Quantum-Exponential-Update-Cost.json": "Can a small known exponential tilt of an unknown state be produced from few existing specimens?",
   "projects/Quantum-Fidelity-Coherence.json": "Fidelity estimation with bounded coherent runs",
   "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",
@@ -23,12 +30,5 @@
   "projects/Quantum-Learning-Repeatability.json": "How nonlinear conditional training risk makes passive same-context repetitions necessary as accuracy increases.",
   "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
   "projects/Quantum-Learning-Without-Resets.json": "Purity-limited channel detection",
-  "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
-  "projects/Quantum-Mean-Replay.json": "Mean estimation with bounded replay",
-  "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
-  "projects/Quantum-Observer-Redundancy.json": "Receiver-dependent observer redundancy",
-  "projects/Quantum-Orientation-Test.json": "Known-real determinant testing and a matched unknown-frame inverse-gate case",
-  "projects/Quantum-Paired-Ramsey-Calibration.json": "Native rotation calibration from two shared-fringe Ramsey shots",
-  "projects/Quantum-Parity-Under-Erasure.json": "Shallow parity readout with imperfect erasure records",
-  "projects/Quantum-Precision-Limits.json": "Computable multiparameter precision certificates"
+  "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches"
 }

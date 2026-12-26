@@ -1,0 +1,19 @@
+{
+  "question": "Does a single orthogonal photon represent the hardest defect for a Fourier receiver?",
+  "common_model": "At 90% transmission with no dark counts, fix the internal state before drawing a random wiring. Compare the conclusive flag probability per unit of nonsymmetric weight.",
+  "cases": [
+    {
+      "project": "projects/Photon-Mismatch-Under-Loss.json",
+      "setting": "One Fourier block of six photons.",
+      "finding": "One orthogonal photon misses the worst defect. The minimum normalized response is 0.562788.",
+      "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md#L29-L33"
+    },
+    {
+      "project": "projects/Photon-Indistinguishability-Certification.json",
+      "setting": "Two or more blocks of six with correlations allowed across blocks.",
+      "finding": "One orthogonal photon attains the worst case. The minimum normalized response is 0.5194125 n/(n−1).",
+      "evidence": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/d0095607af4265fb59e0c7d7795cf6cf082370be/README.md#L9-L18"
+    }
+  ],
+  "boundary": "These guarantees apply to randomly wired Fourier blocks. The optimum for a single mismatched photon over all passive networks is a separate problem."
+}

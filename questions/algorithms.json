@@ -67,6 +67,10 @@
     "text": "How does the optimal ordinary-channel query count for coherent Liouville evolution of an unknown unital channel depend jointly on dimension, time and diamond error?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization/blob/3d31c13979eb52055afa052f1f8c0f70c9077e71/README.md#L23-L29"
   },
+  "projects/Quantum-Compression-Fluctuations.json": {
+    "text": "What is the exact optimal block success probability at a fixed positive offset on the cube-root scale?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Compression-Fluctuations/blob/a633d1e2ae4845ea13f36c1cdc841809fc21df31/README.md#L11-L19"
+  },
   "projects/Quantum-Context-Reuse.json": {
     "text": "For the learned cubic query, how many classical bits suffice and are necessary at intermediate answer counts with mean conditional total variation at most 1/64 on the whole batch?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/ee530c461b70e0aad6cda84280b1d151f9809a7d/README.md#L15-L17"
@@ -151,9 +155,13 @@
     "text": "What is the capacity with arbitrary encoded inputs for trine error flags when the retained quantum memory lies strictly between zero and one flag qubit per use?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L14-L18"
   },
+  "projects/Ramsey-Pattern-Readout.json": {
+    "text": "Are the two-exposure upper bounds attainable for sites partitioned into groups of bounded size?",
+    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md#L10-L10"
+  },
   "projects/Schur-Sampling-Memory.json": {
     "text": "How many coherent levels are necessary and sufficient for site-by-site Schur sampling at a growing intermediate tolerance?",
-    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/361c1c1ffe32421538b000da76c01364b7491850/README.md#L19-L26"
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L26-L32"
   },
   "projects/Temporal-Pauli-Correlations.json": {
     "text": "How does allowing coherent retention of a noisy reference across independent blocks affect the sample cost for detecting an unknown full-order temporal Pauli correlation?",

@@ -1,0 +1,39 @@
+{
+  "id": "Sequential-Bell-Memory",
+  "title": "Sequential Bell Memory",
+  "repository": "https://github.com/GoGoKo699/Sequential-Bell-Memory",
+  "subjects": [
+    "dynamics",
+    "communication"
+  ],
+  "focus": "Nonlocality shared by successive observers",
+  "methods": [
+    "contraction of correlations",
+    "quantum steering"
+  ],
+  "platforms": [
+    "sequential Bell tests"
+  ],
+  "resources": [
+    "carrier dimension",
+    "classical memory"
+  ],
+  "release": "https://github.com/GoGoKo699/Sequential-Bell-Memory/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Sequential-Bell-Memory/blob/ebb5109c8d70a92a36438484a717daa6b20256be/README.md",
+  "aliases": [
+    "CHSH sharing",
+    "classical trit",
+    "sequential nonlocality"
+  ],
+  "result": {
+    "text": "With a Bell pair, independent uniform Bob settings and all trials retained, the best common violation above two decays doubly exponentially with a qubit alone and as 2^(−K) with an additional classical trit.",
+    "evidence": "https://github.com/GoGoKo699/Sequential-Bell-Memory/blob/ebb5109c8d70a92a36438484a717daa6b20256be/README.md#L3-L18"
+  },
+  "open_question": {
+    "text": "What is the smallest classical alphabet that improves sharing beyond a qubit alone?",
+    "evidence": "https://github.com/GoGoKo699/Sequential-Bell-Memory/blob/ebb5109c8d70a92a36438484a717daa6b20256be/README.md#L20-L29"
+  },
+  "map": [
+    "map/composition-reuse.json"
+  ]
+}

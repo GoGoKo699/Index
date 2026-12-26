@@ -50,5 +50,8 @@
   "joint_result": {
     "text": "At M scaling as αN², one-arm fanout attains limiting equal-prior sign success of (1 + exp(−1/(4α)))/2.",
     "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L13-L21"
-  }
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
 }

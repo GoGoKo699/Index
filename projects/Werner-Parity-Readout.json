@@ -48,5 +48,8 @@
   "joint_result": {
     "text": "A two-plane instrument and its product-Weyl orbit attain bias 27/64 for fair qutrit sector labels, above the independent allocation value 3/8.",
     "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L25-L27"
-  }
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
 }
