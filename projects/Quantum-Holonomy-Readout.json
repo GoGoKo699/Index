@@ -1,0 +1,28 @@
+{
+  "id": "Quantum-Holonomy-Readout",
+  "title": "Quantum Holonomy Readout",
+  "repository": "https://github.com/GoGoKo699/Quantum-Holonomy-Readout",
+  "subjects": [
+    "sensing",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Photonic readout of non-Abelian loop relations",
+  "methods": [
+    "frame twirl",
+    "mixed loop trace",
+    "time-bin interference"
+  ],
+  "platforms": [
+    "delocalized polarized photons",
+    "network optical stations"
+  ],
+  "resources": [
+    "photons per stable window",
+    "two-bin delay",
+    "visibility and detector counts"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Holonomy-Readout/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Holonomy-Readout/blob/f7f0d9447ffc3bfa73019c588d8b916589523c86/README.md",
+  "sisters": "sisters/two-loop-site-readout-drive-cost.json"
+}

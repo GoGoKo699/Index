@@ -1,0 +1,30 @@
+{
+  "id": "Early-Quantum-Readout",
+  "title": "Early Quantum Readout",
+  "repository": "https://github.com/GoGoKo699/Early-Quantum-Readout",
+  "subjects": [
+    "storage",
+    "algorithms",
+    "communication"
+  ],
+  "focus": "Coherent storage for a matching query after public prefix disclosure",
+  "methods": [
+    "orthogonal representations",
+    "rank-sensitive discrimination",
+    "Walsh-masked instruments"
+  ],
+  "platforms": [
+    "supplied phase registers"
+  ],
+  "resources": [
+    "coherent dimension",
+    "early classical bits",
+    "number of specimens"
+  ],
+  "release": "https://github.com/GoGoKo699/Early-Quantum-Readout/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Early-Quantum-Readout/blob/00a9f1ebb7f49fe1dbd3202afb9652aa266b8d71/README.md",
+  "sisters": "sisters/two-copy-early-readout-parity-compression.json",
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

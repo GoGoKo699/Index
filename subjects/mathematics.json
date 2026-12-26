@@ -1,0 +1,15 @@
+{
+  "name": "Mathematics and mathematical physics",
+  "pages": [
+    {
+      "first": "Algebraic-Loop-Certificates",
+      "last": "Quantum-Erasure-Recovery-Compiler",
+      "file": "subjects/mathematics-01.json"
+    },
+    {
+      "first": "Quantum-Ergotropy-Copy-Cost",
+      "last": "Thermal-Bath-Branching-Cost",
+      "file": "subjects/mathematics-02.json"
+    }
+  ]
+}

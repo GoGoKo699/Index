@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Memory-Circuit-Cutting",
+  "title": "Quantum Memory Circuit Cutting",
+  "repository": "https://github.com/GoGoKo699/Quantum-Memory-Circuit-Cutting",
+  "subjects": [
+    "algorithms",
+    "control"
+  ],
+  "focus": "Memory-limited circuit reconstruction",
+  "methods": [
+    "quasiprobability reconstruction"
+  ],
+  "platforms": [
+    "quantum circuits"
+  ],
+  "resources": [
+    "persistent quantum memory",
+    "signed extent"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Memory-Circuit-Cutting/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Memory-Circuit-Cutting/blob/458ed6eb28f992aee32ce68791049aea5122b726/README.md",
+  "sisters": "sisters/matched-diagnostics-causal-cutting.json"
+}

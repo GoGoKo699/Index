@@ -1,0 +1,23 @@
+{
+  "id": "Anytime-Quantum-Estimation",
+  "title": "Anytime Quantum Estimation",
+  "repository": "https://github.com/GoGoKo699/Anytime-Quantum-Estimation",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Anytime coherent phase and amplitude estimation",
+  "methods": [
+    "multiscale estimation"
+  ],
+  "platforms": [
+    "quantum oracles"
+  ],
+  "resources": [
+    "coherent queries",
+    "replay budget"
+  ],
+  "release": "https://github.com/GoGoKo699/Anytime-Quantum-Estimation/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Anytime-Quantum-Estimation/blob/f78a5a295ee8737ef24a9f774108a327a6d83f8f/README.md",
+  "sisters": "sisters/replay-anytime.json"
+}

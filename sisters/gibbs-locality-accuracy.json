@@ -1,0 +1,15 @@
+{
+  "topic": "Thermal feasibility and local-reservoir accuracy",
+  "members": {
+    "projects/Dissipative-Locality-Accuracy.json": "Reservoir support and stationary target fidelity",
+    "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md": [
+      "projects/Gibbs-Cancellation-Obstruction.json"
+    ],
+    "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md": [
+      "projects/Dissipative-Locality-Accuracy.json"
+    ]
+  }
+}

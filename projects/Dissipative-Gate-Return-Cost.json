@@ -1,0 +1,26 @@
+{
+  "id": "Dissipative-Gate-Return-Cost",
+  "title": "Dissipative gates: the cost of returning the controller",
+  "repository": "https://github.com/GoGoKo699/Dissipative-Gate-Return-Cost",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Dissipative gate action and approximate qubit-controller return",
+  "methods": [
+    "flag construction",
+    "purity-speed inequality",
+    "weighted Hilbert–Schmidt norm"
+  ],
+  "platforms": [
+    "Hermitian-jump Lindblad dynamics"
+  ],
+  "resources": [
+    "controller dimension",
+    "generator action",
+    "half-diamond error",
+    "return contract"
+  ],
+  "release": "https://github.com/GoGoKo699/Dissipative-Gate-Return-Cost/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Dissipative-Gate-Return-Cost/blob/d526de8588e4ebb9e3820b7245b86937eea7b4d3/README.md"
+}

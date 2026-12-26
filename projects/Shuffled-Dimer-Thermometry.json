@@ -1,0 +1,25 @@
+{
+  "id": "Shuffled-Dimer-Thermometry",
+  "title": "Shuffled dimer thermometry",
+  "repository": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry",
+  "subjects": [
+    "sensing",
+    "thermodynamics"
+  ],
+  "focus": "Thermometry after losing dimer labels",
+  "methods": [
+    "multiscale phase probes"
+  ],
+  "platforms": [
+    "thermal dimers"
+  ],
+  "resources": [
+    "repetitions",
+    "saved bits"
+  ],
+  "release": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/5fd80f40b788df11bb75124614ee12faabf11fa0/README.md",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

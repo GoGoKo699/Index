@@ -1,0 +1,26 @@
+{
+  "id": "Fixed-Order-Quantum-Switch",
+  "title": "Fixed-Order Quantum Switch",
+  "repository": "https://github.com/GoGoKo699/Fixed-Order-Quantum-Switch",
+  "subjects": [
+    "algorithms",
+    "control",
+    "learning"
+  ],
+  "focus": "Fixed-order coherent switch simulation from delayed-input channel learning",
+  "methods": [
+    "channel learning",
+    "coherent decoder dilation",
+    "unitary twirl"
+  ],
+  "platforms": [
+    "finite-dimensional channels"
+  ],
+  "resources": [
+    "half-diamond error",
+    "program memory",
+    "query order"
+  ],
+  "release": "https://github.com/GoGoKo699/Fixed-Order-Quantum-Switch/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Fixed-Order-Quantum-Switch/blob/189c50470142bda1aa088416906dd19fb98db347/README.md"
+}

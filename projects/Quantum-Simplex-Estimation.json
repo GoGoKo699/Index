@@ -1,0 +1,13 @@
+{
+  "id": "Quantum-Simplex-Estimation",
+  "title": "Quantum Simplex Estimation",
+  "repository": "https://github.com/GoGoKo699/Quantum-Simplex-Estimation",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Whether quantum probability variance reduction can preserve positivity, normalization and exact unbiasedness on every output.",
+  "release": "https://github.com/GoGoKo699/Quantum-Simplex-Estimation/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Simplex-Estimation/blob/cddedf830610e9b8e170b9711d84e10e01537d8b/README.md",
+  "sisters": "sisters/bounded-unbiased-simplex.json"
+}

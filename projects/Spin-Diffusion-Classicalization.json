@@ -1,0 +1,24 @@
+{
+  "id": "Spin-Diffusion-Classicalization",
+  "title": "Spin-Diffusion-Classicalization",
+  "repository": "https://github.com/GoGoKo699/Spin-Diffusion-Classicalization",
+  "subjects": [
+    "dynamics",
+    "communication"
+  ],
+  "focus": "Operational classicalization under spin diffusion",
+  "methods": [
+    "contraction limits",
+    "semigroup analysis"
+  ],
+  "platforms": [
+    "large spins"
+  ],
+  "resources": [
+    "diffusion time",
+    "spin size"
+  ],
+  "release": "https://github.com/GoGoKo699/Spin-Diffusion-Classicalization/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Spin-Diffusion-Classicalization/blob/0b981c2bf70d8da17e81ec7686d1133cc38de87f/README.md",
+  "sisters": "sisters/spin-nonlinear.json"
+}

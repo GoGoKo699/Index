@@ -1,0 +1,27 @@
+{
+  "id": "Lattice-Memory-Certification",
+  "title": "Lattice Memory Certification",
+  "repository": "https://github.com/GoGoKo699/Lattice-Memory-Certification",
+  "subjects": [
+    "learning",
+    "cryptography",
+    "storage"
+  ],
+  "focus": "Certification of retained quantum memory",
+  "methods": [
+    "BB84 compression bounds",
+    "remote preparation"
+  ],
+  "platforms": [
+    "qubit memories"
+  ],
+  "resources": [
+    "retained quantum dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Lattice-Memory-Certification/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Lattice-Memory-Certification/blob/3206ce9d7ae4d0573dfb53904b4fc62ed827ec9f/README.md",
+  "sisters": "sisters/bb84-noisy-processing.json",
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

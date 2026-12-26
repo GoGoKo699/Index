@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Erasure-Flag-Compression",
+  "title": "Quantum Erasure Flag Compression",
+  "repository": "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression",
+  "subjects": [
+    "storage",
+    "communication",
+    "mathematics"
+  ],
+  "focus": "Quantum flags for exact correlated-erasure recovery",
+  "methods": [
+    "confusability graph",
+    "CSS code construction",
+    "orthogonal representations"
+  ],
+  "platforms": [
+    "correlated erasures on a fixed quantum code"
+  ],
+  "resources": [
+    "fixed encoder",
+    "syndrome side information",
+    "two-qubit monitor message"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression/blob/ce6ab9f2d6e57967d8e6175a6cd6e7d3abad3417/README.md",
+  "sisters": "sisters/delayed-syndrome-ray-register.json"
+}

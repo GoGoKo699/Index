@@ -1,0 +1,15 @@
+{
+  "topic": "Drive thresholds for reading two loop axes",
+  "members": {
+    "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks",
+    "projects/Quantum-Holonomy-Readout.json": "Photonic readout of non-Abelian loop relations"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Flux-Observability/blob/88bb1d0f954af38544eeea67be53e771c924f20e/README.md": [
+      "projects/Quantum-Holonomy-Readout.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Holonomy-Readout/blob/f7f0d9447ffc3bfa73019c588d8b916589523c86/README.md": [
+      "projects/Quantum-Flux-Observability.json"
+    ]
+  }
+}

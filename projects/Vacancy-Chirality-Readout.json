@@ -1,0 +1,25 @@
+{
+  "id": "Vacancy-Chirality-Readout",
+  "title": "Vacancy Chirality Readout",
+  "repository": "https://github.com/GoGoKo699/Vacancy-Chirality-Readout",
+  "subjects": [
+    "sensing",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Readout of many-body spin chirality",
+  "methods": [
+    "finite certificates",
+    "unbiased estimation"
+  ],
+  "platforms": [
+    "Bose-Hubbard rings"
+  ],
+  "resources": [
+    "parity detection",
+    "preparation count",
+    "spatial modes"
+  ],
+  "release": "https://github.com/GoGoKo699/Vacancy-Chirality-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Vacancy-Chirality-Readout/blob/6b22b2a06c0c8adc53d69765fa907ebb8a6d33ef/README.md"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Quantum-Parity-Under-Erasure",
+  "title": "Quantum Parity Under Erasure",
+  "repository": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure",
+  "subjects": [
+    "control",
+    "learning",
+    "storage"
+  ],
+  "focus": "Shallow parity readout with imperfect erasure records",
+  "methods": [
+    "backward light-cone cover",
+    "CNOT parity sweeps",
+    "Pauli-path optimization"
+  ],
+  "platforms": [
+    "qubit line",
+    "terminal erasure flags"
+  ],
+  "resources": [
+    "channel attenuation",
+    "consumed input copies",
+    "two-qubit layers"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/8e0a7f96c883147b5aee84cebc2e2d3f464e45a0/README.md",
+  "sisters": "sisters/weak-parity-fisher-after-erasure.json",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

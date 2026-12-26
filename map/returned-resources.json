@@ -1,0 +1,18 @@
+{
+  "name": "The price of returning a resource",
+  "question": "How do the return contract and the initially supplied state of an auxiliary resource change the attainable operation and its cost?",
+  "check": "Check the initial auxiliary state, admissible correlations, final distance and return time. A correct marginal can hide a damaged reference.",
+  "themes": [
+    "map/composition-reuse.json",
+    "map/physical-realization.json"
+  ],
+  "projects": {
+    "projects/Borrowed-Qubit-State-Preparation.json": "State preparation under initialization and gate constraints",
+    "projects/Catalytic-Quantum-Routing.json": "Local quantum-data routing with returned helpers",
+    "projects/Gaussian-Entanglement-Borrowing.json": "Gaussian joint return at finite mode and photon budgets",
+    "projects/Hopf-Frame-Compilation.json": "Compilation of prescribed differential frames",
+    "projects/Quantum-Borrowed-Ancilla-Cost.json": "Conserving gates with borrowed ancillas",
+    "projects/Quantum-Heralded-Phase-Reference.json": "Unambiguous phase decisions with exact reference return",
+    "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return"
+  }
+}

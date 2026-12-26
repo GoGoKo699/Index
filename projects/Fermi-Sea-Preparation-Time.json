@@ -1,0 +1,28 @@
+{
+  "id": "Fermi-Sea-Preparation-Time",
+  "title": "Fermi-Sea Preparation Time",
+  "repository": "https://github.com/GoGoKo699/Fermi-Sea-Preparation-Time",
+  "subjects": [
+    "dynamics",
+    "control"
+  ],
+  "focus": "Optimal radius and finite preparation time for autonomous Fermi-sea reservoirs",
+  "methods": [
+    "Gaussian Lindblad dynamics",
+    "Jensen root potential",
+    "paired covariance",
+    "physical pair parity"
+  ],
+  "platforms": [
+    "critical fermion chain"
+  ],
+  "resources": [
+    "elapsed preparation time",
+    "jump radius",
+    "sampled momentum-pair dissipation",
+    "whole-state fidelity"
+  ],
+  "release": "https://github.com/GoGoKo699/Fermi-Sea-Preparation-Time/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Fermi-Sea-Preparation-Time/blob/d3137df64e55b04143ac46cc565a43df5f152792/README.md",
+  "sisters": "sisters/fermi-sea-jump-range-and-time.json"
+}

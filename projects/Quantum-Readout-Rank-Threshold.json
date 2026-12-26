@@ -1,0 +1,30 @@
+{
+  "id": "Quantum-Readout-Rank-Threshold",
+  "title": "Quantum Readout Rank Threshold",
+  "repository": "https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold",
+  "subjects": [
+    "sensing"
+  ],
+  "focus": "Positive-fraction retention in all eight local qutrit Fisher directions",
+  "methods": [
+    "projective 3-designs",
+    "Schur row-count readout",
+    "Schur-sector information converse",
+    "SWAP-parity measurement"
+  ],
+  "platforms": [
+    "fixed-rank finite-dimensional states",
+    "qubit Clifford readout"
+  ],
+  "resources": [
+    "coherent block size",
+    "retained classical record",
+    "unknown eigenbasis"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/releases/tag/v1.5.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/blob/6e620aadee453168c43dd0a1ad901f8753d01a4f/README.md",
+  "sisters": "sisters/calibration-coherent-readout.json",
+  "map": [
+    "map/fixed-readouts.json"
+  ]
+}

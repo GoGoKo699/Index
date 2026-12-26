@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Bus-Parallelism",
+  "title": "Quantum Bus Parallelism",
+  "repository": "https://github.com/GoGoKo699/Quantum-Bus-Parallelism",
+  "subjects": [
+    "control"
+  ],
+  "focus": "Parallel gates through shared buses",
+  "methods": [
+    "geometric-phase gate bounds"
+  ],
+  "platforms": [
+    "harmonic oscillator buses"
+  ],
+  "resources": [
+    "bus count",
+    "coupling strength",
+    "interaction time",
+    "pair count"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Bus-Parallelism/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Bus-Parallelism/blob/3cf032c068fd34f8b40d7fd4d3720dee795364b3/README.md"
+}

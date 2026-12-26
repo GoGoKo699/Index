@@ -1,0 +1,24 @@
+{
+  "id": "Coherence-Calibration-Thermometry",
+  "title": "Coherence Calibration Thermometry",
+  "repository": "https://github.com/GoGoKo699/Coherence-Calibration-Thermometry",
+  "subjects": [
+    "sensing",
+    "dynamics",
+    "thermodynamics"
+  ],
+  "focus": "Thermometry with uncertain dephasing and selectable contact durations",
+  "methods": [
+    "nuisance-adjusted information",
+    "scalar logarithmic derivative"
+  ],
+  "platforms": [
+    "thermal qubit channels"
+  ],
+  "resources": [
+    "calibration information",
+    "protected ancilla"
+  ],
+  "release": "https://github.com/GoGoKo699/Coherence-Calibration-Thermometry/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Coherence-Calibration-Thermometry/blob/21c2e6493d019956477f5270a6cf9da24dfdab13/README.md"
+}

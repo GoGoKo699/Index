@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Endpoint-Drift-Calibration",
+  "title": "Quantum Endpoint Drift Calibration",
+  "repository": "https://github.com/GoGoKo699/Quantum-Endpoint-Drift-Calibration",
+  "subjects": [
+    "sensing",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Sharp endpoint detuning resolution under causal drift and latency",
+  "methods": [
+    "GHZ voting",
+    "least-favorable Lipschitz trajectories",
+    "Ramsey interrogation"
+  ],
+  "platforms": [
+    "qubit probes"
+  ],
+  "resources": [
+    "feedback delay",
+    "parallel group size",
+    "sensing window"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Endpoint-Drift-Calibration/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Endpoint-Drift-Calibration/blob/caf162cde764468ab13284a8ceeca44a9d7234b9/README.md"
+}

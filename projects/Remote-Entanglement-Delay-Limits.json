@@ -1,0 +1,30 @@
+{
+  "id": "Remote-Entanglement-Delay-Limits",
+  "title": "Remote Entanglement Delay Limits",
+  "repository": "https://github.com/GoGoKo699/Remote-Entanglement-Delay-Limits",
+  "subjects": [
+    "communication",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Receiver-universal stationary entanglement frontier under propagation delay",
+  "methods": [
+    "causal channel cut",
+    "concurrence asymptotics",
+    "finite-memory purification tracker",
+    "uniform detuning estimates"
+  ],
+  "platforms": [
+    "cascaded quantum-optical networks",
+    "stationary Markov emitters"
+  ],
+  "resources": [
+    "control strength",
+    "preparation time",
+    "propagation delay",
+    "receiver quantum memory",
+    "source brightness"
+  ],
+  "release": "https://github.com/GoGoKo699/Remote-Entanglement-Delay-Limits/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Remote-Entanglement-Delay-Limits/blob/703f199241e18ea7cbf7ed778771c687749f0959/README.md"
+}

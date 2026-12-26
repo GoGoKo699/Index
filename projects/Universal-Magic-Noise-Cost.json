@@ -1,0 +1,22 @@
+{
+  "id": "Universal-Magic-Noise-Cost",
+  "title": "Universal Magic Noise Cost",
+  "repository": "https://github.com/GoGoKo699/Universal-Magic-Noise-Cost",
+  "subjects": [
+    "storage"
+  ],
+  "focus": "Fault-tolerant magic-state distillation",
+  "methods": [
+    "multiplicity bounds",
+    "stabilizer processing"
+  ],
+  "platforms": [
+    "magic-state factories"
+  ],
+  "resources": [
+    "noise-suppression order",
+    "raw-copy budget"
+  ],
+  "release": "https://github.com/GoGoKo699/Universal-Magic-Noise-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Universal-Magic-Noise-Cost/blob/5543bef7ba259600efb43ec854c444a60d30a2f8/README.md"
+}

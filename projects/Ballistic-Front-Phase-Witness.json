@@ -1,0 +1,27 @@
+{
+  "id": "Ballistic-Front-Phase-Witness",
+  "title": "Ballistic Front Phase Witness",
+  "repository": "https://github.com/GoGoKo699/Ballistic-Front-Phase-Witness",
+  "subjects": [
+    "dynamics",
+    "control",
+    "sensing"
+  ],
+  "focus": "Depth-limited detection of phase interventions at a ballistic front",
+  "methods": [
+    "Airy front asymptotics",
+    "matched local mode rotation",
+    "rank-one covariance discrimination"
+  ],
+  "platforms": [
+    "free-fermion chain"
+  ],
+  "resources": [
+    "detector width",
+    "fresh shots",
+    "phase mask width",
+    "readout depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Ballistic-Front-Phase-Witness/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Ballistic-Front-Phase-Witness/blob/0f335616ba508cd7d632e9894234af44a77e2afa/README.md"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Dephasing-Threshold",
+  "title": "Quantum Dephasing Threshold",
+  "repository": "https://github.com/GoGoKo699/Quantum-Dephasing-Threshold",
+  "subjects": [
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Oracle complexity of dephasing simulation",
+  "methods": [
+    "coherent word reduction",
+    "query lower bounds"
+  ],
+  "platforms": [
+    "reflection dephasing channels"
+  ],
+  "resources": [
+    "dimension",
+    "field coherence",
+    "reflection queries",
+    "simulation time"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Dephasing-Threshold/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Dephasing-Threshold/blob/ffb22dac2dd43df5160206134a6806a2ad58f20d/README.md",
+  "sisters": "sisters/reflection-field.json"
+}

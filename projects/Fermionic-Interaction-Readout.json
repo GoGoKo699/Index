@@ -1,0 +1,29 @@
+{
+  "id": "Fermionic-Interaction-Readout",
+  "title": "Fermionic Interaction Readout",
+  "repository": "https://github.com/GoGoKo699/Fermionic-Interaction-Readout",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
+  "methods": [
+    "bounded-variance score",
+    "cross-copy Majorana parity",
+    "Gaussian circuit"
+  ],
+  "platforms": [
+    "native fermionic modes with aligned pair access"
+  ],
+  "resources": [
+    "Gaussian gates",
+    "occupation measurements",
+    "three-copy batches"
+  ],
+  "release": "https://github.com/GoGoKo699/Fermionic-Interaction-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Fermionic-Interaction-Readout/blob/a5430557ed3ece7f85488b27b01f29fa8292f277/README.md",
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

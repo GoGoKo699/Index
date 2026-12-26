@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Gate-Battery-Return",
+  "title": "Quantum Gate Battery Return",
+  "repository": "https://github.com/GoGoKo699/Quantum-Gate-Battery-Return",
+  "subjects": [
+    "thermodynamics",
+    "control"
+  ],
+  "focus": "Energy-conserving gates",
+  "methods": [
+    "Energy-conserving gates",
+    "packet optimization"
+  ],
+  "platforms": [
+    "coherent batteries"
+  ],
+  "resources": [
+    "energy span",
+    "initial mean",
+    "return error"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Gate-Battery-Return/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Gate-Battery-Return/blob/5d9d49c5cc28cdf0ac131ed01c20d2ee21243793/README.md"
+}

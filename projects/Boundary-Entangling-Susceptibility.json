@@ -1,0 +1,19 @@
+{
+  "id": "Boundary-Entangling-Susceptibility",
+  "title": "Beyond the Schmidt Spectrum",
+  "repository": "https://github.com/GoGoKo699/Boundary-Entangling-Susceptibility",
+  "subjects": [
+    "dynamics",
+    "communication"
+  ],
+  "focus": "Entanglement response across a boundary",
+  "methods": [
+    "Clifford averaging",
+    "Haar averaging"
+  ],
+  "platforms": [
+    "qubit circuits"
+  ],
+  "release": "https://github.com/GoGoKo699/Boundary-Entangling-Susceptibility/releases/tag/0.1.0",
+  "readme": "https://github.com/GoGoKo699/Boundary-Entangling-Susceptibility/blob/99ac4c783ee6d320bfea5974cfb167a1e3b111d4/README.md"
+}

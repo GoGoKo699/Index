@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Illumination-Noise-Tails",
+  "title": "Quantum illumination under background bursts",
+  "repository": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails",
+  "subjects": [
+    "sensing",
+    "communication"
+  ],
+  "focus": "Illumination under uncertain brightness",
+  "methods": [
+    "idler detection"
+  ],
+  "platforms": [
+    "bosonic return modes"
+  ],
+  "resources": [
+    "energy",
+    "tail class"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/460c334da34c45a782ef8d581a03ab2fe07aa93a/README.md",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

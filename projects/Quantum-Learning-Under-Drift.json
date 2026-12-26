@@ -1,0 +1,31 @@
+{
+  "id": "Quantum-Learning-Under-Drift",
+  "title": "Quantum Learning Under Drift",
+  "repository": "https://github.com/GoGoKo699/Quantum-Learning-Under-Drift",
+  "subjects": [
+    "learning",
+    "communication",
+    "storage"
+  ],
+  "focus": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
+  "methods": [
+    "conditional Helstrom testing",
+    "covariant rank-two compression",
+    "Haar averaging"
+  ],
+  "platforms": [
+    "quantum data sources"
+  ],
+  "resources": [
+    "causal prediction deadlines",
+    "hidden source drift",
+    "one Bell pair",
+    "retained native specimens"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Learning-Under-Drift/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Under-Drift/blob/2c0131e308fec54358bd5b646b69b444f4413905/README.md",
+  "sisters": "sisters/distributed-two-specimen-drift-learning.json",
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

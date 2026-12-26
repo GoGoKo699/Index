@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Energy-Teleportation-Limits",
+  "title": "Quantum Energy Teleportation Limits",
+  "repository": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits",
+  "subjects": [
+    "thermodynamics",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Energy unlocked by remote information",
+  "methods": [
+    "correlation bounds",
+    "energy-information inequalities"
+  ],
+  "platforms": [
+    "quantum many-body systems"
+  ],
+  "resources": [
+    "energy norms",
+    "local stiffness",
+    "measurement information"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits/blob/9aefb9de09f7147a367b108c14f7a7e990787ba3/README.md"
+}

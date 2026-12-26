@@ -1,0 +1,26 @@
+{
+  "id": "Hopf-ansatz",
+  "title": "The Hopf Ansatz",
+  "repository": "https://github.com/GoGoKo699/Hopf-ansatz",
+  "subjects": [
+    "control",
+    "algorithms"
+  ],
+  "focus": "Geometric state-preparation ansatz",
+  "methods": [
+    "differential geometry",
+    "Hopf coordinates"
+  ],
+  "platforms": [
+    "qubit circuits"
+  ],
+  "resources": [
+    "state-preparation access"
+  ],
+  "release": "https://github.com/GoGoKo699/Hopf-ansatz/releases/tag/v2.0.0",
+  "readme": "https://github.com/GoGoKo699/Hopf-ansatz/blob/e118a7cd7b4e7f84d3aa569259e261dfff2ecc14/README.md",
+  "sisters": "sisters/hopf-geometry-records-compilation.json",
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Quantum-Fluorescence-Markov-Cost",
+  "title": "Quantum Fluorescence Markov Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost",
+  "subjects": [
+    "dynamics",
+    "algorithms",
+    "mathematics"
+  ],
+  "focus": "Classical memory needed to reproduce photon arrival times",
+  "methods": [
+    "Markov generator spectral sector",
+    "phase-type realizations",
+    "waiting-time aliasing"
+  ],
+  "platforms": [
+    "autonomous stochastic simulators",
+    "resonance fluorescence"
+  ],
+  "resources": [
+    "classical states",
+    "detector efficiency",
+    "elapsed-time bin width"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/580e9cdae2f4ce23fe3589897c292e1b95887956/README.md",
+  "sisters": "sisters/full-period-fluorescence-gap-aliasing.json",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

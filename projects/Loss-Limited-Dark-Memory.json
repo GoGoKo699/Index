@@ -1,0 +1,31 @@
+{
+  "id": "Loss-Limited-Dark-Memory",
+  "title": "Loss-Limited Dark Memory",
+  "repository": "https://github.com/GoGoKo699/Loss-Limited-Dark-Memory",
+  "subjects": [
+    "storage",
+    "communication",
+    "dynamics"
+  ],
+  "focus": "What finite-local-loss capacity penalty survives restricting storage to common collective dark inputs?",
+  "methods": [
+    "coherent information",
+    "degradable channels",
+    "weighted kernel counting"
+  ],
+  "platforms": [
+    "radiative emitter memory"
+  ],
+  "resources": [
+    "calibration",
+    "collective profile rank",
+    "endpoint error",
+    "local-loss capacity"
+  ],
+  "release": "https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/7b876d108f887db73223d3f3e346fb6fcce948d9/README.md",
+  "sisters": "sisters/dark-memory-loss-crossover.json",
+  "comparisons": [
+    "comparisons/dark-memory-loss-crossover.json"
+  ]
+}

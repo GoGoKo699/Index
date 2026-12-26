@@ -1,0 +1,30 @@
+{
+  "name": "Communication and entanglement",
+  "pages": [
+    {
+      "first": "Anonymous-Bell-Distillation",
+      "last": "Entanglement-Charge-Cost",
+      "file": "subjects/communication-01.json"
+    },
+    {
+      "first": "Entanglement-Matching-Metadata",
+      "last": "Quantum-Adaptivity-Frontier",
+      "file": "subjects/communication-02.json"
+    },
+    {
+      "first": "Quantum-Bandit-Certification",
+      "last": "Quantum-Order-Entanglement",
+      "file": "subjects/communication-03.json"
+    },
+    {
+      "first": "Quantum-Permutation-Noise-Limits",
+      "last": "Spin-Diffusion-Classicalization",
+      "file": "subjects/communication-04.json"
+    },
+    {
+      "first": "Spontaneous-Emission-Record-Cost",
+      "last": "Werner-Parity-Readout",
+      "file": "subjects/communication-05.json"
+    }
+  ]
+}

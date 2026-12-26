@@ -1,0 +1,27 @@
+{
+  "id": "Shuffled-Qubit-Purity-Threshold",
+  "title": "Shuffled Qubit Purity Threshold",
+  "repository": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Entanglement after permutation and loss",
+  "methods": [
+    "Entanglement after permutation and loss",
+    "total-spin filtering"
+  ],
+  "platforms": [
+    "qubit batches"
+  ],
+  "resources": [
+    "clean inputs",
+    "two-way distillation"
+  ],
+  "release": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/018ec675298e26dccbbb1adc54b077cedcf9bcf0/README.md",
+  "sisters": "sisters/shuffled-spin-purity.json",
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

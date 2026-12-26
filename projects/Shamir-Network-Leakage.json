@@ -1,0 +1,12 @@
+{
+  "id": "Shamir-Network-Leakage",
+  "title": "Shamir Network Leakage",
+  "repository": "https://github.com/GoGoKo699/Shamir-Network-Leakage",
+  "subjects": [
+    "cryptography",
+    "communication"
+  ],
+  "focus": "Shamir Network Leakage",
+  "release": "https://github.com/GoGoKo699/Shamir-Network-Leakage/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Shamir-Network-Leakage/blob/7eb7319e30abe0d1b29bd4104c22cc901bf75a81/README.md"
+}

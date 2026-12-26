@@ -1,0 +1,27 @@
+{
+  "id": "Thermal-Output-Phase-Recovery",
+  "title": "Thermal Output Phase Recovery",
+  "repository": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery",
+  "subjects": [
+    "sensing",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Recovering phase information from a thermal collision record",
+  "methods": [
+    "conditional sensor readout",
+    "equatorial bath detection",
+    "GHZ block sizing"
+  ],
+  "platforms": [
+    "fresh thermal qubits and GHZ sensor blocks"
+  ],
+  "resources": [
+    "detector loss",
+    "paid sensor calls",
+    "phase reference"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/6565a994495baed7942901f606ed9f4a8cb7aa13/README.md",
+  "sisters": "sisters/thermal-token-charge-span.json"
+}

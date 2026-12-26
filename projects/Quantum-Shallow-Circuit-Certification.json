@@ -1,0 +1,31 @@
+{
+  "id": "Quantum-Shallow-Circuit-Certification",
+  "title": "Quantum Shallow Circuit Certification",
+  "repository": "https://github.com/GoGoKo699/Quantum-Shallow-Circuit-Certification",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "control"
+  ],
+  "focus": "Property testing of stable shallow circuits under noisy terminal readout",
+  "methods": [
+    "adaptive information bounds",
+    "bounded forward replay",
+    "paired-basis statistics",
+    "product-Pauli probes"
+  ],
+  "platforms": [
+    "unknown shallow qubit circuits"
+  ],
+  "resources": [
+    "coherent block length",
+    "diamond separation",
+    "forward oracle calls",
+    "noisy terminal reports"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Shallow-Circuit-Certification/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Shallow-Circuit-Certification/blob/def823a11b5af6be6ac877be2b6ba8339c75f16b/README.md",
+  "map": [
+    "map/reversible-access.json"
+  ]
+}

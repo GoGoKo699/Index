@@ -1,0 +1,27 @@
+{
+  "id": "Thermalization-Deadline-Limits",
+  "title": "Thermalization Deadline Limits",
+  "repository": "https://github.com/GoGoKo699/Thermalization-Deadline-Limits",
+  "subjects": [
+    "thermodynamics",
+    "control"
+  ],
+  "focus": "How does a common deterministic deadline change the time needed to thermalize an unknown qubit Hamiltonian across a continuous energy interval?",
+  "methods": [
+    "adaptive-quantum-control",
+    "analytic-response",
+    "bernoulli-factory",
+    "chebyshev-approximation"
+  ],
+  "platforms": [
+    "unknown-qubit-hamiltonian"
+  ],
+  "resources": [
+    "deterministic-deadline",
+    "elapsed-time",
+    "preparation-error",
+    "stopping-time"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermalization-Deadline-Limits/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Thermalization-Deadline-Limits/blob/44fe849a16c315e7af487b3eda12aa8880f590da/README.md"
+}

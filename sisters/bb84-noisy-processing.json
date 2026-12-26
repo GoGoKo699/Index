@@ -1,0 +1,12 @@
+{
+  "topic": "Finite storage deficit and noisy-memory processing",
+  "members": {
+    "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory",
+    "projects/Measurement-Free-Memory-Cost.json": "Coherent error correction with noisy workspace"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Lattice-Memory-Certification/blob/3206ce9d7ae4d0573dfb53904b4fc62ed827ec9f/README.md": [
+      "projects/Measurement-Free-Memory-Cost.json"
+    ]
+  }
+}

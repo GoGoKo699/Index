@@ -1,0 +1,31 @@
+{
+  "id": "Temporal-Parity-Memory",
+  "title": "Temporal Parity Memory",
+  "repository": "https://github.com/GoGoKo699/Temporal-Parity-Memory",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "storage"
+  ],
+  "focus": "Parity inference from weak rotations with limited coherent lifetime",
+  "methods": [
+    "coherent Ramsey accumulation",
+    "complementary-history filter",
+    "repetition code"
+  ],
+  "platforms": [
+    "one-qubit memory",
+    "weak-rotation qubit probes"
+  ],
+  "resources": [
+    "attempted blocks",
+    "coherence epoch",
+    "terminal survivor"
+  ],
+  "release": "https://github.com/GoGoKo699/Temporal-Parity-Memory/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Temporal-Parity-Memory/blob/225b1b037bbca486dae1867c5abf390e2a758389/README.md",
+  "sisters": "sisters/weak-parity-fisher-after-erasure.json",
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

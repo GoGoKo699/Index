@@ -1,0 +1,20 @@
+{
+  "id": "Quantum-Learning-Batch-Threshold",
+  "title": "Quantum Learning Batch Threshold",
+  "repository": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "Learning Pauli contrasts with classical and quantum markers",
+  "methods": [
+    "ghz-basis-measurements",
+    "pauli-information-bounds"
+  ],
+  "resources": [
+    "batch-size",
+    "classical-feedback"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md"
+}

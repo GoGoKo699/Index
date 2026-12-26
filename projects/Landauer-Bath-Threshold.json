@@ -1,0 +1,22 @@
+{
+  "id": "Landauer-Bath-Threshold",
+  "title": "A Collective Threshold for Landauer Erasure",
+  "repository": "https://github.com/GoGoKo699/Landauer-Bath-Threshold",
+  "subjects": [
+    "thermodynamics",
+    "control"
+  ],
+  "focus": "Reversible erasure with bounded thermal gaps",
+  "methods": [
+    "compression constructions",
+    "spectral bounds"
+  ],
+  "platforms": [
+    "qubit baths"
+  ],
+  "resources": [
+    "bath-gap variation"
+  ],
+  "release": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/30deafc24a2b464af0991ed59ee86a12103243f1/README.md"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Detuning-Coding",
+  "title": "Quantum Detuning Coding",
+  "repository": "https://github.com/GoGoKo699/Quantum-Detuning-Coding",
+  "subjects": [
+    "communication",
+    "algorithms",
+    "storage"
+  ],
+  "focus": "Quantum coding against polynomial phase drift",
+  "methods": [
+    "occupation-moment coding",
+    "reversible rank/unrank",
+    "suffix dynamic programming"
+  ],
+  "platforms": [
+    "time-slotted qubit carriers"
+  ],
+  "resources": [
+    "charged pilots",
+    "encoder/decoder gates",
+    "slot redundancy"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md",
+  "sisters": "sisters/affine-drift-kerr-query-threshold.json"
+}

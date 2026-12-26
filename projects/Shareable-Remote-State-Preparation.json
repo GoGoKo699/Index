@@ -1,0 +1,25 @@
+{
+  "id": "Shareable-Remote-State-Preparation",
+  "title": "Remote state preparation with shareable entanglement",
+  "repository": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Remote preparation with shareable assistance",
+  "methods": [
+    "symmetric codebooks"
+  ],
+  "platforms": [
+    "receiver extensions"
+  ],
+  "resources": [
+    "classical bits",
+    "shareability"
+  ],
+  "release": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/07cc4c6811fa273d4d66571188976ed6041613d1/README.md",
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

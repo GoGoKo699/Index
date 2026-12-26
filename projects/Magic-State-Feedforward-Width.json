@@ -1,0 +1,23 @@
+{
+  "id": "Magic-State-Feedforward-Width",
+  "title": "Magic-state feedforward width",
+  "repository": "https://github.com/GoGoKo699/Magic-State-Feedforward-Width",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "Early classical bits for magic-state corrections",
+  "methods": [
+    "binary elimination",
+    "Clifford propagation"
+  ],
+  "platforms": [
+    "logical Clifford+T circuits"
+  ],
+  "resources": [
+    "marked T gates",
+    "urgent classical bits"
+  ],
+  "release": "https://github.com/GoGoKo699/Magic-State-Feedforward-Width/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Magic-State-Feedforward-Width/blob/499921884c86360f584c7e4defe8efd38b65eaf6/README.md"
+}

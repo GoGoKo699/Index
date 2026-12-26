@@ -1,0 +1,27 @@
+{
+  "id": "Hopf-Frame-Compilation",
+  "title": "Sublogarithmic T-Depth for Complete Hopf Frames",
+  "repository": "https://github.com/GoGoKo699/Hopf-Frame-Compilation",
+  "subjects": [
+    "control",
+    "algorithms"
+  ],
+  "focus": "Compilation of prescribed differential frames",
+  "methods": [
+    "frame compilation"
+  ],
+  "platforms": [
+    "qubit circuits"
+  ],
+  "resources": [
+    "circuit depth",
+    "dirty workspace",
+    "T count"
+  ],
+  "release": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/9fb3ae1c823209bbd30a1503298771cd3b260585/README.md",
+  "sisters": "sisters/hopf-geometry-records-compilation.json",
+  "map": [
+    "map/returned-resources.json"
+  ]
+}

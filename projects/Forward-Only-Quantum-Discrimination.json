@@ -1,0 +1,22 @@
+{
+  "id": "Forward-Only-Quantum-Discrimination",
+  "title": "Forward-Only Quantum Discrimination",
+  "repository": "https://github.com/GoGoKo699/Forward-Only-Quantum-Discrimination",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Forward-only oracle discrimination",
+  "methods": [
+    "symmetry cancellation"
+  ],
+  "platforms": [
+    "quantum oracles"
+  ],
+  "resources": [
+    "evolution time",
+    "forward queries"
+  ],
+  "release": "https://github.com/GoGoKo699/Forward-Only-Quantum-Discrimination/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Forward-Only-Quantum-Discrimination/blob/8d9f181627c45623194fafe16a809b006b62aec6/README.md"
+}

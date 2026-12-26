@@ -1,0 +1,26 @@
+{
+  "id": "Dephased-Spin-Transport",
+  "title": "Dephased Spin Transport",
+  "repository": "https://github.com/GoGoKo699/Dephased-Spin-Transport",
+  "subjects": [
+    "dynamics",
+    "thermodynamics"
+  ],
+  "focus": "Transport under dephasing",
+  "methods": [
+    "resistance comparison"
+  ],
+  "platforms": [
+    "spin networks"
+  ],
+  "resources": [
+    "contacts",
+    "stationary current"
+  ],
+  "release": "https://github.com/GoGoKo699/Dephased-Spin-Transport/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md",
+  "sisters": "sisters/critical-interval-reset.json",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

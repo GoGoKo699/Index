@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Thermometry-Locality",
+  "title": "Quantum Thermometry Locality",
+  "repository": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality",
+  "subjects": [
+    "sensing",
+    "dynamics",
+    "thermodynamics"
+  ],
+  "focus": "Local-access thermometry and information propagation",
+  "methods": [
+    "jump counting",
+    "Lieb–Robinson locality",
+    "relative entropy",
+    "two-point minimax testing"
+  ],
+  "platforms": [
+    "XX spin chain"
+  ],
+  "resources": [
+    "complete measurement record",
+    "contact footprint",
+    "elapsed time"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Quantum-Heralded-Phase-Reference",
+  "title": "Quantum Heralded Phase Reference",
+  "repository": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference",
+  "subjects": [
+    "communication",
+    "mathematics",
+    "sensing"
+  ],
+  "focus": "Unambiguous phase decisions with exact reference return",
+  "methods": [
+    "charge-block optimization",
+    "covariant instruments",
+    "unambiguous discrimination"
+  ],
+  "platforms": [
+    "finite U(1) reference ladder"
+  ],
+  "resources": [
+    "heralded exact return",
+    "signal copies",
+    "stopping on abstention"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/README.md",
+  "sisters": "sisters/equal-span-phase-return.json",
+  "map": [
+    "map/returned-resources.json"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Reference-Coupon-Collection",
+  "title": "Quantum Reference Coupon Collection",
+  "repository": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "mathematics"
+  ],
+  "focus": "Missing labels with imperfect phase alignment",
+  "methods": [
+    "antisymmetric receiver",
+    "conditional square-root measurement",
+    "phase twirling"
+  ],
+  "platforms": [
+    "quantum sample sources"
+  ],
+  "resources": [
+    "reference copies",
+    "shared phase",
+    "signal copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md"
+}

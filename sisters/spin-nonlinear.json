@@ -1,0 +1,15 @@
+{
+  "topic": "Spin diffusion and nonlinear classicalization",
+  "members": {
+    "projects/Nonlinear-Diffusion-Entanglement.json": "Entanglement loss under nonlinear diffusion",
+    "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Nonlinear-Diffusion-Entanglement/blob/1c8959d56294ec4ecaefaa9a8ce33f2a10d7f4f4/README.md": [
+      "projects/Spin-Diffusion-Classicalization.json"
+    ],
+    "https://github.com/GoGoKo699/Spin-Diffusion-Classicalization/blob/0b981c2bf70d8da17e81ec7686d1133cc38de87f/README.md": [
+      "projects/Nonlinear-Diffusion-Entanglement.json"
+    ]
+  }
+}

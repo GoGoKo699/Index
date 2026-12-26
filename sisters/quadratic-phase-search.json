@@ -1,0 +1,15 @@
+{
+  "topic": "Asymmetric search with static quadratic phases",
+  "members": {
+    "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
+    "projects/Phase-Uncertain-Search-Tradeoff.json": "Directional query costs of phase-uncertain search"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Forward-Only-Oracle-Phase-Cleaning/blob/9030e4dc7fa76d5396b276a37e4dc6d67a0f998f/README.md": [
+      "projects/Phase-Uncertain-Search-Tradeoff.json"
+    ],
+    "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/f942099a1d163dbc935fb521a86e25f0ce6ef4e6/README.md": [
+      "projects/Forward-Only-Oracle-Phase-Cleaning.json"
+    ]
+  }
+}

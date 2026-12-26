@@ -1,0 +1,21 @@
+{
+  "id": "Monster-Correlation-Rigidity",
+  "title": "Monster Correlation Rigidity",
+  "repository": "https://github.com/GoGoKo699/Monster-Correlation-Rigidity",
+  "subjects": [
+    "mathematics"
+  ],
+  "focus": "Vertex-operator-algebra rigidity",
+  "methods": [
+    "classification reduction",
+    "Ising-vector extraction"
+  ],
+  "platforms": [
+    "vertex operator algebras"
+  ],
+  "resources": [
+    "coefficient tolerance"
+  ],
+  "release": "https://github.com/GoGoKo699/Monster-Correlation-Rigidity/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Monster-Correlation-Rigidity/blob/7b9b14dc5d2a693b8607332089407f11a08f84a9/README.md"
+}

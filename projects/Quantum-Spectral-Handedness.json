@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Spectral-Handedness",
+  "title": "Quantum Spectral Handedness",
+  "repository": "https://github.com/GoGoKo699/Quantum-Spectral-Handedness",
+  "subjects": [
+    "algorithms",
+    "learning",
+    "mathematics"
+  ],
+  "focus": "Inverse unitary query invariants and exact causal gain in an unknown real frame",
+  "methods": [
+    "balanced invariants",
+    "causal testers",
+    "exterior-power interferometry"
+  ],
+  "platforms": [
+    "unknown finite-dimensional unitary channels"
+  ],
+  "resources": [
+    "exact projective spectrum",
+    "fixed-order memory",
+    "ordinary oracle calls"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Spectral-Handedness/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Spectral-Handedness/blob/db230e2bc3693095f89f041cb7d3ef5e0813bdf5/README.md",
+  "sisters": "sisters/real-frame-inverse-gate-adaptivity.json"
+}

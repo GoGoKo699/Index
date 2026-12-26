@@ -1,0 +1,15 @@
+{
+  "topic": "Separable detectors under hidden report noise",
+  "members": {
+    "projects/Mixed-Bath-Feedback-Recovery.json": "Recovery with partial access to a mixed bath",
+    "projects/Noisy-Environment-Feedback.json": "Coherent and classical reporting of environmental errors"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery/blob/f41281b0f8e25fe1c307d37701a36d2343113c2b/README.md": [
+      "projects/Noisy-Environment-Feedback.json"
+    ],
+    "https://github.com/GoGoKo699/Noisy-Environment-Feedback/blob/9f34b9e82d42f27c8f71e9d3c198c0e561246477/README.md": [
+      "projects/Mixed-Bath-Feedback-Recovery.json"
+    ]
+  }
+}

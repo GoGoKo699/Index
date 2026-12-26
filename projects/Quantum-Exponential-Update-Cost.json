@@ -1,0 +1,20 @@
+{
+  "id": "Quantum-Exponential-Update-Cost",
+  "title": "Quantum Exponential Update Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Exponential-Update-Cost",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Can a small known exponential tilt of an unknown state be produced from few existing specimens?",
+  "methods": [
+    "linear-response",
+    "testing-reductions"
+  ],
+  "resources": [
+    "copy-access",
+    "unknown-eigenbasis"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Exponential-Update-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Exponential-Update-Cost/blob/278710a6d746a1b1af0f5e43ed765ba0938999b6/README.md"
+}

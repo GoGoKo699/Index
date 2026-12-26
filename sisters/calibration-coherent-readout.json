@@ -1,0 +1,15 @@
+{
+  "topic": "Paid calibration and coherent pair readout",
+  "members": {
+    "projects/Calibrated-Quantum-Readout.json": "Optimal calibrated single-copy Fisher-information fraction",
+    "projects/Quantum-Readout-Rank-Threshold.json": "Positive-fraction retention in all eight local qutrit Fisher directions"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Calibrated-Quantum-Readout/blob/d78e32a44cd99de01d00e38e8d65d0ddfc0e908b/README.md": [
+      "projects/Quantum-Readout-Rank-Threshold.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/blob/6e620aadee453168c43dd0a1ad901f8753d01a4f/README.md": [
+      "projects/Calibrated-Quantum-Readout.json"
+    ]
+  }
+}

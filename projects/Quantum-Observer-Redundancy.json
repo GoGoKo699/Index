@@ -1,0 +1,29 @@
+{
+  "id": "Quantum-Observer-Redundancy",
+  "title": "Quantum observer redundancy",
+  "repository": "https://github.com/GoGoKo699/Quantum-Observer-Redundancy",
+  "subjects": [
+    "dynamics",
+    "communication",
+    "learning"
+  ],
+  "focus": "Receiver-dependent observer redundancy",
+  "methods": [
+    "causal field discrimination",
+    "displaced counting",
+    "quantum filtering",
+    "renewal bounds"
+  ],
+  "platforms": [
+    "driven dephasing qubit",
+    "shared output field"
+  ],
+  "resources": [
+    "observer count",
+    "output fraction",
+    "receiver class",
+    "tracking error"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Observer-Redundancy/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Observer-Redundancy/blob/c526b4eeca1364678f8ccaeacf4c54ea2676955c/README.md"
+}

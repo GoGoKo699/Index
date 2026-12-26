@@ -1,0 +1,26 @@
+{
+  "id": "Spin-Gradient-Error-Correction",
+  "title": "Spin Gradient Error Correction",
+  "repository": "https://github.com/GoGoKo699/Spin-Gradient-Error-Correction",
+  "subjects": [
+    "storage",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Singlet protection under a total perturbation budget",
+  "methods": [
+    "endpoint syndrome recovery",
+    "higher-rank numerical range",
+    "singlet susceptibility compression"
+  ],
+  "platforms": [
+    "finite spin registers"
+  ],
+  "resources": [
+    "integrated gradient action",
+    "known spatial susceptibility",
+    "logical dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Spin-Gradient-Error-Correction/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Spin-Gradient-Error-Correction/blob/b017fcf91f6a56e837ce763caa9ce51db5b847a7/README.md"
+}

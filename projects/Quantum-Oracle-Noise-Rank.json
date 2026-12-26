@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Oracle-Noise-Rank",
+  "title": "Quantum Oracle Noise Rank",
+  "repository": "https://github.com/GoGoKo699/Quantum-Oracle-Noise-Rank",
+  "subjects": [
+    "algorithms",
+    "storage"
+  ],
+  "focus": "Coherent query compilation under low-rank address noise",
+  "methods": [
+    "complementary-state simplex",
+    "exact recovery",
+    "first-match routing"
+  ],
+  "platforms": [
+    "Boolean bit oracles"
+  ],
+  "resources": [
+    "Kraus rank",
+    "physical queries",
+    "protected workspace"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Oracle-Noise-Rank/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Oracle-Noise-Rank/blob/06d3607e87a48b4f9bb908c967005b945b0e2be3/README.md"
+}

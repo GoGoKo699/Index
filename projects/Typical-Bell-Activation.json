@@ -1,0 +1,26 @@
+{
+  "id": "Typical-Bell-Activation",
+  "title": "Typical Bell Activation",
+  "repository": "https://github.com/GoGoKo699/Typical-Bell-Activation",
+  "subjects": [
+    "communication",
+    "dynamics"
+  ],
+  "focus": "Typical-state Bell activation under local measurement noise",
+  "methods": [
+    "compatibility dual",
+    "Haar moments",
+    "state-dependent Bell functional"
+  ],
+  "platforms": [
+    "multipartite qubits"
+  ],
+  "resources": [
+    "measurement menu",
+    "noise strength",
+    "party count",
+    "statistical samples"
+  ],
+  "release": "https://github.com/GoGoKo699/Typical-Bell-Activation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Typical-Bell-Activation/blob/03a6f707922a7c8998b0596bdd20b34efb964412/README.md"
+}

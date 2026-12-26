@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Star-GHZ-Heralding",
+  "title": "Quantum Star GHZ Heralding",
+  "repository": "https://github.com/GoGoKo699/Quantum-Star-GHZ-Heralding",
+  "subjects": [
+    "communication",
+    "algorithms",
+    "control"
+  ],
+  "focus": "GHZ heralding with limited broadcast or correlated dephasing",
+  "methods": [
+    "entanglement percolation",
+    "GHZ swapping",
+    "parity-conditioned hub instrument"
+  ],
+  "platforms": [
+    "calibrated quantum star networks"
+  ],
+  "resources": [
+    "broadcast bits",
+    "heralding",
+    "partially entangled pairs"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Star-GHZ-Heralding/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Star-GHZ-Heralding/blob/83afdd578b6986ef43640eb4c2984908cca1669f/README.md",
+  "sisters": "sisters/ghz-heralding-message-budget.json"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Boundary-Calibration-Thermometry",
+  "title": "Boundary Calibration Thermometry",
+  "repository": "https://github.com/GoGoKo699/Boundary-Calibration-Thermometry",
+  "subjects": [
+    "sensing",
+    "dynamics",
+    "thermodynamics"
+  ],
+  "focus": "Boundary-calibrated absolute equilibrium thermometry",
+  "methods": [
+    "boundary scattering",
+    "nuisance-score projection",
+    "number-preserving Gaussian readout"
+  ],
+  "platforms": [
+    "open spinless free-fermion chain"
+  ],
+  "resources": [
+    "calibrated boundary potential",
+    "equilibrium copies",
+    "mode rotations"
+  ],
+  "release": "https://github.com/GoGoKo699/Boundary-Calibration-Thermometry/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Boundary-Calibration-Thermometry/blob/6491b861d1796c815f7c8f59f5dc367d9f91a4a3/README.md"
+}

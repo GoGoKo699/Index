@@ -1,0 +1,30 @@
+{
+  "id": "Correlated-Erasure-Capacity",
+  "title": "Correlated Erasure Capacity",
+  "repository": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "What quantum-capacity range is compatible with a fixed identical survival probability at every physical qubit when losses within a flagged block may correlate?",
+  "methods": [
+    "entropy-inequalities",
+    "optimal-transport",
+    "projective-geometry",
+    "quantum-erasure-codes"
+  ],
+  "platforms": [
+    "flagged-qubit-erasure-channel"
+  ],
+  "resources": [
+    "block-size",
+    "survival-probability",
+    "unassisted-quantum-capacity"
+  ],
+  "release": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/80e01317d45c7bb7538228cab5504939a157ad84/README.md",
+  "sisters": "sisters/projective-line-erasure-recovery.json",
+  "map": [
+    "map/noise-diagnostics.json"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "Odd-Cycle-Trotter-Processing",
+  "title": "Odd-Cycle Trotter Processing",
+  "repository": "https://github.com/GoGoKo699/Odd-Cycle-Trotter-Processing",
+  "subjects": [
+    "algorithms",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Exact native pulse count for processed second-order simulation",
+  "methods": [
+    "eigenphase-gap converse",
+    "forward/reverse averaging",
+    "odd-cycle transversal",
+    "processed product formulas"
+  ],
+  "platforms": [
+    "native-split simulator"
+  ],
+  "resources": [
+    "endpoint gates",
+    "finite-size and weak bias",
+    "native pulse count",
+    "parallel round depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Odd-Cycle-Trotter-Processing/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Odd-Cycle-Trotter-Processing/blob/5fd0b59572c51e9990d0bc3b49e8c94f2757d600/README.md",
+  "sisters": "sisters/odd-ring-digitized-local-occupation.json"
+}

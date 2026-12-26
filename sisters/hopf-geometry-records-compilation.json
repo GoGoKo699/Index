@@ -1,0 +1,20 @@
+{
+  "topic": "Hopf geometry, gradient records and frame compilation",
+  "members": {
+    "projects/Hopf-ansatz.json": "Geometric state-preparation ansatz",
+    "projects/Hopf-Frame-Compilation.json": "Compilation of prescribed differential frames",
+    "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Hopf-ansatz/blob/e118a7cd7b4e7f84d3aa569259e261dfff2ecc14/README.md": [
+      "projects/Hopf-QBP.json"
+    ],
+    "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/9fb3ae1c823209bbd30a1503298771cd3b260585/README.md": [
+      "projects/Hopf-ansatz.json",
+      "projects/Hopf-QBP.json"
+    ],
+    "https://github.com/GoGoKo699/Hopf-QBP/blob/bcc7333c94cd6bd5f1c4abeb559594b7777b6b0b/README.md": [
+      "projects/Hopf-ansatz.json"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "Laser-von-Neumann-Entropy",
+  "title": "Von Neumann entropy flow of a laser beam",
+  "repository": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy",
+  "subjects": [
+    "dynamics",
+    "mathematics"
+  ],
+  "focus": "Laser entropy rates at equal optical spectra",
+  "methods": [
+    "block conditioning",
+    "Gaussian entropy bound",
+    "temporal covariance spectrum"
+  ],
+  "platforms": [
+    "continuous coherent laser beam"
+  ],
+  "resources": [
+    "linewidth",
+    "observation duration",
+    "photon flux"
+  ],
+  "release": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/7069e0bbff0098487df4a2c897ac3d0ca185c0b1/README.md"
+}

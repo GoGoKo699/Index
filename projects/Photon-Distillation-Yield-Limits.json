@@ -1,0 +1,22 @@
+{
+  "id": "Photon-Distillation-Yield-Limits",
+  "title": "Photon Distillation Yield Limits",
+  "repository": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits",
+  "subjects": [
+    "control"
+  ],
+  "focus": "Photonic resource-state purification",
+  "methods": [
+    "passive optical distillation"
+  ],
+  "platforms": [
+    "linear optics"
+  ],
+  "resources": [
+    "consumed photons",
+    "indistinguishability",
+    "success probability"
+  ],
+  "release": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/blob/fe017c578b3f9451195a5acf9d18090539e9a2ae/README.md"
+}

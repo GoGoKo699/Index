@@ -1,0 +1,15 @@
+{
+  "topic": "Phase-correlated magic and hidden source bursts",
+  "members": {
+    "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources",
+    "projects/Quantum-Magic-Burst-Routing.json": "Source-aware magic-state factory routing"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Common-Mode-Magic-Distillation/blob/db8ba623fdd3d57ae39a7ce8da66d4e39522b334/README.md": [
+      "projects/Quantum-Magic-Burst-Routing.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Magic-Burst-Routing/blob/74181396ec2353d4f9ae7b43244c4253ce1e0eb1/README.md": [
+      "projects/Quantum-Common-Mode-Magic-Distillation.json"
+    ]
+  }
+}

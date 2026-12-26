@@ -1,0 +1,29 @@
+{
+  "id": "Quantum-Gauge-Reconstruction",
+  "title": "Quantum Gauge Reconstruction",
+  "repository": "https://github.com/GoGoKo699/Quantum-Gauge-Reconstruction",
+  "subjects": [
+    "algorithms",
+    "control",
+    "dynamics"
+  ],
+  "focus": "How can temporary Gauss reconstruction preserve local simulation gates while reducing permanent gauge-register width?",
+  "methods": [
+    "gauss-reconstruction",
+    "hamiltonian-simulation",
+    "locality-decomposition",
+    "reversible-arithmetic"
+  ],
+  "platforms": [
+    "logical-quantum-circuit",
+    "one-dimensional-schwinger-chain"
+  ],
+  "resources": [
+    "depth",
+    "logical-gates",
+    "logical-qubits",
+    "precision"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Gauge-Reconstruction/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Gauge-Reconstruction/blob/656740cb1eae3d136e0f474a445d5c973c8eb286/README.md"
+}

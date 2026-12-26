@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Hamming-Weight-Query-Depth",
+  "title": "Quantum Hamming Weight Query Depth",
+  "repository": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth",
+  "subjects": [
+    "algorithms",
+    "mathematics"
+  ],
+  "focus": "Parallel exact counting after flagged query losses",
+  "methods": [
+    "Fourier masks",
+    "symmetric ensembles"
+  ],
+  "platforms": [
+    "quantum bit oracles"
+  ],
+  "resources": [
+    "query count",
+    "query depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md",
+  "sisters": "sisters/two-port-counting.json"
+}

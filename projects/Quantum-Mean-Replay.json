@@ -1,0 +1,28 @@
+{
+  "id": "Quantum-Mean-Replay",
+  "title": "Quantum Mean Replay",
+  "repository": "https://github.com/GoGoKo699/Quantum-Mean-Replay",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Mean estimation with bounded replay",
+  "methods": [
+    "amplitude estimation",
+    "multiscale estimation"
+  ],
+  "platforms": [
+    "quantum samplers"
+  ],
+  "resources": [
+    "local replay",
+    "persistent coherence",
+    "source calls"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Mean-Replay/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Mean-Replay/blob/4d4687ee917da7dc239ad279c33a8ef7b2d6643c/README.md",
+  "sisters": "sisters/replay-anytime.json",
+  "map": [
+    "map/reversible-access.json"
+  ]
+}

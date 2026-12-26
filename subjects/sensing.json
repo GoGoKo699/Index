@@ -1,0 +1,20 @@
+{
+  "name": "Sensing, metrology and imaging",
+  "pages": [
+    {
+      "first": "Ancilla-Free-Damping-Localization",
+      "last": "Parallel-Rydberg-Phase-Crosstalk",
+      "file": "subjects/sensing-01.json"
+    },
+    {
+      "first": "Photon-Loss-Certification",
+      "last": "Quantum-Probe-Design",
+      "file": "subjects/sensing-02.json"
+    },
+    {
+      "first": "Quantum-Readout-Rank-Threshold",
+      "last": "Weak-Light-Loss-Readout",
+      "file": "subjects/sensing-03.json"
+    }
+  ]
+}

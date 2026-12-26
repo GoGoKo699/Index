@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Search-Noise-Clocks",
+  "title": "Quantum Search Noise Clocks",
+  "repository": "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks",
+  "subjects": [
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Search with renewal-clock dephasing",
+  "methods": [
+    "query lower bounds",
+    "renewal processes"
+  ],
+  "platforms": [
+    "dephasing quantum oracles"
+  ],
+  "resources": [
+    "protected workspace",
+    "query budget"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks/blob/a7e2a443458389233f3b7be96e39ec584886a75d/README.md",
+  "sisters": "sisters/renewal-clock-bank-dephasing-search.json"
+}

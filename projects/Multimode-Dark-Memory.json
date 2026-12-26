@@ -1,0 +1,33 @@
+{
+  "id": "Multimode-Dark-Memory",
+  "title": "Multimode Dark Memory",
+  "repository": "https://github.com/GoGoKo699/Multimode-Dark-Memory",
+  "subjects": [
+    "storage",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Radiative-rank redundancy and paid encoding for passive vacuum dark memories",
+  "methods": [
+    "commuting-nilpotent kernel bound",
+    "complete-channel perturbation bounds",
+    "decoherence-free subspaces",
+    "logarithmic block encoding"
+  ],
+  "platforms": [
+    "multimode vacuum bosonic reservoir",
+    "two-level emitter ensembles"
+  ],
+  "resources": [
+    "coefficient precision",
+    "endpoint gate count",
+    "logical redundancy",
+    "spatial coupling rank"
+  ],
+  "release": "https://github.com/GoGoKo699/Multimode-Dark-Memory/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/d03ce80cbc833b353fa97785b65008461fc87e67/README.md",
+  "sisters": "sisters/dark-memory-loss-crossover.json",
+  "comparisons": [
+    "comparisons/dark-memory-loss-crossover.json"
+  ]
+}

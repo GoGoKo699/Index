@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Bernoulli-Stopping-Cost",
+  "title": "Quantum Bernoulli Stopping Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Bernoulli-Stopping-Cost",
+  "subjects": [
+    "algorithms",
+    "mathematics"
+  ],
+  "focus": "Stopping costs of fractional-power Bernoulli factories",
+  "methods": [
+    "harmonic sampling",
+    "stopping-time analysis"
+  ],
+  "platforms": [
+    "forward qubit rotations",
+    "independent specimens"
+  ],
+  "resources": [
+    "queries before stopping",
+    "truncated mean"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Bernoulli-Stopping-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Bernoulli-Stopping-Cost/blob/827616d84e8292ba1b4dd79b5543dd152bab695f/README.md"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "Quantum-Bandit-Certification",
+  "title": "Quantum Bandit Certification",
+  "repository": "https://github.com/GoGoKo699/Quantum-Bandit-Certification",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "Can arbitrary collective tests certify a known state against every state with reward at least r more efficiently?",
+  "methods": [
+    "composite-hypothesis-testing",
+    "relative-entropy"
+  ],
+  "resources": [
+    "collective-measurements",
+    "iid-specimens"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Bandit-Certification/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Bandit-Certification/blob/1c28f479d33cf56c1efa41918292bb77f6be271b/README.md"
+}

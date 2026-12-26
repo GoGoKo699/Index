@@ -1,0 +1,22 @@
+{
+  "topic": "Quantum flag memory before the syndrome",
+  "members": {
+    "projects/Quantum-Delayed-Syndrome-Decoder.json": "Streaming quantum flags across delayed syndrome",
+    "projects/Quantum-Erasure-Flag-Compression.json": "Quantum flags for exact correlated-erasure recovery",
+    "projects/Quantum-Singleton-Metadata-Cost.json": "Metadata at the quantum Singleton bound"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md": [
+      "projects/Quantum-Erasure-Flag-Compression.json",
+      "projects/Quantum-Singleton-Metadata-Cost.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression/blob/ce6ab9f2d6e57967d8e6175a6cd6e7d3abad3417/README.md": [
+      "projects/Quantum-Delayed-Syndrome-Decoder.json",
+      "projects/Quantum-Singleton-Metadata-Cost.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/c4f4a2ba2931e94d8e48660487442af7333297b5/README.md": [
+      "projects/Quantum-Delayed-Syndrome-Decoder.json",
+      "projects/Quantum-Erasure-Flag-Compression.json"
+    ]
+  }
+}

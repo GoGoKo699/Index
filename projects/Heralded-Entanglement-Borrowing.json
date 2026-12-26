@@ -1,0 +1,28 @@
+{
+  "id": "Heralded-Entanglement-Borrowing",
+  "title": "Heralded Entanglement Borrowing",
+  "repository": "https://github.com/GoGoKo699/Heralded-Entanglement-Borrowing",
+  "subjects": [
+    "communication",
+    "thermodynamics"
+  ],
+  "focus": "Schmidt-spectrum threshold for borrowing entanglement with a returned catalyst",
+  "methods": [
+    "LOCC conversion",
+    "Schmidt tails",
+    "spectral counting",
+    "weighted-word majorization"
+  ],
+  "platforms": [
+    "oscillator catalysts"
+  ],
+  "resources": [
+    "initial photons",
+    "joint return accuracy",
+    "mode count",
+    "success probability",
+    "target Schmidt spectrum"
+  ],
+  "release": "https://github.com/GoGoKo699/Heralded-Entanglement-Borrowing/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Heralded-Entanglement-Borrowing/blob/8798a229f07a7d02b85a27228706dcfac80d0976/README.md"
+}

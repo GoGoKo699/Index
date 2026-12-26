@@ -1,0 +1,15 @@
+{
+  "topic": "Projective-line recovery and filtered erasure capacity",
+  "members": {
+    "projects/Correlated-Erasure-Capacity.json": "What quantum-capacity range is compatible with a fixed identical survival probability at every physical qubit when losses within a flagged block may correlate?",
+    "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/80e01317d45c7bb7538228cab5504939a157ad84/README.md": [
+      "projects/Quantum-Erasure-Recovery-Compiler.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Erasure-Recovery-Compiler/blob/f3085ffc6ace676b8bdbec51e4cacfa81ced061d/README.md": [
+      "projects/Correlated-Erasure-Capacity.json"
+    ]
+  }
+}

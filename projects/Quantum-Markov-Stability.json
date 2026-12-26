@@ -1,0 +1,21 @@
+{
+  "id": "Quantum-Markov-Stability",
+  "title": "Quantum Markov Stability",
+  "repository": "https://github.com/GoGoKo699/Quantum-Markov-Stability",
+  "subjects": [
+    "dynamics"
+  ],
+  "focus": "Many-body conditional correlations",
+  "methods": [
+    "information inequalities"
+  ],
+  "platforms": [
+    "one-dimensional local circuits"
+  ],
+  "resources": [
+    "circuit depth",
+    "local faithfulness"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Markov-Stability/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Markov-Stability/blob/b107de4d9302e2fcd46eb64e5464aae45939ccc4/README.md"
+}

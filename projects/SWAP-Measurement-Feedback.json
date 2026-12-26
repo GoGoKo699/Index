@@ -1,0 +1,25 @@
+{
+  "id": "SWAP-Measurement-Feedback",
+  "title": "SWAP measurement with classical feedback",
+  "repository": "https://github.com/GoGoKo699/SWAP-Measurement-Feedback",
+  "subjects": [
+    "communication",
+    "algorithms"
+  ],
+  "focus": "Feedback in distributed SWAP tests",
+  "methods": [
+    "coherent teleportation"
+  ],
+  "platforms": [
+    "qubit registers"
+  ],
+  "resources": [
+    "reverse bits",
+    "Schmidt spectrum"
+  ],
+  "release": "https://github.com/GoGoKo699/SWAP-Measurement-Feedback/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/SWAP-Measurement-Feedback/blob/28ad54f126bc6a1ffac96c2b8a425bcf3931bc6f/README.md",
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

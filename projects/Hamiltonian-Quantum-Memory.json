@@ -1,0 +1,25 @@
+{
+  "id": "Hamiltonian-Quantum-Memory",
+  "title": "Hamiltonian Quantum Memory",
+  "repository": "https://github.com/GoGoKo699/Hamiltonian-Quantum-Memory",
+  "subjects": [
+    "storage",
+    "dynamics"
+  ],
+  "focus": "Which controlled bath degrees of freedom must remain coherent in a physical emulator under arbitrary interventions?",
+  "methods": [
+    "controllability algebras",
+    "process testers",
+    "Schmidt number"
+  ],
+  "platforms": [
+    "finite Hamiltonian baths"
+  ],
+  "resources": [
+    "classical memory",
+    "persistent quantum dimension",
+    "uniform process error"
+  ],
+  "release": "https://github.com/GoGoKo699/Hamiltonian-Quantum-Memory/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Hamiltonian-Quantum-Memory/blob/07c4bab22fad1c8f0ad19c9794d943402c0417b3/README.md"
+}

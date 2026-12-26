@@ -1,0 +1,27 @@
+{
+  "name": "Access to quantum information",
+  "question": "What information and operations must be available, and when, to achieve a task?",
+  "check": "Separate an accessible register from an environment. Record when the question, label or calibration becomes known.",
+  "questions": [
+    "map/causal-cuts.json",
+    "map/operator-encodings.json",
+    "map/reversible-access.json"
+  ],
+  "projects": {
+    "projects/Correlated-Quantum-Mixedness-Testing.json": "Mixedness with grouped dependence",
+    "projects/Entanglement-Assistance-Output-Limits.json": "Entanglement-assisted capacity at bounded output dimension",
+    "projects/Exact-Heralded-Loss-Capacity.json": "Exact accepted quantum communication through loss",
+    "projects/Hopf-ansatz.json": "Geometric state-preparation ansatz",
+    "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",
+    "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations",
+    "projects/Quantum-Measurement-Lifting.json": "Coherent measurement instruments from destructive detector calls",
+    "projects/Quantum-Singleton-Metadata-Cost.json": "Metadata at the quantum Singleton bound",
+    "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
+    "projects/Schur-Sampling-Memory.json": "Memory for approximate Schur labels",
+    "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance",
+    "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility",
+    "projects/SWAP-Measurement-Feedback.json": "Feedback in distributed SWAP tests",
+    "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records",
+    "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot"
+  }
+}

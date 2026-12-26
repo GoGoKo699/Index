@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Environment-Fast-Forwarding",
+  "title": "Quantum Environment Fast Forwarding",
+  "repository": "https://github.com/GoGoKo699/Quantum-Environment-Fast-Forwarding",
+  "subjects": [
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Simulation of coherent environmental outputs",
+  "methods": [
+    "field-only query witnesses",
+    "Poisson count centering"
+  ],
+  "platforms": [
+    "coherent emitted fields",
+    "vacuum dilations"
+  ],
+  "resources": [
+    "field encoding",
+    "oracle queries",
+    "photon-number coherence",
+    "simulation time"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Environment-Fast-Forwarding/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Environment-Fast-Forwarding/blob/60ca3029ce64f8d7d9d7b4fe2c081c33d3e82158/README.md",
+  "sisters": "sisters/reflection-field.json"
+}

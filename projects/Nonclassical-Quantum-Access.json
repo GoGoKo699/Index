@@ -1,0 +1,24 @@
+{
+  "id": "Nonclassical-Quantum-Access",
+  "title": "Nonclassical Quantum Access",
+  "repository": "https://github.com/GoGoKo699/Nonclassical-Quantum-Access",
+  "subjects": [
+    "storage",
+    "communication"
+  ],
+  "focus": "Heralded recovery after correlated erasure",
+  "methods": [
+    "heralded recovery",
+    "isometric coding"
+  ],
+  "platforms": [
+    "five-carrier quantum code"
+  ],
+  "resources": [
+    "carrier dimension",
+    "erasure pattern",
+    "recovery probability"
+  ],
+  "release": "https://github.com/GoGoKo699/Nonclassical-Quantum-Access/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Nonclassical-Quantum-Access/blob/195bc71936d298f01815629d7ca4fc137d022a9e/README.md"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "Causal-Threshold-Backaction",
+  "title": "Causal Threshold Backaction",
+  "repository": "https://github.com/GoGoKo699/Causal-Threshold-Backaction",
+  "subjects": [
+    "dynamics",
+    "control"
+  ],
+  "focus": "Causal measurement backaction",
+  "methods": [
+    "nonsignalling bounds"
+  ],
+  "platforms": [
+    "distributed quantum measurements"
+  ],
+  "resources": [
+    "measurement backaction"
+  ],
+  "release": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/6040a0afbaf3a36eab42dd5797c3876e024a9bac/README.md"
+}

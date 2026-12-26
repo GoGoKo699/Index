@@ -1,0 +1,21 @@
+{
+  "id": "early-gradient-spectra-lora",
+  "title": "Early Gradient Spectra Predict Useful Low-Rank Adaptation",
+  "repository": "https://github.com/GoGoKo699/early-gradient-spectra-lora",
+  "subjects": [
+    "learning"
+  ],
+  "focus": "Spectral rank allocation for model adaptation",
+  "methods": [
+    "gradient-spectrum analysis",
+    "low-rank adaptation"
+  ],
+  "platforms": [
+    "transformer models"
+  ],
+  "resources": [
+    "parameter budget"
+  ],
+  "release": "https://github.com/GoGoKo699/early-gradient-spectra-lora/releases/tag/v1.0.4-publication",
+  "readme": "https://github.com/GoGoKo699/early-gradient-spectra-lora/blob/5bf03dc1c5472b9297208a2df5da8bb44854f5da/README.md"
+}

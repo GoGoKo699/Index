@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Routing-Bandwidth",
+  "title": "Quantum Routing Bandwidth",
+  "repository": "https://github.com/GoGoKo699/Quantum-Routing-Bandwidth",
+  "subjects": [
+    "control",
+    "communication"
+  ],
+  "focus": "Quantum bus bandwidth",
+  "methods": [
+    "collective control",
+    "information-flow bounds"
+  ],
+  "platforms": [
+    "one-qubit buses"
+  ],
+  "resources": [
+    "helper entropy deficit",
+    "interaction time"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Routing-Bandwidth/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Routing-Bandwidth/blob/03435de579e4a051907775300a486e1c39b317fd/README.md"
+}

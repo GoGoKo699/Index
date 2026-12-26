@@ -1,0 +1,21 @@
+{
+  "id": "Quantum-Records-Coherence",
+  "title": "Quantum Records and Coherence",
+  "repository": "https://github.com/GoGoKo699/Quantum-Records-Coherence",
+  "subjects": [
+    "dynamics"
+  ],
+  "focus": "Environmental records and decoherence",
+  "methods": [
+    "information inequalities"
+  ],
+  "platforms": [
+    "fragmented quantum environments"
+  ],
+  "resources": [
+    "decoding error",
+    "record correlations"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Records-Coherence/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Records-Coherence/blob/7d87b05b305467b18d0030b1c8f8e7ee8bc1ed3e/README.md"
+}

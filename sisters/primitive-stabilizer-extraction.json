@@ -1,0 +1,15 @@
+{
+  "topic": "Primitive labels from one packet of stabilizer states",
+  "members": {
+    "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
+    "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/README.md": [
+      "projects/Stabilizer-Generator-Copy-Threshold.json"
+    ],
+    "https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold/blob/3938c5c482630a409e55c0846d99c3eeecf8d028/README.md": [
+      "projects/Qudit-Stabilizer-Learning-Cost.json"
+    ]
+  }
+}

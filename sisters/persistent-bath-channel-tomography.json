@@ -1,0 +1,15 @@
+{
+  "topic": "Channel tomography with a retained bath",
+  "members": {
+    "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process",
+    "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout/blob/960dc14e9963d6eda8665358ebe3648c584e96a6/README.md": [
+      "projects/Quantum-Sensing-Without-Bath-Resets.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Sensing-Without-Bath-Resets/blob/163a77ea959ec73058440866ae05b9b6a7123ecb/README.md": [
+      "projects/Quantum-Collision-Memory-Readout.json"
+    ]
+  }
+}

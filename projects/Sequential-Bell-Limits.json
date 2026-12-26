@@ -1,0 +1,23 @@
+{
+  "id": "Sequential-Bell-Limits",
+  "title": "Sequential Bell Limits",
+  "repository": "https://github.com/GoGoKo699/Sequential-Bell-Limits",
+  "subjects": [
+    "communication",
+    "learning"
+  ],
+  "focus": "Sequential nonlocality and evidence",
+  "methods": [
+    "nonsignalling bounds",
+    "statistical testing"
+  ],
+  "platforms": [
+    "sequential Bell measurements"
+  ],
+  "resources": [
+    "observer count",
+    "source repetitions"
+  ],
+  "release": "https://github.com/GoGoKo699/Sequential-Bell-Limits/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Sequential-Bell-Limits/blob/bd0319d4c3e07393af8ff98577aa3e2365d6f0e8/README.md"
+}

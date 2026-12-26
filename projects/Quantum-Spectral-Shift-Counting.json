@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Spectral-Shift-Counting",
+  "title": "Quantum Spectral-Shift Counting",
+  "repository": "https://github.com/GoGoKo699/Quantum-Spectral-Shift-Counting",
+  "subjects": [
+    "algorithms",
+    "mathematics"
+  ],
+  "focus": "Low-rank quantum spectral-shift counting",
+  "methods": [
+    "Birman–Solomyak spectral averaging",
+    "query adversary",
+    "variable-time amplitude estimation"
+  ],
+  "platforms": [
+    "coherent block-encoded matrices"
+  ],
+  "resources": [
+    "arithmetic precision",
+    "controlled normalized access",
+    "endpoint gap",
+    "factor widths and sign balance"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Spectral-Shift-Counting/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Spectral-Shift-Counting/blob/99dd743834dbda0b1f50f5273f54593f7fa09b02/README.md"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Group-Memory-Laws",
+  "title": "Quantum Group Memory Laws",
+  "repository": "https://github.com/GoGoKo699/Quantum-Group-Memory-Laws",
+  "subjects": [
+    "dynamics",
+    "communication"
+  ],
+  "focus": "Symmetry memory and physical-erasure capacity",
+  "methods": [
+    "quantum-group representation theory"
+  ],
+  "platforms": [
+    "spin-half chains"
+  ],
+  "resources": [
+    "chain length",
+    "deformation parameter"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Group-Memory-Laws/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Group-Memory-Laws/blob/0d585db681ebc66fe0f2c7acb75f0c636869beef/README.md",
+  "sisters": "sisters/symmetry-erasure.json",
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

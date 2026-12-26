@@ -1,0 +1,24 @@
+{
+  "id": "Collective-Input-Blind-Extraction",
+  "title": "Collective Input-Blind Extraction",
+  "repository": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction",
+  "subjects": [
+    "communication",
+    "dynamics",
+    "mathematics"
+  ],
+  "focus": "Collective screening of environment records",
+  "methods": [
+    "symmetric linear programming",
+    "tensorization"
+  ],
+  "platforms": [
+    "partly accessible channel environments"
+  ],
+  "resources": [
+    "record alphabet",
+    "success probability"
+  ],
+  "release": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction/blob/52c67f36620656e1874d0c88e9be3cbadbda59a9/README.md"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Detailed-Balance-Readout",
+  "title": "Quantum Detailed Balance Readout",
+  "repository": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout",
+  "subjects": [
+    "learning",
+    "dynamics",
+    "thermodynamics"
+  ],
+  "focus": "Identifiability of detailed balance from matched-basis observations",
+  "methods": [
+    "common-polynomial logarithm",
+    "matched-basis sampling",
+    "short-time alias pairs"
+  ],
+  "platforms": [
+    "qutrit examples",
+    "unital Lindblad semigroups"
+  ],
+  "resources": [
+    "delay settings",
+    "shot count",
+    "total evolution time"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/blob/b8bf357b9ead3f5699ee1654c2dc44cf3a33b9a4/README.md"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Polynomial-Dilation-Workspace",
+  "title": "Quantum Polynomial Dilation Workspace",
+  "repository": "https://github.com/GoGoKo699/Quantum-Polynomial-Dilation-Workspace",
+  "subjects": [
+    "algorithms",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Workspace for nonnormal polynomial transformations",
+  "methods": [
+    "coherent phase averaging",
+    "matrix concentration"
+  ],
+  "platforms": [
+    "block encodings"
+  ],
+  "resources": [
+    "forward queries",
+    "selector width"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Polynomial-Dilation-Workspace/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Polynomial-Dilation-Workspace/blob/c31cb23a05806a38e208f0092a441b1bf1d76bfb/README.md"
+}

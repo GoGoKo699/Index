@@ -1,0 +1,25 @@
+{
+  "id": "Bath-Preserving-Thermometry",
+  "title": "Bath-Preserving Thermometry",
+  "repository": "https://github.com/GoGoKo699/Bath-Preserving-Thermometry",
+  "subjects": [
+    "sensing",
+    "control",
+    "thermodynamics"
+  ],
+  "focus": "Thermometry with sample return",
+  "methods": [
+    "partial SWAPs",
+    "Thermometry with sample return"
+  ],
+  "platforms": [
+    "thermal spins"
+  ],
+  "resources": [
+    "contact depth",
+    "Fisher information",
+    "relative entropy"
+  ],
+  "release": "https://github.com/GoGoKo699/Bath-Preserving-Thermometry/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Bath-Preserving-Thermometry/blob/a845fe2dd04abd00a2035f980a10de267c829f52/README.md"
+}

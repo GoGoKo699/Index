@@ -1,0 +1,29 @@
+{
+  "id": "Pauli-Learning-Memory-Thresholds",
+  "title": "Pauli Learning Memory Thresholds",
+  "repository": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Memory thresholds for Pauli-channel learning",
+  "methods": [
+    "hypercontractive bounds",
+    "relative-entropy bounds"
+  ],
+  "platforms": [
+    "Pauli channels"
+  ],
+  "resources": [
+    "channel queries",
+    "coherent side memory",
+    "initial purity",
+    "Pauli weight"
+  ],
+  "release": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/blob/3fbe052a28e46e8779eeaba9ec94278650da5fd8/README.md",
+  "sisters": "sisters/memory-width-purity.json",
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

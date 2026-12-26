@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Design-Steering-Cost",
+  "title": "Quantum Design Steering Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Design-Steering-Cost",
+  "subjects": [
+    "control",
+    "communication"
+  ],
+  "focus": "State-design preparation under conservation",
+  "methods": [
+    "count-and-phase construction",
+    "QFI bounds"
+  ],
+  "platforms": [
+    "charge-conserving measurements",
+    "entangled pairs"
+  ],
+  "resources": [
+    "reference asymmetry",
+    "reference QFI"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Design-Steering-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Design-Steering-Cost/blob/6090952cf498617ef0bbd2166659693079388c26/README.md"
+}

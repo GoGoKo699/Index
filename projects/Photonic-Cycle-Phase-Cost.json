@@ -1,0 +1,28 @@
+{
+  "id": "Photonic-Cycle-Phase-Cost",
+  "title": "Photonic Cycle Phase Cost",
+  "repository": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "sensing"
+  ],
+  "focus": "Cycle-phase Fisher information at optimal static threshold-detector density",
+  "methods": [
+    "inverse-trace estimates",
+    "modular occupation scoring",
+    "permutation Fourier readout"
+  ],
+  "platforms": [
+    "partially distinguishable photons",
+    "spatial optical modes"
+  ],
+  "resources": [
+    "cycle overlap",
+    "full survival probability",
+    "prepared photon batches"
+  ],
+  "release": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/README.md",
+  "sisters": "sisters/threshold-detector-cycle-fisher.json"
+}

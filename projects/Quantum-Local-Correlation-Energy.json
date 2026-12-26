@@ -1,0 +1,29 @@
+{
+  "id": "Quantum-Local-Correlation-Energy",
+  "title": "Quantum Local Correlation Energy",
+  "repository": "https://github.com/GoGoKo699/Quantum-Local-Correlation-Energy",
+  "subjects": [
+    "algorithms",
+    "control",
+    "dynamics"
+  ],
+  "focus": "What full scalar-energy cost follows from constant-normalized procedural LCCSD access, and can a matched classical residual calculation already meet the target?",
+  "methods": [
+    "block-encoding",
+    "finite-neumann-inverse",
+    "linearized-coupled-cluster",
+    "variational-residual"
+  ],
+  "platforms": [
+    "fault-tolerant-quantum-computing",
+    "lattice-electronic-model"
+  ],
+  "resources": [
+    "energy-accuracy",
+    "input-program-cost",
+    "inverse-gap",
+    "normalization"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Local-Correlation-Energy/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Local-Correlation-Energy/blob/82520095f93e8420e279761ec06d95c7205d9f69/README.md"
+}

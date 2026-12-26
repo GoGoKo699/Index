@@ -1,0 +1,29 @@
+{
+  "id": "Local-GHZ-Stabilization",
+  "title": "Local GHZ Stabilization",
+  "repository": "https://github.com/GoGoKo699/Local-GHZ-Stabilization",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Autonomous local GHZ preparation",
+  "methods": [
+    "dark-state interference",
+    "domain-wall path",
+    "Lindblad convergence"
+  ],
+  "platforms": [
+    "nearest-neighbor qubit chain"
+  ],
+  "resources": [
+    "local strength",
+    "mixing time",
+    "stationary infidelity"
+  ],
+  "release": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md",
+  "sisters": "sisters/ghz-gap-boundary-relaxation.json",
+  "map": [
+    "map/local-targets.json"
+  ]
+}

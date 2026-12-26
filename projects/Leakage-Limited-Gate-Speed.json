@@ -1,0 +1,24 @@
+{
+  "id": "Leakage-Limited-Gate-Speed",
+  "title": "Leakage-limited gate speed",
+  "repository": "https://github.com/GoGoKo699/Leakage-Limited-Gate-Speed",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Gate time under peak leakage and bandwidth constraints",
+  "methods": [
+    "Leakage-constrained gate synthesis",
+    "optimal control"
+  ],
+  "platforms": [
+    "multilevel driven systems"
+  ],
+  "resources": [
+    "coupling slew",
+    "gate time",
+    "peak occupation"
+  ],
+  "release": "https://github.com/GoGoKo699/Leakage-Limited-Gate-Speed/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Leakage-Limited-Gate-Speed/blob/b2391e278d1a8df668b31e7df8efef64d562face/README.md"
+}

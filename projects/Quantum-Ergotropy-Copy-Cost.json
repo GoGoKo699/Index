@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Ergotropy-Copy-Cost",
+  "title": "Quantum Ergotropy Copy Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost",
+  "subjects": [
+    "thermodynamics",
+    "learning",
+    "mathematics"
+  ],
+  "focus": "Ergotropy testing with banded energy coherence",
+  "methods": [
+    "energy projection",
+    "transposition class sums",
+    "weak Schur sampling"
+  ],
+  "platforms": [
+    "IID stationary spin batteries"
+  ],
+  "resources": [
+    "coherent group size",
+    "collective copy count",
+    "energy-shell calibration"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/blob/840a6fbd360101fef8b9efdd2bc438e9390ffeb6/README.md"
+}

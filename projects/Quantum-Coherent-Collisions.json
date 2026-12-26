@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Coherent-Collisions",
+  "title": "Quantum Coherent Collisions",
+  "repository": "https://github.com/GoGoKo699/Quantum-Coherent-Collisions",
+  "subjects": [
+    "algorithms",
+    "control"
+  ],
+  "focus": "Copy-based nonlinear state transformation",
+  "methods": [
+    "copy-complexity bounds",
+    "heralded extraction"
+  ],
+  "platforms": [
+    "unknown pure states"
+  ],
+  "resources": [
+    "amplitude concentration",
+    "state copies",
+    "success probability"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Coherent-Collisions/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Coherent-Collisions/blob/f24d6e6d69d5f7b830c313318b20396bf8e58773/README.md",
+  "sisters": "sisters/coherent-powers-copy-reflection-access.json"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Flag-Memory-Capacity",
+  "title": "Quantum Flag Memory Capacity",
+  "repository": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity",
+  "subjects": [
+    "storage",
+    "communication"
+  ],
+  "focus": "Capacity with compressed quantum error flags",
+  "methods": [
+    "conditional entropy converse",
+    "linear-syndrome quantum decoding",
+    "tuned two-outcome instrument"
+  ],
+  "platforms": [
+    "flagged dephasing channels"
+  ],
+  "resources": [
+    "classical side information",
+    "delayed data syndrome",
+    "IID channel uses",
+    "retained flag qubits"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/98bf428f1f2c7888380883fd41e951f7243fc42b/README.md",
+  "sisters": "sisters/trine-flag-capacity-with-paid-memory.json"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Thermodynamics and energetic resources",
+  "pages": [
+    {
+      "first": "Bath-Interference-Bound-Entanglement",
+      "last": "Quantum-Energy-Teleportation-Limits",
+      "file": "subjects/thermodynamics-01.json"
+    },
+    {
+      "first": "Quantum-Ergotropy-Copy-Cost",
+      "last": "Weak-Drive-Work-Readout",
+      "file": "subjects/thermodynamics-02.json"
+    }
+  ]
+}

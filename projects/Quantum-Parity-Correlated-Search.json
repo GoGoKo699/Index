@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Parity-Correlated-Search",
+  "title": "Quantum Parity-Correlated Search",
+  "repository": "https://github.com/GoGoKo699/Quantum-Parity-Correlated-Search",
+  "subjects": [
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Search under hidden high-order oracle-fault correlations",
+  "methods": [
+    "phase-only verification",
+    "projection-product adversary",
+    "reflection scheduling"
+  ],
+  "platforms": [
+    "faulty quantum oracles"
+  ],
+  "resources": [
+    "actual query calls",
+    "fixed block offset",
+    "hidden temporal parity"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Parity-Correlated-Search/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Parity-Correlated-Search/blob/2f496e9a2c93cc698aa90c1c571628ee98fd0c96/README.md"
+}

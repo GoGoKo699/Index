@@ -1,0 +1,15 @@
+{
+  "topic": "Coherent width and initial purity",
+  "members": {
+    "projects/Pauli-Learning-Memory-Thresholds.json": "Memory thresholds for Pauli-channel learning",
+    "projects/Quantum-Learning-Without-Resets.json": "Purity-limited channel detection"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/blob/3fbe052a28e46e8779eeaba9ec94278650da5fd8/README.md": [
+      "projects/Quantum-Learning-Without-Resets.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/blob/f814f1e2df0b8e4a83df3b97bc1b50a0e1cd89b1/README.md": [
+      "projects/Pauli-Learning-Memory-Thresholds.json"
+    ]
+  }
+}

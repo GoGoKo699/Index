@@ -1,0 +1,30 @@
+{
+  "id": "Drifting-Quantum-Channel-Certification",
+  "title": "Drifting Quantum Channel Certification",
+  "repository": "https://github.com/GoGoKo699/Drifting-Quantum-Channel-Certification",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "storage"
+  ],
+  "focus": "Coherent certification of block-drifting reflection faults",
+  "methods": [
+    "Choi probe",
+    "Grover rotation",
+    "persistent-qubit phase echo"
+  ],
+  "platforms": [
+    "native reflection query port",
+    "qubit label memory"
+  ],
+  "resources": [
+    "announced coherence blocks",
+    "oracle calls",
+    "persistent memory"
+  ],
+  "release": "https://github.com/GoGoKo699/Drifting-Quantum-Channel-Certification/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Drifting-Quantum-Channel-Certification/blob/55b98a67407eb5d3ab9ab19d549ec17c99de0c98/README.md",
+  "map": [
+    "map/reversible-access.json"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Noise-Masking",
+  "title": "Quantum Noise Masking",
+  "repository": "https://github.com/GoGoKo699/Quantum-Noise-Masking",
+  "subjects": [
+    "communication",
+    "mathematics"
+  ],
+  "focus": "Exact and approximate two-share channel masking",
+  "methods": [
+    "Schur channel structure",
+    "Stinespring continuity",
+    "Weyl clock-shift"
+  ],
+  "platforms": [
+    "finite-dimensional quantum channels"
+  ],
+  "resources": [
+    "encoder precision",
+    "local half-diamond leakage",
+    "share dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Noise-Masking/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Noise-Masking/blob/7bd2f1f98750747657bdd4a31a5a31af7b62d8ae/README.md"
+}

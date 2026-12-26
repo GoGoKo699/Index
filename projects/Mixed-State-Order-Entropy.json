@@ -1,0 +1,25 @@
+{
+  "id": "Mixed-State-Order-Entropy",
+  "title": "Mixed-State Order and Entropy",
+  "repository": "https://github.com/GoGoKo699/Mixed-State-Order-Entropy",
+  "subjects": [
+    "dynamics",
+    "control"
+  ],
+  "focus": "Local preparation depth and mixed-state fidelity order",
+  "methods": [
+    "causal region factorization",
+    "classical masks",
+    "Holevo–fidelity orbit bounds"
+  ],
+  "platforms": [
+    "strongly symmetric qubit lattice"
+  ],
+  "resources": [
+    "initial classical coordination",
+    "local depth/time",
+    "retained entropy"
+  ],
+  "release": "https://github.com/GoGoKo699/Mixed-State-Order-Entropy/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Mixed-State-Order-Entropy/blob/90bb72f1b9b63673b089ce54c6aee4a9dfbe82d0/README.md"
+}

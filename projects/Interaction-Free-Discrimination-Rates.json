@@ -1,0 +1,28 @@
+{
+  "id": "Interaction-Free-Discrimination-Rates",
+  "title": "Interaction-Free Discrimination Rates",
+  "repository": "https://github.com/GoGoKo699/Interaction-Free-Discrimination-Rates",
+  "subjects": [
+    "learning",
+    "control",
+    "sensing"
+  ],
+  "focus": "Can a fixed pair of known lossy devices be discriminated with exponentially falling absorption, and what safe-input/output geometry controls inverse-query bounds?",
+  "methods": [
+    "quantum-channel-discrimination",
+    "root-fidelity-bounds",
+    "safe-action-geometry"
+  ],
+  "platforms": [
+    "lossy-devices",
+    "single-photon-optics"
+  ],
+  "resources": [
+    "absorption",
+    "control-precision",
+    "query-count",
+    "unconditional-error"
+  ],
+  "release": "https://github.com/GoGoKo699/Interaction-Free-Discrimination-Rates/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Interaction-Free-Discrimination-Rates/blob/75290a0451290c3cce206384e0875b660a205855/README.md"
+}

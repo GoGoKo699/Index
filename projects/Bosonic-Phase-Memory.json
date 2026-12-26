@@ -1,0 +1,25 @@
+{
+  "id": "Bosonic-Phase-Memory",
+  "title": "Bosonic Phase Memory",
+  "repository": "https://github.com/GoGoKo699/Bosonic-Phase-Memory",
+  "subjects": [
+    "storage",
+    "dynamics"
+  ],
+  "focus": "Oscillator memory at finite block length and under singular phase noise",
+  "methods": [
+    "quantum coding"
+  ],
+  "platforms": [
+    "bosonic modes"
+  ],
+  "resources": [
+    "phase noise"
+  ],
+  "release": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md",
+  "sisters": "sisters/two-oscillator-dephasing.json",
+  "comparisons": [
+    "comparisons/two-oscillator-dephasing.json"
+  ]
+}

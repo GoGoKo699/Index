@@ -1,0 +1,15 @@
+{
+  "topic": "Phase geometry and causal cutting extent",
+  "members": {
+    "projects/LWE-Noise-Geometry.json": "Learning under correlated quantum noise",
+    "projects/Quantum-Memory-Circuit-Cutting.json": "Memory-limited circuit reconstruction"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/LWE-Noise-Geometry/blob/bdf763b8db92c74e4df256862cd0f5a6f876e5d4/README.md": [
+      "projects/Quantum-Memory-Circuit-Cutting.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Memory-Circuit-Cutting/blob/458ed6eb28f992aee32ce68791049aea5122b726/README.md": [
+      "projects/LWE-Noise-Geometry.json"
+    ]
+  }
+}

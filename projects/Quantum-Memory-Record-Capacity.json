@@ -1,0 +1,29 @@
+{
+  "id": "Quantum-Memory-Record-Capacity",
+  "title": "Quantum memory with delayed records or advance warning",
+  "repository": "https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity",
+  "subjects": [
+    "storage",
+    "communication"
+  ],
+  "focus": "Quantum storage with delayed records and previews",
+  "methods": [
+    "entropy recurrences",
+    "mask covering",
+    "reversible CSS recovery"
+  ],
+  "platforms": [
+    "erasure memories"
+  ],
+  "resources": [
+    "final message",
+    "forecast rate",
+    "measurement rate"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/b324e6da1cb1197d104349e6067efadd7809a614/README.md",
+  "sisters": "sisters/preview-reusable-erasure-memory.json",
+  "map": [
+    "map/composition-reuse.json"
+  ]
+}

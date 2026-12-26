@@ -1,0 +1,22 @@
+{
+  "topic": "Contaminated classification and reflection programming",
+  "members": {
+    "projects/Collective-Quantum-Programming.json": "Reflection programming from clean and contaminated specimens",
+    "projects/Quantum-Classification-Rank-Limits.json": "Classification from clean and contaminated flat-rank quantum training",
+    "projects/Quantum-Training-Contamination.json": "Prediction and reflection ambiguity from contaminated quantum training"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/eb4df5561b532bfcfbdb70adc715b0b9130fe393/README.md": [
+      "projects/Quantum-Classification-Rank-Limits.json",
+      "projects/Quantum-Training-Contamination.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Classification-Rank-Limits/blob/38d4ac0643ce1c70dde6bf916aafa92c48dba6f0/README.md": [
+      "projects/Collective-Quantum-Programming.json",
+      "projects/Quantum-Training-Contamination.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md": [
+      "projects/Collective-Quantum-Programming.json",
+      "projects/Quantum-Classification-Rank-Limits.json"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "topic": "Calibration and spectral memory under commuting and noncommuting collective noise",
+  "members": {
+    "projects/Inhomogeneous-Collective-Memory.json": "Passive common-field storage with class-wise rotations and endpoint recovery",
+    "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
+    "projects/Quantum-Spectral-Memory.json": "Finite-time spectral occupancy, reversible encoders and matched commuting calibration"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory/blob/fc6241f2c7e682fac486617b4ce02e75c2f43138/README.md": [
+      "projects/Quantum-Memory-Calibration.json",
+      "projects/Quantum-Spectral-Memory.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Memory-Calibration/blob/5ac96ffd0d7a3d5ac96195d9b74f53f022b1a468/README.md": [
+      "projects/Quantum-Spectral-Memory.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Spectral-Memory/blob/39401e5fb03361525970b2e4c6ce5a2f863bbcf2/README.md": [
+      "projects/Inhomogeneous-Collective-Memory.json",
+      "projects/Quantum-Memory-Calibration.json"
+    ]
+  }
+}

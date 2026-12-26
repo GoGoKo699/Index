@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Heavy-Tail-Debiasing",
+  "title": "Quantum Heavy-Tail Debiasing",
+  "repository": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Unbiased heavy-tail mean estimation",
+  "methods": [
+    "randomized telescoping",
+    "robust centering"
+  ],
+  "platforms": [
+    "reversible sampling oracles"
+  ],
+  "resources": [
+    "error moments",
+    "expected queries"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md"
+}

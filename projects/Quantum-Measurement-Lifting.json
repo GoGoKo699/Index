@@ -1,0 +1,28 @@
+{
+  "id": "Quantum-Measurement-Lifting",
+  "title": "Quantum Measurement Lifting",
+  "repository": "https://github.com/GoGoKo699/Quantum-Measurement-Lifting",
+  "subjects": [
+    "control",
+    "algorithms"
+  ],
+  "focus": "Coherent measurement instruments from destructive detector calls",
+  "methods": [
+    "antisymmetric routing",
+    "cofactor identity",
+    "polynomial query converse"
+  ],
+  "platforms": [
+    "finite-dimensional projective detectors"
+  ],
+  "resources": [
+    "coherent workspace",
+    "heralded success probability",
+    "worst-case detector calls"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Measurement-Lifting/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Measurement-Lifting/blob/c833b66019e530904a7e047c8e1dc32ebe2a32b4/README.md",
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

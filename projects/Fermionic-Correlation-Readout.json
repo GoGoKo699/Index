@@ -1,0 +1,30 @@
+{
+  "id": "Fermionic-Correlation-Readout",
+  "title": "Fermionic Correlation Readout",
+  "repository": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "control"
+  ],
+  "focus": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
+  "methods": [
+    "Gaussian Bell dimers",
+    "occupation-parity scoring",
+    "signed Majorana exchanges"
+  ],
+  "platforms": [
+    "native fermionic line"
+  ],
+  "resources": [
+    "link layers",
+    "native state copies",
+    "vacuum ports"
+  ],
+  "release": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md",
+  "sisters": "sisters/fermionic-magic-terminal-fidelity.json",
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "topic": "Two snapshots with uncalibrated endpoints",
+  "members": {
+    "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM",
+    "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Noise-Limited-Hamiltonian-Learning/blob/3798ee6e89e78e743a9b3125d14994ae94da7576/README.md": [
+      "projects/Two-Snapshot-Hamiltonian-Learning.json"
+    ],
+    "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/51d81d11e6b2ab4201369543d9d68c6c430d45ea/README.md": [
+      "projects/Noise-Limited-Hamiltonian-Learning.json"
+    ]
+  }
+}

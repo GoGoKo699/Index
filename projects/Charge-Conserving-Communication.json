@@ -1,0 +1,26 @@
+{
+  "id": "Charge-Conserving-Communication",
+  "title": "Charge-Conserving Communication",
+  "repository": "https://github.com/GoGoKo699/Charge-Conserving-Communication",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Entanglement transfer with conserved charge",
+  "methods": [
+    "charge histories",
+    "Schmidt truncation"
+  ],
+  "platforms": [
+    "occupancy qubits"
+  ],
+  "resources": [
+    "carrier crossings",
+    "excitations"
+  ],
+  "release": "https://github.com/GoGoKo699/Charge-Conserving-Communication/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/33023edae58fa4a9accd7bbe06255353ee64e138/README.md",
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

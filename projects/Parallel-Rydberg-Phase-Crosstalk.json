@@ -1,0 +1,24 @@
+{
+  "id": "Parallel-Rydberg-Phase-Crosstalk",
+  "title": "Parallel Rydberg phase crosstalk",
+  "repository": "https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk",
+  "subjects": [
+    "control",
+    "sensing"
+  ],
+  "focus": "Joint phase from simultaneous Rydberg gates",
+  "methods": [
+    "pulse autocorrelation",
+    "Ramsey contrast"
+  ],
+  "platforms": [
+    "neutral-atom arrays"
+  ],
+  "resources": [
+    "gate delay",
+    "leakage",
+    "Ramsey settings"
+  ],
+  "release": "https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk/blob/6cb30f63f0f4f7b12da8f360b3ceebd251e1d2bf/README.md"
+}

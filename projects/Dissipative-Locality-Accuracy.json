@@ -1,0 +1,29 @@
+{
+  "id": "Dissipative-Locality-Accuracy",
+  "title": "Dissipative Locality and Accuracy",
+  "repository": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Reservoir support and stationary target fidelity",
+  "methods": [
+    "Hamiltonian-assisted attraction",
+    "Schmidt truncation",
+    "spectral population balance"
+  ],
+  "platforms": [
+    "finite-dimensional Lindblad dynamics"
+  ],
+  "resources": [
+    "reservoir support",
+    "stationary infidelity",
+    "target marginal spectra"
+  ],
+  "release": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md",
+  "sisters": "sisters/gibbs-locality-accuracy.json",
+  "map": [
+    "map/local-targets.json"
+  ]
+}

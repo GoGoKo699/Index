@@ -1,0 +1,31 @@
+{
+  "id": "Quantum-Distributed-Addressed-Phases",
+  "title": "Quantum Distributed Addressed Phases",
+  "repository": "https://github.com/GoGoKo699/Quantum-Distributed-Addressed-Phases",
+  "subjects": [
+    "control",
+    "algorithms",
+    "communication"
+  ],
+  "focus": "Coherent tree compilation sharing addressed and collective table phases",
+  "methods": [
+    "Choi-Schmidt cut bound",
+    "coherent address aggregation",
+    "one-exchange random-access converse"
+  ],
+  "platforms": [
+    "tree-connected quantum modules"
+  ],
+  "resources": [
+    "classical interaction rounds",
+    "explicit coherent tables",
+    "ideal Bell pairs",
+    "local lookup gates"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Distributed-Addressed-Phases/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Distributed-Addressed-Phases/blob/60a000f740ca1c8de40eac8c2a4a921bd39ad0b5/README.md",
+  "sisters": "sisters/fused-addressed-collective-phases.json",
+  "map": [
+    "map/composition-reuse.json"
+  ]
+}

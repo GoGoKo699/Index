@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Gibbs-Testing",
+  "title": "Quantum Gibbs Testing",
+  "repository": "https://github.com/GoGoKo699/Quantum-Gibbs-Testing",
+  "subjects": [
+    "learning",
+    "thermodynamics"
+  ],
+  "focus": "Optimal two-source testing of local high-temperature Gibbs states",
+  "methods": [
+    "local Pauli scores",
+    "quadratic statistic",
+    "thermal curvature"
+  ],
+  "platforms": [
+    "local Gibbs systems"
+  ],
+  "resources": [
+    "copies",
+    "known interaction menu",
+    "trace separation"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Gibbs-Testing/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Gibbs-Testing/blob/5bcde8d9f0215f5b05fc309c17e47ec108ef64e6/README.md"
+}

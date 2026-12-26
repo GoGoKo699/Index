@@ -1,0 +1,29 @@
+{
+  "id": "Quantum-Logical-Y-Readout",
+  "title": "Quantum Logical Y Readout",
+  "repository": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout",
+  "subjects": [
+    "storage",
+    "algorithms",
+    "control"
+  ],
+  "focus": "Terminal logical Y computation with a fixed-fold report-noise threshold",
+  "methods": [
+    "Clifford folding",
+    "planar graph decoding",
+    "staggered Bell blocks"
+  ],
+  "platforms": [
+    "rotated surface code"
+  ],
+  "resources": [
+    "nearest-neighbor row layer",
+    "terminal report bits",
+    "transpose entanglers"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/6eef96442e80a417e9190179c7d2303d6c28d9e4/README.md",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

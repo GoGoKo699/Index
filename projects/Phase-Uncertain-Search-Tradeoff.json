@@ -1,0 +1,27 @@
+{
+  "id": "Phase-Uncertain-Search-Tradeoff",
+  "title": "Phase-Uncertain Search Tradeoff",
+  "repository": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff",
+  "subjects": [
+    "algorithms",
+    "control"
+  ],
+  "focus": "Directional query costs of phase-uncertain search",
+  "methods": [
+    "random affine regrouping",
+    "resonant walks"
+  ],
+  "platforms": [
+    "phase oracles"
+  ],
+  "resources": [
+    "directional queries",
+    "inverse price"
+  ],
+  "release": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/f942099a1d163dbc935fb521a86e25f0ce6ef4e6/README.md",
+  "sisters": "sisters/quadratic-phase-search.json",
+  "map": [
+    "map/reversible-access.json"
+  ]
+}

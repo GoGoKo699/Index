@@ -1,0 +1,26 @@
+{
+  "id": "Chiral-Index-Under-Noise",
+  "title": "Chiral Index Under Noise",
+  "repository": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise",
+  "subjects": [
+    "learning",
+    "dynamics",
+    "mathematics"
+  ],
+  "focus": "Local chiral-index reconstruction from noisy transfer measurements",
+  "methods": [
+    "reduced channel tomography",
+    "singular-value threshold",
+    "support-algebra rank"
+  ],
+  "platforms": [
+    "one-dimensional quantum cellular automata"
+  ],
+  "resources": [
+    "local block addresses",
+    "noisy channel uses",
+    "singular gap"
+  ],
+  "release": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/58c439e7d83e92612cfbb4ece8150022f787a98b/README.md"
+}

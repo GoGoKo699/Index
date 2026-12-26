@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "source_policy": "Each project points to a published version and its README at a fixed commit. Check for later changes before making a claim about the present version.",
+  "project_path": "projects/{repository-name}.json",
+  "subjects": {
+    "algorithms": {
+      "name": "Algorithms, complexity and simulation",
+      "file": "subjects/algorithms.json"
+    },
+    "communication": {
+      "name": "Communication and entanglement",
+      "file": "subjects/communication.json"
+    },
+    "control": {
+      "name": "Control, circuits and architecture",
+      "file": "subjects/control.json"
+    },
+    "cryptography": {
+      "name": "Cryptography and security",
+      "file": "subjects/cryptography.json"
+    },
+    "dynamics": {
+      "name": "Dynamics and many-body physics",
+      "file": "subjects/dynamics.json"
+    },
+    "learning": {
+      "name": "Learning, inference and certification",
+      "file": "subjects/learning.json"
+    },
+    "mathematics": {
+      "name": "Mathematics and mathematical physics",
+      "file": "subjects/mathematics.json"
+    },
+    "sensing": {
+      "name": "Sensing, metrology and imaging",
+      "file": "subjects/sensing.json"
+    },
+    "storage": {
+      "name": "Storage, error correction and fault tolerance",
+      "file": "subjects/storage.json"
+    },
+    "thermodynamics": {
+      "name": "Thermodynamics and energetic resources",
+      "file": "subjects/thermodynamics.json"
+    }
+  },
+  "themes": {
+    "map/collective-processing.json": "Collective processing and its limits",
+    "map/composition-reuse.json": "Composition and reuse",
+    "map/observations-guarantees.json": "From observations to guarantees",
+    "map/physical-realization.json": "Physical realization",
+    "map/quantum-access.json": "Access to quantum information",
+    "map/symmetry-information.json": "Symmetry and usable quantum information"
+  },
+  "questions": {
+    "map/causal-cuts.json": "Coherence across causal cuts",
+    "map/fixed-readouts.json": "Uniform guarantees from fixed readouts",
+    "map/local-targets.json": "Local actions and global stationary targets",
+    "map/noise-diagnostics.json": "What reduced noise descriptions fail to determine",
+    "map/operator-encodings.json": "Quantum encodings of unknown operators",
+    "map/returned-resources.json": "The price of returning a resource",
+    "map/reversible-access.json": "Reversal and replay as inference resources"
+  },
+  "comparisons": {
+    "comparisons/dark-memory-loss-crossover.json": "If collective emission vanishes on the code, what can still limit dark memory?",
+    "comparisons/hidden-bin-visibility.json": "Does it help to spend one Bell pair jointly on two photons? What changes if messages can travel both ways?",
+    "comparisons/inverse-access.json": "Does the same tradeoff between forward calls and inverse calls apply to both of these unitary tests?",
+    "comparisons/two-oscillator-dephasing.json": "How does a two-use quantum memory compare with the communication capacity of the same dephasing channel?"
+  },
+  "sisters": "sisters/index.json"
+}

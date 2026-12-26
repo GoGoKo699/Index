@@ -1,0 +1,15 @@
+{
+  "id": "Quantum-Sample-Index-Erasure",
+  "title": "Quantum Sample Index Erasure",
+  "repository": "https://github.com/GoGoKo699/Quantum-Sample-Index-Erasure",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Fidelity from coherent injection examples across all range sizes",
+  "release": "https://github.com/GoGoKo699/Quantum-Sample-Index-Erasure/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Sample-Index-Erasure/blob/438bd34d67e7c50a29ae84e854896c63146aafbe/README.md",
+  "map": [
+    "map/operator-encodings.json"
+  ]
+}

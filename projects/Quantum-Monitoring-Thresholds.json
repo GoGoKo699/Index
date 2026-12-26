@@ -1,0 +1,29 @@
+{
+  "id": "Quantum-Monitoring-Thresholds",
+  "title": "Quantum Monitoring Thresholds",
+  "repository": "https://github.com/GoGoKo699/Quantum-Monitoring-Thresholds",
+  "subjects": [
+    "communication",
+    "dynamics",
+    "storage"
+  ],
+  "focus": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?",
+  "methods": [
+    "coherent-information",
+    "finite-mesh-entropy",
+    "repetition-code",
+    "shareability-converse"
+  ],
+  "platforms": [
+    "destructive-monitoring",
+    "flagged-qubit-channel"
+  ],
+  "resources": [
+    "coding-block-length",
+    "measurement-settings",
+    "record-error",
+    "survivor-fraction"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Monitoring-Thresholds/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Monitoring-Thresholds/blob/3f451dc0b63068a256f193e64f7ea8b83f2c1d6b/README.md"
+}

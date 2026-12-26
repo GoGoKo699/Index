@@ -1,0 +1,28 @@
+{
+  "id": "Thermal-Fisher-Time-Resolution",
+  "title": "Thermal Fisher Time Resolution",
+  "repository": "https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution",
+  "subjects": [
+    "sensing",
+    "learning",
+    "thermodynamics"
+  ],
+  "focus": "Finite-time inference of equilibrium SLD Fisher information",
+  "methods": [
+    "Chebyshev estimator",
+    "spectral moment matching",
+    "thermal-kernel sampling"
+  ],
+  "platforms": [
+    "binary equilibrium probes",
+    "finite Gibbs systems"
+  ],
+  "resources": [
+    "frequency bandwidth",
+    "Gibbs copies",
+    "per-shot evolution cap"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution/blob/1c09505ff829480a642a1b613429b8d97855a44a/README.md",
+  "sisters": "sisters/finite-ramsey-calibration-for-thermal-response.json"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Blind-Entanglement-Purification",
+  "title": "Quantum Blind Entanglement Purification",
+  "repository": "https://github.com/GoGoKo699/Quantum-Blind-Entanglement-Purification",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Blind same-target LOCC purification with heterogeneous inputs",
+  "methods": [
+    "fixed local filtering",
+    "postselection",
+    "Schur–Weyl decomposition",
+    "spin chirality"
+  ],
+  "platforms": [
+    "distributed qubit pairs"
+  ],
+  "resources": [
+    "classical communication",
+    "local gates",
+    "three raw pairs"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Blind-Entanglement-Purification/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Blind-Entanglement-Purification/blob/65357bd6f7b2c534670eed2ce370e523d6fe00c7/README.md"
+}

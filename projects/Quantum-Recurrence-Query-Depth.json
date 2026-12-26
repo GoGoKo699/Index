@@ -1,0 +1,28 @@
+{
+  "id": "Quantum-Recurrence-Query-Depth",
+  "title": "Quantum Recurrence Query Depth",
+  "repository": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth",
+  "subjects": [
+    "algorithms",
+    "learning",
+    "storage"
+  ],
+  "focus": "Query depth for spectral recurrence",
+  "methods": [
+    "Bell return",
+    "Choi contraction"
+  ],
+  "platforms": [
+    "ordinary forward unitary queries"
+  ],
+  "resources": [
+    "coherent gap dimension",
+    "parallel calls"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/175af696aad4e3264cf62bd537ae16ba098e2e49/README.md",
+  "sisters": "sisters/forward-recurrence-memory.json",
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Quantum-Context-Reuse",
+  "title": "Quantum Context Reuse",
+  "repository": "https://github.com/GoGoKo699/Quantum-Context-Reuse",
+  "subjects": [
+    "algorithms",
+    "learning",
+    "storage"
+  ],
+  "focus": "Sampling a learned cubic-phase query after the prompt is discarded",
+  "methods": [
+    "cubic-phase readout",
+    "parity-set compression",
+    "Walsh transform"
+  ],
+  "platforms": [
+    "classical sign prompt and address qubits"
+  ],
+  "resources": [
+    "independent answers",
+    "prompt scan",
+    "retained qubits"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Context-Reuse/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/ee530c461b70e0aad6cda84280b1d151f9809a7d/README.md",
+  "sisters": "sisters/two-copy-early-readout-parity-compression.json",
+  "map": [
+    "map/composition-reuse.json"
+  ]
+}

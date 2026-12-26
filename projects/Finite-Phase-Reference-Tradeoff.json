@@ -1,0 +1,28 @@
+{
+  "id": "Finite-Phase-Reference-Tradeoff",
+  "title": "Finite Phase Reference Tradeoff",
+  "repository": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff",
+  "subjects": [
+    "communication",
+    "mathematics",
+    "sensing"
+  ],
+  "focus": "Binary phase reading with disposable and exactly returned finite references",
+  "methods": [
+    "charge-sector filter",
+    "exact coherent return",
+    "Gram SDP"
+  ],
+  "platforms": [
+    "equatorial qubits",
+    "finite phase references"
+  ],
+  "resources": [
+    "charge span",
+    "signal count",
+    "wrong-label and abstention probabilities"
+  ],
+  "release": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/8e7e968afd0d9c60cc23e41010fa63e69525e360/README.md",
+  "sisters": "sisters/equal-span-phase-return.json"
+}

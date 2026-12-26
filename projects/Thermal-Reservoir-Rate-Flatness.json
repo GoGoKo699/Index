@@ -1,0 +1,26 @@
+{
+  "id": "Thermal-Reservoir-Rate-Flatness",
+  "title": "Thermal Reservoir Rate Flatness",
+  "repository": "https://github.com/GoGoKo699/Thermal-Reservoir-Rate-Flatness",
+  "subjects": [
+    "control",
+    "dynamics",
+    "thermodynamics"
+  ],
+  "focus": "Jump diameter, relaxation flatness and whole-ring thermal accuracy",
+  "methods": [
+    "Fejér–Riesz factorization",
+    "finite-difference converse",
+    "Padé approximation"
+  ],
+  "platforms": [
+    "local gain and loss reservoirs"
+  ],
+  "resources": [
+    "jump diameter",
+    "relaxation ripple",
+    "steady covariance error"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Reservoir-Rate-Flatness/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Reservoir-Rate-Flatness/blob/92aa8b751209276ee6e29531203ce1d14af8a6a0/README.md"
+}

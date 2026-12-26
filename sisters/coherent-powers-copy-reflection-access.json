@@ -1,0 +1,15 @@
+{
+  "topic": "Coherent powers across source-access models",
+  "members": {
+    "projects/Quantum-Coherent-Collisions.json": "Copy-based nonlinear state transformation",
+    "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Coherent-Collisions/blob/f24d6e6d69d5f7b830c313318b20396bf8e58773/README.md": [
+      "projects/Quantum-Hadamard-Powers.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Hadamard-Powers/blob/601cbc3d30992bae22b44d176e129b51fdd5388e/README.md": [
+      "projects/Quantum-Coherent-Collisions.json"
+    ]
+  }
+}

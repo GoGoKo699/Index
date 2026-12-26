@@ -1,0 +1,23 @@
+{
+  "id": "Remote-Gate-Entanglement-Cost",
+  "title": "Remote Gate Entanglement Cost",
+  "repository": "https://github.com/GoGoKo699/Remote-Gate-Entanglement-Cost",
+  "subjects": [
+    "control",
+    "communication"
+  ],
+  "focus": "Distributed quantum-gate implementation",
+  "methods": [
+    "entanglement bounds"
+  ],
+  "platforms": [
+    "distributed quantum processors"
+  ],
+  "resources": [
+    "classical exchange",
+    "gate error",
+    "shared entanglement"
+  ],
+  "release": "https://github.com/GoGoKo699/Remote-Gate-Entanglement-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Remote-Gate-Entanglement-Cost/blob/05f0640ea0705df1261a0501f9ae1c356adc1034/README.md"
+}

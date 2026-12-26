@@ -1,0 +1,29 @@
+{
+  "id": "GHZ-Stabilization-Speed-Limit",
+  "title": "How fast can a chain stabilize a GHZ state?",
+  "repository": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit",
+  "subjects": [
+    "dynamics",
+    "control",
+    "storage"
+  ],
+  "focus": "Dissipative state preparation",
+  "methods": [
+    "Dissipative state preparation",
+    "finite propagation"
+  ],
+  "platforms": [
+    "open qubit chains"
+  ],
+  "resources": [
+    "interaction range",
+    "mixing time",
+    "site strength"
+  ],
+  "release": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/bb8057aaf31f7c5a1422777d88df507a94f631cc/README.md",
+  "sisters": "sisters/ghz-gap-boundary-relaxation.json",
+  "map": [
+    "map/local-targets.json"
+  ]
+}

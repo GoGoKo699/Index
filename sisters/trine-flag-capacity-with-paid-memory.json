@@ -1,0 +1,15 @@
+{
+  "topic": "Quantum flag memory for phase and trine noise",
+  "members": {
+    "projects/Quantum-Flag-Memory-Capacity.json": "Capacity with compressed quantum error flags",
+    "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/98bf428f1f2c7888380883fd41e951f7243fc42b/README.md": [
+      "projects/Quantum-Trine-Flag-Capacity.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md": [
+      "projects/Quantum-Flag-Memory-Capacity.json"
+    ]
+  }
+}

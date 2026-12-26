@@ -1,0 +1,15 @@
+{
+  "topic": "Fermi-sea jump radius and preparation time with pairing",
+  "members": {
+    "projects/Fermi-Sea-Preparation-Time.json": "Optimal radius and finite preparation time for autonomous Fermi-sea reservoirs",
+    "projects/Fermi-Sea-Reservoir-Locality.json": "Jump-only range for stationary Fermi-sea preparation"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Fermi-Sea-Preparation-Time/blob/d3137df64e55b04143ac46cc565a43df5f152792/README.md": [
+      "projects/Fermi-Sea-Reservoir-Locality.json"
+    ],
+    "https://github.com/GoGoKo699/Fermi-Sea-Reservoir-Locality/blob/b7629bcce83565d154d814e59bbe1545b0960fd5/README.md": [
+      "projects/Fermi-Sea-Preparation-Time.json"
+    ]
+  }
+}

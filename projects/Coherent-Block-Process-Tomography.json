@@ -1,0 +1,23 @@
+{
+  "id": "Coherent-Block-Process-Tomography",
+  "title": "Coherent-Block Process Tomography",
+  "repository": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Process tomography in coherent blocks",
+  "methods": [
+    "collective Choi estimation",
+    "Schur projectors"
+  ],
+  "platforms": [
+    "parallel channel uses"
+  ],
+  "resources": [
+    "channel invocations",
+    "coherent block length"
+  ],
+  "release": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md"
+}

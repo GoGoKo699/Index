@@ -1,0 +1,30 @@
+{
+  "name": "Learning, inference and certification",
+  "pages": [
+    {
+      "first": "Ancilla-Free-Damping-Localization",
+      "last": "Lattice-Memory-Certification",
+      "file": "subjects/learning-01.json"
+    },
+    {
+      "first": "Local-Correlation-Topology",
+      "last": "Quantum-Exclusion-Noise-Limits",
+      "file": "subjects/learning-02.json"
+    },
+    {
+      "first": "Quantum-Exponential-Update-Cost",
+      "last": "Quantum-Precision-Limits",
+      "file": "subjects/learning-03.json"
+    },
+    {
+      "first": "Quantum-Predictive-Work-Hierarchy",
+      "last": "Synchronized-Emission-Spectroscopy",
+      "file": "subjects/learning-04.json"
+    },
+    {
+      "first": "Syndrome-Only-Loss-Localization",
+      "last": "Werner-Parity-Readout",
+      "file": "subjects/learning-05.json"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "Quantum-Magic-Burst-Routing",
+  "title": "Quantum Magic Burst Routing",
+  "repository": "https://github.com/GoGoKo699/Quantum-Magic-Burst-Routing",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "Source-aware magic-state factory routing",
+  "methods": [
+    "Reed–Muller syndrome routing",
+    "two-string parity projection"
+  ],
+  "platforms": [
+    "magic-state factories"
+  ],
+  "resources": [
+    "classical syndromes",
+    "heralding and waiting",
+    "raw T states",
+    "whole-bundle fault information"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Magic-Burst-Routing/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Magic-Burst-Routing/blob/74181396ec2353d4f9ae7b43244c4253ce1e0eb1/README.md",
+  "sisters": "sisters/coherent-magic-burst-ties.json",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

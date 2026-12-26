@@ -1,0 +1,25 @@
+{
+  "id": "Asynchronous-Photon-Storage",
+  "title": "Asynchronous Photon Storage",
+  "repository": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage",
+  "subjects": [
+    "storage",
+    "communication",
+    "control"
+  ],
+  "focus": "Passive photon capture",
+  "methods": [
+    "Passive photon capture",
+    "spectral allocation"
+  ],
+  "platforms": [
+    "optical resonators"
+  ],
+  "resources": [
+    "arrival uncertainty",
+    "mode density",
+    "total linewidth"
+  ],
+  "release": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/f62b9c46726ff5e1a7457e1b1f0b5c4c256a5f67/README.md"
+}

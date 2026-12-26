@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Precision-Heat-Tradeoff",
+  "title": "Precision and Heat in Quantum Operations",
+  "repository": "https://github.com/GoGoKo699/Quantum-Precision-Heat-Tradeoff",
+  "subjects": [
+    "thermodynamics",
+    "control"
+  ],
+  "focus": "Heat cost of accurate transformations",
+  "methods": [
+    "Gibbs-bath optimization"
+  ],
+  "platforms": [
+    "finite thermal baths"
+  ],
+  "resources": [
+    "heat",
+    "transformation error",
+    "workspace return"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Precision-Heat-Tradeoff/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Precision-Heat-Tradeoff/blob/e5abf69e000e75d90aef97428f414d4cdf265809/README.md"
+}

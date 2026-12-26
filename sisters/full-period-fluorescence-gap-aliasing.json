@@ -1,0 +1,15 @@
+{
+  "topic": "Classical state counts for full-period fluorescence gaps",
+  "members": {
+    "projects/Quantum-Fluorescence-Markov-Cost.json": "Classical memory needed to reproduce photon arrival times",
+    "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/580e9cdae2f4ce23fe3589897c292e1b95887956/README.md": [
+      "projects/Quantum-Waiting-Time-Aliasing.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Waiting-Time-Aliasing/blob/e26c00b483f778496be1815f2011505a9f0875f8/README.md": [
+      "projects/Quantum-Fluorescence-Markov-Cost.json"
+    ]
+  }
+}

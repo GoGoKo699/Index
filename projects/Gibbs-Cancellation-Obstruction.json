@@ -1,0 +1,29 @@
+{
+  "id": "Gibbs-Cancellation-Obstruction",
+  "title": "Gibbs Cancellation Obstruction",
+  "repository": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction",
+  "subjects": [
+    "thermodynamics",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?",
+  "methods": [
+    "analytic-genericity",
+    "finite-field-certificates",
+    "local-gkls-generators",
+    "rigorous-interval-arithmetic"
+  ],
+  "platforms": [
+    "five-qubit-chain"
+  ],
+  "resources": [
+    "generator-strength",
+    "relaxation-gap",
+    "spatial-support",
+    "stationary-error"
+  ],
+  "release": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md",
+  "sisters": "sisters/gibbs-locality-accuracy.json"
+}

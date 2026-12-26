@@ -1,0 +1,31 @@
+{
+  "id": "Quantum-Local-Syndrome-Compression",
+  "title": "Quantum Local Syndrome Compression",
+  "repository": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression",
+  "subjects": [
+    "storage",
+    "algorithms",
+    "control"
+  ],
+  "focus": "Local syndrome extraction and sparse-report compression",
+  "methods": [
+    "adaptive binary queries",
+    "cat-state stabilizer products",
+    "coherent sparse parity compression",
+    "tile coloring"
+  ],
+  "platforms": [
+    "toric code"
+  ],
+  "resources": [
+    "ancilla width",
+    "diameter",
+    "measurement reports",
+    "native Clifford routing"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/blob/89560c843af28ea42e69181b806c7745c12a69c3/README.md",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

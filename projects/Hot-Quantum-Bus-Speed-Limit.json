@@ -1,0 +1,25 @@
+{
+  "id": "Hot-Quantum-Bus-Speed-Limit",
+  "title": "Hot quantum bus speed limit",
+  "repository": "https://github.com/GoGoKo699/Hot-Quantum-Bus-Speed-Limit",
+  "subjects": [
+    "control",
+    "thermodynamics"
+  ],
+  "focus": "Hot mediator return",
+  "methods": [
+    "phase scheduling"
+  ],
+  "platforms": [
+    "resonant oscillators"
+  ],
+  "resources": [
+    "energy",
+    "time"
+  ],
+  "release": "https://github.com/GoGoKo699/Hot-Quantum-Bus-Speed-Limit/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Hot-Quantum-Bus-Speed-Limit/blob/113149c02c274a5908f3b189f37458599719aad6/README.md",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

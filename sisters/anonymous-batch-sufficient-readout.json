@@ -1,0 +1,15 @@
+{
+  "topic": "Anonymous batches and sufficient separate-list readout",
+  "members": {
+    "projects/Quantum-Learning-Correspondence.json": "Does erasing input-output correspondence destroy learnability of native quantum demonstrations even with unlimited joint readout?",
+    "projects/Quantum-Learning-Readout.json": "Precision loss from measuring supplied unknown-unitary demonstrations within registers/pairs instead of retaining cross-example coherence."
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Learning-Correspondence/blob/7eb52dd15b7209635d8f7ba579b1e7f51699b2bb/README.md": [
+      "projects/Quantum-Learning-Readout.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Learning-Readout/blob/14a62feb46bf72fe17cc814190a6bf08c94ea2a4/README.md": [
+      "projects/Quantum-Learning-Correspondence.json"
+    ]
+  }
+}

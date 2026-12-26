@@ -1,0 +1,15 @@
+{
+  "topic": "Calibrated parallel Ising gates",
+  "members": {
+    "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
+    "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Refocusing-Pulse-Cost/blob/4303f848b2d07b17f9ca91e9f6bcbd825ebd9521/README.md": [
+      "projects/Single-Time-Ising-Calibration.json"
+    ],
+    "https://github.com/GoGoKo699/Single-Time-Ising-Calibration/blob/ae32d33c36e145359bf1c54990e2ab7e7355f0e5/README.md": [
+      "projects/Quantum-Refocusing-Pulse-Cost.json"
+    ]
+  }
+}

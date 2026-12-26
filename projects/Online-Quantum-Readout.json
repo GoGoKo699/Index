@@ -1,0 +1,23 @@
+{
+  "id": "Online-Quantum-Readout",
+  "title": "Online Quantum Readout",
+  "repository": "https://github.com/GoGoKo699/Online-Quantum-Readout",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Online observable estimation",
+  "methods": [
+    "query-complexity bounds"
+  ],
+  "platforms": [
+    "quantum observable menus"
+  ],
+  "resources": [
+    "batch chronology",
+    "precision",
+    "source calls"
+  ],
+  "release": "https://github.com/GoGoKo699/Online-Quantum-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Online-Quantum-Readout/blob/60ae727bc30c96d63f7921203ff1106f8c77bd9d/README.md"
+}

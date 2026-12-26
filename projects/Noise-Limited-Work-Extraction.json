@@ -1,0 +1,25 @@
+{
+  "id": "Noise-Limited-Work-Extraction",
+  "title": "Noise-Limited Work Extraction",
+  "repository": "https://github.com/GoGoKo699/Noise-Limited-Work-Extraction",
+  "subjects": [
+    "thermodynamics",
+    "control"
+  ],
+  "focus": "Work under local noise during extraction",
+  "methods": [
+    "even-moment inequalities",
+    "reversible rank compression"
+  ],
+  "platforms": [
+    "equal-gap spin lattices"
+  ],
+  "resources": [
+    "depolarization",
+    "depth",
+    "net gate work"
+  ],
+  "release": "https://github.com/GoGoKo699/Noise-Limited-Work-Extraction/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Noise-Limited-Work-Extraction/blob/2730e70c3374680a0fc7c649fb12e7995c4f73b6/README.md",
+  "sisters": "sisters/work-from-noisy-parity.json"
+}

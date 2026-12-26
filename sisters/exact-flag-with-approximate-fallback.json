@@ -1,0 +1,15 @@
+{
+  "topic": "Exact heralded bit flips and deterministic error",
+  "members": {
+    "projects/Heralded-Gate-Battery.json": "Exact heralded gates with finite coherent batteries",
+    "projects/Quantum-Control-Coherence.json": "Coherence resources for conserving gates"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/f0a99a154a73a007b4995bd7cba9c76682147a40/README.md": [
+      "projects/Quantum-Control-Coherence.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Control-Coherence/blob/42f048e842a97d1e6203ae28bcff01274e732b3b/README.md": [
+      "projects/Heralded-Gate-Battery.json"
+    ]
+  }
+}

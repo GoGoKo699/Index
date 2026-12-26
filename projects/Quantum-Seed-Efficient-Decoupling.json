@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Seed-Efficient-Decoupling",
+  "title": "Quantum Seed-Efficient Decoupling",
+  "repository": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling",
+  "subjects": [
+    "control",
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Entropy cost of adaptive-process decoupling",
+  "methods": [
+    "adaptive tester bounds",
+    "pairwise independence",
+    "randomized decoupling"
+  ],
+  "platforms": [
+    "retained bath",
+    "single-qubit drive"
+  ],
+  "resources": [
+    "bounded total coupling",
+    "equal-strength slots",
+    "hidden seed min-entropy"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/ed32baaa6a2cd6e7e86cf9a1d80de5be3fea9d86/README.md"
+}

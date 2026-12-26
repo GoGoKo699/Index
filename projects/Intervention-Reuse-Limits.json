@@ -1,0 +1,21 @@
+{
+  "id": "Intervention-Reuse-Limits",
+  "title": "Intervention Reuse Limits",
+  "repository": "https://github.com/GoGoKo699/Intervention-Reuse-Limits",
+  "subjects": [
+    "dynamics",
+    "control"
+  ],
+  "focus": "Effective models reused under interventions",
+  "methods": [
+    "controlled coarse graining"
+  ],
+  "platforms": [
+    "classical stochastic dynamics"
+  ],
+  "resources": [
+    "persistent state count"
+  ],
+  "release": "https://github.com/GoGoKo699/Intervention-Reuse-Limits/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Intervention-Reuse-Limits/blob/248fc750096a6cf07b2d8fd1cdaa1390a0063d51/README.md"
+}

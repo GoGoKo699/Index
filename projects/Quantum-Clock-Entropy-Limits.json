@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Clock-Entropy-Limits",
+  "title": "Quantum Clock Entropy Limits",
+  "repository": "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits",
+  "subjects": [
+    "thermodynamics",
+    "dynamics",
+    "sensing"
+  ],
+  "focus": "Affinity, rate and precision in signed complete-reset clocks with hidden faults",
+  "methods": [
+    "renewal reward",
+    "two-port absorption",
+    "wavepacket bounds"
+  ],
+  "platforms": [
+    "finite autonomous clocks"
+  ],
+  "resources": [
+    "precision",
+    "reset affinity",
+    "tick rate"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits/blob/09bda3c1e999cde0f9785e5f76230bfecaa8a005/README.md",
+  "sisters": "sisters/signed-clock-precision-hidden-restarts.json"
+}

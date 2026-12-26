@@ -1,0 +1,15 @@
+{
+  "topic": "Exact GHZ heralding with charged correction messages",
+  "members": {
+    "projects/GHZ-Communication-Cost.json": "Classical coordination for multipartite entanglement",
+    "projects/Quantum-Star-GHZ-Heralding.json": "GHZ heralding with limited broadcast or correlated dephasing"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/GHZ-Communication-Cost/blob/944f6d54bbf05036a3006982190067f9f96c6680/README.md": [
+      "projects/Quantum-Star-GHZ-Heralding.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Star-GHZ-Heralding/blob/83afdd578b6986ef43640eb4c2984908cca1669f/README.md": [
+      "projects/GHZ-Communication-Cost.json"
+    ]
+  }
+}

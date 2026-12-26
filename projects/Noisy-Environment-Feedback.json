@@ -1,0 +1,25 @@
+{
+  "id": "Noisy-Environment-Feedback",
+  "title": "Noisy Environment Feedback",
+  "repository": "https://github.com/GoGoKo699/Noisy-Environment-Feedback",
+  "subjects": [
+    "storage",
+    "communication",
+    "control"
+  ],
+  "focus": "Coherent and classical reporting of environmental errors",
+  "methods": [
+    "coherent detector mixing",
+    "feedback coding"
+  ],
+  "platforms": [
+    "purified unitary errors"
+  ],
+  "resources": [
+    "classical channel noise",
+    "report alphabet"
+  ],
+  "release": "https://github.com/GoGoKo699/Noisy-Environment-Feedback/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Noisy-Environment-Feedback/blob/9f34b9e82d42f27c8f71e9d3c198c0e561246477/README.md",
+  "sisters": "sisters/hidden-replacement-feedback.json"
+}

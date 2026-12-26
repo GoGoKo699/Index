@@ -1,0 +1,19 @@
+{
+  "id": "Algebraic-Loop-Certificates",
+  "title": "Algebraic Loop Certificates",
+  "repository": "https://github.com/GoGoKo699/Algebraic-Loop-Certificates",
+  "subjects": [
+    "algorithms",
+    "mathematics"
+  ],
+  "focus": "Algebraic verification of recurrence schedules",
+  "methods": [
+    "finite-field algebra",
+    "formal verification"
+  ],
+  "platforms": [
+    "classical computation"
+  ],
+  "release": "https://github.com/GoGoKo699/Algebraic-Loop-Certificates/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Algebraic-Loop-Certificates/blob/4384584147e54bec2fe8b46bf5ef9ea320f8db8a/README.md"
+}

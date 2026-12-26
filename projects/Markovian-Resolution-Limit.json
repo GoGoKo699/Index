@@ -1,0 +1,25 @@
+{
+  "id": "Markovian-Resolution-Limit",
+  "title": "Markovian Resolution Limit",
+  "repository": "https://github.com/GoGoKo699/Markovian-Resolution-Limit",
+  "subjects": [
+    "dynamics",
+    "sensing"
+  ],
+  "focus": "Operational resolution of Markovian dynamics",
+  "methods": [
+    "process discrimination"
+  ],
+  "platforms": [
+    "collision models",
+    "finite baths"
+  ],
+  "resources": [
+    "interaction strength",
+    "noise rate",
+    "system contacts"
+  ],
+  "release": "https://github.com/GoGoKo699/Markovian-Resolution-Limit/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/70752f3c606d7acc63ce8a83a3a3ad9a0099b8c4/README.md",
+  "sisters": "sisters/noise-control.json"
+}

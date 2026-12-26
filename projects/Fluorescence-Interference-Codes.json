@@ -1,0 +1,27 @@
+{
+  "id": "Fluorescence-Interference-Codes",
+  "title": "Fluorescence interference codes",
+  "repository": "https://github.com/GoGoKo699/Fluorescence-Interference-Codes",
+  "subjects": [
+    "storage",
+    "communication",
+    "control"
+  ],
+  "focus": "First-emission recovery by coherent interference of detector paths",
+  "methods": [
+    "conditional isometry",
+    "Householder interferometer",
+    "zero-sum hyperplane"
+  ],
+  "platforms": [
+    "path-resolved fluorescence from emitter arrays"
+  ],
+  "resources": [
+    "classical detector messages",
+    "exact logical dimension",
+    "optical modes"
+  ],
+  "release": "https://github.com/GoGoKo699/Fluorescence-Interference-Codes/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Fluorescence-Interference-Codes/blob/868085a10eb76d8936cc41ebcbfaa259ebda7b37/README.md",
+  "sisters": "sisters/first-emission-exact-feedback.json"
+}

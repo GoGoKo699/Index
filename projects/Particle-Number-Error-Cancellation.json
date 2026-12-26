@@ -1,0 +1,28 @@
+{
+  "id": "Particle-Number-Error-Cancellation",
+  "title": "Particle-Number Error Cancellation",
+  "repository": "https://github.com/GoGoKo699/Particle-Number-Error-Cancellation",
+  "subjects": [
+    "storage",
+    "algorithms",
+    "control"
+  ],
+  "focus": "Error mitigation at fixed particle number",
+  "methods": [
+    "Johnson scheme",
+    "signed moments"
+  ],
+  "platforms": [
+    "independent dephasing"
+  ],
+  "resources": [
+    "mask correlations",
+    "signed norm"
+  ],
+  "release": "https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/8a0ce47093b8b0f4b2525371eea94e6f176afacb/README.md",
+  "sisters": "sisters/sector-phase-cancellation.json",
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

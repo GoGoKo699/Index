@@ -1,0 +1,24 @@
+{
+  "id": "Logical-Error-Calibration-Threshold",
+  "title": "Can local error checks certify a quantum memory?",
+  "repository": "https://github.com/GoGoKo699/Logical-Error-Calibration-Threshold",
+  "subjects": [
+    "learning",
+    "storage"
+  ],
+  "focus": "Logical error estimation",
+  "methods": [
+    "calibration under correlated noise",
+    "Logical error estimation"
+  ],
+  "platforms": [
+    "rectangular Shor codes"
+  ],
+  "resources": [
+    "inspected faults",
+    "syndrome shots"
+  ],
+  "release": "https://github.com/GoGoKo699/Logical-Error-Calibration-Threshold/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Logical-Error-Calibration-Threshold/blob/d5ef8ce7acfeaf32cdc97c4376fb112ad22bd39a/README.md",
+  "sisters": "sisters/noisy-shor-comparisons.json"
+}

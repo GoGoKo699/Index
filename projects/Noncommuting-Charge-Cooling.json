@@ -1,0 +1,28 @@
+{
+  "id": "Noncommuting-Charge-Cooling",
+  "title": "Noncommuting Charge Cooling",
+  "repository": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling",
+  "subjects": [
+    "thermodynamics",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Cooling under angular momentum conservation",
+  "methods": [
+    "angular momentum recoupling",
+    "multiplicity exchange"
+  ],
+  "platforms": [
+    "polarized spin reservoirs"
+  ],
+  "resources": [
+    "bath spins",
+    "diamond error"
+  ],
+  "release": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md",
+  "sisters": "sisters/critical-spin-one-branching.json",
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

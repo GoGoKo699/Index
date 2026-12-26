@@ -1,0 +1,27 @@
+{
+  "id": "Twist-Averaged-Quantum-Dynamics",
+  "title": "Twist-Averaged Quantum Dynamics",
+  "repository": "https://github.com/GoGoKo699/Twist-Averaged-Quantum-Dynamics",
+  "subjects": [
+    "dynamics",
+    "algorithms",
+    "control"
+  ],
+  "focus": "Use a small ring with a tunable seam and fixed periodic input to estimate one-site infinite-chain dynamics with controlled finite-size and circuit-step errors.",
+  "methods": [
+    "BCH local response",
+    "nested commutator lifting",
+    "winding-parity selection"
+  ],
+  "platforms": [
+    "nearest-neighbor exchange circuits"
+  ],
+  "resources": [
+    "native rounds and calls",
+    "seam settings",
+    "state preparations and shots"
+  ],
+  "release": "https://github.com/GoGoKo699/Twist-Averaged-Quantum-Dynamics/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Twist-Averaged-Quantum-Dynamics/blob/03033e38597b9ff4f5c2df5194e9b1485ab486e9/README.md",
+  "sisters": "sisters/odd-ring-digitized-local-occupation.json"
+}

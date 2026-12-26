@@ -1,0 +1,15 @@
+{
+  "topic": "Detector resources and partial monitoring",
+  "members": {
+    "projects/Optical-Detector-Capacity.json": "Environment-assisted optical capacity",
+    "projects/Partial-Monitoring-Capacity.json": "Capacity with partial environment monitoring"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Optical-Detector-Capacity/blob/4184abe539bfaa6f8f73086d5fd5a5992efad2ae/README.md": [
+      "projects/Partial-Monitoring-Capacity.json"
+    ],
+    "https://github.com/GoGoKo699/Partial-Monitoring-Capacity/blob/8d1970ffa3dd0b3e5b4cf661911e8b5c1ea5549e/README.md": [
+      "projects/Optical-Detector-Capacity.json"
+    ]
+  }
+}

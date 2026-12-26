@@ -1,0 +1,13 @@
+{
+  "id": "Lattice-Logical-Decoding",
+  "title": "Lattice Logical Decoding",
+  "repository": "https://github.com/GoGoKo699/Lattice-Logical-Decoding",
+  "subjects": [
+    "storage",
+    "algorithms",
+    "cryptography"
+  ],
+  "focus": "Lattice Logical Decoding",
+  "release": "https://github.com/GoGoKo699/Lattice-Logical-Decoding/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Lattice-Logical-Decoding/blob/6c9ac7bb4341e2c2217351ec8a56175f1e8aecaa/README.md"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "Temporal-Pauli-Correlations",
+  "title": "Temporal Pauli Correlations",
+  "repository": "https://github.com/GoGoKo699/Temporal-Pauli-Correlations",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Unknown temporal Pauli character detection with a reusable Bell reference",
+  "methods": [
+    "Bell label extraction",
+    "Pauli character test",
+    "transfer-matrix converse"
+  ],
+  "platforms": [
+    "reusable reference qubit",
+    "serial Pauli slots"
+  ],
+  "resources": [
+    "blocks",
+    "classical scan",
+    "coherent width"
+  ],
+  "release": "https://github.com/GoGoKo699/Temporal-Pauli-Correlations/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Temporal-Pauli-Correlations/blob/bac72d6d6d9b2713f0b070dae8d9ec8eb4c96d30/README.md"
+}

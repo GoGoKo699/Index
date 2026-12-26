@@ -1,0 +1,27 @@
+{
+  "id": "Hopf-Coherent-Updates",
+  "title": "Hopf Coherent Updates",
+  "repository": "https://github.com/GoGoKo699/Hopf-Coherent-Updates",
+  "subjects": [
+    "algorithms",
+    "control",
+    "storage"
+  ],
+  "focus": "Objective calls, initialization and storage for one Hopf update",
+  "methods": [
+    "amplitude amplification",
+    "block encoding"
+  ],
+  "platforms": [
+    "signed real Hopf trees"
+  ],
+  "resources": [
+    "controlled reflections",
+    "saved program memory"
+  ],
+  "release": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/e10a8a60e1fc2da03c54845b0d2f29d98a71d9e7/README.md",
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

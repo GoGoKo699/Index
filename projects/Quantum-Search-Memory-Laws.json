@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Search-Memory-Laws",
+  "title": "Quantum Search Memory Laws",
+  "repository": "https://github.com/GoGoKo699/Quantum-Search-Memory-Laws",
+  "subjects": [
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Search under temporally correlated faults",
+  "methods": [
+    "Markov noise",
+    "query lower bounds"
+  ],
+  "platforms": [
+    "faulty quantum oracles"
+  ],
+  "resources": [
+    "elapsed slots",
+    "oracle calls"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Search-Memory-Laws/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Search-Memory-Laws/blob/cb9cffdffbdf18bf6e2c75ff52236a09e4557c34/README.md"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "Echo-Limited-Quantum-Transfer",
+  "title": "Echo-limited quantum transfer",
+  "repository": "https://github.com/GoGoKo699/Echo-Limited-Quantum-Transfer",
+  "subjects": [
+    "control",
+    "communication"
+  ],
+  "focus": "Transfer with coherent echoes",
+  "methods": [
+    "time reversal"
+  ],
+  "platforms": [
+    "dispersionless lines"
+  ],
+  "resources": [
+    "coupling cap",
+    "delay"
+  ],
+  "release": "https://github.com/GoGoKo699/Echo-Limited-Quantum-Transfer/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Echo-Limited-Quantum-Transfer/blob/8d3f865c6ec55a4b0a9b42c0f241138cb7b227fb/README.md",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

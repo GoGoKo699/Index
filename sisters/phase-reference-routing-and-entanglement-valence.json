@@ -1,0 +1,15 @@
+{
+  "topic": "Phase reference routing and entanglement valence",
+  "members": {
+    "projects/Entanglement-Valence-Threshold.json": "What graph valence sustains extensive color-cut entanglement after complete independent node-number dephasing of single-excitation Bell links?",
+    "projects/Quantum-Phase-Reference-Routing.json": "Routing without a shared node phase"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Entanglement-Valence-Threshold/blob/8f460c0879cafc69a815182e633bdb2f0fb77aca/README.md": [
+      "projects/Quantum-Phase-Reference-Routing.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Phase-Reference-Routing/blob/e06a13a688ccee0faa5425c2a9f60dc62075fe84/README.md": [
+      "projects/Entanglement-Valence-Threshold.json"
+    ]
+  }
+}

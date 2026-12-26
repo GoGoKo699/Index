@@ -1,0 +1,27 @@
+{
+  "id": "Directional-Quantum-Relay-Limits",
+  "title": "Directional Quantum Relay Limits",
+  "repository": "https://github.com/GoGoKo699/Directional-Quantum-Relay-Limits",
+  "subjects": [
+    "communication",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Passive directional relay transfer frontier",
+  "methods": [
+    "passive drift positivity",
+    "positive convolution",
+    "weighted-shift product bound"
+  ],
+  "platforms": [
+    "one-way oscillator chains"
+  ],
+  "resources": [
+    "loss rate",
+    "mode count",
+    "readout time",
+    "transmissivity"
+  ],
+  "release": "https://github.com/GoGoKo699/Directional-Quantum-Relay-Limits/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Directional-Quantum-Relay-Limits/blob/2740eeb0537537bf7cb9d1504e23e972f8a21393/README.md"
+}

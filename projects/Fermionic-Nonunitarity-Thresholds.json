@@ -1,0 +1,26 @@
+{
+  "id": "Fermionic-Nonunitarity-Thresholds",
+  "title": "Fermionic Nonunitarity Thresholds",
+  "repository": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds",
+  "subjects": [
+    "dynamics",
+    "algorithms",
+    "control"
+  ],
+  "focus": "How does the unknown pure-Slater promise change success of approximate non-Hermitian many-fermion propagation?",
+  "methods": [
+    "singular values",
+    "state discrimination",
+    "Wick variance"
+  ],
+  "platforms": [
+    "Hatano–Nelson fermion chain"
+  ],
+  "resources": [
+    "asymmetry",
+    "conditional trace accuracy",
+    "per-specimen success"
+  ],
+  "release": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md"
+}

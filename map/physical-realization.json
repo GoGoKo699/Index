@@ -1,0 +1,28 @@
+{
+  "name": "Physical realization",
+  "question": "How do allowed controls and resource-restoration requirements constrain implementation?",
+  "check": "Count the controls, geometry, state preparation, circuit cost and restoration requirement that each implementation actually assumes.",
+  "questions": [
+    "map/local-targets.json",
+    "map/returned-resources.json"
+  ],
+  "projects": {
+    "projects/Autonomous-Entanglement-Noise-Floor.json": "Autonomous stabilization under a jump-locality budget",
+    "projects/Dephased-Spin-Transport.json": "Transport under dephasing",
+    "projects/Echo-Limited-Quantum-Transfer.json": "Transfer with coherent echoes",
+    "projects/Fock-Coherence-Readout.json": "Fock coherence under loss",
+    "projects/GHZ-Communication-Cost.json": "Classical coordination for multipartite entanglement",
+    "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
+    "projects/Heralded-Gate-Battery.json": "Exact heralded gates with finite coherent batteries",
+    "projects/Hot-Quantum-Bus-Speed-Limit.json": "Hot mediator return",
+    "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference",
+    "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?",
+    "projects/Quantum-Gain-Robust-Speed-Limits.json": "Time-optimal correction of common gain",
+    "projects/Quantum-Magic-Burst-Routing.json": "Source-aware magic-state factory routing",
+    "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
+    "projects/Quantum-Tree-Phase-Compilation.json": "Native modular-tree synthesis of collective and addressed phases",
+    "projects/Rydberg-GHZ-Loss-Limit.json": "Excitation price of GHZ preparation",
+    "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
+    "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation"
+  }
+}

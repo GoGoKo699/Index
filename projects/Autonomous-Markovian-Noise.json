@@ -1,0 +1,32 @@
+{
+  "id": "Autonomous-Markovian-Noise",
+  "title": "Autonomous Markovian Noise",
+  "repository": "https://github.com/GoGoKo699/Autonomous-Markovian-Noise",
+  "subjects": [
+    "dynamics",
+    "algorithms",
+    "control"
+  ],
+  "focus": "How much encoded memory, interaction strength and bath spectrum does a closed autonomous finite environment need to imitate dephasing under interventions?",
+  "methods": [
+    "autonomous-bath-simulation",
+    "gaussian-comparison",
+    "occupation-truncation",
+    "process-distinguishability"
+  ],
+  "platforms": [
+    "finite-quantum-bath",
+    "qubit-dephasing"
+  ],
+  "resources": [
+    "bath-memory",
+    "interaction-strength",
+    "intervention-budget",
+    "spectral-width"
+  ],
+  "release": "https://github.com/GoGoKo699/Autonomous-Markovian-Noise/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Autonomous-Markovian-Noise/blob/3d743d7a740fff773b9b95a4bbc4f3a2afcc3785/README.md",
+  "map": [
+    "map/composition-reuse.json"
+  ]
+}

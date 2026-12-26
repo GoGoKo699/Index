@@ -1,0 +1,12 @@
+{
+  "id": "Tensor-FE-Covariance",
+  "title": "Tensor FE Covariance",
+  "repository": "https://github.com/GoGoKo699/Tensor-FE-Covariance",
+  "subjects": [
+    "cryptography",
+    "algorithms"
+  ],
+  "focus": "Tensor FE Covariance",
+  "release": "https://github.com/GoGoKo699/Tensor-FE-Covariance/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Tensor-FE-Covariance/blob/bfaf2b7bb9a756d597d797d4cca3b75b2e9f72a6/README.md"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "QAOA-Disorder-Relaxation",
+  "title": "QAOA Disorder Relaxation",
+  "repository": "https://github.com/GoGoKo699/QAOA-Disorder-Relaxation",
+  "subjects": [
+    "dynamics",
+    "algorithms",
+    "control"
+  ],
+  "focus": "Disorder-limited QAOA relaxation",
+  "methods": [
+    "singlet witnesses",
+    "spacing statistics"
+  ],
+  "platforms": [
+    "weighted trees"
+  ],
+  "resources": [
+    "first moments",
+    "random layers"
+  ],
+  "release": "https://github.com/GoGoKo699/QAOA-Disorder-Relaxation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/QAOA-Disorder-Relaxation/blob/10ef1c77484cd30cbbcbf0ce4e3b59a77707f086/README.md"
+}

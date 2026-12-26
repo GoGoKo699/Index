@@ -1,0 +1,27 @@
+{
+  "id": "Coherent-Replay-Hamiltonian-Learning",
+  "title": "Coherent Replay Hamiltonian Learning",
+  "repository": "https://github.com/GoGoKo699/Coherent-Replay-Hamiltonian-Learning",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "sensing"
+  ],
+  "focus": "Learning time-dependent local Hamiltonians",
+  "methods": [
+    "coherent replay",
+    "residual echoes"
+  ],
+  "platforms": [
+    "local Hamiltonians"
+  ],
+  "resources": [
+    "inverse access",
+    "unknown evolution time"
+  ],
+  "release": "https://github.com/GoGoKo699/Coherent-Replay-Hamiltonian-Learning/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Coherent-Replay-Hamiltonian-Learning/blob/d8e24a59685414f264f2f7ca3939da17c108fa75/README.md",
+  "map": [
+    "map/reversible-access.json"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Universal-Entanglement-Readout",
+  "title": "Universal Entanglement Readout",
+  "repository": "https://github.com/GoGoKo699/Universal-Entanglement-Readout",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "Universal entanglement certification",
+  "methods": [
+    "algebraic rigidity",
+    "statistical testing"
+  ],
+  "platforms": [
+    "two-qubit states"
+  ],
+  "resources": [
+    "copy-block size",
+    "retained outcomes"
+  ],
+  "release": "https://github.com/GoGoKo699/Universal-Entanglement-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Universal-Entanglement-Readout/blob/b29a9d73a886bffb940fe3020330ab4b165fde95/README.md",
+  "map": [
+    "map/fixed-readouts.json"
+  ]
+}

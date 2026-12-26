@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Exclusion-Noise-Limits",
+  "title": "Quantum Exclusion Noise Limits",
+  "repository": "https://github.com/GoGoKo699/Quantum-Exclusion-Noise-Limits",
+  "subjects": [
+    "learning"
+  ],
+  "focus": "Robust quantum state exclusion under preparation corruption",
+  "methods": [
+    "count decoder",
+    "local exclusion POVMs",
+    "polynomial coefficient witnesses",
+    "semidefinite decision optimization"
+  ],
+  "platforms": [
+    "pure qubit triples",
+    "raw repeated preparations"
+  ],
+  "resources": [
+    "corruption budget",
+    "preparation count",
+    "preparation noise"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Exclusion-Noise-Limits/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Exclusion-Noise-Limits/blob/159958a9ffbd48cf1be8eb4cf9bb2e3b8a12c767/README.md"
+}

@@ -1,0 +1,19 @@
+{
+  "question": "How does a two-use quantum memory compare with the communication capacity of the same dephasing channel?",
+  "common_model": "Each oscillator has N levels. Independently, each use is unchanged or completely dephased with equal probabilities. The receiver cannot see the outcomes.",
+  "cases": [
+    {
+      "project": "projects/Bosonic-Phase-Memory.json",
+      "setting": "Two uses with entanglement fidelity 3/4",
+      "finding": "The largest joint logical dimension is √(2N) + O(1).",
+      "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md#L24-L34"
+    },
+    {
+      "project": "projects/Bosonic-Phase-Noise-Capacity.json",
+      "setting": "Many independent uses with the same hard number cutoff",
+      "finding": "The two-use log₂ payload exceeds the asymptotic capacity per use by 3/2 + O(N^(−1/2)) qubits. Normalize by two for a per-use comparison.",
+      "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/646988a752a165261443b94c44f4dfcd4b5e9321/README.md#L42-L52"
+    }
+  ],
+  "boundary": "Compare the same photon constraints throughout. A mean energy bound allows arbitrarily high number levels."
+}

@@ -1,0 +1,15 @@
+{
+  "topic": "Odd-ring phase and order settings",
+  "members": {
+    "projects/Odd-Cycle-Trotter-Processing.json": "Exact native pulse count for processed second-order simulation",
+    "projects/Twist-Averaged-Quantum-Dynamics.json": "Use a small ring with a tunable seam and fixed periodic input to estimate one-site infinite-chain dynamics with controlled finite-size and circuit-step errors."
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Odd-Cycle-Trotter-Processing/blob/5fd0b59572c51e9990d0bc3b49e8c94f2757d600/README.md": [
+      "projects/Twist-Averaged-Quantum-Dynamics.json"
+    ],
+    "https://github.com/GoGoKo699/Twist-Averaged-Quantum-Dynamics/blob/03033e38597b9ff4f5c2df5194e9b1485ab486e9/README.md": [
+      "projects/Odd-Cycle-Trotter-Processing.json"
+    ]
+  }
+}

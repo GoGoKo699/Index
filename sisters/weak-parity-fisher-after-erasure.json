@@ -1,0 +1,15 @@
+{
+  "topic": "Weak parity Fisher information at a surviving endpoint",
+  "members": {
+    "projects/Quantum-Parity-Under-Erasure.json": "Shallow parity readout with imperfect erasure records",
+    "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/8e0a7f96c883147b5aee84cebc2e2d3f464e45a0/README.md": [
+      "projects/Temporal-Parity-Memory.json"
+    ],
+    "https://github.com/GoGoKo699/Temporal-Parity-Memory/blob/225b1b037bbca486dae1867c5abf390e2a758389/README.md": [
+      "projects/Quantum-Parity-Under-Erasure.json"
+    ]
+  }
+}

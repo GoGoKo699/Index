@@ -1,0 +1,15 @@
+{
+  "topic": "Exact feedback after first emission",
+  "members": {
+    "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
+    "projects/Spontaneous-Emission-Record-Cost.json": "Coherent affine two-hole decoding and the cost of a detector message"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Fluorescence-Interference-Codes/blob/868085a10eb76d8936cc41ebcbfaa259ebda7b37/README.md": [
+      "projects/Spontaneous-Emission-Record-Cost.json"
+    ],
+    "https://github.com/GoGoKo699/Spontaneous-Emission-Record-Cost/blob/d01e561fd1844a2b1c85055959bc0e2775e56afe/README.md": [
+      "projects/Fluorescence-Interference-Codes.json"
+    ]
+  }
+}

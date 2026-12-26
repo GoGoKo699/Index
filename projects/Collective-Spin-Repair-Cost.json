@@ -1,0 +1,13 @@
+{
+  "id": "Collective-Spin-Repair-Cost",
+  "title": "Collective Spin Repair Cost",
+  "repository": "https://github.com/GoGoKo699/Collective-Spin-Repair-Cost",
+  "subjects": [
+    "sensing",
+    "control",
+    "dynamics"
+  ],
+  "focus": "What local repair strength can replenish collective-phase probe QFI under persistent independent depolarization despite unrestricted sector-preserving control?",
+  "release": "https://github.com/GoGoKo699/Collective-Spin-Repair-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Collective-Spin-Repair-Cost/blob/22131485a369c69ddc794f544ad52f6befc5826e/README.md"
+}

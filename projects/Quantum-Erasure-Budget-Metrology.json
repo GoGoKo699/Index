@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Erasure-Budget-Metrology",
+  "title": "Quantum Erasure Budget Metrology",
+  "repository": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology",
+  "subjects": [
+    "sensing",
+    "storage"
+  ],
+  "focus": "Compatibility of local sensitivity and global phase estimation after erasure",
+  "methods": [
+    "beta-binomial Dicke probe",
+    "hypergeometric minimax shrinkage",
+    "modular charge readout"
+  ],
+  "platforms": [
+    "parallel phase sensors"
+  ],
+  "resources": [
+    "flagged erasure positions",
+    "one parallel sensing exposure",
+    "protected charge memory"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/6898521d143c52e3cd5bf159e87546a413f885ba/README.md",
+  "sisters": "sisters/detuning-compatible-erasure-frontier.json"
+}

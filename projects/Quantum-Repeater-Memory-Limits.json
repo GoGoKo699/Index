@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Repeater-Memory-Limits",
+  "title": "Quantum repeater memory limits",
+  "repository": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits",
+  "subjects": [
+    "communication",
+    "dynamics",
+    "storage"
+  ],
+  "focus": "How much can arbitrary causal scheduling, noisy buffering and collective endpoint distillation improve the rate of an unencoded Bell-swap repeater chain?",
+  "methods": [
+    "adaptive converse",
+    "entanglement-of-formation budget",
+    "genealogy counting"
+  ],
+  "platforms": [
+    "quantum repeaters",
+    "unencoded Bell links"
+  ],
+  "resources": [
+    "entanglement rate",
+    "memory lifetime",
+    "source bandwidth"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/0e7746c48158524964bc94cf365f66293720ab66/README.md"
+}

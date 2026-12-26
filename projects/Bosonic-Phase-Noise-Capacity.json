@@ -1,0 +1,29 @@
+{
+  "id": "Bosonic-Phase-Noise-Capacity",
+  "title": "Bosonic Phase-Noise Capacity",
+  "repository": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity",
+  "subjects": [
+    "communication",
+    "dynamics"
+  ],
+  "focus": "Finite-energy capacity from angular noise entropy",
+  "methods": [
+    "entropy comparison",
+    "phase quantization",
+    "photon-shell converse"
+  ],
+  "platforms": [
+    "bosonic oscillator",
+    "geometric spin bath"
+  ],
+  "resources": [
+    "angular resolution",
+    "mean photon number"
+  ],
+  "release": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/646988a752a165261443b94c44f4dfcd4b5e9321/README.md",
+  "sisters": "sisters/two-oscillator-dephasing.json",
+  "comparisons": [
+    "comparisons/two-oscillator-dephasing.json"
+  ]
+}

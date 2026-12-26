@@ -1,0 +1,24 @@
+{
+  "id": "Lindblad-Program-Cost",
+  "title": "Lindblad Program Cost",
+  "repository": "https://github.com/GoGoKo699/Lindblad-Program-Cost",
+  "subjects": [
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Program-copy cost of dissipative simulation",
+  "methods": [
+    "programmable simulation"
+  ],
+  "platforms": [
+    "Lindblad processes"
+  ],
+  "resources": [
+    "program copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Lindblad-Program-Cost/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Lindblad-Program-Cost/blob/bb9f499143ef5d786d1c5b86ec0011c777f738f8/README.md",
+  "map": [
+    "map/operator-encodings.json"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Stabilizer-Purification-Thresholds",
+  "title": "Stabilizer Purification Thresholds",
+  "repository": "https://github.com/GoGoKo699/Stabilizer-Purification-Thresholds",
+  "subjects": [
+    "control",
+    "learning"
+  ],
+  "focus": "What minimum number of noisy copies allows universal fidelity improvement of an unknown pure qubit with stabilizer processing, with and without heralding?",
+  "methods": [
+    "Haar averaged converse",
+    "Pauli unanimity filtering",
+    "stabilizer Choi cone"
+  ],
+  "platforms": [
+    "stabilizer instruments",
+    "unknown noisy qubits"
+  ],
+  "resources": [
+    "copy count",
+    "fidelity gain",
+    "heralded success"
+  ],
+  "release": "https://github.com/GoGoKo699/Stabilizer-Purification-Thresholds/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Stabilizer-Purification-Thresholds/blob/09c8db473776b4d01b1627f79d7788e0eb805577/README.md"
+}

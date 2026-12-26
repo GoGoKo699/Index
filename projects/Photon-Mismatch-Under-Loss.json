@@ -1,0 +1,24 @@
+{
+  "id": "Photon-Mismatch-Under-Loss",
+  "title": "Photon Mismatch Under Loss",
+  "repository": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss",
+  "subjects": [
+    "learning",
+    "sensing"
+  ],
+  "focus": "Photon distinguishability",
+  "methods": [
+    "passive-network bounds",
+    "Photon distinguishability"
+  ],
+  "platforms": [
+    "linear optics"
+  ],
+  "resources": [
+    "batch size",
+    "false alarms",
+    "transmission"
+  ],
+  "release": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/430266c4a0c33bd968ce1e3e441d0f8698b25c38/README.md"
+}

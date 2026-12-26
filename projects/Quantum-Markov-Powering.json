@@ -1,0 +1,22 @@
+{
+  "id": "Quantum-Markov-Powering",
+  "title": "Quantum Markov Powering",
+  "repository": "https://github.com/GoGoKo699/Quantum-Markov-Powering",
+  "subjects": [
+    "algorithms"
+  ],
+  "focus": "Coherent Markov-chain primitives",
+  "methods": [
+    "index erasure",
+    "query lower bounds"
+  ],
+  "platforms": [
+    "quantum oracles"
+  ],
+  "resources": [
+    "coherent output",
+    "oracle queries"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Markov-Powering/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Markov-Powering/blob/b05b36d051ddc6406886f35640d177ed75d55fcc/README.md"
+}

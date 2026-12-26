@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Syndrome-Covering-Radius",
+  "title": "Quantum Syndrome Covering Radius",
+  "repository": "https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius",
+  "subjects": [
+    "storage",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Sharp logical error from the geometry of partial syndrome measurements",
+  "methods": [
+    "conditional gauge compression",
+    "covering radius",
+    "Helstrom recovery"
+  ],
+  "platforms": [
+    "odd repetition-code qubit block"
+  ],
+  "resources": [
+    "partial syndrome record",
+    "residual coherent gauge",
+    "two-qubit decoder workspace"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius/blob/9df990f1b8fdd4f656a88d0a989570203637466b/README.md",
+  "sisters": "sisters/five-qubit-partial-syndrome-feedback.json"
+}

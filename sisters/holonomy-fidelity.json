@@ -1,0 +1,15 @@
+{
+  "topic": "Coherent runs and loop-phase estimation",
+  "members": {
+    "projects/Quantum-Fidelity-Coherence.json": "Fidelity estimation with bounded coherent runs",
+    "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Fidelity-Coherence/blob/48f5bd750329907616ece1d9194cac84f3d9ad02/README.md": [
+      "projects/Quantum-Holonomy-Sampling.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Holonomy-Sampling/blob/dce62110af50c8c8f714a4864e1d987dae3db057/README.md": [
+      "projects/Quantum-Fidelity-Coherence.json"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "Quantum-Flux-Observability",
+  "title": "Quantum Flux Observability",
+  "repository": "https://github.com/GoGoKo699/Quantum-Flux-Observability",
+  "subjects": [
+    "sensing",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Magnetic-flux discrimination in controlled quantum walks",
+  "methods": [
+    "interference of path pairs",
+    "phase cycling",
+    "scalar on-site drive"
+  ],
+  "platforms": [
+    "continuous-time lattice walker",
+    "matrix-valued links"
+  ],
+  "resources": [
+    "detector replacements",
+    "drive strength",
+    "short evolution time"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Flux-Observability/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Flux-Observability/blob/88bb1d0f954af38544eeea67be53e771c924f20e/README.md",
+  "sisters": "sisters/two-loop-site-readout-drive-cost.json"
+}

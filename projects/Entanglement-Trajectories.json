@@ -1,0 +1,20 @@
+{
+  "id": "Entanglement-Trajectories",
+  "title": "Entanglement Trajectories",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Trajectories",
+  "subjects": [
+    "dynamics",
+    "communication",
+    "mathematics"
+  ],
+  "focus": "Entanglement trajectories and spectral geometry",
+  "methods": [
+    "majorization",
+    "spectral geometry"
+  ],
+  "platforms": [
+    "pure-state dynamics"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Trajectories/releases/tag/freeze-2026-09-07",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Trajectories/blob/f2a2a69dd236efa1f6516b8664d55e5ce70d4e8c/README.md"
+}

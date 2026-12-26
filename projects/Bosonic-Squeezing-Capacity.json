@@ -1,0 +1,12 @@
+{
+  "id": "Bosonic-Squeezing-Capacity",
+  "title": "Bosonic Squeezing Capacity",
+  "repository": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity",
+  "subjects": [
+    "communication",
+    "mathematics"
+  ],
+  "focus": "How much extra oscillator energy protects quantum communication against unobserved fixed-axis squeezing noise?",
+  "release": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/blob/c22e49ccbdeb0e2b371c09f0a85854c28ae5007f/README.md"
+}

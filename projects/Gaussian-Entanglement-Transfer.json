@@ -1,0 +1,25 @@
+{
+  "id": "Gaussian-Entanglement-Transfer",
+  "title": "How much entanglement fits in two qubits?",
+  "repository": "https://github.com/GoGoKo699/Gaussian-Entanglement-Transfer",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Transferring weak Gaussian entanglement",
+  "methods": [
+    "number rotations"
+  ],
+  "platforms": [
+    "oscillator pairs"
+  ],
+  "resources": [
+    "local dimension",
+    "negativity"
+  ],
+  "release": "https://github.com/GoGoKo699/Gaussian-Entanglement-Transfer/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Gaussian-Entanglement-Transfer/blob/f41d72af856d01b61e5402b997d20793f648b6d4/README.md",
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

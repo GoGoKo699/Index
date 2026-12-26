@@ -1,0 +1,23 @@
+{
+  "id": "Noisy-Local-Certification",
+  "title": "Noisy Local Certification",
+  "repository": "https://github.com/GoGoKo699/Noisy-Local-Certification",
+  "subjects": [
+    "learning"
+  ],
+  "focus": "Certification through noisy local reports",
+  "methods": [
+    "likelihood testing",
+    "transcript bounds"
+  ],
+  "platforms": [
+    "qubit measurements"
+  ],
+  "resources": [
+    "local destructive readout",
+    "reporting noise",
+    "state copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Noisy-Local-Certification/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Noisy-Local-Certification/blob/f6854c29402fd0385f2e578a40ddd6d86c996a06/README.md"
+}

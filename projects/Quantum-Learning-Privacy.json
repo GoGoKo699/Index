@@ -1,0 +1,13 @@
+{
+  "id": "Quantum-Learning-Privacy",
+  "title": "Quantum Learning Privacy",
+  "repository": "https://github.com/GoGoKo699/Quantum-Learning-Privacy",
+  "subjects": [
+    "learning",
+    "communication",
+    "cryptography"
+  ],
+  "focus": "Whether locally private quantum training reports preserve a learning advantage over arbitrary private classical reports from the same native examples.",
+  "release": "https://github.com/GoGoKo699/Quantum-Learning-Privacy/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Privacy/blob/84a9dade33acd9c8d4edf5cbd80fb11d8150cef4/README.md"
+}

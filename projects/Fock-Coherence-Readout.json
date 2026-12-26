@@ -1,0 +1,25 @@
+{
+  "id": "Fock-Coherence-Readout",
+  "title": "How fast can a qubit read a Fock-state superposition?",
+  "repository": "https://github.com/GoGoKo699/Fock-Coherence-Readout",
+  "subjects": [
+    "sensing",
+    "control"
+  ],
+  "focus": "Fock coherence under loss",
+  "methods": [
+    "wavepacket pulses"
+  ],
+  "platforms": [
+    "oscillators"
+  ],
+  "resources": [
+    "loss",
+    "speed"
+  ],
+  "release": "https://github.com/GoGoKo699/Fock-Coherence-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Fock-Coherence-Readout/blob/2a9233d6b54c66d15f213d4914124a40458828d1/README.md",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

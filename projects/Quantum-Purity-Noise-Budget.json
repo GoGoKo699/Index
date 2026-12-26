@@ -1,0 +1,28 @@
+{
+  "id": "Quantum-Purity-Noise-Budget",
+  "title": "Quantum Purity Noise Budget",
+  "repository": "https://github.com/GoGoKo699/Quantum-Purity-Noise-Budget",
+  "subjects": [
+    "learning",
+    "dynamics"
+  ],
+  "focus": "Noisy quantum property testing",
+  "methods": [
+    "calibrated pair kernels",
+    "collective measurements",
+    "Petz recovery bounds"
+  ],
+  "platforms": [
+    "independent unital qubit channels",
+    "locally depolarized qubits"
+  ],
+  "resources": [
+    "acquisition noise",
+    "copy complexity"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Purity-Noise-Budget/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Purity-Noise-Budget/blob/26f8a84960aa8a4321b83c599842571273b70935/README.md",
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

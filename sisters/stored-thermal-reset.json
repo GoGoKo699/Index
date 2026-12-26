@@ -1,0 +1,15 @@
+{
+  "topic": "Rare thermal events and joint reset after storage",
+  "members": {
+    "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
+    "projects/Locally-Thermal-Memory.json": "Information hidden from local tests"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/73dc47170d7373546a88a4b646613179a79aefde/README.md": [
+      "projects/Locally-Thermal-Memory.json"
+    ],
+    "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/bc2c6a536529711b467744f70be5c5f23fd45c6a/README.md": [
+      "projects/Locally-Thermal-Correlation-Cooling.json"
+    ]
+  }
+}

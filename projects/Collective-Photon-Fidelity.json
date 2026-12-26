@@ -1,0 +1,22 @@
+{
+  "id": "Collective-Photon-Fidelity",
+  "title": "Collective Photon Fidelity",
+  "repository": "https://github.com/GoGoKo699/Collective-Photon-Fidelity",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Single-mode photon-state preparation",
+  "methods": [
+    "collective decay analysis"
+  ],
+  "platforms": [
+    "Dicke ensembles",
+    "photons"
+  ],
+  "resources": [
+    "mode selectivity"
+  ],
+  "release": "https://github.com/GoGoKo699/Collective-Photon-Fidelity/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Collective-Photon-Fidelity/blob/9d2856f420c258f19fbf933a1c79d5e766c4fbac/README.md"
+}

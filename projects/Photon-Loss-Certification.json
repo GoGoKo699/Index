@@ -1,0 +1,29 @@
+{
+  "id": "Photon-Loss-Certification",
+  "title": "Photon-Loss Certification",
+  "repository": "https://github.com/GoGoKo699/Photon-Loss-Certification",
+  "subjects": [
+    "learning",
+    "sensing"
+  ],
+  "focus": "Wigner-negativity certification with known or uncertain photon loss",
+  "methods": [
+    "analytic-continuation",
+    "constrained-reconstruction",
+    "minimax-inference",
+    "photon-counting",
+    "two-point-lower-bound"
+  ],
+  "platforms": [
+    "pure-loss-channel",
+    "single-mode-light"
+  ],
+  "resources": [
+    "copy-count",
+    "mean-photon-energy",
+    "parity-accuracy",
+    "photon-tail-promise"
+  ],
+  "release": "https://github.com/GoGoKo699/Photon-Loss-Certification/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Photon-Loss-Certification/blob/37e26c5b3702ca73c660e5d501d7baf77a66c4de/README.md"
+}

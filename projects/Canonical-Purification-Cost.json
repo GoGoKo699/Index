@@ -1,0 +1,32 @@
+{
+  "id": "Canonical-Purification-Cost",
+  "title": "Canonical purification from conjugate samples",
+  "repository": "https://github.com/GoGoKo699/Canonical-Purification-Cost",
+  "subjects": [
+    "algorithms",
+    "communication"
+  ],
+  "focus": "Canonical purification and joint return of unused specimens",
+  "methods": [
+    "Bell contractions",
+    "collective filtering",
+    "polar decomposition",
+    "projective harmonics"
+  ],
+  "platforms": [
+    "pure state and conjugate specimens",
+    "rank-two mixed states"
+  ],
+  "resources": [
+    "heralded success",
+    "joint residual return",
+    "physical copies",
+    "purifying access"
+  ],
+  "release": "https://github.com/GoGoKo699/Canonical-Purification-Cost/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Canonical-Purification-Cost/blob/fd3a10b4616f1f904618ec3c0cecf487c3d0ba5e/README.md",
+  "sisters": "sisters/canonical-program-contractions.json",
+  "map": [
+    "map/operator-encodings.json"
+  ]
+}

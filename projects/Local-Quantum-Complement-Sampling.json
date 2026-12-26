@@ -1,0 +1,21 @@
+{
+  "id": "Local-Quantum-Complement-Sampling",
+  "title": "Local Quantum Complement Sampling",
+  "repository": "https://github.com/GoGoKo699/Local-Quantum-Complement-Sampling",
+  "subjects": [
+    "algorithms"
+  ],
+  "focus": "Complement sampling with retained quantum input",
+  "methods": [
+    "POVM optimization"
+  ],
+  "platforms": [
+    "qubit samples"
+  ],
+  "resources": [
+    "retained quantum input"
+  ],
+  "release": "https://github.com/GoGoKo699/Local-Quantum-Complement-Sampling/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Local-Quantum-Complement-Sampling/blob/e0707a35448c7b67043e6dec65f346e0c5027b44/README.md",
+  "sisters": "sisters/prefix-cut-persistent-phases.json"
+}

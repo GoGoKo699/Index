@@ -1,0 +1,25 @@
+{
+  "id": "Mixed-Bath-Feedback-Recovery",
+  "title": "Mixed-Bath Feedback Recovery",
+  "repository": "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery",
+  "subjects": [
+    "storage",
+    "communication",
+    "control"
+  ],
+  "focus": "Recovery with partial access to a mixed bath",
+  "methods": [
+    "conditional recovery",
+    "Schmidt-rank frames"
+  ],
+  "platforms": [
+    "partial-SWAP collisions"
+  ],
+  "resources": [
+    "accessible bath registers",
+    "detector Schmidt number"
+  ],
+  "release": "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery/blob/f41281b0f8e25fe1c307d37701a36d2343113c2b/README.md",
+  "sisters": "sisters/hidden-replacement-feedback.json"
+}

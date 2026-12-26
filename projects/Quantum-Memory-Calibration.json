@@ -1,0 +1,31 @@
+{
+  "id": "Quantum-Memory-Calibration",
+  "title": "Quantum Memory Calibration",
+  "repository": "https://github.com/GoGoKo699/Quantum-Memory-Calibration",
+  "subjects": [
+    "storage",
+    "dynamics",
+    "learning"
+  ],
+  "focus": "Paid pre-storage classical calibration for correlated collective memory",
+  "methods": [
+    "CP Schur comparison",
+    "fixed-weight compilation",
+    "phase-error coding",
+    "relative-entropy calibration converse",
+    "spectral occupancy"
+  ],
+  "platforms": [
+    "common Gaussian dephasing field",
+    "inhomogeneous qubit registers"
+  ],
+  "resources": [
+    "conditional mutual information",
+    "logical rate",
+    "static calibration bits",
+    "storage lifetime"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Memory-Calibration/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Memory-Calibration/blob/5ac96ffd0d7a3d5ac96195d9b74f53f022b1a468/README.md",
+  "sisters": "sisters/memory-calibration-spectral-memory.json"
+}

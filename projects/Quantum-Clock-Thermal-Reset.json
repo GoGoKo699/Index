@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Clock-Thermal-Reset",
+  "title": "Quantum Clock Thermal Reset",
+  "repository": "https://github.com/GoGoKo699/Quantum-Clock-Thermal-Reset",
+  "subjects": [
+    "thermodynamics",
+    "dynamics",
+    "sensing"
+  ],
+  "focus": "Does a finite-rate thermal reset preserve useful quantum clock accuracy under a whole-device activity budget?",
+  "methods": [
+    "finite-rate-reset",
+    "quantum-trajectories"
+  ],
+  "platforms": [
+    "autonomous-clocks"
+  ],
+  "resources": [
+    "bounded-generator-strength",
+    "thermal-baths"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Clock-Thermal-Reset/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Clock-Thermal-Reset/blob/46b39e2bc0eb0afc88e2593d5b1cba514bb289a4/README.md"
+}

@@ -1,0 +1,15 @@
+{
+  "topic": "Critical capacity under cyclic phase noise and weak Gaussian displacement",
+  "members": {
+    "projects/Bosonic-Noise-Dimension.json": "How does fine-scale displacement-noise geometry determine an oscillator's unassisted quantum rate under a mean-photon budget?",
+    "projects/Discrete-Phase-Loss-Capacity.json": "Assisted and unassisted capacities under cyclic phase noise and loss"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md": [
+      "projects/Discrete-Phase-Loss-Capacity.json"
+    ],
+    "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md": [
+      "projects/Bosonic-Noise-Dimension.json"
+    ]
+  }
+}

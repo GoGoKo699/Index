@@ -1,0 +1,30 @@
+{
+  "name": "Algorithms, complexity and simulation",
+  "pages": [
+    {
+      "first": "Algebraic-Loop-Certificates",
+      "last": "Gaussian-Loop-Sampling",
+      "file": "subjects/algorithms-01.json"
+    },
+    {
+      "first": "Hamiltonian-Compression-Locality",
+      "last": "Quantum-Coherent-Collisions",
+      "file": "subjects/algorithms-02.json"
+    },
+    {
+      "first": "Quantum-Complement-Phase-Persistence",
+      "last": "Quantum-Learning-Without-Resets",
+      "file": "subjects/algorithms-03.json"
+    },
+    {
+      "first": "Quantum-Local-Correlation-Energy",
+      "last": "Quantum-Star-GHZ-Heralding",
+      "file": "subjects/algorithms-04.json"
+    },
+    {
+      "first": "Quantum-Stream-Flattening",
+      "last": "Twist-Averaged-Quantum-Dynamics",
+      "file": "subjects/algorithms-05.json"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "Quantum-Group-Escape",
+  "title": "Quantum Group Escape",
+  "repository": "https://github.com/GoGoKo699/Quantum-Group-Escape",
+  "subjects": [
+    "algorithms",
+    "dynamics",
+    "mathematics"
+  ],
+  "focus": "How do known algebraic cancellations control optimal calls to unknown unitary generators for random-unitary simulation?",
+  "methods": [
+    "group-representations",
+    "query-lower-bounds"
+  ],
+  "resources": [
+    "generator-oracles",
+    "word-length-quantiles"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Group-Escape/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Group-Escape/blob/116ba5fcdeee44c1df9357c9512476d2c58f5522/README.md"
+}

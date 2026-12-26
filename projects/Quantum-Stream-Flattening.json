@@ -1,0 +1,12 @@
+{
+  "id": "Quantum-Stream-Flattening",
+  "title": "Quantum Stream Flattening",
+  "repository": "https://github.com/GoGoKo699/Quantum-Stream-Flattening",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Compile a coherent Boolean oracle from uneven IID classical stream without learning address frequencies.",
+  "release": "https://github.com/GoGoKo699/Quantum-Stream-Flattening/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Stream-Flattening/blob/178712d3bd71b21f9d46a18d17c1ca741a01cc90/README.md"
+}

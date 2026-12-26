@@ -1,0 +1,18 @@
+{
+  "id": "Logarithmic-Threshold-Return",
+  "title": "Logarithmic Threshold Return",
+  "repository": "https://github.com/GoGoKo699/Logarithmic-Threshold-Return",
+  "subjects": [
+    "dynamics"
+  ],
+  "focus": "Adiabatic return at a continuum threshold",
+  "platforms": [
+    "two-dimensional lattice"
+  ],
+  "resources": [
+    "protocol duration",
+    "trap depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Logarithmic-Threshold-Return/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Logarithmic-Threshold-Return/blob/abdfc2cac57b5cae8bce1ef69c720e512ee0fa15/README.md"
+}

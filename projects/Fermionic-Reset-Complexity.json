@@ -1,0 +1,22 @@
+{
+  "id": "Fermionic-Reset-Complexity",
+  "title": "Fermionic Reset Complexity",
+  "repository": "https://github.com/GoGoKo699/Fermionic-Reset-Complexity",
+  "subjects": [
+    "thermodynamics",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Dissipative action for fermionic reset",
+  "methods": [
+    "Gaussian-channel bounds"
+  ],
+  "platforms": [
+    "fermionic modes"
+  ],
+  "resources": [
+    "integrated damping action"
+  ],
+  "release": "https://github.com/GoGoKo699/Fermionic-Reset-Complexity/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Fermionic-Reset-Complexity/blob/6fbc469231d083ecb2c17afd408a81f813f019ab/README.md"
+}

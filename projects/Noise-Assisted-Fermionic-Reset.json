@@ -1,0 +1,30 @@
+{
+  "id": "Noise-Assisted-Fermionic-Reset",
+  "title": "Noise Assisted Fermionic Reset",
+  "repository": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset",
+  "subjects": [
+    "dynamics",
+    "control",
+    "thermodynamics"
+  ],
+  "focus": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?",
+  "methods": [
+    "Green functions",
+    "quadratic correlation closure",
+    "renewal absorption"
+  ],
+  "platforms": [
+    "XX/fermion chain"
+  ],
+  "resources": [
+    "global reset time",
+    "one loss port",
+    "total dephasing strength"
+  ],
+  "release": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md",
+  "sisters": "sisters/critical-interval-reset.json",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

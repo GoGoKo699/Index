@@ -1,0 +1,15 @@
+{
+  "topic": "Detector calibration and logical majority failure",
+  "members": {
+    "projects/Logical-Error-Calibration-Threshold.json": "Logical error estimation",
+    "projects/Syndrome-Readout-Self-Calibration.json": "Self-calibrate both directional face-detector assignment rates from ordinary single-round 3D stabilizer toric-code syndrome records."
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Logical-Error-Calibration-Threshold/blob/d5ef8ce7acfeaf32cdc97c4376fb112ad22bd39a/README.md": [
+      "projects/Syndrome-Readout-Self-Calibration.json"
+    ],
+    "https://github.com/GoGoKo699/Syndrome-Readout-Self-Calibration/blob/c21b043b7ae90470a3388212e7b64d49693cf38e/README.md": [
+      "projects/Logical-Error-Calibration-Threshold.json"
+    ]
+  }
+}

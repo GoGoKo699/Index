@@ -1,0 +1,24 @@
+{
+  "id": "Monitored-Loss-Capacity-Plateau",
+  "title": "Monitored loss capacity plateau",
+  "repository": "https://github.com/GoGoKo699/Monitored-Loss-Capacity-Plateau",
+  "subjects": [
+    "communication",
+    "mathematics"
+  ],
+  "focus": "Energy-constrained quantum capacity",
+  "methods": [
+    "Energy-constrained quantum capacity",
+    "tail bounds"
+  ],
+  "platforms": [
+    "bosonic splitter",
+    "photon counter"
+  ],
+  "resources": [
+    "mean energy",
+    "peak photon number"
+  ],
+  "release": "https://github.com/GoGoKo699/Monitored-Loss-Capacity-Plateau/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Monitored-Loss-Capacity-Plateau/blob/51012e0350d941c5a4960498e8a7087fb6db8cbb/README.md"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "LWE-Noise-Geometry",
+  "title": "LWE Noise Geometry",
+  "repository": "https://github.com/GoGoKo699/LWE-Noise-Geometry",
+  "subjects": [
+    "learning",
+    "cryptography",
+    "dynamics"
+  ],
+  "focus": "Learning under correlated quantum noise",
+  "methods": [
+    "finite-field interpolation",
+    "Fourier learning"
+  ],
+  "platforms": [
+    "coherent LWE sources"
+  ],
+  "resources": [
+    "correlated dephasing"
+  ],
+  "release": "https://github.com/GoGoKo699/LWE-Noise-Geometry/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/LWE-Noise-Geometry/blob/bdf763b8db92c74e4df256862cd0f5a6f876e5d4/README.md",
+  "sisters": "sisters/matched-diagnostics-causal-cutting.json"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Single-Sink-Reset",
+  "title": "Quantum Single-Sink Reset",
+  "repository": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset",
+  "subjects": [
+    "dynamics",
+    "control",
+    "thermodynamics"
+  ],
+  "focus": "Static and switched reset through a single vacuum sink",
+  "methods": [
+    "equal attenuation",
+    "inverse spectral chain design",
+    "reference witness"
+  ],
+  "platforms": [
+    "single Markov sink",
+    "XX spin chain"
+  ],
+  "resources": [
+    "control precision",
+    "elapsed time",
+    "one-particle norm"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md"
+}

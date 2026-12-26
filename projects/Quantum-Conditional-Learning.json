@@ -1,0 +1,22 @@
+{
+  "id": "Quantum-Conditional-Learning",
+  "title": "Quantum Conditional Learning",
+  "repository": "https://github.com/GoGoKo699/Quantum-Conditional-Learning",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Conditional prediction from quantum examples",
+  "methods": [
+    "Clifford-covariant convolution"
+  ],
+  "platforms": [
+    "stabilizer states"
+  ],
+  "resources": [
+    "measured subsystem size",
+    "training copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Conditional-Learning/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Conditional-Learning/blob/90bbe9cfcfe4f4b0d5541d77524f66115b2fbf66/README.md"
+}

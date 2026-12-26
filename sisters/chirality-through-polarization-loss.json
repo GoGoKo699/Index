@@ -1,0 +1,15 @@
+{
+  "topic": "Spin-tagged polarization memory for staged chirality detection",
+  "members": {
+    "projects/Quantum-Chirality-Receiver.json": "Staged chirality discrimination with only first-gap quantum memory",
+    "projects/Quantum-Polarization-Loss-Coding.json": "Orientation-independent coding under polarization-selective loss"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/b0523de1c73541fcea567529b5f06b1da5678bb1/README.md": [
+      "projects/Quantum-Polarization-Loss-Coding.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding/blob/70fdb73be3b69d40a67b36748ba27d2b0a7c7d3e/README.md": [
+      "projects/Quantum-Chirality-Receiver.json"
+    ]
+  }
+}

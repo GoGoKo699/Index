@@ -1,0 +1,25 @@
+{
+  "id": "Classical-Cost-of-Quantum-Clicks",
+  "title": "Classical Cost of Quantum Clicks",
+  "repository": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks",
+  "subjects": [
+    "thermodynamics",
+    "dynamics",
+    "learning"
+  ],
+  "focus": "Entropy production from waiting times",
+  "methods": [
+    "Entropy production from waiting times",
+    "renewal simulation"
+  ],
+  "platforms": [
+    "Markov jump process",
+    "monitored qubit"
+  ],
+  "resources": [
+    "entropy per click",
+    "timing error"
+  ],
+  "release": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/82deada890ddf65f4a7d2a98a2e98c72db6aeba6/README.md"
+}

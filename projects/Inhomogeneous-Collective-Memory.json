@@ -1,0 +1,27 @@
+{
+  "id": "Inhomogeneous-Collective-Memory",
+  "title": "Inhomogeneous Collective Memory",
+  "repository": "https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory",
+  "subjects": [
+    "storage",
+    "dynamics"
+  ],
+  "focus": "Passive common-field storage with class-wise rotations and endpoint recovery",
+  "methods": [
+    "correlated-error correction",
+    "Pauli twirling",
+    "singlet binning"
+  ],
+  "platforms": [
+    "inhomogeneous spin register"
+  ],
+  "resources": [
+    "classical key",
+    "coupling calibration",
+    "logical rate",
+    "storage time"
+  ],
+  "release": "https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory/blob/fc6241f2c7e682fac486617b4ce02e75c2f43138/README.md",
+  "sisters": "sisters/memory-calibration-spectral-memory.json"
+}

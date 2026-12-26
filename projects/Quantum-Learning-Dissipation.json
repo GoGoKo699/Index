@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Learning-Dissipation",
+  "title": "Quantum Learning Dissipation",
+  "repository": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation",
+  "subjects": [
+    "thermodynamics",
+    "learning"
+  ],
+  "focus": "Causal state learning and work extraction",
+  "methods": [
+    "adaptive estimator",
+    "Haar posterior entropy",
+    "streaming symmetric compression"
+  ],
+  "platforms": [
+    "unknown pure-qubit source"
+  ],
+  "resources": [
+    "expected work deficit",
+    "persistent memory",
+    "record reset",
+    "sequential specimens"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/blob/8fb43e5cd5a67c9987a40ecd373e771767dbec1c/README.md"
+}

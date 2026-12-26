@@ -1,0 +1,32 @@
+{
+  "id": "Quantum-Tree-Phase-Compilation",
+  "title": "Quantum Tree Phase Compilation",
+  "repository": "https://github.com/GoGoKo699/Quantum-Tree-Phase-Compilation",
+  "subjects": [
+    "control",
+    "algorithms",
+    "communication"
+  ],
+  "focus": "Native modular-tree synthesis of collective and addressed phases",
+  "methods": [
+    "measurement-and-feedforward uncomputation",
+    "operator Schmidt cut bounds",
+    "residue fusion",
+    "reversible Hamming-weight accumulation"
+  ],
+  "platforms": [
+    "tree-connected quantum modules"
+  ],
+  "resources": [
+    "classical reports",
+    "diamond error",
+    "native link CNOT and CZ",
+    "scratch"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Tree-Phase-Compilation/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Tree-Phase-Compilation/blob/f9eef554ca745d706126c68263c9e7a761baf9b0/README.md",
+  "sisters": "sisters/fused-addressed-collective-phases.json",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

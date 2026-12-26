@@ -1,0 +1,25 @@
+{
+  "id": "Approximate-Degradability-Separation",
+  "title": "Approximate degradability without a nearby degradable channel",
+  "repository": "https://github.com/GoGoKo699/Approximate-Degradability-Separation",
+  "subjects": [
+    "mathematics",
+    "communication"
+  ],
+  "focus": "Stability of channel simulation",
+  "methods": [
+    "Weyl winding"
+  ],
+  "platforms": [
+    "finite channels"
+  ],
+  "resources": [
+    "dimension",
+    "environment error"
+  ],
+  "release": "https://github.com/GoGoKo699/Approximate-Degradability-Separation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/README.md",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

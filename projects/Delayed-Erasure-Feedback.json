@@ -1,0 +1,26 @@
+{
+  "id": "Delayed-Erasure-Feedback",
+  "title": "Delayed Erasure Feedback",
+  "repository": "https://github.com/GoGoKo699/Delayed-Erasure-Feedback",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Classical message transmission over delayed-feedback erasures",
+  "methods": [
+    "acknowledgement-dependent direction selection",
+    "finite-field encoder",
+    "square-state encoding"
+  ],
+  "platforms": [
+    "flagged erasure channel",
+    "qudit carriers"
+  ],
+  "resources": [
+    "backward bits",
+    "feedback delay",
+    "forward slots"
+  ],
+  "release": "https://github.com/GoGoKo699/Delayed-Erasure-Feedback/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Delayed-Erasure-Feedback/blob/58d99cb9a8611e3e7b261f8dbc1aff4d4b4efa38/README.md"
+}

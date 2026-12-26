@@ -1,0 +1,22 @@
+{
+  "id": "Quantum-Transport-Precision",
+  "title": "Quantum Transport Precision",
+  "repository": "https://github.com/GoGoKo699/Quantum-Transport-Precision",
+  "subjects": [
+    "dynamics",
+    "control"
+  ],
+  "focus": "Precision and throughput in quantum transport",
+  "methods": [
+    "Legendre filters"
+  ],
+  "platforms": [
+    "noninteracting fermionic chains"
+  ],
+  "resources": [
+    "endpoint contact rates",
+    "orbital count"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Transport-Precision/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Transport-Precision/blob/df613145abba4986acd6a3e6e8ac7dcedd06a7d7/README.md"
+}

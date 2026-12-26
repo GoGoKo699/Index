@@ -1,0 +1,31 @@
+{
+  "id": "Quantum-Phase-Reference-Routing",
+  "title": "Quantum Phase Reference Routing",
+  "repository": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Routing",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Routing without a shared node phase",
+  "methods": [
+    "charge-sector routing",
+    "dual-rail decoding",
+    "node-local twirl",
+    "percolation"
+  ],
+  "platforms": [
+    "single-excitation network",
+    "square lattice"
+  ],
+  "resources": [
+    "endpoint decoding",
+    "half-link modes",
+    "local charge operations"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Routing/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Routing/blob/e06a13a688ccee0faa5425c2a9f60dc62075fe84/README.md",
+  "sisters": "sisters/phase-reference-routing-and-entanglement-valence.json",
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "Exact-Heralded-Loss-Capacity",
+  "title": "Exact Heralded Loss Capacity",
+  "repository": "https://github.com/GoGoKo699/Exact-Heralded-Loss-Capacity",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Exact accepted quantum communication through loss",
+  "methods": [
+    "excitation-count readout",
+    "fixed-excitation encoding",
+    "Gram inverse filtering"
+  ],
+  "platforms": [
+    "amplitude-damping qubits",
+    "bosonic pure-loss channel"
+  ],
+  "resources": [
+    "blocklength",
+    "energy cap",
+    "rejection probability"
+  ],
+  "release": "https://github.com/GoGoKo699/Exact-Heralded-Loss-Capacity/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Exact-Heralded-Loss-Capacity/blob/bee26836bc7a65f27e90f8d6fe2cf91ed95e2543/README.md",
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

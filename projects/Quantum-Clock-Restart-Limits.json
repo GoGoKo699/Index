@@ -1,0 +1,29 @@
+{
+  "id": "Quantum-Clock-Restart-Limits",
+  "title": "Quantum Clock Restart Limits",
+  "repository": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits",
+  "subjects": [
+    "sensing",
+    "dynamics"
+  ],
+  "focus": "Precision and calibrated timing in autonomous clocks under hidden restart faults",
+  "methods": [
+    "quantum-trajectories",
+    "quasiideal-clocks",
+    "renewal-theory",
+    "uniformization"
+  ],
+  "platforms": [
+    "autonomous-quantum-clock",
+    "finite-state-markov-clock"
+  ],
+  "resources": [
+    "intrinsic-strength",
+    "restart-rate",
+    "tick-precision",
+    "timing-diffusion"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md",
+  "sisters": "sisters/signed-clock-precision-hidden-restarts.json"
+}

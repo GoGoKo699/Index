@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Inverse-Query-Tradeoff",
+  "title": "Quantum Inverse Query Tradeoff",
+  "repository": "https://github.com/GoGoKo699/Quantum-Inverse-Query-Tradeoff",
+  "subjects": [
+    "algorithms"
+  ],
+  "focus": "Forward/inverse query complexity",
+  "methods": [
+    "polynomial method"
+  ],
+  "platforms": [
+    "unitary oracles"
+  ],
+  "resources": [
+    "forward queries",
+    "inverse queries"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Inverse-Query-Tradeoff/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Inverse-Query-Tradeoff/blob/8c1b14f3291758d8b6816632b6e84f93bddce063/README.md",
+  "map": [
+    "map/reversible-access.json"
+  ],
+  "comparisons": [
+    "comparisons/inverse-access.json"
+  ]
+}

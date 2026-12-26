@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Reference-Identification",
+  "title": "Quantum Reference Identification",
+  "repository": "https://github.com/GoGoKo699/Quantum-Reference-Identification",
+  "subjects": [
+    "learning"
+  ],
+  "focus": "Identification with retained quantum references",
+  "methods": [
+    "Bayesian discrimination",
+    "symmetry measurements"
+  ],
+  "platforms": [
+    "pure-state reference libraries"
+  ],
+  "resources": [
+    "reference copies",
+    "retained quantum memory"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Reference-Identification/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Reference-Identification/blob/0cde9148ccd366266ba876c07ab3b6dabe40e7c6/README.md",
+  "sisters": "sisters/weighted-quantum-reference-learning.json"
+}

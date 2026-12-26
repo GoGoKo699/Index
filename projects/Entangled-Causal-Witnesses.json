@@ -1,0 +1,13 @@
+{
+  "id": "Entangled-Causal-Witnesses",
+  "title": "Entangled Causal Witnesses",
+  "repository": "https://github.com/GoGoKo699/Entangled-Causal-Witnesses",
+  "subjects": [
+    "learning",
+    "communication",
+    "dynamics"
+  ],
+  "focus": "How much initial entanglement produces a dimension-independent strong temporal negativity witness under a noisy reported bit?",
+  "release": "https://github.com/GoGoKo699/Entangled-Causal-Witnesses/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Entangled-Causal-Witnesses/blob/ddd1598d9a30ff6f35ee9b7903bfbc16cbe0c9a5/README.md"
+}

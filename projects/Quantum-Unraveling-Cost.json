@@ -1,0 +1,12 @@
+{
+  "id": "Quantum-Unraveling-Cost",
+  "title": "Quantum Unraveling Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Unraveling-Cost",
+  "subjects": [
+    "communication",
+    "dynamics"
+  ],
+  "focus": "Shared entanglement needed to simulate a diffusive recorded instrument despite free unread parity dephasing.",
+  "release": "https://github.com/GoGoKo699/Quantum-Unraveling-Cost/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Unraveling-Cost/blob/d52929c47f7f0a5e7971ea41d5dbb467cb7652f3/README.md"
+}

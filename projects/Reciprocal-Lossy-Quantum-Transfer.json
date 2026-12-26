@@ -1,0 +1,27 @@
+{
+  "id": "Reciprocal-Lossy-Quantum-Transfer",
+  "title": "Reciprocal Lossy Quantum Transfer",
+  "repository": "https://github.com/GoGoKo699/Reciprocal-Lossy-Quantum-Transfer",
+  "subjects": [
+    "communication",
+    "control",
+    "dynamics"
+  ],
+  "focus": "State transfer through reciprocal chains with lossy intermediate sites",
+  "methods": [
+    "resonant pulses",
+    "second-order cone optimization",
+    "small-interior-profile transport"
+  ],
+  "platforms": [
+    "protected endpoints",
+    "single-excitation chains"
+  ],
+  "resources": [
+    "hop caps",
+    "intermediate loss",
+    "transfer duration"
+  ],
+  "release": "https://github.com/GoGoKo699/Reciprocal-Lossy-Quantum-Transfer/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Reciprocal-Lossy-Quantum-Transfer/blob/ac710b02ed2c2f1721aebf5a5fc0ab6e85ac9ad5/README.md"
+}

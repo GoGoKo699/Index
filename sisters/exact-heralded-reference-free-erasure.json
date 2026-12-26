@@ -1,0 +1,15 @@
+{
+  "topic": "Exact heralded recovery of singlet erasure codes",
+  "members": {
+    "projects/Covariant-Erasure-Yield.json": "Covariant recovery after extensive erasure",
+    "projects/Reference-Free-Erasure-Coding.json": "Frame-independent quantum communication through flagged erasures"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/8e461009759ff478ee8a844199c857bb4a66d876/README.md": [
+      "projects/Reference-Free-Erasure-Coding.json"
+    ],
+    "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md": [
+      "projects/Covariant-Erasure-Yield.json"
+    ]
+  }
+}

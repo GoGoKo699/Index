@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Burst-Erasure-Exponents",
+  "title": "Quantum Burst Erasure Exponents",
+  "repository": "https://github.com/GoGoKo699/Quantum-Burst-Erasure-Exponents",
+  "subjects": [
+    "storage",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Geometry-dependent modular codes for correlated spatial erasures",
+  "methods": [
+    "marked Poisson burst cover",
+    "planar erasure code",
+    "quantum secret sharing"
+  ],
+  "platforms": [
+    "modular surface-code memory"
+  ],
+  "resources": [
+    "flagged erasure",
+    "physical qubits per patch",
+    "unconditional logical infidelity"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Burst-Erasure-Exponents/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Burst-Erasure-Exponents/blob/c827f22333296b9d7fbe4d66874c5f567b4392c8/README.md"
+}

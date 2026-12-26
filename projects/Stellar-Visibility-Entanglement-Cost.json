@@ -1,0 +1,29 @@
+{
+  "id": "Stellar-Visibility-Entanglement-Cost",
+  "title": "Stellar Visibility Entanglement Cost",
+  "repository": "https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost",
+  "subjects": [
+    "sensing",
+    "communication"
+  ],
+  "focus": "Cost of measuring shared visibility",
+  "methods": [
+    "coherent sign averaging"
+  ],
+  "platforms": [
+    "distributed optical records"
+  ],
+  "resources": [
+    "Bell pairs",
+    "Fisher information"
+  ],
+  "release": "https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/7dd10d7efd4b5ca509f6512657f790d693da19fd/README.md",
+  "sisters": "sisters/hidden-bin-visibility.json",
+  "map": [
+    "map/quantum-access.json"
+  ],
+  "comparisons": [
+    "comparisons/hidden-bin-visibility.json"
+  ]
+}

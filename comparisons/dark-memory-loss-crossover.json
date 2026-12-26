@@ -1,0 +1,19 @@
+{
+  "question": "If collective emission vanishes on the code, what can still limit dark memory?",
+  "common_model": "Two-level emitters share collective lowering profiles. Inputs are restricted to their common kernel.",
+  "cases": [
+    {
+      "project": "projects/Multimode-Dark-Memory.json",
+      "setting": "Vacuum reservoir and exact collective coupling",
+      "finding": "The common kernel gives passive protection against collective emission. The dimension estimate quantifies the redundancy for ideal storage.",
+      "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/d03ce80cbc833b353fa97785b65008461fc87e67/README.md#L26-L37"
+    },
+    {
+      "project": "projects/Loss-Limited-Dark-Memory.json",
+      "setting": "Independent local amplitude damping also acts on each emitter",
+      "finding": "For fixed local survival strictly between 1/2 and 1, the worst capacity deficit relative to independent channels grows in proportion to the number of independent profiles.",
+      "evidence": "https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/7b876d108f887db73223d3f3e346fb6fcce948d9/README.md#L9-L22"
+    }
+  ],
+  "boundary": "A dark-space dimension and a noisy channel capacity answer different questions. Reopen the vanishing-loss analysis if survival approaches one with the system size."
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Composition and reuse",
+  "question": "When does a capability survive combining operations, repeating a task or reusing a quantum resource?",
+  "check": "Check which registers and correlations survive each use. Distinguish a single-use bound from an iterated guarantee.",
+  "questions": [
+    "map/causal-cuts.json",
+    "map/operator-encodings.json",
+    "map/returned-resources.json",
+    "map/reversible-access.json"
+  ],
+  "projects": {
+    "projects/Autonomous-Markovian-Noise.json": "How much encoded memory, interaction strength and bath spectrum does a closed autonomous finite environment need to imitate dephasing under interventions?",
+    "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded",
+    "projects/Quantum-Distributed-Addressed-Phases.json": "Coherent tree compilation sharing addressed and collective table phases",
+    "projects/Quantum-Erasure-Crossover.json": "Erasure at the cloning boundary",
+    "projects/Quantum-Memory-Record-Capacity.json": "Quantum storage with delayed records and previews"
+  }
+}
