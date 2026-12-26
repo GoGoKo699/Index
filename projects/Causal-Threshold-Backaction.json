@@ -16,14 +16,18 @@
   "resources": [
     "measurement backaction"
   ],
-  "release": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/6040a0afbaf3a36eab42dd5797c3876e024a9bac/README.md",
+  "release": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/2b29c1035533e80d8274e73e9dc041fda9df6af2/README.md",
   "aliases": [
     "collective charge",
     "measurement disturbance"
   ],
   "scope": {
     "text": "For a causal occupation threshold detector that preserves every definite-charge sector, the optimal entropy cost equals coarse-charge entropy up to universal additive constants.",
-    "evidence": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/6040a0afbaf3a36eab42dd5797c3876e024a9bac/README.md#L5-L20"
+    "evidence": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/2b29c1035533e80d8274e73e9dc041fda9df6af2/README.md#L5-L20"
+  },
+  "result": {
+    "text": "With exact threshold calibration and one-way nonsignalling, survival probability at least s on each selected charge input sets the minimum mean entropy within 3.220 bits of s times the coarse-charge entropy, averaged over known Fourier phases.",
+    "evidence": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/2b29c1035533e80d8274e73e9dc041fda9df6af2/README.md#L191-L205"
   }
 }

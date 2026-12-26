@@ -17,7 +17,7 @@
   "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
   "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
   "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?",
-  "projects/Gibbs-Locality-Obstruction.json": "Sharp cubic Gibbs disturbance at a weighted spin-chain endpoint",
+  "projects/Gibbs-Locality-Obstruction.json": "High-temperature disturbance of a local Gibbs update",
   "projects/Hamiltonian-Quantum-Memory.json": "Which controlled bath degrees of freedom must remain coherent in a physical emulator under arbitrary interventions?",
   "projects/Histogram-Bell-Nonlocality.json": "Bell nonlocality of exact counts",
   "projects/Imaginary-Time-Filter-Locality.json": "Success and conditional accuracy of local imaginary-time filters",

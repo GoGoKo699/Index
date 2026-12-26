@@ -12,7 +12,7 @@
   "projects/Fermionic-Reset-Complexity.json": "Dissipative action for fermionic reset",
   "projects/Finite-Bath-Coherence-Frontier.json": "Exact coherence–relaxation frontier under finite bath resources",
   "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?",
-  "projects/Gibbs-Locality-Obstruction.json": "Sharp cubic Gibbs disturbance at a weighted spin-chain endpoint",
+  "projects/Gibbs-Locality-Obstruction.json": "High-temperature disturbance of a local Gibbs update",
   "projects/Heralded-Entanglement-Borrowing.json": "Schmidt-spectrum threshold for borrowing entanglement with a returned catalyst",
   "projects/Heralded-Gate-Battery.json": "Exact heralded gates with finite coherent batteries",
   "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations",

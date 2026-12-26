@@ -57,7 +57,7 @@
   },
   "projects/Finite-Phase-Reference-Tradeoff.json": {
     "text": "As signal count and reference charge span grow equally with no wrong labels allowed, does the ratio of optimal exact-return to disposable abstention tend to one?",
-    "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/8e7e968afd0d9c60cc23e41010fa63e69525e360/README.md#L18-L26"
+    "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/46451e44f7ed03b2d82b65be36e00e3a4fa01884/README.md#L35-L43"
   },
   "projects/Fluorescence-Interference-Codes.json": {
     "text": "For arrays larger than nine emitters, what is the largest one-hole code dimension recoverable exactly after a single emission on every detector outcome?",
@@ -129,11 +129,11 @@
   },
   "projects/Quantum-Repeater-Memory-Limits.json": {
     "text": "For depolarizing memory lifetime growing linearly with chain length, where is the transition out of exponential rate suppression across all allowed repeater scheduling policies?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/0e7746c48158524964bc94cf365f66293720ab66/README.md#L58-L71"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/48fe22c5604c03384e44bf8a3889496c163e7931/README.md#L73-L83"
   },
-  "projects/Quantum-Singleton-Metadata-Cost.json": {
-    "text": "For the five-qubit code with a uniformly random pair of mixed replacements, can arbitrary one-qubit flag states and joint recovery beat entanglement fidelity (47 + 9√5)/128?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/c4f4a2ba2931e94d8e48660487442af7333297b5/README.md#L37-L44"
+  "projects/Quantum-Timestamped-Entanglement.json": {
+    "text": "For a genuine herald probability of 0.8 and the specified phase drift, what is the maximum success probability with one stored qubit per node at Bell fidelity at least (1+exp(−0.1))/2?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/d5f33cc20b9e74f85641489830b40c5d382d5170/README.md#L3-L12"
   },
   "projects/Quantum-Trine-Flag-Capacity.json": {
     "text": "What is the capacity with arbitrary encoded inputs for trine error flags when the retained quantum memory lies strictly between zero and one flag qubit per use?",
@@ -174,5 +174,9 @@
   "projects/Typical-Bell-Activation.json": {
     "text": "What is the optimal exponential rate of Bell violation for typical many-qubit states measured with a fixed incompatible family of unbiased binary qubit measurements?",
     "evidence": "https://github.com/GoGoKo699/Typical-Bell-Activation/blob/03a6f707922a7c8998b0596bdd20b34efb964412/README.md#L42-L46"
+  },
+  "projects/Werner-Parity-Readout.json": {
+    "text": "At what exact depolarizing retention does a carried qubit first allow a strict parity advantage for fair qutrit sector labels?",
+    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L29-L37"
   }
 }

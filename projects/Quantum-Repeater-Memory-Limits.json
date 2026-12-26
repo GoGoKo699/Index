@@ -22,17 +22,21 @@
     "memory lifetime",
     "source bandwidth"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/0e7746c48158524964bc94cf365f66293720ab66/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/48fe22c5604c03384e44bf8a3889496c163e7931/README.md",
   "aliases": [
     "link scheduling"
   ],
   "scope": {
-    "text": "With unencoded depolarizing memories and Bell swaps, refreshing unused links can change entanglement-rate scaling at linear memory lifetime.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/0e7746c48158524964bc94cf365f66293720ab66/README.md#L5-L7"
+    "text": "The chain permits one attempt per edge per slot, independent depolarization of stored interior qubits, ideal endpoint memory and unrestricted classical control.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/48fe22c5604c03384e44bf8a3889496c163e7931/README.md#L5-L7"
+  },
+  "result": {
+    "text": "For link success 1/2 and depolarizing memory lifetime 0.8 times the chain length, reusing stored segments yields constant rate. Sublinearly many turns in the link birth times of each delivery force exponential suppression.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/48fe22c5604c03384e44bf8a3889496c163e7931/README.md#L5-L7"
   },
   "open_question": {
     "text": "For depolarizing memory lifetime growing linearly with chain length, where is the transition out of exponential rate suppression across all allowed repeater scheduling policies?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/0e7746c48158524964bc94cf365f66293720ab66/README.md#L58-L71"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/48fe22c5604c03384e44bf8a3889496c163e7931/README.md#L73-L83"
   }
 }

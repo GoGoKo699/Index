@@ -17,17 +17,18 @@
     "histograms",
     "loss"
   ],
-  "release": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/blob/1ac6b9d042626170875ba58749df997a0e0001fc/README.md",
+  "release": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/blob/7d196f45be2b91c2641c02258d0469e00fe49335/README.md",
   "aliases": [
     "anonymous pairs",
     "modular counting"
   ],
   "scope": {
     "text": "For any fixed finite quantum Bell experiment, fixed-modulus outcome counters asymptotically retain the full histograms’ distance from locality after pair labels are lost.",
-    "evidence": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/blob/1ac6b9d042626170875ba58749df997a0e0001fc/README.md#L3-L3"
+    "evidence": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/blob/7d196f45be2b91c2641c02258d0469e00fe49335/README.md#L3-L3"
   },
-  "map": [
-    "map/observations-guarantees.json"
-  ]
+  "result": {
+    "text": "In magic-square batches with independent detection losses, five symbols per side recover histogram distance to locality up to order 1/√n. Four can lose a positive limiting gap.",
+    "evidence": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/blob/7d196f45be2b91c2641c02258d0469e00fe49335/README.md#L5-L29"
+  }
 }

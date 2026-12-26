@@ -23,16 +23,20 @@
     "consumed batches",
     "Pauli reports"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/e63eaaf3626feee00f261dcb3b95f50f2d0f2205/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md",
   "aliases": [
     "joint fidelity"
   ],
+  "result": {
+    "text": "For global magic-state fidelity with boundedly many batches, ideal gates, clean helpers and fixed independent terminal bit noise strictly between zero and one half, the optimal report count on a line is Θ(n log n / D) for cross-site depth 1≤D≤log₂ n.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md#L3-L5"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Fermionic-Correlation-Readout.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/e63eaaf3626feee00f261dcb3b95f50f2d0f2205/README.md#L5-L5"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md#L7-L7"
     }
   ],
   "referenced_by": [
@@ -41,9 +45,6 @@
   "sisters": "sisters/fermionic-magic-terminal-fidelity.json",
   "joint_result": {
     "text": "Uses the Bell-path construction to estimate global magic-product fidelity with one layer of neighboring CNOTs and terminal measurements.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/e63eaaf3626feee00f261dcb3b95f50f2d0f2205/README.md#L3-L16"
-  },
-  "map": [
-    "map/collective-processing.json"
-  ]
+    "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md#L7-L18"
+  }
 }

@@ -6,7 +6,7 @@
     "dynamics",
     "thermodynamics"
   ],
-  "focus": "Sharp cubic Gibbs disturbance at a weighted spin-chain endpoint",
+  "focus": "High-temperature disturbance of a local Gibbs update",
   "methods": [
     "commutant rigidity"
   ],
@@ -16,20 +16,21 @@
   "resources": [
     "locality"
   ],
-  "release": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/bc62cfb575f7c6e37e7970843ceece593f110800/README.md",
+  "release": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/releases/tag/v1.5.0",
+  "readme": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/5b23522cff77ffcf9764ab80dca036b135b832a0/README.md",
   "aliases": [
     "local channels",
     "thermal fixed point"
   ],
   "scope": {
     "text": "For generic two-body qubit Hamiltonians on a fixed finite connected graph, only identity on a proper subsystem exactly preserves the Gibbs state at finite nonzero inverse temperature.",
-    "evidence": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/bc62cfb575f7c6e37e7970843ceece593f110800/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/5b23522cff77ffcf9764ab80dca036b135b832a0/README.md#L3-L5"
+  },
+  "result": {
+    "text": "For a fixed finite Hamiltonian, if boundary operators first generate the local algebra at commutator depth d, the least Gibbs disturbance per unit diamond displacement has order β^(2d+1) at high temperature.",
+    "evidence": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/5b23522cff77ffcf9764ab80dca036b135b832a0/README.md#L17-L23"
   },
   "referenced_by": [
     "projects/Gibbs-Cancellation-Obstruction.json"
-  ],
-  "map": [
-    "map/local-targets.json"
   ]
 }

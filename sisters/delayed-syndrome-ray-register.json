@@ -1,19 +1,19 @@
 {
   "topic": "Quantum flag memory before the syndrome",
   "shared": "An error flag arrives before the syndrome, so the decoder must choose what to preserve until the later decision.",
-  "boundary": "Flag design, coherent storage after reception and all-trial recovery fidelity are separate resources. The unrestricted five-qubit optimum remains open.",
+  "boundary": "The five-qubit optimum allows all flag states and joint recoveries for a fixed code and a uniform pair of replacements. The monitor learns only the pair. Exact erasure recovery and delayed repetition decoding use different criteria.",
   "members": {
-    "projects/Quantum-Delayed-Syndrome-Decoder.json": "Shows that one retained qubit and a classical index suffice for the delayed decision with pure nonorthogonal repetition-code flags.",
+    "projects/Quantum-Delayed-Syndrome-Decoder.json": "Gives a streaming decoder for pure repetition flags and distinguishes exact optimality from small excess error under phase noise.",
     "projects/Quantum-Erasure-Flag-Compression.json": "Finds the exact waiting-memory tradeoff for designed flags of a fixed encoder, including six transmitted qubits compressed to five qubits and a three-symbol record.",
-    "projects/Quantum-Singleton-Metadata-Cost.json": "Proves a five-qubit timing separation with one flag qubit and bounds the remaining gap for unrestricted encoding and joint recovery."
+    "projects/Quantum-Singleton-Metadata-Cost.json": "Proves that ten regular decagon flags attain the global optimum (47+9√5)/128 for one stored qubit, versus 41/80 after immediate measurement."
   },
   "evidence": {
-    "projects/Quantum-Delayed-Syndrome-Decoder.json": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md#L3-L11",
+    "projects/Quantum-Delayed-Syndrome-Decoder.json": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L3-L17",
     "projects/Quantum-Erasure-Flag-Compression.json": "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression/blob/ce6ab9f2d6e57967d8e6175a6cd6e7d3abad3417/README.md#L21-L25",
-    "projects/Quantum-Singleton-Metadata-Cost.json": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/c4f4a2ba2931e94d8e48660487442af7333297b5/README.md#L37-L48"
+    "projects/Quantum-Singleton-Metadata-Cost.json": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/293d65ead4b008cd0e4095d8fcb8ce84060b75e5/README.md#L35-L52"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md": [
       "projects/Quantum-Erasure-Flag-Compression.json",
       "projects/Quantum-Singleton-Metadata-Cost.json"
     ],
@@ -21,7 +21,7 @@
       "projects/Quantum-Delayed-Syndrome-Decoder.json",
       "projects/Quantum-Singleton-Metadata-Cost.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/c4f4a2ba2931e94d8e48660487442af7333297b5/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/293d65ead4b008cd0e4095d8fcb8ce84060b75e5/README.md": [
       "projects/Quantum-Delayed-Syndrome-Decoder.json",
       "projects/Quantum-Erasure-Flag-Compression.json"
     ]

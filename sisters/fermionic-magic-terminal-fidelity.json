@@ -8,13 +8,13 @@
   },
   "evidence": {
     "projects/Fermionic-Correlation-Readout.json": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md#L35-L39",
-    "projects/Quantum-Magic-Batch-Fidelity.json": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/e63eaaf3626feee00f261dcb3b95f50f2d0f2205/README.md#L3-L16"
+    "projects/Quantum-Magic-Batch-Fidelity.json": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md#L7-L18"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md": [
       "projects/Quantum-Magic-Batch-Fidelity.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/e63eaaf3626feee00f261dcb3b95f50f2d0f2205/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md": [
       "projects/Fermionic-Correlation-Readout.json"
     ]
   }

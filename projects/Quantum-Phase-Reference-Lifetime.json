@@ -19,8 +19,8 @@
     "neutral memory",
     "per-sign error"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/1670a49127a02e03c9bc02a68f5271772afff57c/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/81135a0a7dd1d3ab8f8d5d6273c6c5ad1cd177af/README.md",
   "aliases": [
     "charge span",
     "neutral memory",
@@ -29,9 +29,10 @@
   ],
   "scope": {
     "text": "At fixed per-sign error and D charge levels, neutral quantum storage changes stream length from order D⁴ to a stretched exponential in D.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/1670a49127a02e03c9bc02a68f5271772afff57c/README.md#L3-L12"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/81135a0a7dd1d3ab8f8d5d6273c6c5ad1cd177af/README.md#L3-L12"
   },
-  "map": [
-    "map/symmetry-information.json"
-  ]
+  "result": {
+    "text": "With neutral quantum memory, a fixed chance of making at most k mistakes on n signs requires a number of charge levels of order √(n/(k+1)) times log(k+2) to the power 3/2, uniformly up to any fixed error fraction below one half.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/81135a0a7dd1d3ab8f8d5d6273c6c5ad1cd177af/README.md#L25-L34"
+  }
 }

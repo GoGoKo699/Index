@@ -17,20 +17,21 @@
     "repetitions",
     "saved bits"
   ],
-  "release": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/5fd80f40b788df11bb75124614ee12faabf11fa0/README.md",
+  "release": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/564e4e00c0cbb89d6f2bc22cb207e56d60910245/README.md",
   "aliases": [
     "spin thermometer"
   ],
   "scope": {
-    "text": "With erased pairings and unknown exchange, one bit per preparation restores the labeled inverse-temperature risk order once preparations exceed a sufficient multiple of log tray size.",
-    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/5fd80f40b788df11bb75124614ee12faabf11fa0/README.md#L9-L17"
+    "text": "The probe inspects k of n intact thermal pairs and keeps one bit before a fresh random permutation of all spins on each preparation.",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/564e4e00c0cbb89d6f2bc22cb207e56d60910245/README.md#L3-L11"
+  },
+  "result": {
+    "text": "One bit from k intact pairs and all randomly permuted spins give inverse-temperature risk Θ(1/(kR)) once R reaches a sufficient multiple of log(2k) with bounded unknown exchange.",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/564e4e00c0cbb89d6f2bc22cb207e56d60910245/README.md#L3-L19"
   },
   "open_question": {
-    "text": "What are the exact exponential constants in inverse-temperature risk below the logarithmic preparation scale with one bit per tray of randomly permuted dimers?",
-    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/5fd80f40b788df11bb75124614ee12faabf11fa0/README.md#L9-L23"
-  },
-  "map": [
-    "map/observations-guarantees.json"
-  ]
+    "text": "What is the sharp constant in the logarithmic preparation threshold for the one-bit thermometer with access to k intact pairs?",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/564e4e00c0cbb89d6f2bc22cb207e56d60910245/README.md#L19-L27"
+  }
 }
