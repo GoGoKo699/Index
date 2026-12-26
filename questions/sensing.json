@@ -41,7 +41,7 @@
   },
   "projects/Quantum-Heralded-Phase-Reference.json": {
     "text": "When the batch and reference sizes both equal n, what is the limiting ratio of optimal failure probabilities with exact return versus disposable use of separately optimized tokens?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/README.md#L17-L25"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md#L17-L25"
   },
   "projects/Quantum-Phase-Drift-Capacity.json": {
     "text": "How large a block of carriers is needed to estimate phase-drift redundancy 1 − Q to prescribed relative accuracy for stationary independent increments?",

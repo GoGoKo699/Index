@@ -1,16 +1,20 @@
 {
-  "topic": "Quantum flag memory before the syndrome",
-  "shared": "An error flag arrives before the syndrome, so the decoder must choose what to preserve until the later decision.",
-  "boundary": "The five-qubit optimum allows all flag states and joint recoveries for a fixed code and a uniform pair of replacements. The monitor learns only the pair. Exact erasure recovery and delayed repetition decoding use different criteria.",
+  "topic": "Quantum flags before the syndrome arrives",
+  "shared": "An error flag reaches a receiver before the data or syndrome. The receiver chooses an early measurement and decides what quantum information to keep.",
+  "boundary": "A capacity measured in qubits per channel use differs from exact correction and from entanglement fidelity for a fixed five-qubit code. A partial measurement can help for phase errors. A strict gain at the five-qubit storage crossing remains open.",
   "members": {
     "projects/Quantum-Delayed-Syndrome-Decoder.json": "Gives a streaming decoder for pure repetition flags and distinguishes exact optimality from small excess error under phase noise.",
     "projects/Quantum-Erasure-Flag-Compression.json": "Finds the exact waiting-memory tradeoff for designed flags of a fixed encoder, including six transmitted qubits compressed to five qubits and a three-symbol record.",
-    "projects/Quantum-Singleton-Metadata-Cost.json": "Proves that ten regular decagon flags attain the global optimum (47+9√5)/128 for one stored qubit, versus 41/80 after immediate measurement."
+    "projects/Quantum-Flag-Memory-Capacity.json": "Derives the capacity curve for phase errors with pure flags. In the five-qubit experiment, unlimited classical storage and a residual qubit still cannot improve immediate readout through Bloch shrinkage 17/33.",
+    "projects/Quantum-Singleton-Metadata-Cost.json": "Ten decagon messages attain the ideal one-qubit optimum. At the noisy crossing no early instrument improves those fixed messages. The tested weak binary instruments also lose near both endpoints after message redesign.",
+    "projects/Quantum-Trine-Flag-Capacity.json": "For three equally likely Pauli errors with trine flags, raw error-string hashing reaches exactly q log₂(4/3) for q retained flag qubits per use between zero and one. Capacity at intermediate memory remains open."
   },
   "evidence": {
     "projects/Quantum-Delayed-Syndrome-Decoder.json": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L3-L17",
     "projects/Quantum-Erasure-Flag-Compression.json": "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression/blob/ce6ab9f2d6e57967d8e6175a6cd6e7d3abad3417/README.md#L21-L25",
-    "projects/Quantum-Singleton-Metadata-Cost.json": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/293d65ead4b008cd0e4095d8fcb8ce84060b75e5/README.md#L35-L52"
+    "projects/Quantum-Flag-Memory-Capacity.json": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/0b88319a623bb2f9d6a63e81c23c926480d1dae6/README.md#L3-L34",
+    "projects/Quantum-Singleton-Metadata-Cost.json": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/28378844fc8a9f0610f38a08dcc8c625bcb36cc2/README.md#L35-L56",
+    "projects/Quantum-Trine-Flag-Capacity.json": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L3-L18"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md": [
@@ -21,9 +25,17 @@
       "projects/Quantum-Delayed-Syndrome-Decoder.json",
       "projects/Quantum-Singleton-Metadata-Cost.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/293d65ead4b008cd0e4095d8fcb8ce84060b75e5/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/0b88319a623bb2f9d6a63e81c23c926480d1dae6/README.md": [
+      "projects/Quantum-Singleton-Metadata-Cost.json",
+      "projects/Quantum-Trine-Flag-Capacity.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/28378844fc8a9f0610f38a08dcc8c625bcb36cc2/README.md": [
       "projects/Quantum-Delayed-Syndrome-Decoder.json",
-      "projects/Quantum-Erasure-Flag-Compression.json"
+      "projects/Quantum-Erasure-Flag-Compression.json",
+      "projects/Quantum-Flag-Memory-Capacity.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md": [
+      "projects/Quantum-Flag-Memory-Capacity.json"
     ]
   }
 }

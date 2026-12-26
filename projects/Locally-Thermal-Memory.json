@@ -17,27 +17,45 @@
     "correlation",
     "storage time"
   ],
-  "release": "https://github.com/GoGoKo699/Locally-Thermal-Memory/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/bc2c6a536529711b467744f70be5c5f23fd45c6a/README.md",
+  "release": "https://github.com/GoGoKo699/Locally-Thermal-Memory/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md",
   "aliases": [
-    "locally thermal states"
+    "hidden pins",
+    "locally thermal states",
+    "pairwise maximally mixed",
+    "total spin readout"
   ],
+  "result": {
+    "text": "With every pair maximally mixed and half the sites fixed in secret, the 75% threshold for a stored bit moves to r√n/2 ≈ √(2 ln n) under depolarization with visibility r. This includes entangled encodings.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L3-L19"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Locally-Thermal-Correlation-Cooling.json",
-      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/bc2c6a536529711b467744f70be5c5f23fd45c6a/README.md#L19-L19"
+      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L25-L25"
+    },
+    {
+      "kind": "uses_method",
+      "project": "projects/Partial-Shuffle-Entanglement.json",
+      "text": "Transfers the intact-label threshold to secretly pinned positions using a uniform approximation for the output of a random permutation.",
+      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L15-L19"
     }
   ],
   "referenced_by": [
-    "projects/Locally-Thermal-Correlation-Cooling.json"
+    "projects/Locally-Thermal-Correlation-Cooling.json",
+    "projects/Partial-Shuffle-Entanglement.json"
   ],
-  "sisters": "sisters/stored-thermal-reset.json",
+  "sisters": "sisters/delayed-matching-advice.json",
   "joint_result": {
-    "text": "The rare-event theorem bounds acceptance on the stored bath by Φ(x)/2 plus a vanishing term in the same window, even for entangled inputs.",
-    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/bc2c6a536529711b467744f70be5c5f23fd45c6a/README.md#L17-L19"
+    "text": "Transfers the optimal one-bit readout law to hidden fixed positions. Separately bounds rare-event acceptance for a stored bath at excitation probability 1/4, giving a converse for joint reset.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L15-L25"
   },
   "map": [
     "map/symmetry-information.json"
+  ],
+  "comparisons": [
+    "comparisons/hidden-pins-one-bit.json",
+    "comparisons/hidden-pins-one-bit.json"
   ]
 }

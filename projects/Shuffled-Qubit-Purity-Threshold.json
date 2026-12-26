@@ -46,9 +46,9 @@
     "projects/Anonymous-Bell-Distillation.json",
     "projects/Partial-Shuffle-Entanglement.json"
   ],
-  "sisters": "sisters/shuffled-spin-purity.json",
+  "sisters": "sisters/delayed-matching-advice.json",
   "joint_result": {
-    "text": "Bounds the polarization the encoder can prepare. With one clean slot in five the yield stays bounded through the exact routing threshold and grows linearly above it.",
+    "text": "Bounds preparable polarization at phase flip probability 1/8 and unflagged replacement probability 1/5. With one clean input in five, the Bell yield stays bounded through about 48.09% fixed positions and grows linearly above the exact threshold.",
     "evidence": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/2272f1209c7e2bbdbc6672677ae0f025d13ede3a/README.md#L11-L19"
   },
   "map": [

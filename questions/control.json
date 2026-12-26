@@ -25,7 +25,7 @@
   },
   "projects/Dissipative-Locality-Accuracy.json": {
     "text": "For the certified five-qubit Gibbs target with global coherent control, which inverse temperatures strictly between 0.01 and 2.4 permit genuine dissipative stationarity?",
-    "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md#L45-L47"
+    "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/aa27e1b87f0e1a42a650b1f28f217242dec95a1b/README.md#L51-L53"
   },
   "projects/Echo-Limited-Quantum-Transfer.json": {
     "text": "What is the minimum perfect transfer time on a lossless dispersionless line when the peak population decay rate times the one-way flight time is below ln 2?",
@@ -89,7 +89,7 @@
   },
   "projects/Local-GHZ-Stabilization.json": {
     "text": "What is the optimal mixing time for near-GHZ stabilization when the pair controls can be redesigned?",
-    "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md#L30-L30"
+    "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md#L36-L36"
   },
   "projects/Measurement-Free-Memory-Cost.json": {
     "text": "With 40% loss per wait and a 50% alarm rate, what detector sensitivity suffices for arbitrarily accurate finite-duration storage using zero internal T gates?",

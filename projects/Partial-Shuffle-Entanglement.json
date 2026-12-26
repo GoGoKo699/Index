@@ -18,46 +18,55 @@
     "Bell pairs",
     "correctly routed fraction"
   ],
-  "release": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/87387c520b9f10b0daa886e5c139656469088a07/README.md",
+  "release": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/bff201c2d4ad6aad939115c5e0fb3080cc147041/README.md",
   "aliases": [
     "hidden fixed positions",
     "partial permutation",
+    "reduced visibility",
+    "trace distance approximation",
     "unlabeled links"
   ],
   "result": {
     "text": "With 40% of positions guaranteed correct and 75% depolarizing visibility, partially entangled pairs give a positive guaranteed rate where identical Bell pairs cannot.",
-    "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/87387c520b9f10b0daa886e5c139656469088a07/README.md#L3-L20"
+    "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/bff201c2d4ad6aad939115c5e0fb3080cc147041/README.md#L3-L20"
   },
   "open_question": {
     "text": "What is the optimal entanglement distribution rate above the positive-rate threshold for a hidden partial permutation?",
-    "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/87387c520b9f10b0daa886e5c139656469088a07/README.md#L11-L30"
+    "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/bff201c2d4ad6aad939115c5e0fb3080cc147041/README.md#L11-L30"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Anonymous-Bell-Distillation.json",
-      "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/87387c520b9f10b0daa886e5c139656469088a07/README.md#L38-L38"
+      "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/bff201c2d4ad6aad939115c5e0fb3080cc147041/README.md#L38-L38"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Locally-Thermal-Memory.json",
+      "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/bff201c2d4ad6aad939115c5e0fb3080cc147041/README.md#L44-L44"
     },
     {
       "kind": "cites",
       "project": "projects/Shuffled-Qubit-Purity-Threshold.json",
-      "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/87387c520b9f10b0daa886e5c139656469088a07/README.md#L38-L38"
+      "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/bff201c2d4ad6aad939115c5e0fb3080cc147041/README.md#L38-L38"
     }
   ],
   "referenced_by": [
     "projects/Anonymous-Bell-Distillation.json",
+    "projects/Locally-Thermal-Memory.json",
     "projects/Shuffled-Qubit-Purity-Threshold.json"
   ],
-  "sisters": "sisters/shuffled-spin-purity.json",
+  "sisters": "sisters/delayed-matching-advice.json",
   "joint_result": {
-    "text": "Uses relative entropy to exclude even logarithmic growth of the whole batch yield below and at the threshold, including correlations with the retained reference.",
-    "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/87387c520b9f10b0daa886e5c139656469088a07/README.md#L32-L38"
+    "text": "Bounds Bell yield at the critical fixed fraction. With pairwise maximally mixed inputs at small visibility r, bounds trace distance to independent noise at reduced visibility by order r, including a reference.",
+    "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/bff201c2d4ad6aad939115c5e0fb3080cc147041/README.md#L32-L44"
   },
   "map": [
     "map/symmetry-information.json"
   ],
   "comparisons": [
+    "comparisons/hidden-pins-one-bit.json",
     "comparisons/shuffled-spin-purity.json"
   ]
 }

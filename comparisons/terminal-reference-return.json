@@ -1,0 +1,19 @@
+{
+  "question": "How much charge must a receiver retain if it can restore the phase token at the end of a word?",
+  "common_model": "One balanced two-level token and three aligned copies of each independent sign arrive at a charge-conserving receiver. The receiver may abstain but must never announce a wrong sign.",
+  "cases": [
+    {
+      "project": "projects/Quantum-Heralded-Phase-Reference.json",
+      "setting": "Two signs. Compare immediate restoration with terminal return.",
+      "finding": "Success is 1/4 if only the restored token carries phase between rounds. With terminal return it reaches 5/16 on two levels or 7/16 on three.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md#L29-L33"
+    },
+    {
+      "project": "projects/Streaming-Phase-Reference-Readout.json",
+      "setting": "A growing word with exact return on complete success.",
+      "finding": "A charge span of order n^(1/3) keeps success bounded away from zero. Reaching the unlimited-span limit requires growth faster than that scale.",
+      "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/README.md#L34-L40"
+    }
+  ],
+  "boundary": "The input token has two levels in both tests. The receiver counts all charge retained between arrivals. Mandatory guesses on one copy impose a different reliability criterion."
+}

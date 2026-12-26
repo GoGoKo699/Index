@@ -1,18 +1,26 @@
 {
-  "topic": "Energy gaps and preparation of the same GHZ wall state",
-  "shared": "An even qubit chain has a near-GHZ target with uniform positive amplitudes at the intermediate domain walls.",
-  "boundary": "The Hamiltonian gap alone does not determine mixing time. Attaining the optimized speed with adjacent pairs alone remains open.",
+  "topic": "Local dissipation and the accuracy of state preparation",
+  "shared": "Local dissipative jumps restrict which targets can be stationary and how quickly they can be reached. Examples test a prescribed near-GHZ domain wall and an interacting five-qubit Gibbs state.",
+  "boundary": "The wall error is measured relative to a prescribed state that is itself close to GHZ. Redesigning the Hamiltonian changes the mixing bound. The finite Gibbs example tests existence and accuracy under global coherent control.",
   "members": {
-    "projects/GHZ-Ground-State-Gap.json": "For the prescribed wall state, derives an optimal two-site gap fraction of order ε/n³ and a chain with absolute gap of order ε/n².",
+    "projects/Dissipative-Locality-Accuracy.json": "Bounds the total jump rate using stationary infidelity. The separate Gibbs example uses a pure-target bound to certify a half-trace-distance floor above 0.00002978 at inverse temperature 4.",
+    "projects/GHZ-Ground-State-Gap.json": "At GHZ infidelity ε, the prescribed positive wall has optimal two-site gap fraction of order ε/n³. A chain attains this order with absolute gap of order ε/n².",
     "projects/GHZ-Stabilization-Speed-Limit.json": "With redesigned dynamics of fixed range at least four and unit per-site strength, attains optimal worst-input mixing time of order n/√ε on long chains.",
-    "projects/Local-GHZ-Stabilization.json": "For the fixed positive path Hamiltonian and bounded adjacent dark jumps, proves optimal mixing time of order n³/ε at fixed tolerance."
+    "projects/Gibbs-Cancellation-Obstruction.json": "For the five-qubit Gibbs example with global coherent control, certifies exact attractive preparation for inverse temperatures from 0 to 0.01 and excludes dissipative stationarity from 2.4 upward.",
+    "projects/Local-GHZ-Stabilization.json": "For the fixed positive wall at design error 1/8, even allowing stationary wall infidelity 1/(8n³) leaves the optimal mixing time cubic in chain length for bounded adjacent centered jumps."
   },
   "evidence": {
+    "projects/Dissipative-Locality-Accuracy.json": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/aa27e1b87f0e1a42a650b1f28f217242dec95a1b/README.md#L45-L53",
     "projects/GHZ-Ground-State-Gap.json": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md#L29-L33",
     "projects/GHZ-Stabilization-Speed-Limit.json": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/bb8057aaf31f7c5a1422777d88df507a94f631cc/README.md#L5-L36",
-    "projects/Local-GHZ-Stabilization.json": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md#L9-L16"
+    "projects/Gibbs-Cancellation-Obstruction.json": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md#L11-L15",
+    "projects/Local-GHZ-Stabilization.json": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md#L9-L25"
   },
   "readme_cross_references": {
+    "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/aa27e1b87f0e1a42a650b1f28f217242dec95a1b/README.md": [
+      "projects/Gibbs-Cancellation-Obstruction.json",
+      "projects/Local-GHZ-Stabilization.json"
+    ],
     "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md": [
       "projects/GHZ-Stabilization-Speed-Limit.json",
       "projects/Local-GHZ-Stabilization.json"
@@ -21,7 +29,11 @@
       "projects/GHZ-Ground-State-Gap.json",
       "projects/Local-GHZ-Stabilization.json"
     ],
-    "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md": [
+    "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md": [
+      "projects/Dissipative-Locality-Accuracy.json"
+    ],
+    "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md": [
+      "projects/Dissipative-Locality-Accuracy.json",
       "projects/GHZ-Ground-State-Gap.json",
       "projects/GHZ-Stabilization-Speed-Limit.json"
     ]

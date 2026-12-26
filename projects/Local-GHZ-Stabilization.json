@@ -20,39 +20,56 @@
     "mixing time",
     "stationary infidelity"
   ],
-  "release": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md",
+  "release": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md",
   "aliases": [
+    "adjacent jumps",
     "cat state",
     "Greenberger Horne Zeilinger",
-    "one dimensional cat state"
+    "one dimensional cat state",
+    "positive wall"
   ],
+  "result": {
+    "text": "Fix the positive wall Hamiltonian at design error 1/8. With adjacent centered jumps of total squared norm at most six per bond, stationary wall infidelity at most 1/(8n³) still requires order n³ mixing time at trace distance 1/4.",
+    "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md#L9-L25"
+  },
   "open_question": {
     "text": "What is the optimal mixing time for near-GHZ stabilization when the pair controls can be redesigned?",
-    "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md#L30-L30"
+    "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md#L36-L36"
   },
   "references": [
     {
+      "kind": "uses_method",
+      "project": "projects/Dissipative-Locality-Accuracy.json",
+      "text": "Transfers the stationary bound on the total jump rate to the first excitation of the fixed wall Hamiltonian.",
+      "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md#L21-L25"
+    },
+    {
       "kind": "cites",
       "project": "projects/GHZ-Ground-State-Gap.json",
-      "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md#L9-L9"
+      "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md#L9-L9"
     },
     {
       "kind": "cites",
       "project": "projects/GHZ-Stabilization-Speed-Limit.json",
-      "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md#L30-L30"
+      "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md#L36-L36"
     }
   ],
   "referenced_by": [
+    "projects/Dissipative-Locality-Accuracy.json",
     "projects/GHZ-Ground-State-Gap.json",
     "projects/GHZ-Stabilization-Speed-Limit.json"
   ],
   "sisters": "sisters/ghz-gap-boundary-relaxation.json",
   "joint_result": {
-    "text": "For the fixed positive path Hamiltonian and bounded adjacent dark jumps, proves optimal mixing time of order n³/ε at fixed tolerance.",
-    "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md#L9-L16"
+    "text": "For the fixed positive wall at design error 1/8, even allowing stationary wall infidelity 1/(8n³) leaves the optimal mixing time cubic in chain length for bounded adjacent centered jumps.",
+    "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md#L9-L25"
   },
   "map": [
     "map/local-targets.json"
+  ],
+  "comparisons": [
+    "comparisons/positive-wall-mixing.json",
+    "comparisons/positive-wall-mixing.json"
   ]
 }

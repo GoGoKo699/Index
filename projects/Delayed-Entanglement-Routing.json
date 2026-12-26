@@ -40,7 +40,7 @@
   ],
   "sisters": "sisters/delayed-matching-advice.json",
   "joint_result": {
-    "text": "Proves exact mean fidelity 5/8 without quantum memory and attains about 0.711294 with one qubit, optimal for binary projective readout and Pauli corrections.",
+    "text": "Given one bit about which of six pairings will be requested, the optimal mean squared fidelity is 5/8 without quantum memory. One qubit attains about 0.711294, optimal for binary projective readout and Pauli corrections.",
     "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/41a0070954c6261619165f65bd70801c59afe155/README.md#L44-L58"
   },
   "map": [

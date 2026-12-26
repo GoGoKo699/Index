@@ -7,7 +7,7 @@
     "mathematics",
     "storage"
   ],
-  "focus": "Distillation with persistent unknown matching and paid feedback",
+  "focus": "Matching advice for repeated pure links and fresh noisy Bell pairs",
   "methods": [
     "partial transpose",
     "permutation cycle moments"
@@ -17,30 +17,50 @@
   ],
   "resources": [
     "classical metadata",
-    "distillable entanglement"
+    "distillable entanglement",
+    "separate message alphabet for each batch"
   ],
-  "release": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/8a6a9f7236902dcf9b8150da342ef7ae09b62140/README.md",
+  "release": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md",
   "aliases": [
-    "late matching information"
+    "late matching information",
+    "matching information",
+    "stochastic helper messages"
   ],
+  "result": {
+    "text": "For unencoded Bell pairs with phase flips at 1/8, unflagged replacements at 1/5 and fresh uniform matching, a helper with a separate K-message alphabet per batch gives optimal yield of order (K−1)/n for 2 ≤ K ≤ n.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md#L34-L38"
+  },
   "open_question": {
     "text": "When a pairing persists across repeated deliveries, what distillation gain is possible with general interactive assistance under the same total message budget?",
-    "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/8a6a9f7236902dcf9b8150da342ef7ae09b62140/README.md#L34-L45"
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md#L40-L51"
   },
   "references": [
     {
+      "kind": "uses_method",
+      "project": "projects/Anonymous-Bell-Distillation.json",
+      "text": "Combines a bound on unannounced entanglement with a converse for arbitrary stochastic messages about the matching.",
+      "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md#L34-L38"
+    },
+    {
       "kind": "cites",
       "project": "projects/Delayed-Entanglement-Routing.json",
-      "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/8a6a9f7236902dcf9b8150da342ef7ae09b62140/README.md#L49-L49"
+      "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md#L55-L55"
     }
   ],
   "referenced_by": [
+    "projects/Anonymous-Bell-Distillation.json",
     "projects/Delayed-Entanglement-Routing.json"
   ],
   "sisters": "sisters/delayed-matching-advice.json",
   "joint_result": {
-    "text": "Distinguishes early demand information from link metadata and bounds the unrestricted one-qubit routing fidelity by 0.730589305.",
-    "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/8a6a9f7236902dcf9b8150da342ef7ae09b62140/README.md#L49-L49"
-  }
+    "text": "Bounds the effect of any stochastic message about a noisy matching. For one bit about six possible future pairing requests, bounds routing fidelity with one qubit by 0.730589305.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md#L34-L55"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ],
+  "comparisons": [
+    "comparisons/noisy-bell-addresses.json"
+  ]
 }

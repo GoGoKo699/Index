@@ -21,32 +21,47 @@
     "signal copies",
     "stopping on abstention"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md",
   "aliases": [
     "charge span",
-    "phase token"
+    "conclusive phase readout",
+    "phase token",
+    "terminal return"
   ],
+  "result": {
+    "text": "For two signs supplied in triples, success is 1/4 if only the restored two-level token carries phase between signs. Delaying restoration until both signs are read raises success to 5/16 on two levels or 7/16 on three.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md#L29-L33"
+  },
   "open_question": {
     "text": "When the batch and reference sizes both equal n, what is the limiting ratio of optimal failure probabilities with exact return versus disposable use of separately optimized tokens?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/README.md#L17-L25"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md#L17-L25"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Finite-Phase-Reference-Tradeoff.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/README.md#L25-L25"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md#L25-L25"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Streaming-Phase-Reference-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md#L33-L33"
     }
   ],
   "referenced_by": [
-    "projects/Finite-Phase-Reference-Tradeoff.json"
+    "projects/Finite-Phase-Reference-Tradeoff.json",
+    "projects/Streaming-Phase-Reference-Readout.json"
   ],
   "sisters": "sisters/equal-span-phase-return.json",
   "joint_result": {
-    "text": "Constructs a feasible distribution of charge transfers that returns the reference exactly at the same asymptotic order of failure.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/README.md#L17-L25"
+    "text": "Matches disposable failure in order when signal count and token span grow together. For three copies per sign, derives the allowed conclusive charge weights and the final pairing that restores the token.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md#L17-L33"
   },
   "map": [
     "map/returned-resources.json"
+  ],
+  "comparisons": [
+    "comparisons/terminal-reference-return.json"
   ]
 }
