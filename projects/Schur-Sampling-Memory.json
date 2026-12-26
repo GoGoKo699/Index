@@ -17,20 +17,38 @@
     "coherent dimension",
     "tolerance"
   ],
-  "release": "https://github.com/GoGoKo699/Schur-Sampling-Memory/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/361c1c1ffe32421538b000da76c01364b7491850/README.md",
+  "release": "https://github.com/GoGoKo699/Schur-Sampling-Memory/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md",
   "aliases": [
     "total spin"
   ],
   "scope": {
     "text": "For n qubits arriving in two balanced batches, total-spin tolerance w reduces required coherent levels to order n/(w+1)² with a floor of one.",
-    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/361c1c1ffe32421538b000da76c01364b7491850/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L3-L7"
   },
   "open_question": {
     "text": "How many coherent levels are necessary and sufficient for site-by-site Schur sampling at a growing intermediate tolerance?",
-    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/361c1c1ffe32421538b000da76c01364b7491850/README.md#L19-L26"
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L26-L32"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Gentle-Spectrum-Estimation.json",
+      "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L11-L11"
+    }
+  ],
+  "referenced_by": [
+    "projects/Gentle-Spectrum-Estimation.json"
+  ],
+  "sisters": "sisters/causal-spectrum-memory.json",
+  "joint_result": {
+    "text": "Shows why a fixed memory falls short of the collective optimum and constructs a ten-level detector with fidelity above 0.197283 at scaled risk 33/32 + o(1).",
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L9-L13"
   },
   "map": [
     "map/quantum-access.json"
+  ],
+  "comparisons": [
+    "comparisons/causal-spectrum-memory.json"
   ]
 }

@@ -1,5 +1,6 @@
 {
   "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
+  "projects/Quantum-Compression-Fluctuations.json": "Fluctuations in entanglement-preserving compression",
   "projects/Quantum-Conditional-Learning.json": "Conditional prediction from quantum examples",
   "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded",
   "projects/Quantum-Current-without-Equilibration.json": "Steady-current estimation without equilibration",
@@ -29,6 +30,5 @@
   "projects/Quantum-Impurity-Feedback.json": "Can a scalar self-consistent impurity response retain conditional quantum computational advantage after all costs and classical shortcuts are counted?",
   "projects/Quantum-Inverse-Query-Tradeoff.json": "Forward/inverse query complexity",
   "projects/Quantum-Learning-Label-Noise.json": "Learning with corrupted labels",
-  "projects/Quantum-Learning-Repeatability.json": "How nonlinear conditional training risk makes passive same-context repetitions necessary as accuracy increases.",
-  "projects/Quantum-Learning-Without-Resets.json": "Purity-limited channel detection"
+  "projects/Quantum-Learning-Repeatability.json": "How nonlinear conditional training risk makes passive same-context repetitions necessary as accuracy increases."
 }

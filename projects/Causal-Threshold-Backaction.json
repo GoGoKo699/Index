@@ -29,5 +29,8 @@
   "result": {
     "text": "With exact threshold calibration and one-way nonsignalling, survival probability at least s on each selected charge input sets the minimum mean entropy within 3.220 bits of s times the coarse-charge entropy, averaged over known Fourier phases.",
     "evidence": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/2b29c1035533e80d8274e73e9dc041fda9df6af2/README.md#L191-L205"
-  }
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
 }

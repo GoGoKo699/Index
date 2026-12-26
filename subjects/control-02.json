@@ -1,4 +1,5 @@
 {
+  "projects/Dissipative-Locality-Accuracy.json": "Reservoir support and stationary target fidelity",
   "projects/Driven-Mechanical-Response-Limits.json": "Driven nonreciprocal mechanical response",
   "projects/Echo-Limited-Quantum-Transfer.json": "Transfer with coherent echoes",
   "projects/Entanglement-Swapping-Horizon.json": "Entanglement across chains of mixed links",
@@ -29,6 +30,5 @@
   "projects/Hopf-Frame-Compilation.json": "Compilation of prescribed differential frames",
   "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records",
   "projects/Hot-Quantum-Bus-Speed-Limit.json": "Hot mediator return",
-  "projects/Imaginary-Time-Filter-Locality.json": "Success and conditional accuracy of local imaginary-time filters",
-  "projects/Interaction-Free-Discrimination-Rates.json": "Can a fixed pair of known lossy devices be discriminated with exponentially falling absorption, and what safe-input/output geometry controls inverse-query bounds?"
+  "projects/Imaginary-Time-Filter-Locality.json": "Success and conditional accuracy of local imaginary-time filters"
 }

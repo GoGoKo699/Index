@@ -1,0 +1,25 @@
+{
+  "question": "When does retaining the slot labels let the yield grow with the batch size?",
+  "common_model": "The sender applies a unitary to travelling Bell halves and clean zeros. All wires arrive with phase flips at probability 1/8 and unflagged replacement at probability 1/5. Yield is measured per supplied batch.",
+  "cases": [
+    {
+      "project": "projects/Shuffled-Qubit-Purity-Threshold.json",
+      "setting": "Complete loss of order with a variable fraction of clean inputs.",
+      "finding": "The yield vanishes at the exact critical clean fraction, about 14.759482%. A 15% budget suffices for positive yield.",
+      "evidence": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/2272f1209c7e2bbdbc6672677ae0f025d13ede3a/README.md#L9-L13"
+    },
+    {
+      "project": "projects/Anonymous-Bell-Distillation.json",
+      "setting": "One clean input per five travellers and a fresh hidden set of 45% fixed slots.",
+      "finding": "A second random permutation attains the optimal order of growth, a positive constant.",
+      "evidence": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/48150f3c1530e0550b836bb5e5201c9979851392/README.md#L9-L17"
+    },
+    {
+      "project": "projects/Partial-Shuffle-Entanglement.json",
+      "setting": "The same clean budget with a variable hidden pin fraction.",
+      "finding": "The whole-batch upper bound includes equality at the transition near 48.0894%. At 49% the yield grows linearly.",
+      "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/87387c520b9f10b0daa886e5c139656469088a07/README.md#L32-L38"
+    }
+  ],
+  "boundary": "Distillation uses many independent batches at each fixed size. A separate one-block guarantee against every allowed permutation uses different input and noise assumptions."
+}

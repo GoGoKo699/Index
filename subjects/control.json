@@ -3,36 +3,36 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Dissipative-Locality-Accuracy",
+      "last": "Dissipative-Gate-Return-Cost",
       "file": "subjects/control-01.json"
     },
     {
-      "first": "Driven-Mechanical-Response-Limits",
-      "last": "Interaction-Free-Discrimination-Rates",
+      "first": "Dissipative-Locality-Accuracy",
+      "last": "Imaginary-Time-Filter-Locality",
       "file": "subjects/control-02.json"
     },
     {
-      "first": "Intervention-Reuse-Limits",
-      "last": "Quantum-Backpropagation-Frames",
+      "first": "Interaction-Free-Discrimination-Rates",
+      "last": "QAOA-Disorder-Relaxation",
       "file": "subjects/control-03.json"
     },
     {
-      "first": "Quantum-Battery-Recoverability",
-      "last": "Quantum-Gauge-Reconstruction",
+      "first": "Quantum-Backpropagation-Frames",
+      "last": "Quantum-Gate-Battery-Return",
       "file": "subjects/control-04.json"
     },
     {
-      "first": "Quantum-Hadamard-Powers",
-      "last": "Quantum-Seed-Efficient-Decoupling",
+      "first": "Quantum-Gauge-Reconstruction",
+      "last": "Quantum-Repeater-Cut-Law",
       "file": "subjects/control-05.json"
     },
     {
-      "first": "Quantum-Sensing-Without-Bath-Resets",
-      "last": "Thermal-Bath-Branching-Cost",
+      "first": "Quantum-Routing-Bandwidth",
+      "last": "Syndrome-Readout-Self-Calibration",
       "file": "subjects/control-06.json"
     },
     {
-      "first": "Thermal-Graph-State-Scheduling",
+      "first": "Syndrome-Reversibility-Distance",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/control-07.json"
     }

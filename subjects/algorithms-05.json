@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Star-GHZ-Heralding.json": "GHZ heralding with limited broadcast or correlated dephasing",
   "projects/Quantum-Stream-Flattening.json": "Compile a coherent Boolean oracle from uneven IID classical stream without learning address frequencies.",
   "projects/Quantum-Trajectory-Cloning-Cost.json": "Labeled trajectory replication and copy complexity",
   "projects/Quantum-Trajectory-Reference-Threshold.json": "Unambiguous unknown-angle location sensing with paid bypass reference",
@@ -6,6 +7,7 @@
   "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags",
   "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
   "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
+  "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
   "projects/Schur-Sampling-Memory.json": "Memory for approximate Schur labels",
   "projects/Sparse-Weil-Reconstruction.json": "Reconstruction of Weil polynomials",
   "projects/Squeezing-Simulation-Cutoffs.json": "Finite Fock cutoffs for squeezing",

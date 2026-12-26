@@ -1,0 +1,22 @@
+{
+  "topic": "Growing quantum messages near half survival",
+  "shared": "Encode k logical qubits into n = k² carriers for even k. Each carrier survives independently with probability 1/2 + 1/(4k). One encoder must serve every loss pattern.",
+  "boundary": "The best stabilizer score tends to about 0.308538. The unrestricted upper limit is strictly below 0.410914. Whether unrestricted encoders gain a positive constant remains open.",
+  "members": {
+    "projects/Quantum-Erasure-Converse.json": "Compares many Bell tests on the same encoded state. The benchmark remains optimal for stabilizer encoders with o(k) extra Pauli rotations and arbitrary decoding.",
+    "projects/Quantum-Erasure-Crossover.json": "Gives the single-encoder benchmark and combines the constraints with survivor-count weights to certify an upper limit strictly below 0.410914."
+  },
+  "evidence": {
+    "projects/Quantum-Erasure-Converse.json": "https://github.com/GoGoKo699/Quantum-Erasure-Converse/blob/1882031e87316637e8fe802f8241d671ae308f0c/README.md#L7-L11",
+    "projects/Quantum-Erasure-Crossover.json": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/0f79e97e0d818a1b5eec18ac11a85def758623e0/README.md#L33-L39"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Erasure-Converse/blob/1882031e87316637e8fe802f8241d671ae308f0c/README.md": [
+      "projects/Quantum-Erasure-Crossover.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/0f79e97e0d818a1b5eec18ac11a85def758623e0/README.md": [
+      "projects/Quantum-Erasure-Converse.json"
+    ]
+  },
+  "comparison": "comparisons/growing-message-erasure-window.json"
+}

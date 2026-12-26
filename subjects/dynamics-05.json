@@ -6,6 +6,7 @@
   "projects/Resonant-Dimer-Transport.json": "Bound-pair transport on fractional lattices",
   "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
   "projects/Rydberg-GHZ-Loss-Limit.json": "Excitation price of GHZ preparation",
+  "projects/Sequential-Bell-Memory.json": "Nonlocality shared by successive observers",
   "projects/Spectator-Leakage-Phase-Threshold.json": "Coherent spectator leakage and phase",
   "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion",
   "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget",

@@ -1,0 +1,19 @@
+{
+  "question": "Can changing the operation on one stored qubit lower the error beyond the restart floor?",
+  "common_model": "Copies have spectrum (3/4, 1/4). Each gap independently replaces the memory qubit by the maximally mixed state with probability N^(−3/2), without a flag.",
+  "cases": [
+    {
+      "project": "projects/Quantum-Weak-Swap-Purification.json",
+      "setting": "Weak-SWAP filtering with restarts and no fixed retry cap.",
+      "finding": "The infidelity floor is asymptotic to N^(−3/4)/√2.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/4e77099caa1c48669186f20e4469690c18a155cf/README.md#L16-L20"
+    },
+    {
+      "project": "projects/Quantum-Purification-Memory.json",
+      "setting": "A general stream using exactly N copies, with amplification followed by damping.",
+      "finding": "The optimal leading error coefficient is one, giving infidelity (1 + o(1))/N.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L7-L11"
+    }
+  ],
+  "boundary": "N sets the storage noise in both cases. Only the general stream has the stated fixed copy budget. The comparison measures output infidelity."
+}

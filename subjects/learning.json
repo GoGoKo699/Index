@@ -3,26 +3,26 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Lattice-Memory-Certification",
+      "last": "Hidden-Vacancy-Spectroscopy",
       "file": "subjects/learning-01.json"
     },
     {
-      "first": "Local-Correlation-Topology",
-      "last": "Quantum-Exclusion-Noise-Limits",
+      "first": "Interaction-Free-Discrimination-Rates",
+      "last": "Quantum-Dark-Direction-Receiver",
       "file": "subjects/learning-02.json"
     },
     {
-      "first": "Quantum-Exponential-Update-Cost",
-      "last": "Quantum-Precision-Limits",
+      "first": "Quantum-Delayed-Syndrome-Decoder",
+      "last": "Quantum-Magic-Batch-Fidelity",
       "file": "subjects/learning-03.json"
     },
     {
-      "first": "Quantum-Predictive-Work-Hierarchy",
-      "last": "Synchronized-Emission-Spectroscopy",
+      "first": "Quantum-Mean-Replay",
+      "last": "Random-Matching-Bilocality",
       "file": "subjects/learning-04.json"
     },
     {
-      "first": "Syndrome-Only-Loss-Localization",
+      "first": "Raw-Bell-Erasure-Activation",
       "last": "Werner-Parity-Readout",
       "file": "subjects/learning-05.json"
     }

@@ -1,0 +1,38 @@
+{
+  "id": "Quantum-Compression-Fluctuations",
+  "title": "Quantum compression fluctuations",
+  "repository": "https://github.com/GoGoKo699/Quantum-Compression-Fluctuations",
+  "subjects": [
+    "communication",
+    "algorithms"
+  ],
+  "focus": "Fluctuations in entanglement-preserving compression",
+  "methods": [
+    "coherent shell packets",
+    "exponential tilting"
+  ],
+  "platforms": [
+    "maximally mixed qudit sources"
+  ],
+  "resources": [
+    "Bell tests",
+    "message dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Compression-Fluctuations/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Compression-Fluctuations/blob/a633d1e2ae4845ea13f36c1cdc841809fc21df31/README.md",
+  "aliases": [
+    "Bell pass count",
+    "quantum rate distortion"
+  ],
+  "result": {
+    "text": "With a hard quantum message limit and unlimited forward classical information, the block transition in the number of successful Bell tests has cube-root width at fixed interior rates.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Compression-Fluctuations/blob/a633d1e2ae4845ea13f36c1cdc841809fc21df31/README.md#L7-L19"
+  },
+  "open_question": {
+    "text": "What is the exact optimal block success probability at a fixed positive offset on the cube-root scale?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Compression-Fluctuations/blob/a633d1e2ae4845ea13f36c1cdc841809fc21df31/README.md#L11-L19"
+  },
+  "map": [
+    "map/composition-reuse.json"
+  ]
+}

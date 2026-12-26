@@ -1,0 +1,35 @@
+{
+  "id": "Monitored-Sensing-Communication",
+  "title": "Communication costs of monitored quantum sensing",
+  "repository": "https://github.com/GoGoKo699/Monitored-Sensing-Communication",
+  "subjects": [
+    "sensing",
+    "communication"
+  ],
+  "focus": "Communicating the timing of monitored flips",
+  "methods": [
+    "GHZ parity",
+    "signed exposure quantization"
+  ],
+  "platforms": [
+    "Ramsey sensor arrays"
+  ],
+  "resources": [
+    "classical bits",
+    "Fisher information",
+    "shared entanglement"
+  ],
+  "release": "https://github.com/GoGoKo699/Monitored-Sensing-Communication/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Monitored-Sensing-Communication/blob/4ff74d003c774b4e0fc7bf24f62e5a20d27ba44d/README.md",
+  "aliases": [
+    "distributed Ramsey sensing",
+    "flip times"
+  ],
+  "result": {
+    "text": "At a fixed nonzero operating frequency, spatially separated classical monitors need order n log n bits to retain quadratic sensitivity. Shared entanglement reduces this to order n.",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Sensing-Communication/blob/4ff74d003c774b4e0fc7bf24f62e5a20d27ba44d/README.md#L3-L17"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

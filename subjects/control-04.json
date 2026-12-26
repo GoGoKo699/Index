@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
   "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates",
   "projects/Quantum-Blind-Entanglement-Purification.json": "Blind same-target LOCC purification with heterogeneous inputs",
   "projects/Quantum-Borrowed-Ancilla-Cost.json": "Conserving gates with borrowed ancillas",
@@ -29,6 +30,5 @@
   "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks",
   "projects/Quantum-Frame-Blind-Differential-Sensing.json": "Differential sensing under a shared unknown receiver rotation",
   "projects/Quantum-Gain-Robust-Speed-Limits.json": "Time-optimal correction of common gain",
-  "projects/Quantum-Gate-Battery-Return.json": "Energy-conserving gates",
-  "projects/Quantum-Gauge-Reconstruction.json": "How can temporary Gauss reconstruction preserve local simulation gates while reducing permanent gauge-register width?"
+  "projects/Quantum-Gate-Battery-Return.json": "Energy-conserving gates"
 }

@@ -39,8 +39,5 @@
   ],
   "referenced_by": [
     "projects/Tetrahedral-Environment-Erasure.json"
-  ],
-  "map": [
-    "map/collective-processing.json"
   ]
 }

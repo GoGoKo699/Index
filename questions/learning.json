@@ -21,7 +21,7 @@
   },
   "projects/Photon-Mismatch-Under-Loss.json": {
     "text": "For zero false alarms and any finite even photon batch, at what transmission probability do balanced pairs cease to be optimal among fixed passive networks?",
-    "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/430266c4a0c33bd968ce1e3e441d0f8698b25c38/README.md#L15-L22"
+    "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md#L15-L22"
   },
   "projects/Photonic-Cycle-Phase-Cost.json": {
     "text": "At fixed nonzero neighbor overlap, what is the optimal shot cost of reading the cycle phase with general non-flat passive networks acting separately on each photon batch?",
@@ -91,6 +91,10 @@
     "text": "For noncommuting signals with a randomly switching, temporally correlated source bit, how large is the gain in optimal mean work from doubling coherent memory dimension?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L5-L21"
   },
+  "projects/Quantum-Purification-Memory.json": {
+    "text": "For the three-level example with populations 0.6, 0.3 and 0.1, what are the exact streaming coefficients with one or two levels at every cut?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L15-L25"
+  },
   "projects/Quantum-Recurrence-Query-Depth.json": {
     "text": "In dimension eight, do three retained coherent levels suffice to distinguish the two recurrence promises with two forward calls and worst-case success at least two thirds?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/175af696aad4e3264cf62bd537ae16ba098e2e49/README.md#L28-L43"
@@ -115,13 +119,13 @@
     "text": "Can a linear versus square-root copy separation be proved for reproducing two conditional trajectory outputs when the assignment of probabilities to labels is hidden versus known?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Trajectory-Cloning-Cost/blob/94798b20a91637dbbed6ddfb0b9d0dd92560040e/README.md#L3-L9"
   },
+  "projects/Ramsey-Pattern-Readout.json": {
+    "text": "Are the two-exposure upper bounds attainable for sites partitioned into groups of bounded size?",
+    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md#L10-L10"
+  },
   "projects/Raw-Bell-Erasure-Activation.json": {
     "text": "For three or more independent unencoded Bell pairs with flagged losses at Bob, what is the unrestricted survival threshold for CHSH violation?",
     "evidence": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation/blob/b820c3dba6e43169172167782232010a94dec4ca/README.md#L29-L29"
-  },
-  "projects/Sequential-Bell-Limits.json": {
-    "text": "What polynomial correction accompanies the exponential base 1/2 in the optimal common CHSH gap for sequential quantum observers?",
-    "evidence": "https://github.com/GoGoKo699/Sequential-Bell-Limits/blob/bd0319d4c3e07393af8ff98577aa3e2365d6f0e8/README.md#L19-L22"
   },
   "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": {
     "text": "For certification with a k-local residual and ideal preparation and readout, what is the optimal exponential base in k for the evolution-time bound?",

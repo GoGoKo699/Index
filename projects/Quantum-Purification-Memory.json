@@ -1,0 +1,58 @@
+{
+  "id": "Quantum-Purification-Memory",
+  "title": "Quantum purification memory",
+  "repository": "https://github.com/GoGoKo699/Quantum-Purification-Memory",
+  "subjects": [
+    "control",
+    "learning",
+    "storage"
+  ],
+  "focus": "Purifying a stream with finite memory",
+  "methods": [
+    "gap-weighted exchanges",
+    "pilot tomography"
+  ],
+  "platforms": [
+    "streamed qudits"
+  ],
+  "resources": [
+    "coherent levels",
+    "input copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Purification-Memory/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md",
+  "aliases": [
+    "leading eigenvector",
+    "noisy storage",
+    "streaming purification"
+  ],
+  "result": {
+    "text": "For a known full-rank spectrum with a simple leading eigenvalue and unknown basis, a memory as large as one output attains the optimal leading infidelity. Fewer levels raise it.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L3-L11"
+  },
+  "open_question": {
+    "text": "For the three-level example with populations 0.6, 0.3 and 0.1, what are the exact streaming coefficients with one or two levels at every cut?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L15-L25"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Weak-Swap-Purification.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L11-L11"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Weak-Swap-Purification.json"
+  ],
+  "sisters": "sisters/one-qubit-purification-noise.json",
+  "joint_result": {
+    "text": "Shows that the optimal infidelity with N inputs is (1 + o(1))/N exactly when Nλ tends to zero. The receiver amplifies a rotation and damps the memory at the end.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L5-L11"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ],
+  "comparisons": [
+    "comparisons/one-qubit-purification-noise.json"
+  ]
+}

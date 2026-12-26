@@ -7,7 +7,6 @@
     "map/quantum-access.json"
   ],
   "projects": {
-    "projects/Coherent-Replay-Hamiltonian-Learning.json": "Learning time-dependent local Hamiltonians",
     "projects/Drifting-Quantum-Channel-Certification.json": "Coherent certification of block-drifting reflection faults",
     "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
     "projects/Inverse-Query-Tradeoffs.json": "Forward and inverse oracle query tradeoffs",

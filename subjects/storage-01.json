@@ -22,6 +22,7 @@
   "projects/Flag-Equivariant-Phantom-Codes.json": "Growing-distance CSS codes with logical permutations",
   "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
   "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
+  "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
   "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
   "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
   "projects/Hamiltonian-Quantum-Memory.json": "Which controlled bath degrees of freedom must remain coherent in a physical emulator under arbitrary interventions?",
@@ -29,6 +30,5 @@
   "projects/Inhomogeneous-Collective-Memory.json": "Passive common-field storage with class-wise rotations and endpoint recovery",
   "projects/Lattice-Logical-Decoding.json": "Lattice Logical Decoding",
   "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory",
-  "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
-  "projects/Locally-Thermal-Memory.json": "Information hidden from local tests"
+  "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath"
 }

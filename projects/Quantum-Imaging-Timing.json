@@ -33,7 +33,8 @@
     }
   ],
   "referenced_by": [
-    "projects/Quantum-Imaging-Calibration.json"
+    "projects/Quantum-Imaging-Calibration.json",
+    "projects/Superresolution-Block-Size.json"
   ],
   "sisters": "sisters/timing-calibration.json",
   "joint_result": {

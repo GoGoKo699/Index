@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Learning-Without-Resets.json": "Purity-limited channel detection",
   "projects/Quantum-Local-Correlation-Energy.json": "What full scalar-energy cost follows from constant-normalized procedural LCCSD access, and can a matched classical residual calculation already meet the target?",
   "projects/Quantum-Local-Syndrome-Compression.json": "Local syndrome extraction and sparse-report compression",
   "projects/Quantum-Logical-Y-Readout.json": "Terminal logical Y computation with a fixed-fold report-noise threshold",
@@ -29,6 +30,5 @@
   "projects/Quantum-Spanning-Tree-Preparation.json": "Clean positive coherent preparation of a graph's uniform spanning-tree state from implicit local graph access.",
   "projects/Quantum-Spectral-Handedness.json": "Inverse unitary query invariants and exact causal gain in an unknown real frame",
   "projects/Quantum-Spectral-Readout.json": "Copy-only spectral approximation",
-  "projects/Quantum-Spectral-Shift-Counting.json": "Low-rank quantum spectral-shift counting",
-  "projects/Quantum-Star-GHZ-Heralding.json": "GHZ heralding with limited broadcast or correlated dephasing"
+  "projects/Quantum-Spectral-Shift-Counting.json": "Low-rank quantum spectral-shift counting"
 }

@@ -33,5 +33,8 @@
   "open_question": {
     "text": "What is the sharp constant in the logarithmic preparation threshold for the one-bit thermometer with access to k intact pairs?",
     "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/564e4e00c0cbb89d6f2bc22cb207e56d60910245/README.md#L19-L27"
-  }
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
 }

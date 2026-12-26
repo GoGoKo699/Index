@@ -17,21 +17,39 @@
     "block length",
     "fidelity"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/2c6e6c19f72173a89a70dd72072bbf06765293c0/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/0f79e97e0d818a1b5eec18ac11a85def758623e0/README.md",
   "aliases": [
     "Bell test",
     "flagged loss"
   ],
   "scope": {
     "text": "With one logical qubit, independent erasures and only the receiver informed of surviving positions, the best asymptotic Bell fidelity is 75% when each carrier survives with probability one half.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/2c6e6c19f72173a89a70dd72072bbf06765293c0/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/0f79e97e0d818a1b5eec18ac11a85def758623e0/README.md#L3-L5"
   },
   "open_question": {
     "text": "For one logical qubit with independent survival probability 1/2 + c/√n and flagged survivor positions, what is the exact asymptotic Bell fidelity curve at fixed positive c?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/2c6e6c19f72173a89a70dd72072bbf06765293c0/README.md#L29-L29"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/0f79e97e0d818a1b5eec18ac11a85def758623e0/README.md#L7-L29"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Erasure-Converse.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/0f79e97e0d818a1b5eec18ac11a85def758623e0/README.md#L37-L37"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Erasure-Converse.json"
+  ],
+  "sisters": "sisters/growing-message-erasure-window.json",
+  "joint_result": {
+    "text": "Gives the single-encoder benchmark and combines the constraints with survivor-count weights to certify an upper limit strictly below 0.410914.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/0f79e97e0d818a1b5eec18ac11a85def758623e0/README.md#L33-L39"
   },
   "map": [
     "map/composition-reuse.json"
+  ],
+  "comparisons": [
+    "comparisons/growing-message-erasure-window.json"
   ]
 }

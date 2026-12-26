@@ -48,5 +48,8 @@
   "joint_result": {
     "text": "Proves that ten regular decagon flags attain the global optimum (47+9√5)/128 for one stored qubit, versus 41/80 after immediate measurement.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/293d65ead4b008cd0e4095d8fcb8ce84060b75e5/README.md#L35-L52"
-  }
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
 }

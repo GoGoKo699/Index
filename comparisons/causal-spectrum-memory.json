@@ -1,0 +1,19 @@
+{
+  "question": "Can recording the memory level preserve the estimate while damaging the returned state?",
+  "common_model": "Two batches of identical qubits must be returned in sequence. The larger eigenvalue lies between 0.6 and 0.8. Compare joint purification fidelity at scaled risk 33/32 + o(1).",
+  "cases": [
+    {
+      "project": "projects/Gentle-Spectrum-Estimation.json",
+      "setting": "Only a classical record or a single coherent Gaussian pointer passes between batches.",
+      "finding": "The classical ceiling is 0.145762. A coherent Gaussian pointer attains 1/√17, about 0.242536.",
+      "evidence": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md#L7-L20"
+    },
+    {
+      "project": "projects/Schur-Sampling-Memory.json",
+      "setting": "A ten-level detector keeps the memory coherent or records which level was used.",
+      "finding": "Keeping coherence gives fidelity above 0.197283. Recording the level preserves the estimate and lowers this detector’s fidelity below 0.039.",
+      "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L9-L13"
+    }
+  ],
+  "boundary": "The ten-level value is a construction. The classical ceiling applies to all classical records. Sampling only the symmetry label without returning the sample has a different objective."
+}

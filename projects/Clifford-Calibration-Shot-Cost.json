@@ -1,0 +1,34 @@
+{
+  "id": "Clifford-Calibration-Shot-Cost",
+  "title": "The shot cost of Clifford calibration",
+  "repository": "https://github.com/GoGoKo699/Clifford-Calibration-Shot-Cost",
+  "subjects": [
+    "learning",
+    "control"
+  ],
+  "focus": "Cost of predicting noisy circuit outputs",
+  "methods": [
+    "coding bounds",
+    "fault parity sampling"
+  ],
+  "platforms": [
+    "Clifford calibration circuits"
+  ],
+  "resources": [
+    "circuit executions",
+    "fault locations"
+  ],
+  "release": "https://github.com/GoGoKo699/Clifford-Calibration-Shot-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Clifford-Calibration-Shot-Cost/blob/c5ac06c062c2548fda7cd94251c78ce919a4d39b/README.md",
+  "aliases": [
+    "Clifford training circuits",
+    "Pauli fault calibration"
+  ],
+  "result": {
+    "text": "Predicting a noisy target expectation with matched Clifford settings can require exponentially many shots in the number of specified faults, even when only one rate is unknown.",
+    "evidence": "https://github.com/GoGoKo699/Clifford-Calibration-Shot-Cost/blob/c5ac06c062c2548fda7cd94251c78ce919a4d39b/README.md#L7-L17"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

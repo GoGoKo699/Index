@@ -46,5 +46,8 @@
   "joint_result": {
     "text": "Uses the Bell-path construction to estimate global magic-product fidelity with one layer of neighboring CNOTs and terminal measurements.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md#L7-L18"
-  }
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
 }

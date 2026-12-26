@@ -7,22 +7,22 @@
       "file": "subjects/communication-01.json"
     },
     {
-      "first": "Entanglement-Matching-Metadata",
-      "last": "Quantum-Adaptivity-Frontier",
+      "first": "Entanglement-Depth-Under-Erasure",
+      "last": "Photon-Indistinguishability-Certification",
       "file": "subjects/communication-02.json"
     },
     {
-      "first": "Quantum-Bandit-Certification",
-      "last": "Quantum-Order-Entanglement",
+      "first": "Photonic-Swapping-Fidelity",
+      "last": "Quantum-Learning-Under-Drift",
       "file": "subjects/communication-03.json"
     },
     {
-      "first": "Quantum-Permutation-Noise-Limits",
-      "last": "Spin-Diffusion-Classicalization",
+      "first": "Quantum-Memory-Record-Capacity",
+      "last": "Remote-Entanglement-Delay-Limits",
       "file": "subjects/communication-04.json"
     },
     {
-      "first": "Spontaneous-Emission-Record-Cost",
+      "first": "Remote-Gate-Entanglement-Cost",
       "last": "Werner-Parity-Readout",
       "file": "subjects/communication-05.json"
     }

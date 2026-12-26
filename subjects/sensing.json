@@ -3,16 +3,16 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Parallel-Rydberg-Phase-Crosstalk",
+      "last": "Noise-Limited-Hamiltonian-Learning",
       "file": "subjects/sensing-01.json"
     },
     {
-      "first": "Photon-Loss-Certification",
-      "last": "Quantum-Probe-Design",
+      "first": "Noise-Rate-Activated-Sensing",
+      "last": "Quantum-Learning-Readout",
       "file": "subjects/sensing-02.json"
     },
     {
-      "first": "Quantum-Readout-Rank-Threshold",
+      "first": "Quantum-Paired-Ramsey-Calibration",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/sensing-03.json"
     }

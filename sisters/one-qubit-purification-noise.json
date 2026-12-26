@@ -1,0 +1,22 @@
+{
+  "topic": "Purification with one noisy memory qubit",
+  "shared": "Purify qubits with spectrum (3/4, 1/4) using one stored qubit. Between arrivals the memory is independently replaced by the maximally mixed state with probability λ, without a flag.",
+  "boundary": "At λ = N^(−3/2) the two receivers have the same memory dimension and storage noise. The restart floor is specific to the weak-SWAP filter. A general stream can use the noise scale to tune its operations.",
+  "members": {
+    "projects/Quantum-Purification-Memory.json": "Shows that the optimal infidelity with N inputs is (1 + o(1))/N exactly when Nλ tends to zero. The receiver amplifies a rotation and damps the memory at the end.",
+    "projects/Quantum-Weak-Swap-Purification.json": "Derives a restart-filter infidelity floor asymptotic to N^(−3/4)/√2 at λ = N^(−3/2), even when retries are allowed without a fixed cap."
+  },
+  "evidence": {
+    "projects/Quantum-Purification-Memory.json": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L5-L11",
+    "projects/Quantum-Weak-Swap-Purification.json": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/4e77099caa1c48669186f20e4469690c18a155cf/README.md#L16-L20"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md": [
+      "projects/Quantum-Weak-Swap-Purification.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/4e77099caa1c48669186f20e4469690c18a155cf/README.md": [
+      "projects/Quantum-Purification-Memory.json"
+    ]
+  },
+  "comparison": "comparisons/one-qubit-purification-noise.json"
+}

@@ -13,16 +13,16 @@
     },
     {
       "first": "Quantum-Complement-Phase-Persistence",
-      "last": "Quantum-Learning-Without-Resets",
+      "last": "Quantum-Learning-Repeatability",
       "file": "subjects/algorithms-03.json"
     },
     {
-      "first": "Quantum-Local-Correlation-Energy",
-      "last": "Quantum-Star-GHZ-Heralding",
+      "first": "Quantum-Learning-Without-Resets",
+      "last": "Quantum-Spectral-Shift-Counting",
       "file": "subjects/algorithms-04.json"
     },
     {
-      "first": "Quantum-Stream-Flattening",
+      "first": "Quantum-Star-GHZ-Heralding",
       "last": "Twist-Averaged-Quantum-Dynamics",
       "file": "subjects/algorithms-05.json"
     }

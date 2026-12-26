@@ -1,0 +1,53 @@
+{
+  "id": "Photon-Indistinguishability-Certification",
+  "title": "Photon indistinguishability certification",
+  "repository": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "Certifying multiphoton symmetry under loss",
+  "methods": [
+    "Fourier blocks",
+    "interference on matchings"
+  ],
+  "platforms": [
+    "passive linear optics"
+  ],
+  "resources": [
+    "number-resolving counters",
+    "photon batches"
+  ],
+  "release": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/d0095607af4265fb59e0c7d7795cf6cf082370be/README.md",
+  "aliases": [
+    "dark counts",
+    "indistinguishable photons",
+    "internal symmetry"
+  ],
+  "result": {
+    "text": "For arbitrary internal correlations and a fixed symmetry deficit and confidence, the required batch count grows linearly with photon number under simultaneous fixed loss and dark counts. Either imperfection alone permits bounded batch count.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/d0095607af4265fb59e0c7d7795cf6cf082370be/README.md#L32-L45"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Photon-Mismatch-Under-Loss.json",
+      "evidence": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/d0095607af4265fb59e0c7d7795cf6cf082370be/README.md#L11-L11"
+    }
+  ],
+  "referenced_by": [
+    "projects/Photon-Mismatch-Under-Loss.json"
+  ],
+  "sisters": "sisters/six-port-photon-mismatch.json",
+  "joint_result": {
+    "text": "Extends the six-port response to correlated batches. For multiples of six starting at twelve inputs the sharp guarantee is 0.5194125 n/(n−1) for Fourier blocks and 0.405 n/(n−1) for pairs.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/d0095607af4265fb59e0c7d7795cf6cf082370be/README.md#L7-L18"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ],
+  "comparisons": [
+    "comparisons/six-port-photon-mismatch.json"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "Entanglement-Depth-Under-Erasure",
+  "title": "Entanglement depth under erasure",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Depth-Under-Erasure",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "Certifying entanglement depth with missing outcomes",
+  "methods": [
+    "cut ranks",
+    "linear code completion"
+  ],
+  "platforms": [
+    "local qubit measurements"
+  ],
+  "resources": [
+    "copies",
+    "erased outcomes"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Depth-Under-Erasure/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Depth-Under-Erasure/blob/9cf0c87b7fc5cd49421e58d203e243f5ee346dd4/README.md",
+  "aliases": [
+    "lost measurement records",
+    "multipartite entanglement depth"
+  ],
+  "result": {
+    "text": "With two trusted product bases and growing depth deficit s at most n/100, bounded-copy certification for suitable targets has a transition at s/4 hidden outcomes with a square-root window.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Depth-Under-Erasure/blob/9cf0c87b7fc5cd49421e58d203e243f5ee346dd4/README.md#L5-L13"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}
