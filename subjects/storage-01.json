@@ -14,7 +14,7 @@
   "projects/Diffusive-Quantum-Storage.json": "How much quantum information survives finite-time unobserved local random swaps on a path without interventions?",
   "projects/Drifting-Quantum-Channel-Certification.json": "Coherent certification of block-drifting reflection faults",
   "projects/Early-Quantum-Readout.json": "Coherent storage for a matching query after public prefix disclosure",
-  "projects/Entanglement-Matching-Metadata.json": "Distillation with persistent unknown matching and paid feedback",
+  "projects/Entanglement-Matching-Metadata.json": "Matching advice for repeated pure links and fresh noisy Bell pairs",
   "projects/Erasure-Hedged-Quantum-Readout.json": "Haar-state comparison with visible or hidden memory resets",
   "projects/Error-Transparent-Locality.json": "Error-transparent protected logical gates",
   "projects/Exact-Heralded-Loss-Capacity.json": "Exact accepted quantum communication through loss",

@@ -12,13 +12,13 @@
       "project": "projects/Anonymous-Bell-Distillation.json",
       "setting": "One clean input per five travellers and a fresh hidden set of 45% fixed slots.",
       "finding": "A second random permutation attains the optimal order of growth, a positive constant.",
-      "evidence": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/48150f3c1530e0550b836bb5e5201c9979851392/README.md#L9-L17"
+      "evidence": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/fb60ab2ff88f561eb95f4ec44ede81bc4bd73406/README.md#L15-L23"
     },
     {
       "project": "projects/Partial-Shuffle-Entanglement.json",
       "setting": "The same clean budget with a variable hidden pin fraction.",
       "finding": "The whole-batch upper bound includes equality at the transition near 48.0894%. At 49% the yield grows linearly.",
-      "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/87387c520b9f10b0daa886e5c139656469088a07/README.md#L32-L38"
+      "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/bff201c2d4ad6aad939115c5e0fb3080cc147041/README.md#L32-L38"
     }
   ],
   "boundary": "Distillation uses many independent batches at each fixed size. A separate one-block guarantee against every allowed permutation uses different input and noise assumptions."

@@ -20,31 +20,46 @@
     "stationary infidelity",
     "target marginal spectra"
   ],
-  "release": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md",
+  "release": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/aa27e1b87f0e1a42a650b1f28f217242dec95a1b/README.md",
   "aliases": [
-    "Gibbs state preparation"
+    "Gibbs state preparation",
+    "stationary population balance",
+    "target jump rate"
   ],
+  "result": {
+    "text": "With a centered generator, target eigenvector and bounded local strengths on a bounded number of disjoint support classes, the total jump rate on the target is at most proportional to the stationary infidelity when that error is small relative to the least positive local weight.",
+    "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/aa27e1b87f0e1a42a650b1f28f217242dec95a1b/README.md#L45-L49"
+  },
   "open_question": {
     "text": "For the certified five-qubit Gibbs target with global coherent control, which inverse temperatures strictly between 0.01 and 2.4 permit genuine dissipative stationarity?",
-    "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md#L45-L47"
+    "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/aa27e1b87f0e1a42a650b1f28f217242dec95a1b/README.md#L51-L53"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Gibbs-Cancellation-Obstruction.json",
-      "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md#L47-L47"
+      "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/aa27e1b87f0e1a42a650b1f28f217242dec95a1b/README.md#L53-L53"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Local-GHZ-Stabilization.json",
+      "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/aa27e1b87f0e1a42a650b1f28f217242dec95a1b/README.md#L49-L49"
     }
   ],
   "referenced_by": [
-    "projects/Gibbs-Cancellation-Obstruction.json"
+    "projects/Gibbs-Cancellation-Obstruction.json",
+    "projects/Local-GHZ-Stabilization.json"
   ],
-  "sisters": "sisters/gibbs-locality-accuracy.json",
+  "sisters": "sisters/ghz-gap-boundary-relaxation.json",
   "joint_result": {
-    "text": "Supplies the pure-target bound used to certify a stationary half-trace distance above 0.00002978 at inverse temperature 4.",
-    "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md#L47-L47"
+    "text": "Bounds the total jump rate using stationary infidelity. The separate Gibbs example uses a pure-target bound to certify a half-trace-distance floor above 0.00002978 at inverse temperature 4.",
+    "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/aa27e1b87f0e1a42a650b1f28f217242dec95a1b/README.md#L45-L53"
   },
   "map": [
     "map/local-targets.json"
+  ],
+  "comparisons": [
+    "comparisons/positive-wall-mixing.json"
   ]
 }

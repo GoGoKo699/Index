@@ -48,7 +48,7 @@
   ],
   "sisters": "sisters/ghz-gap-boundary-relaxation.json",
   "joint_result": {
-    "text": "For the prescribed wall state, derives an optimal two-site gap fraction of order ε/n³ and a chain with absolute gap of order ε/n².",
+    "text": "At GHZ infidelity ε, the prescribed positive wall has optimal two-site gap fraction of order ε/n³. A chain attains this order with absolute gap of order ε/n².",
     "evidence": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md#L29-L33"
   },
   "map": [

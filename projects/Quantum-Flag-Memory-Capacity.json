@@ -21,24 +21,39 @@
     "IID channel uses",
     "retained flag qubits"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/98bf428f1f2c7888380883fd41e951f7243fc42b/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/0b88319a623bb2f9d6a63e81c23c926480d1dae6/README.md",
   "aliases": [
+    "early classical record",
+    "noisy residual qubit",
     "trine states"
   ],
+  "result": {
+    "text": "For the five-qubit pair problem, measuring the flag immediately is optimal through Bloch shrinkage 17/33. At the direct-storage crossing the best logical fidelity lies between 0.5125 and 0.522792.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/0b88319a623bb2f9d6a63e81c23c926480d1dae6/README.md#L34-L34"
+  },
   "references": [
     {
       "kind": "cites",
+      "project": "projects/Quantum-Singleton-Metadata-Cost.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/0b88319a623bb2f9d6a63e81c23c926480d1dae6/README.md#L34-L34"
+    },
+    {
+      "kind": "cites",
       "project": "projects/Quantum-Trine-Flag-Capacity.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/98bf428f1f2c7888380883fd41e951f7243fc42b/README.md#L32-L32"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/0b88319a623bb2f9d6a63e81c23c926480d1dae6/README.md#L32-L32"
     }
   ],
   "referenced_by": [
+    "projects/Quantum-Singleton-Metadata-Cost.json",
     "projects/Quantum-Trine-Flag-Capacity.json"
   ],
-  "sisters": "sisters/trine-flag-capacity-with-paid-memory.json",
+  "sisters": "sisters/delayed-syndrome-ray-register.json",
   "joint_result": {
-    "text": "For independent phase errors with nonorthogonal pure flags, a measurement and residual-state compression attain the exact capacity curve.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/98bf428f1f2c7888380883fd41e951f7243fc42b/README.md#L3-L17"
-  }
+    "text": "Derives the capacity curve for phase errors with pure flags. In the five-qubit experiment, unlimited classical storage and a residual qubit still cannot improve immediate readout through Bloch shrinkage 17/33.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/0b88319a623bb2f9d6a63e81c23c926480d1dae6/README.md#L3-L34"
+  },
+  "comparisons": [
+    "comparisons/noisy-residual-flag.json"
+  ]
 }

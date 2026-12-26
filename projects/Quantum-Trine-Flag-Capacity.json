@@ -40,9 +40,9 @@
   "referenced_by": [
     "projects/Quantum-Flag-Memory-Capacity.json"
   ],
-  "sisters": "sisters/trine-flag-capacity-with-paid-memory.json",
+  "sisters": "sisters/delayed-syndrome-ray-register.json",
   "joint_result": {
-    "text": "For three equally likely Pauli errors with trine flags, raw error-string hashing reaches exactly q log₂(4/3) for q between zero and one.",
+    "text": "For three equally likely Pauli errors with trine flags, raw error-string hashing reaches exactly q log₂(4/3) for q retained flag qubits per use between zero and one. Capacity at intermediate memory remains open.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L3-L18"
   },
   "map": [

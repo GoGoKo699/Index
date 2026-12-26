@@ -33,7 +33,7 @@
   },
   "projects/Dissipative-Locality-Accuracy.json": {
     "text": "For the certified five-qubit Gibbs target with global coherent control, which inverse temperatures strictly between 0.01 and 2.4 permit genuine dissipative stationarity?",
-    "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md#L45-L47"
+    "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/aa27e1b87f0e1a42a650b1f28f217242dec95a1b/README.md#L51-L53"
   },
   "projects/Fermionic-Nonunitarity-Thresholds.json": {
     "text": "At fixed filling and ballistic time, what is the success probability curve for an unknown pure Slater determinant through intermediate asymmetry in the Hatano–Nelson chain?",
@@ -65,7 +65,7 @@
   },
   "projects/Local-GHZ-Stabilization.json": {
     "text": "What is the optimal mixing time for near-GHZ stabilization when the pair controls can be redesigned?",
-    "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md#L30-L30"
+    "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md#L36-L36"
   },
   "projects/Mixed-State-Order-Entropy.json": {
     "text": "At fixed imperfect pair fidelity, what is the leading coefficient of the logarithmic shared-seed budget for local preparation of strongly symmetric states?",
