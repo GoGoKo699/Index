@@ -18,5 +18,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/blob/db19e27a79954200c66ea59fba1e2727fe0c6cac/README.md",
-  "sisters": "sisters/prefix-cut-persistent-phases.json"
+  "aliases": [
+    "quantum complement sampling"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Local-Quantum-Complement-Sampling.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/blob/db19e27a79954200c66ea59fba1e2727fe0c6cac/README.md#L48-L48"
+    },
+    {
+      "kind": "uses_method",
+      "project": "projects/Quantum-Coherent-Collisions.json",
+      "text": "Reuses the power extractor and its occupation compiler to study phase persistence.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/blob/db19e27a79954200c66ea59fba1e2727fe0c6cac/README.md#L44-L44"
+    }
+  ],
+  "referenced_by": [
+    "projects/Local-Quantum-Complement-Sampling.json"
+  ],
+  "sisters": "sisters/prefix-cut-persistent-phases.json",
+  "joint_result": {
+    "text": "Extends phase recovery to the measured-prefix interface and identifies the N/2^m term in the worst-case copy bound for m retained qubits.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/blob/db19e27a79954200c66ea59fba1e2727fe0c6cac/README.md#L46-L48"
+  }
 }

@@ -22,5 +22,13 @@
     "quantum carry"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Gyroscope-Backaction/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Gyroscope-Backaction/blob/6a56e40ec27e87a9aa5e1da59795c86ec5635d04/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Gyroscope-Backaction/blob/6a56e40ec27e87a9aa5e1da59795c86ec5635d04/README.md",
+  "aliases": [
+    "directional reference",
+    "measurement disturbance"
+  ],
+  "scope": {
+    "text": "For weak directional readout of two antiparallel spin signals, joint processing permits gyroscope infidelity of fourth order in bias while retaining only a classical record after the first signal costs second order.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Gyroscope-Backaction/blob/6a56e40ec27e87a9aa5e1da59795c86ec5635d04/README.md#L3-L9"
+  }
 }

@@ -24,5 +24,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/32e751bbb5bb778011d2c3019b1c6d4316f8db9b/README.md",
-  "sisters": "sisters/one-auxiliary-qutrit-optics.json"
+  "aliases": [
+    "entanglement swapping"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Photonic-Swapping-Fidelity.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/32e751bbb5bb778011d2c3019b1c6d4316f8db9b/README.md#L5-L5"
+    }
+  ],
+  "referenced_by": [
+    "projects/Photonic-Swapping-Fidelity.json"
+  ],
+  "sisters": "sisters/one-auxiliary-qutrit-optics.json",
+  "joint_result": {
+    "text": "Derives the unrestricted joint-tail benchmark of 12% success, compared with 9% for cyclic Bell swapping followed by optimal filtering.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/32e751bbb5bb778011d2c3019b1c6d4316f8db9b/README.md#L3-L5"
+  }
 }

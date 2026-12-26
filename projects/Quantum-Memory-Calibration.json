@@ -27,5 +27,23 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Memory-Calibration/releases/tag/v1.4.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Memory-Calibration/blob/5ac96ffd0d7a3d5ac96195d9b74f53f022b1a468/README.md",
-  "sisters": "sisters/memory-calibration-spectral-memory.json"
+  "aliases": [
+    "inhomogeneous broadening"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Spectral-Memory.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Calibration/blob/5ac96ffd0d7a3d5ac96195d9b74f53f022b1a468/README.md#L44-L44"
+    }
+  ],
+  "referenced_by": [
+    "projects/Inhomogeneous-Collective-Memory.json",
+    "projects/Quantum-Spectral-Memory.json"
+  ],
+  "sisters": "sisters/memory-calibration-spectral-memory.json",
+  "joint_result": {
+    "text": "For one exact qubit over all six-spin profiles with couplings 1 and √2, gives minimum message counts of three for Z and eight for X/Z.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Calibration/blob/5ac96ffd0d7a3d5ac96195d9b74f53f022b1a468/README.md#L54-L54"
+  }
 }

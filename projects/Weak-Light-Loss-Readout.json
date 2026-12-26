@@ -24,7 +24,21 @@
   ],
   "release": "https://github.com/GoGoKo699/Weak-Light-Loss-Readout/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Weak-Light-Loss-Readout/blob/ea67afb614cf2557527b6f8ad52ebeeb291e98f0/README.md",
+  "aliases": [
+    "faint light"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Loss-Limited-Quantum-Phase-Reference.json",
+      "evidence": "https://github.com/GoGoKo699/Weak-Light-Loss-Readout/blob/ea67afb614cf2557527b6f8ad52ebeeb291e98f0/README.md#L18-L18"
+    }
+  ],
   "sisters": "sisters/weak-light-auxiliary-photon-threshold.json",
+  "joint_result": {
+    "text": "At equal fixed transmission, a correlated tag with logarithmically many auxiliary photons recovers the leading heralded precision, with sharp logarithmic coefficient 2/log(1/(1−η)).",
+    "evidence": "https://github.com/GoGoKo699/Weak-Light-Loss-Readout/blob/ea67afb614cf2557527b6f8ad52ebeeb291e98f0/README.md#L16-L18"
+  },
   "map": [
     "map/quantum-access.json"
   ]

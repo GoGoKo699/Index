@@ -20,5 +20,22 @@
   ],
   "release": "https://github.com/GoGoKo699/LWE-Noise-Geometry/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/LWE-Noise-Geometry/blob/bdf763b8db92c74e4df256862cd0f5a6f876e5d4/README.md",
-  "sisters": "sisters/matched-diagnostics-causal-cutting.json"
+  "aliases": [
+    "quantum circuit cutting"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Memory-Circuit-Cutting.json",
+      "evidence": "https://github.com/GoGoKo699/LWE-Noise-Geometry/blob/bdf763b8db92c74e4df256862cd0f5a6f876e5d4/README.md#L11-L11"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Memory-Circuit-Cutting.json"
+  ],
+  "sisters": "sisters/matched-diagnostics-causal-cutting.json",
+  "joint_result": {
+    "text": "Supplies the phase-channel comparison and explains why distinct channel geometries can agree on this operational cost.",
+    "evidence": "https://github.com/GoGoKo699/LWE-Noise-Geometry/blob/bdf763b8db92c74e4df256862cd0f5a6f876e5d4/README.md#L11-L11"
+  }
 }

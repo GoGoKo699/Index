@@ -22,5 +22,13 @@
     "reference events"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Clock-Calibration-Cost/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Clock-Calibration-Cost/blob/097c559f31bd7bef2ae1fb175462242cd9649f5d/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Clock-Calibration-Cost/blob/097c559f31bd7bef2ae1fb175462242cd9649f5d/README.md",
+  "aliases": [
+    "reference exposure",
+    "timing precision"
+  ],
+  "scope": {
+    "text": "Bounds timing risk when an autonomous classical reference calibrates an unknown clock speed before removal, charging its expected event count and the stable reuse needed for an advantage.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Calibration-Cost/blob/097c559f31bd7bef2ae1fb175462242cd9649f5d/README.md#L3-L12"
+  }
 }

@@ -23,5 +23,13 @@
     "timing contrast"
   ],
   "release": "https://github.com/GoGoKo699/Collisional-Thermometer-Calibration/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Collisional-Thermometer-Calibration/blob/d09be0e6369d00c6339a071d6969f5135e8f070d/README.md"
+  "readme": "https://github.com/GoGoKo699/Collisional-Thermometer-Calibration/blob/d09be0e6369d00c6339a071d6969f5135e8f070d/README.md",
+  "aliases": [
+    "qubit mediator",
+    "temperature identifiability"
+  ],
+  "scope": {
+    "text": "With both couplings unknown and probes sent at a fixed cadence, distinct bath temperatures can induce identical joint quantum states of all outgoing probes.",
+    "evidence": "https://github.com/GoGoKo699/Collisional-Thermometer-Calibration/blob/d09be0e6369d00c6339a071d6969f5135e8f070d/README.md#L3-L5"
+  }
 }

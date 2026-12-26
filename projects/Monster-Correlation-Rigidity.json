@@ -17,5 +17,13 @@
     "coefficient tolerance"
   ],
   "release": "https://github.com/GoGoKo699/Monster-Correlation-Rigidity/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Monster-Correlation-Rigidity/blob/7b9b14dc5d2a693b8607332089407f11a08f84a9/README.md"
+  "readme": "https://github.com/GoGoKo699/Monster-Correlation-Rigidity/blob/7b9b14dc5d2a693b8607332089407f11a08f84a9/README.md",
+  "aliases": [
+    "chiral conformal field theory",
+    "moonshine"
+  ],
+  "scope": {
+    "text": "Identifies the moonshine vertex operator algebra from specified near-extremal weight-two correlations under exact structural hypotheses including central charge 24 and no weight-one states.",
+    "evidence": "https://github.com/GoGoKo699/Monster-Correlation-Rigidity/blob/7b9b14dc5d2a693b8607332089407f11a08f84a9/README.md#L17-L30"
+  }
 }

@@ -18,7 +18,25 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Learning-Correspondence/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Learning-Correspondence/blob/7eb52dd15b7209635d8f7ba579b1e7f51699b2bb/README.md",
+  "aliases": [
+    "anonymous samples",
+    "lost correspondence"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Learning-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Correspondence/blob/7eb52dd15b7209635d8f7ba579b1e7f51699b2bb/README.md#L25-L25"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Learning-Readout.json"
+  ],
   "sisters": "sisters/anonymous-batch-sufficient-readout.json",
+  "joint_result": {
+    "text": "Proves an information ceiling after erasing the pairing and shows that separate collective measurements of the two lists preserve all surviving bounded decision scores asymptotically.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Correspondence/blob/7eb52dd15b7209635d8f7ba579b1e7f51699b2bb/README.md#L15-L25"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

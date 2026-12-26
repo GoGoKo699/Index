@@ -23,5 +23,23 @@
     "one-particle norm"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md",
+  "aliases": [
+    "vacuum reset"
+  ],
+  "scope": {
+    "text": "Switchable nearest-neighbor exchange on an XX chain reaches the passive quadratic speed limit for fixed-error vacuum reset through a single lossy endpoint.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "What are the exact order-N time offsets for fixed-error reset through one lossy endpoint when the coupling cap is at or below one quarter of the loss rate?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L11-L27"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Noise-Assisted-Fermionic-Reset.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L50-L50"
+    }
+  ]
 }

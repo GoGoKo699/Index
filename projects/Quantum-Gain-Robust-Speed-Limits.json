@@ -20,6 +20,14 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/blob/dfe153781c6c72a25dd61d81b478a5da2f3c4b1b/README.md",
+  "aliases": [
+    "calibration error",
+    "composite pulse"
+  ],
+  "scope": {
+    "text": "For a drift-free qubit with bounded three-axis control, determines the exact minimum gate duration that cancels first-order sensitivity to a constant multiplicative gain error.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/blob/dfe153781c6c72a25dd61d81b478a5da2f3c4b1b/README.md#L3-L13"
+  },
   "map": [
     "map/physical-realization.json"
   ]

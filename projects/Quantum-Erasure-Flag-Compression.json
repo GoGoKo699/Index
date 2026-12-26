@@ -23,5 +23,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression/blob/ce6ab9f2d6e57967d8e6175a6cd6e7d3abad3417/README.md",
-  "sisters": "sisters/delayed-syndrome-ray-register.json"
+  "aliases": [
+    "erasure locations"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Delayed-Syndrome-Decoder.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression/blob/ce6ab9f2d6e57967d8e6175a6cd6e7d3abad3417/README.md#L25-L25"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Singleton-Metadata-Cost.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression/blob/ce6ab9f2d6e57967d8e6175a6cd6e7d3abad3417/README.md#L29-L29"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Delayed-Syndrome-Decoder.json",
+    "projects/Quantum-Singleton-Metadata-Cost.json"
+  ],
+  "sisters": "sisters/delayed-syndrome-ray-register.json",
+  "joint_result": {
+    "text": "Finds the exact waiting-memory tradeoff for designed flags of a fixed encoder, including six transmitted qubits compressed to five qubits and a three-symbol record.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression/blob/ce6ab9f2d6e57967d8e6175a6cd6e7d3abad3417/README.md#L21-L25"
+  }
 }

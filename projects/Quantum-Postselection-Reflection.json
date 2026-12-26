@@ -22,5 +22,12 @@
     "program copies"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Postselection-Reflection/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Postselection-Reflection/blob/590af2486a83cdd8e775d4b7d11e5e4f29f62b0d/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Postselection-Reflection/blob/590af2486a83cdd8e775d4b7d11e5e4f29f62b0d/README.md",
+  "aliases": [
+    "acceptance projector"
+  ],
+  "scope": {
+    "text": "With a reversible source and full column rank on the accepted input subspace, the circuit provides controlled reflection on independent quantum data.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Postselection-Reflection/blob/590af2486a83cdd8e775d4b7d11e5e4f29f62b0d/README.md#L3-L5"
+  }
 }

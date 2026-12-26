@@ -20,5 +20,17 @@
     "measurement accuracy"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Interface-Cost/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Interface-Cost/blob/a6b183cc31bbc4b94c271ff3d25766440576aba4/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Interface-Cost/blob/a6b183cc31bbc4b94c271ff3d25766440576aba4/README.md",
+  "aliases": [
+    "delayed measurement",
+    "quantum compression"
+  ],
+  "scope": {
+    "text": "For an unknown register stored before a local X or Z request with free classical records, derives exact common-accuracy memory costs through four input qubits.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Interface-Cost/blob/a6b183cc31bbc4b94c271ff3d25766440576aba4/README.md#L3-L13"
+  },
+  "open_question": {
+    "text": "What is the optimal common accuracy for delayed local X or Z measurement of five input qubits with two retained qubits and free classical storage?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Interface-Cost/blob/a6b183cc31bbc4b94c271ff3d25766440576aba4/README.md#L131-L134"
+  }
 }

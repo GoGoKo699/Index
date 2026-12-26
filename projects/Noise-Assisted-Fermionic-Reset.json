@@ -23,7 +23,38 @@
   ],
   "release": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/releases/tag/v1.4.0",
   "readme": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md",
+  "aliases": [
+    "absorbing boundary",
+    "long range transport",
+    "lossy end",
+    "power law"
+  ],
+  "open_question": {
+    "text": "Can dephasing substantially fewer than half the sites of the clean fermion path retain order N log N reset time at fixed global error?",
+    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L58-L68"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Dephased-Spin-Transport.json",
+      "text": "Uses the slow spectrum of the critical interval to analyze the decay of a register with one sink.",
+      "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L26-L26"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Fermionic-Reset-Complexity.json",
+      "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L38-L38"
+    }
+  ],
+  "referenced_by": [
+    "projects/Dephased-Spin-Transport.json",
+    "projects/Quantum-Single-Sink-Reset.json"
+  ],
   "sisters": "sisters/critical-interval-reset.json",
+  "joint_result": {
+    "text": "Transfers the mode to fermionic covariance decay and derives a half-diamond vacuum reset cutoff at 2N²/π² with a window of order N²/log N.",
+    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L24-L34"
+  },
   "map": [
     "map/physical-realization.json"
   ]

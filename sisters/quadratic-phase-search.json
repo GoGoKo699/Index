@@ -1,8 +1,14 @@
 {
   "topic": "Asymmetric search with static quadratic phases",
+  "shared": "An unknown static quadratic Walsh phase contaminates queries for a marked address with an uncertain marking phase.",
+  "boundary": "Implementing a clean channel on arbitrary inputs differs from returning a classical search answer with bounded error and both query directions available.",
   "members": {
-    "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
-    "projects/Phase-Uncertain-Search-Tradeoff.json": "Directional query costs of phase-uncertain search"
+    "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Transfers signed phase moments to exact grouped nuisance cancellation, using five forward calls and one inverse at four address bits.",
+    "projects/Phase-Uncertain-Search-Tradeoff.json": "Uses paid calibration and randomized resonance transport to attain the product frontier of order N for forward and inverse budgets, each augmented by one."
+  },
+  "evidence": {
+    "projects/Forward-Only-Oracle-Phase-Cleaning.json": "https://github.com/GoGoKo699/Forward-Only-Oracle-Phase-Cleaning/blob/9030e4dc7fa76d5396b276a37e4dc6d67a0f998f/README.md#L47-L49",
+    "projects/Phase-Uncertain-Search-Tradeoff.json": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/f942099a1d163dbc935fb521a86e25f0ce6ef4e6/README.md#L41-L55"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Forward-Only-Oracle-Phase-Cleaning/blob/9030e4dc7fa76d5396b276a37e4dc6d67a0f998f/README.md": [

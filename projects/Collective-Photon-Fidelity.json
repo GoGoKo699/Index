@@ -18,5 +18,13 @@
     "mode selectivity"
   ],
   "release": "https://github.com/GoGoKo699/Collective-Photon-Fidelity/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Collective-Photon-Fidelity/blob/9d2856f420c258f19fbf933a1c79d5e766c4fbac/README.md"
+  "readme": "https://github.com/GoGoKo699/Collective-Photon-Fidelity/blob/9d2856f420c258f19fbf933a1c79d5e766c4fbac/README.md",
+  "aliases": [
+    "superradiance",
+    "temporal modes"
+  ],
+  "scope": {
+    "text": "For ideal Dicke emission from N fully excited emitters, optimal squared overlap with a single-mode N-photon Fock state falls as the inverse square root of N.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Photon-Fidelity/blob/9d2856f420c258f19fbf933a1c79d5e766c4fbac/README.md#L3-L9"
+  }
 }

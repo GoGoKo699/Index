@@ -1,5 +1,17 @@
 {
-  "version": 1,
+  "version": 2,
+  "open_questions": {
+    "algorithms": "questions/algorithms.json",
+    "communication": "questions/communication.json",
+    "control": "questions/control.json",
+    "cryptography": "questions/cryptography.json",
+    "dynamics": "questions/dynamics.json",
+    "learning": "questions/learning.json",
+    "mathematics": "questions/mathematics.json",
+    "sensing": "questions/sensing.json",
+    "storage": "questions/storage.json",
+    "thermodynamics": "questions/thermodynamics.json"
+  },
   "source_policy": "Each project points to a published version and its README at a fixed commit. Check for later changes before making a claim about the present version.",
   "project_path": "projects/{repository-name}.json",
   "subjects": {
@@ -65,6 +77,7 @@
     "comparisons/dark-memory-loss-crossover.json": "If collective emission vanishes on the code, what can still limit dark memory?",
     "comparisons/hidden-bin-visibility.json": "Does it help to spend one Bell pair jointly on two photons? What changes if messages can travel both ways?",
     "comparisons/inverse-access.json": "Does the same tradeoff between forward calls and inverse calls apply to both of these unitary tests?",
+    "comparisons/noisy-shor-comparisons.json": "Does learning the detector errors make the logical majority failure probability cheap to estimate?",
     "comparisons/two-oscillator-dephasing.json": "How does a two-use quantum memory compare with the communication capacity of the same dephasing channel?"
   },
   "sisters": "sisters/index.json"

@@ -20,5 +20,35 @@
   ],
   "release": "https://github.com/GoGoKo699/Logical-Error-Calibration-Threshold/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Logical-Error-Calibration-Threshold/blob/d5ef8ce7acfeaf32cdc97c4376fb112ad22bd39a/README.md",
-  "sisters": "sisters/noisy-shor-comparisons.json"
+  "aliases": [
+    "detector calibration",
+    "directional detector errors",
+    "logical majority",
+    "noisy syndrome reports",
+    "revealed labels",
+    "Shor code",
+    "true labels"
+  ],
+  "result": {
+    "text": "The Shor experiment allows up to 6u true first-row labels per shot. The minimax shot count can remain exponential even at that allowance.",
+    "evidence": "https://github.com/GoGoKo699/Logical-Error-Calibration-Threshold/blob/d5ef8ce7acfeaf32cdc97c4376fb112ad22bd39a/science/noisy-comparisons.md#L9-L29"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Syndrome-Readout-Self-Calibration.json",
+      "evidence": "https://github.com/GoGoKo699/Logical-Error-Calibration-Threshold/blob/d5ef8ce7acfeaf32cdc97c4376fb112ad22bd39a/README.md#L9-L9"
+    }
+  ],
+  "referenced_by": [
+    "projects/Syndrome-Readout-Self-Calibration.json"
+  ],
+  "sisters": "sisters/noisy-shor-comparisons.json",
+  "joint_result": {
+    "text": "For additive error 1/8 and success 2/3, the logarithm of the minimax shot count scales as u log u + Bρ³, so at ρ = B^(−1/4) even known rates require exponentially many shots in B^(1/4).",
+    "evidence": "https://github.com/GoGoKo699/Logical-Error-Calibration-Threshold/blob/d5ef8ce7acfeaf32cdc97c4376fb112ad22bd39a/README.md#L9-L17"
+  },
+  "comparisons": [
+    "comparisons/noisy-shor-comparisons.json"
+  ]
 }

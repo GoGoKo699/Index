@@ -25,5 +25,22 @@
   ],
   "release": "https://github.com/GoGoKo699/NOON-Threshold-Readout/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5ee924f601c351ea0581964b058cd17532f7a389/README.md",
-  "sisters": "sisters/threshold-detector-cycle-fisher.json"
+  "aliases": [
+    "on off detectors"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Photonic-Cycle-Phase-Cost.json",
+      "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5ee924f601c351ea0581964b058cd17532f7a389/README.md#L23-L23"
+    }
+  ],
+  "referenced_by": [
+    "projects/Photonic-Cycle-Phase-Cost.json"
+  ],
+  "sisters": "sisters/threshold-detector-cycle-fisher.json",
+  "joint_result": {
+    "text": "At M scaling as αN², one-arm fanout attains limiting equal-prior sign success of (1 + exp(−1/(4α)))/2.",
+    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5ee924f601c351ea0581964b058cd17532f7a389/README.md#L3-L11"
+  }
 }

@@ -21,5 +21,13 @@
     "total linewidth"
   ],
   "release": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/f62b9c46726ff5e1a7457e1b1f0b5c4c256a5f67/README.md"
+  "readme": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/f62b9c46726ff5e1a7457e1b1f0b5c4c256a5f67/README.md",
+  "aliases": [
+    "arrival time",
+    "time bins"
+  ],
+  "scope": {
+    "text": "With four pulse durations of arrival uncertainty, a two-path receiver achieves over 93% entanglement fidelity while two time bins permit at most 57.208%.",
+    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/f62b9c46726ff5e1a7457e1b1f0b5c4c256a5f67/README.md#L9-L16"
+  }
 }

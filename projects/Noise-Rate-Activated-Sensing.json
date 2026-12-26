@@ -21,5 +21,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/a46faa43faff046217d587a5248c27419294433e/README.md",
-  "sisters": "sisters/noise-control.json"
+  "aliases": [
+    "Markovian noise"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Markovian-Resolution-Limit.json",
+      "evidence": "https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/a46faa43faff046217d587a5248c27419294433e/README.md#L5-L5"
+    }
+  ],
+  "referenced_by": [
+    "projects/Markovian-Resolution-Limit.json"
+  ],
+  "sisters": "sisters/noise-control.json",
+  "joint_result": {
+    "text": "For boundary-only controls, shows that two suitable positive couplings improve optimal global risk from order 1/n at either fixed choice to order 1/n².",
+    "evidence": "https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/a46faa43faff046217d587a5248c27419294433e/README.md#L15-L23"
+  }
 }

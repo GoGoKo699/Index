@@ -20,5 +20,17 @@
     "support size"
   ],
   "release": "https://github.com/GoGoKo699/Imaginary-Time-Filter-Locality/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Imaginary-Time-Filter-Locality/blob/1e15c89859f2771ef2d52d8e9b523261e71ef230/README.md"
+  "readme": "https://github.com/GoGoKo699/Imaginary-Time-Filter-Locality/blob/1e15c89859f2771ef2d52d8e9b523261e71ef230/README.md",
+  "aliases": [
+    "local contractions",
+    "postselection"
+  ],
+  "scope": {
+    "text": "Even for diagonal Hamiltonians, separately measured local contractions can sharply reduce imaginary-time heralding success compared with a single coherent filter.",
+    "evidence": "https://github.com/GoGoKo699/Imaginary-Time-Filter-Locality/blob/1e15c89859f2771ef2d52d8e9b523261e71ef230/README.md#L3-L9"
+  },
+  "open_question": {
+    "text": "How much of the approximate imaginary-time filtering success penalty persists when the support of a complete measured step grows with system size?",
+    "evidence": "https://github.com/GoGoKo699/Imaginary-Time-Filter-Locality/blob/1e15c89859f2771ef2d52d8e9b523261e71ef230/README.md#L60-L64"
+  }
 }

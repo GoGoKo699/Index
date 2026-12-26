@@ -23,5 +23,17 @@
     "total evolution time"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/blob/b8bf357b9ead3f5699ee1654c2dc44cf3a33b9a4/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/blob/b8bf357b9ead3f5699ee1654c2dc44cf3a33b9a4/README.md",
+  "aliases": [
+    "Lindblad testing",
+    "matched basis"
+  ],
+  "scope": {
+    "text": "For matched preparation and measurement bases at fixed dimension of at least three, a suitable finite delay grid reduces the shot order for a small balance defect from inverse cubic at one delay to inverse quadratic.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/blob/b8bf357b9ead3f5699ee1654c2dc44cf3a33b9a4/README.md#L3-L11"
+  },
+  "open_question": {
+    "text": "Can detailed balance at the maximally mixed state be reconstructed efficiently in large dimension with ideal matched-basis experiments and no ancillary system or control during a shot?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/blob/b8bf357b9ead3f5699ee1654c2dc44cf3a33b9a4/README.md#L32-L32"
+  }
 }

@@ -17,5 +17,12 @@
     "local faithfulness"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Markov-Stability/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Markov-Stability/blob/b107de4d9302e2fcd46eb64e5464aae45939ccc4/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Markov-Stability/blob/b107de4d9302e2fcd46eb64e5464aae45939ccc4/README.md",
+  "aliases": [
+    "Gibbs state"
+  ],
+  "scope": {
+    "text": "A finite-temperature Gibbs state of a one-dimensional commuting Hamiltonian retains finite Markov length under bounded-depth uniformly faithful local circuits.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Markov-Stability/blob/b107de4d9302e2fcd46eb64e5464aae45939ccc4/README.md#L3-L9"
+  }
 }

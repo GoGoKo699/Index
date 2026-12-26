@@ -1,0 +1,62 @@
+{
+  "projects/Approximate-Degradability-Separation.json": {
+    "text": "What is the best dimension-uniform lower bound on the full diamond distance from the ring channel to exactly degradable channels on the same spaces?",
+    "evidence": "https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/README.md#L51-L51"
+  },
+  "projects/Collective-Input-Blind-Extraction.json": {
+    "text": "What is the exact regularized success base for the ternary example of collective input-blind extraction?",
+    "evidence": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction/blob/52c67f36620656e1874d0c88e9be3cbadbda59a9/README.md#L61-L63"
+  },
+  "projects/Entanglement-Matching-Metadata.json": {
+    "text": "When a pairing persists across repeated deliveries, what distillation gain is possible with general interactive assistance under the same total message budget?",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/8a6a9f7236902dcf9b8150da342ef7ae09b62140/README.md#L34-L45"
+  },
+  "projects/Finite-Phase-Reference-Tradeoff.json": {
+    "text": "As signal count and reference charge span grow equally with no wrong labels allowed, does the ratio of optimal exact-return to disposable abstention tend to one?",
+    "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/8e7e968afd0d9c60cc23e41010fa63e69525e360/README.md#L18-L26"
+  },
+  "projects/Fourier-Measurement-Compression.json": {
+    "text": "How does the excess compatibility threshold for binary reports over the full Fourier measurement threshold scale with dimension within the logarithmic gap?",
+    "evidence": "https://github.com/GoGoKo699/Fourier-Measurement-Compression/blob/b7d9f2646744c838da9a9d3715bd6c18d8952889/README.md#L32-L34"
+  },
+  "projects/Quantum-Ergotropy-Copy-Cost.json": {
+    "text": "For a battery with a thermal energy histogram, what control cost is necessary to extract the work whose presence is detected by the copy test?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/blob/840a6fbd360101fef8b9efdd2bc438e9390ffeb6/README.md#L58-L58"
+  },
+  "projects/Quantum-Hamming-Weight-Query-Depth.json": {
+    "text": "For one intact layer of simultaneous queries, what is the optimal coefficient of the √n excess over n/2 calls for exact Hamming weight at fixed success above one half?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L30-L41"
+  },
+  "projects/Quantum-Heralded-Phase-Reference.json": {
+    "text": "When the batch and reference sizes both equal n, what is the limiting ratio of optimal failure probabilities with exact return versus disposable use of separately optimized tokens?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/README.md#L17-L25"
+  },
+  "projects/Quantum-Parallel-Marked-Set.json": {
+    "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/f30d0967af27c20abcd1774a47f3b34ac36168e0/README.md#L51-L66"
+  },
+  "projects/Quantum-Phase-Gate-Erasure.json": {
+    "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md#L88-L90"
+  },
+  "projects/Quantum-Polynomial-Dilation-Workspace.json": {
+    "text": "For a nonzero contraction, how does the minimum dimension of a scalar-uniform approximate dilation depend on defect, polynomial degree and accuracy?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Polynomial-Dilation-Workspace/blob/c31cb23a05806a38e208f0092a441b1bf1d76bfb/README.md#L86-L88"
+  },
+  "projects/Quantum-Reference-Coupon-Collection.json": {
+    "text": "For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md#L30-L42"
+  },
+  "projects/Quantum-Singleton-Metadata-Cost.json": {
+    "text": "For the five-qubit code with a uniformly random pair of mixed replacements, can arbitrary one-qubit flag states and joint recovery beat entanglement fidelity (47 + 9√5)/128?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/c4f4a2ba2931e94d8e48660487442af7333297b5/README.md#L37-L44"
+  },
+  "projects/Subset-states.json": {
+    "text": "For random fixed-cardinality supports with equal positive amplitudes, at what support size does bipartite von Neumann entropy peak asymptotically?",
+    "evidence": "https://github.com/GoGoKo699/Subset-states/blob/d3729b4d4c5e6f4441da469d626c2d998500cfb8/README.md#L3-L5"
+  },
+  "projects/Tetrahedral-Dephasing-Threshold.json": {
+    "text": "Can finite-round local operations and classical communication recover the split tetrahedral phase exactly using one shared qubit pair with larger Schmidt probability 3/4?",
+    "evidence": "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold/blob/55e5500757b422eadeb78f8cc86375506bffc47d/README.md#L21-L23"
+  }
+}

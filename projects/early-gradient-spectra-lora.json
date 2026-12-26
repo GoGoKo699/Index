@@ -17,5 +17,12 @@
     "parameter budget"
   ],
   "release": "https://github.com/GoGoKo699/early-gradient-spectra-lora/releases/tag/v1.0.4-publication",
-  "readme": "https://github.com/GoGoKo699/early-gradient-spectra-lora/blob/5bf03dc1c5472b9297208a2df5da8bb44854f5da/README.md"
+  "readme": "https://github.com/GoGoKo699/early-gradient-spectra-lora/blob/5bf03dc1c5472b9297208a2df5da8bb44854f5da/README.md",
+  "aliases": [
+    "low rank adaptation"
+  ],
+  "scope": {
+    "text": "Spectral allocation improved the primary GPT-2 validation suite over equal-cost uniform allocation while a different projection suite reversed the effect.",
+    "evidence": "https://github.com/GoGoKo699/early-gradient-spectra-lora/blob/5bf03dc1c5472b9297208a2df5da8bb44854f5da/README.md#L10-L21"
+  }
 }

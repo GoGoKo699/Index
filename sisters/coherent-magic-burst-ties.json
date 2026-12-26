@@ -1,8 +1,14 @@
 {
   "topic": "Phase-correlated magic and hidden source bursts",
+  "shared": "Five bundles of three magic-state inputs suffer whole-bundle Z faults as well as continuous phase offsets.",
+  "boundary": "Independent offsets restrict suppression to first order. The receiver with tied phases distinguishes burst histories up to their complements.",
   "members": {
-    "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources",
-    "projects/Quantum-Magic-Burst-Routing.json": "Source-aware magic-state factory routing"
+    "projects/Quantum-Common-Mode-Magic-Distillation.json": "Proves the first-order limit with independent offsets and excludes sixth-order suppression even when phases are tied.",
+    "projects/Quantum-Magic-Burst-Routing.json": "Extends the complementary-history checks to drifting phases and shows that four phase ties suffice for fifth-order suppression."
+  },
+  "evidence": {
+    "projects/Quantum-Common-Mode-Magic-Distillation.json": "https://github.com/GoGoKo699/Quantum-Common-Mode-Magic-Distillation/blob/db8ba623fdd3d57ae39a7ce8da66d4e39522b334/README.md#L9-L9",
+    "projects/Quantum-Magic-Burst-Routing.json": "https://github.com/GoGoKo699/Quantum-Magic-Burst-Routing/blob/74181396ec2353d4f9ae7b43244c4253ce1e0eb1/README.md#L31-L33"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Common-Mode-Magic-Distillation/blob/db8ba623fdd3d57ae39a7ce8da66d4e39522b334/README.md": [

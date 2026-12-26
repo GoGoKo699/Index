@@ -9,5 +9,17 @@
   ],
   "focus": "Whether locally private quantum training reports preserve a learning advantage over arbitrary private classical reports from the same native examples.",
   "release": "https://github.com/GoGoKo699/Quantum-Learning-Privacy/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Privacy/blob/84a9dade33acd9c8d4edf5cbd80fb11d8150cef4/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Privacy/blob/84a9dade33acd9c8d4edf5cbd80fb11d8150cef4/README.md",
+  "aliases": [
+    "local privacy",
+    "reference dimension"
+  ],
+  "scope": {
+    "text": "For signed Pauli training with predetermined reports, protecting an entangled reference of dimension k leaves a quantum sample advantage of order d/k at specimen dimension d.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Privacy/blob/84a9dade33acd9c8d4edf5cbd80fb11d8150cef4/README.md#L3-L13"
+  },
+  "open_question": {
+    "text": "For signed Pauli learning under privacy with an intermediate reference dimension k, what is the optimal adaptive training sample count?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Privacy/blob/84a9dade33acd9c8d4edf5cbd80fb11d8150cef4/README.md#L5-L13"
+  }
 }

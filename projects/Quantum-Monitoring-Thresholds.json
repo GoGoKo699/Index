@@ -25,5 +25,20 @@
     "survivor-fraction"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Monitoring-Thresholds/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Monitoring-Thresholds/blob/3f451dc0b63068a256f193e64f7ea8b83f2c1d6b/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Monitoring-Thresholds/blob/3f451dc0b63068a256f193e64f7ea8b83f2c1d6b/README.md",
+  "aliases": [
+    "coherent information"
+  ],
+  "scope": {
+    "text": "For a finite menu of destructive measurement axes, the transmission odds for positive unassisted quantum capacity scale linearly with sign-report error.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Monitoring-Thresholds/blob/3f451dc0b63068a256f193e64f7ea8b83f2c1d6b/README.md#L5-L14"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Measurement-Geometry-Superadditivity.json",
+      "text": "Reuses the channel model and all-record repetition mechanism for a growing measurement menu.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Monitoring-Thresholds/blob/3f451dc0b63068a256f193e64f7ea8b83f2c1d6b/README.md#L25-L25"
+    }
+  ]
 }

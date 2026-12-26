@@ -20,5 +20,13 @@
     "protected ancilla"
   ],
   "release": "https://github.com/GoGoKo699/Coherence-Calibration-Thermometry/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Coherence-Calibration-Thermometry/blob/21c2e6493d019956477f5270a6cf9da24dfdab13/README.md"
+  "readme": "https://github.com/GoGoKo699/Coherence-Calibration-Thermometry/blob/21c2e6493d019956477f5270a6cf9da24dfdab13/README.md",
+  "aliases": [
+    "dephasing nuisance",
+    "temperature sensing"
+  ],
+  "scope": {
+    "text": "With unknown dephasing, two thermal contact durations can recover a coherent advantage exceeding a factor of 2.08 in information over classical feedback.",
+    "evidence": "https://github.com/GoGoKo699/Coherence-Calibration-Thermometry/blob/21c2e6493d019956477f5270a6cf9da24dfdab13/README.md#L3-L5"
+  }
 }

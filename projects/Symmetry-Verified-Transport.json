@@ -8,5 +8,12 @@
   ],
   "focus": "Whether global charge verification restores useful density-wave information once rejected attempts are paid.",
   "release": "https://github.com/GoGoKo699/Symmetry-Verified-Transport/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Symmetry-Verified-Transport/blob/82f352c15e39eb2a82e5da5e41d645dfdb7dd5be/README.md"
+  "readme": "https://github.com/GoGoKo699/Symmetry-Verified-Transport/blob/82f352c15e39eb2a82e5da5e41d645dfdb7dd5be/README.md",
+  "aliases": [
+    "particle number"
+  ],
+  "scope": {
+    "text": "In a half-filled spin chain with stochastic exchange and symmetric flips, passing ideal total-charge checks can leave a strongly attenuated density wave.",
+    "evidence": "https://github.com/GoGoKo699/Symmetry-Verified-Transport/blob/82f352c15e39eb2a82e5da5e41d645dfdb7dd5be/README.md#L3-L7"
+  }
 }

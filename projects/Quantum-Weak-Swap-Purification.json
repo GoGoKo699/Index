@@ -21,5 +21,12 @@
     "restart accounting"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/168aea5db6b964568afa762ffc7290dc34d405fe/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/168aea5db6b964568afa762ffc7290dc34d405fe/README.md",
+  "aliases": [
+    "streaming purification"
+  ],
+  "scope": {
+    "text": "For fixed signal weight above half, a weak SWAP filter retains one data register and uses expected copies proportional to inverse target infidelity uniformly in dimension.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/168aea5db6b964568afa762ffc7290dc34d405fe/README.md#L3-L7"
+  }
 }

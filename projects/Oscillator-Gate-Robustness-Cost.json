@@ -18,5 +18,13 @@
     "effective-force norm"
   ],
   "release": "https://github.com/GoGoKo699/Oscillator-Gate-Robustness-Cost/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Oscillator-Gate-Robustness-Cost/blob/da1f876b186ddb8f5045e61a6cba8a3c1b496e87/README.md"
+  "readme": "https://github.com/GoGoKo699/Oscillator-Gate-Robustness-Cost/blob/da1f876b186ddb8f5045e61a6cba8a3c1b496e87/README.md",
+  "aliases": [
+    "detuning",
+    "geometric phase"
+  ],
+  "scope": {
+    "text": "Determines the minimum integrated squared force for making a closed two-qubit oscillator gate insensitive to first-order frequency errors under the specified force constraints.",
+    "evidence": "https://github.com/GoGoKo699/Oscillator-Gate-Robustness-Cost/blob/da1f876b186ddb8f5045e61a6cba8a3c1b496e87/README.md#L3-L10"
+  }
 }

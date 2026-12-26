@@ -21,7 +21,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/8a0ce47093b8b0f4b2525371eea94e6f176afacb/README.md",
+  "aliases": [
+    "error mitigation"
+  ],
+  "open_question": {
+    "text": "What are the optimal real-mask and local-phase costs for exact dephasing cancellation at general finite width on a fixed particle-number sector?",
+    "evidence": "https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/8a0ce47093b8b0f4b2525371eea94e6f176afacb/README.md#L90-L90"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Pauli-Weight-Error-Cancellation.json",
+      "evidence": "https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/8a0ce47093b8b0f4b2525371eea94e6f176afacb/README.md#L62-L62"
+    }
+  ],
+  "referenced_by": [
+    "projects/Pauli-Weight-Error-Cancellation.json"
+  ],
   "sisters": "sisters/sector-phase-cancellation.json",
+  "joint_result": {
+    "text": "For a fixed particle-number sector under dephasing, two continuous phase moments yield a strict separation between correction classes on five sites.",
+    "evidence": "https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/8a0ce47093b8b0f4b2525371eea94e6f176afacb/README.md#L62-L62"
+  },
   "map": [
     "map/symmetry-information.json"
   ]

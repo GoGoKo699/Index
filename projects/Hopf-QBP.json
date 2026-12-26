@@ -20,7 +20,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Hopf-QBP/releases/tag/v2.0.0",
   "readme": "https://github.com/GoGoKo699/Hopf-QBP/blob/bcc7333c94cd6bd5f1c4abeb559594b7777b6b0b/README.md",
+  "aliases": [
+    "Hopf tree",
+    "tangent frame"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Hopf-ansatz.json",
+      "evidence": "https://github.com/GoGoKo699/Hopf-QBP/blob/bcc7333c94cd6bd5f1c4abeb559594b7777b6b0b/README.md#L71-L71"
+    }
+  ],
+  "referenced_by": [
+    "projects/Hopf-ansatz.json",
+    "projects/Hopf-Coherent-Updates.json",
+    "projects/Hopf-Frame-Compilation.json",
+    "projects/Quantum-Backpropagation-Frames.json"
+  ],
   "sisters": "sisters/hopf-geometry-records-compilation.json",
+  "joint_result": {
+    "text": "Inverts the addressed tangent frame to reuse each global magnitude outcome across coordinates, with a separate leaf record for phase derivatives.",
+    "evidence": "https://github.com/GoGoKo699/Hopf-QBP/blob/bcc7333c94cd6bd5f1c4abeb559594b7777b6b0b/README.md#L3-L7"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

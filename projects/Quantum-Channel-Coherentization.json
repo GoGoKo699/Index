@@ -17,5 +17,17 @@
     "unital-channels"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization/blob/3d31c13979eb52055afa052f1f8c0f70c9077e71/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization/blob/3d31c13979eb52055afa052f1f8c0f70c9077e71/README.md",
+  "aliases": [
+    "block encoding",
+    "Liouville representation"
+  ],
+  "scope": {
+    "text": "With ordinary forward access to an unknown memoryless unital channel, coherent use of its Liouville matrix costs order d² calls at fixed sufficiently small error.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization/blob/3d31c13979eb52055afa052f1f8c0f70c9077e71/README.md#L9-L29"
+  },
+  "open_question": {
+    "text": "How does the optimal ordinary-channel query count for coherent Liouville evolution of an unknown unital channel depend jointly on dimension, time and diamond error?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization/blob/3d31c13979eb52055afa052f1f8c0f70c9077e71/README.md#L23-L29"
+  }
 }

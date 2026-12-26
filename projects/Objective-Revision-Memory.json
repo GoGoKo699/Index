@@ -17,5 +17,13 @@
     "summary bits"
   ],
   "release": "https://github.com/GoGoKo699/Objective-Revision-Memory/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Objective-Revision-Memory/blob/c0c9f7cb23cc0873ce8ce3857df47c50f1c629c1/README.md"
+  "readme": "https://github.com/GoGoKo699/Objective-Revision-Memory/blob/c0c9f7cb23cc0873ce8ce3857df47c50f1c629c1/README.md",
+  "aliases": [
+    "archive compression",
+    "pair parity"
+  ],
+  "scope": {
+    "text": "With one original bit available after a pair-parity query, retaining total archive parity to answer the exclusion version costs at most one additional summary bit.",
+    "evidence": "https://github.com/GoGoKo699/Objective-Revision-Memory/blob/c0c9f7cb23cc0873ce8ce3857df47c50f1c629c1/README.md#L3-L15"
+  }
 }

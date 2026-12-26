@@ -1,8 +1,14 @@
 {
   "topic": "Coherent order and heralded recovery",
+  "shared": "Identical measure-and-prepare channels run in coherent order with a 1% depolarizing admixture and 10% independent phase flips per control bit.",
+  "boundary": "The three-call protocol retains the controller unconditionally. The four-call protocol tests the reference and target after acceptance.",
   "members": {
-    "projects/Quantum-Order-Distillation.json": "Channel recovery through coherent order",
-    "projects/Quantum-Order-Entanglement.json": "Entanglement from coherent channel order"
+    "projects/Quantum-Order-Distillation.json": "Determines the four-call Bell fidelity versus acceptance frontier at orthogonal axes and proves robustness of the optimal readout to the stated small tilts.",
+    "projects/Quantum-Order-Entanglement.json": "Certifies separability for the retained three-call output alongside entanglement on the accepted four-call branch throughout the stated tilt interval."
+  },
+  "evidence": {
+    "projects/Quantum-Order-Distillation.json": "https://github.com/GoGoKo699/Quantum-Order-Distillation/blob/2f00d79bafb4d8bc0481678bf503b19605a7ecc1/README.md#L75-L86",
+    "projects/Quantum-Order-Entanglement.json": "https://github.com/GoGoKo699/Quantum-Order-Entanglement/blob/c00e4394e916c0936b18e6300f9db78cc03f0631/README.md#L34-L43"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Order-Distillation/blob/2f00d79bafb4d8bc0481678bf503b19605a7ecc1/README.md": [

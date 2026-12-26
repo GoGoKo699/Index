@@ -20,6 +20,13 @@
   ],
   "release": "https://github.com/GoGoKo699/Thermal-Graph-State-Scheduling/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Thermal-Graph-State-Scheduling/blob/7f5b2ac5dc98a50b089081043dcf8b00f2a1d2c4/README.md",
+  "aliases": [
+    "emission order"
+  ],
+  "scope": {
+    "text": "A classical emission order correlated with the preparation branch can reduce coherent memory from linear to logarithmic for one fixed mixed state on labeled outputs.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Graph-State-Scheduling/blob/7f5b2ac5dc98a50b089081043dcf8b00f2a1d2c4/README.md#L3-L7"
+  },
   "map": [
     "map/physical-realization.json"
   ]

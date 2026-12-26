@@ -1,8 +1,14 @@
 {
   "topic": "System simulation and coherent environmental output",
+  "shared": "How does the query cost of simulating reflection-driven dephasing change from one to three reflections?",
+  "boundary": "Discarding the system erases the original parity signal in the field. Access to the coherent field also requires a specified phase reference.",
   "members": {
-    "projects/Quantum-Dephasing-Threshold.json": "Oracle complexity of dephasing simulation",
-    "projects/Quantum-Environment-Fast-Forwarding.json": "Simulation of coherent environmental outputs"
+    "projects/Quantum-Dephasing-Threshold.json": "The reduced-system threshold supplies the reflection-word geometry and branching parity construction.",
+    "projects/Quantum-Environment-Fast-Forwarding.json": "The coherent field obeys the same hierarchy using a dark-port measurement for two reflections and a modified leaf coupling for three."
+  },
+  "evidence": {
+    "projects/Quantum-Dephasing-Threshold.json": "https://github.com/GoGoKo699/Quantum-Dephasing-Threshold/blob/ffb22dac2dd43df5160206134a6806a2ad58f20d/README.md#L30-L34",
+    "projects/Quantum-Environment-Fast-Forwarding.json": "https://github.com/GoGoKo699/Quantum-Environment-Fast-Forwarding/blob/60ca3029ce64f8d7d9d7b4fe2c081c33d3e82158/README.md#L5-L7"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Dephasing-Threshold/blob/ffb22dac2dd43df5160206134a6806a2ad58f20d/README.md": [

@@ -1,8 +1,14 @@
 {
   "topic": "From long-range transport to a vacuum reset cutoff",
+  "shared": "Long-range transfer with amplitudes decaying as distance to the power −3/2 and a sink at one end leads to an inverse-cube interval energy.",
+  "boundary": "The slow density mode supplies a decay rate. Emptying an extensive population requires a further particle-count argument, and fermionic exchange carries parity signs.",
   "members": {
-    "projects/Dephased-Spin-Transport.json": "Transport under dephasing",
-    "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?"
+    "projects/Dephased-Spin-Transport.json": "Derives the lowest rate and its weight in the mean density for the inverse-cube network with a free end opposite the sink.",
+    "projects/Noise-Assisted-Fermionic-Reset.json": "Transfers the mode to fermionic covariance decay and derives a half-diamond vacuum reset cutoff at 2N²/π² with a window of order N²/log N."
+  },
+  "evidence": {
+    "projects/Dephased-Spin-Transport.json": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L25-L34",
+    "projects/Noise-Assisted-Fermionic-Reset.json": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L24-L34"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md": [

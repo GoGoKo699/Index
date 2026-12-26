@@ -21,5 +21,27 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/blob/86bb6b5ff003d04b2659218c6d0e7f0fd32edbca/README.md",
-  "sisters": "sisters/telescope-erasure-readout.json"
+  "aliases": [
+    "memory loss",
+    "optical resolution"
+  ],
+  "open_question": {
+    "text": "In the 4-to-1 telescope experiment, what is the exact limiting success probability with only classical information retained between the two exposure halves?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/blob/86bb6b5ff003d04b2659218c6d0e7f0fd32edbca/README.md#L9-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Erasure-Hedged-Quantum-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/blob/86bb6b5ff003d04b2659218c6d0e7f0fd32edbca/README.md#L29-L29"
+    }
+  ],
+  "referenced_by": [
+    "projects/Erasure-Hedged-Quantum-Readout.json"
+  ],
+  "sisters": "sisters/telescope-erasure-readout.json",
+  "joint_result": {
+    "text": "At 90% survival in the telescope test, a four-record receiver achieves success 0.872905696, beating the mixture bound of 0.872250925.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/blob/86bb6b5ff003d04b2659218c6d0e7f0fd32edbca/README.md#L27-L29"
+  }
 }

@@ -19,7 +19,31 @@
   ],
   "release": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/5edafc4700a29580f87958a2e389642909b26087/README.md",
+  "aliases": [
+    "Bell halves",
+    "clean qubits",
+    "hidden permutation",
+    "loss of correspondence"
+  ],
+  "open_question": {
+    "text": "With no encoder and a fixed positive mean number of replacements, what is the optimal limiting two-way distillation yield per anonymous batch?",
+    "evidence": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/5edafc4700a29580f87958a2e389642909b26087/README.md#L13-L23"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Shuffled-Qubit-Purity-Threshold.json",
+      "evidence": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/5edafc4700a29580f87958a2e389642909b26087/README.md#L11-L11"
+    }
+  ],
+  "referenced_by": [
+    "projects/Shuffled-Qubit-Purity-Threshold.json"
+  ],
   "sisters": "sisters/shuffled-spin-purity.json",
+  "joint_result": {
+    "text": "A two-level recovery on a polarized spin yields a positive distillation rate above the clean-qubit threshold.",
+    "evidence": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/5edafc4700a29580f87958a2e389642909b26087/README.md#L9-L11"
+  },
   "map": [
     "map/symmetry-information.json"
   ]

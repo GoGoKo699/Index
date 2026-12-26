@@ -19,6 +19,14 @@
   ],
   "release": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/blob/1ac6b9d042626170875ba58749df997a0e0001fc/README.md",
+  "aliases": [
+    "anonymous pairs",
+    "modular counting"
+  ],
+  "scope": {
+    "text": "For any fixed finite quantum Bell experiment, fixed-modulus outcome counters asymptotically retain the full histograms’ distance from locality after pair labels are lost.",
+    "evidence": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/blob/1ac6b9d042626170875ba58749df997a0e0001fc/README.md#L3-L3"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

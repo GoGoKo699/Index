@@ -23,5 +23,12 @@
     "source copies"
   ],
   "release": "https://github.com/GoGoKo699/Universal-Quantum-Work/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Universal-Quantum-Work/blob/3fb8e9dca2eaec4c1ab449323820c2f97251c15b/README.md"
+  "readme": "https://github.com/GoGoKo699/Universal-Quantum-Work/blob/3fb8e9dca2eaec4c1ab449323820c2f97251c15b/README.md",
+  "aliases": [
+    "thermal operations"
+  ],
+  "scope": {
+    "text": "For independent identical inputs with finite relative entropy to equilibrium, source-independent thermal operations attain the free-energy work rate under a known discrete Hamiltonian with finite partition function.",
+    "evidence": "https://github.com/GoGoKo699/Universal-Quantum-Work/blob/3fb8e9dca2eaec4c1ab449323820c2f97251c15b/README.md#L3-L12"
+  }
 }

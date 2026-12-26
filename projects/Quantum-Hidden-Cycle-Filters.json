@@ -22,5 +22,13 @@
     "operator norm"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Hidden-Cycle-Filters/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Hidden-Cycle-Filters/blob/cd9237e7f9c37372171dfa3f23f57ad679b0f7ba/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Hidden-Cycle-Filters/blob/cd9237e7f9c37372171dfa3f23f57ad679b0f7ba/README.md",
+  "aliases": [
+    "biased random walk",
+    "block encoding"
+  ],
+  "scope": {
+    "text": "At small constant error on large hidden cycles, implementing t random-walk steps takes order √t permutation calls for unbiased motion and order of the drift distance once it dominates diffusion.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Cycle-Filters/blob/cd9237e7f9c37372171dfa3f23f57ad679b0f7ba/README.md#L3-L9"
+  }
 }

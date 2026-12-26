@@ -18,6 +18,17 @@
   ],
   "release": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/bc62cfb575f7c6e37e7970843ceece593f110800/README.md",
+  "aliases": [
+    "local channels",
+    "thermal fixed point"
+  ],
+  "scope": {
+    "text": "For generic two-body qubit Hamiltonians on a fixed finite connected graph, only identity on a proper subsystem exactly preserves the Gibbs state at finite nonzero inverse temperature.",
+    "evidence": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/bc62cfb575f7c6e37e7970843ceece593f110800/README.md#L3-L5"
+  },
+  "referenced_by": [
+    "projects/Gibbs-Cancellation-Obstruction.json"
+  ],
   "map": [
     "map/local-targets.json"
   ]

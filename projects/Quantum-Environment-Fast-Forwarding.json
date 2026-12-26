@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Environment-Fast-Forwarding/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Environment-Fast-Forwarding/blob/60ca3029ce64f8d7d9d7b4fe2c081c33d3e82158/README.md",
-  "sisters": "sisters/reflection-field.json"
+  "aliases": [
+    "dephasing environment"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Dephasing-Threshold.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Environment-Fast-Forwarding/blob/60ca3029ce64f8d7d9d7b4fe2c081c33d3e82158/README.md#L7-L7"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Dephasing-Threshold.json"
+  ],
+  "sisters": "sisters/reflection-field.json",
+  "joint_result": {
+    "text": "The coherent field obeys the same hierarchy using a dark-port measurement for two reflections and a modified leaf coupling for three.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Environment-Fast-Forwarding/blob/60ca3029ce64f8d7d9d7b4fe2c081c33d3e82158/README.md#L5-L7"
+  }
 }

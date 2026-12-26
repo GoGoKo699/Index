@@ -24,5 +24,27 @@
   ],
   "release": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/8e7e968afd0d9c60cc23e41010fa63e69525e360/README.md",
-  "sisters": "sisters/equal-span-phase-return.json"
+  "aliases": [
+    "charge span",
+    "phase token"
+  ],
+  "open_question": {
+    "text": "As signal count and reference charge span grow equally with no wrong labels allowed, does the ratio of optimal exact-return to disposable abstention tend to one?",
+    "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/8e7e968afd0d9c60cc23e41010fa63e69525e360/README.md#L18-L26"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Heralded-Phase-Reference.json",
+      "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/8e7e968afd0d9c60cc23e41010fa63e69525e360/README.md#L26-L26"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Heralded-Phase-Reference.json"
+  ],
+  "sisters": "sisters/equal-span-phase-return.json",
+  "joint_result": {
+    "text": "Bounds disposable failure for every token and identifies a profile attaining the optimal order for even and odd n.",
+    "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/8e7e968afd0d9c60cc23e41010fa63e69525e360/README.md#L18-L28"
+  }
 }

@@ -22,5 +22,13 @@
     "two temporal quantum memory caps"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Bargmann-Memory/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Bargmann-Memory/blob/967a0486668fa5a986cd8de27d85463630f92cce/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Bargmann-Memory/blob/967a0486668fa5a986cd8de27d85463630f92cce/README.md",
+  "aliases": [
+    "cyclic overlap",
+    "relative orientation"
+  ],
+  "scope": {
+    "text": "For ordered triples of states with a common imaginary triple trace and resets between triples, the optimal sample order depends on the sum of coherent qubits retained across the two gaps.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bargmann-Memory/blob/967a0486668fa5a986cd8de27d85463630f92cce/README.md#L5-L17"
+  }
 }

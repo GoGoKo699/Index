@@ -18,5 +18,13 @@
     "training copies"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Conditional-Learning/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Conditional-Learning/blob/90bbe9cfcfe4f4b0d5541d77524f66115b2fbf66/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Conditional-Learning/blob/90bbe9cfcfe4f4b0d5541d77524f66115b2fbf66/README.md",
+  "aliases": [
+    "postmeasurement state",
+    "stabilizer prediction"
+  ],
+  "scope": {
+    "text": "After n public commuting Pauli measurements on a fresh stabilizer copy, n plus a logarithmic failure allowance and three extra training copies suffice to herald the exact residual state.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Conditional-Learning/blob/90bbe9cfcfe4f4b0d5541d77524f66115b2fbf66/README.md#L5-L10"
+  }
 }

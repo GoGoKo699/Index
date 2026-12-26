@@ -16,5 +16,13 @@
     "pure-state dynamics"
   ],
   "release": "https://github.com/GoGoKo699/Entanglement-Trajectories/releases/tag/freeze-2026-09-07",
-  "readme": "https://github.com/GoGoKo699/Entanglement-Trajectories/blob/f2a2a69dd236efa1f6516b8664d55e5ce70d4e8c/README.md"
+  "readme": "https://github.com/GoGoKo699/Entanglement-Trajectories/blob/f2a2a69dd236efa1f6516b8664d55e5ce70d4e8c/README.md",
+  "aliases": [
+    "Schmidt spectrum",
+    "spectral redistribution"
+  ],
+  "scope": {
+    "text": "Across the tested pure-state dynamics at a fixed bipartition, several entanglement metrics share a dominant mode while differing locally along the same Schmidt-spectrum path.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Trajectories/blob/f2a2a69dd236efa1f6516b8664d55e5ce70d4e8c/README.md#L14-L16"
+  }
 }

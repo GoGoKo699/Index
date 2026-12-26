@@ -24,7 +24,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Learning-Under-Drift/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Learning-Under-Drift/blob/2c0131e308fec54358bd5b646b69b444f4413905/README.md",
+  "aliases": [
+    "two sample measurements"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Entanglement-Assisted-Swap-Test.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Under-Drift/blob/2c0131e308fec54358bd5b646b69b444f4413905/README.md#L34-L34"
+    }
+  ],
+  "referenced_by": [
+    "projects/Entanglement-Assisted-Swap-Test.json"
+  ],
   "sisters": "sisters/distributed-two-specimen-drift-learning.json",
+  "joint_result": {
+    "text": "Optimizes prediction when the older specimen is measured and exhibits a strict advantage for retaining both coherently at fixed age two and under hidden refreshes.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Under-Drift/blob/2c0131e308fec54358bd5b646b69b444f4413905/README.md#L32-L36"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

@@ -22,5 +22,13 @@
     "shots"
   ],
   "release": "https://github.com/GoGoKo699/Boundary-Population-Hamiltonian-Learning/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Boundary-Population-Hamiltonian-Learning/blob/05cd73490c52bc2cb8ec508387b2152c7a90cefd/README.md"
+  "readme": "https://github.com/GoGoKo699/Boundary-Population-Hamiltonian-Learning/blob/05cd73490c52bc2cb8ec508387b2152c7a90cefd/README.md",
+  "aliases": [
+    "inverse spectral problem",
+    "return probability"
+  ],
+  "scope": {
+    "text": "Endpoint return probabilities before and after one known nonzero energy shift identify the coupling magnitudes and relative site energies of every finite irreducible real chain.",
+    "evidence": "https://github.com/GoGoKo699/Boundary-Population-Hamiltonian-Learning/blob/05cd73490c52bc2cb8ec508387b2152c7a90cefd/README.md#L3-L8"
+  }
 }

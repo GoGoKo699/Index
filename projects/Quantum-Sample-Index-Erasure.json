@@ -9,6 +9,17 @@
   "focus": "Fidelity from coherent injection examples across all range sizes",
   "release": "https://github.com/GoGoKo699/Quantum-Sample-Index-Erasure/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Sample-Index-Erasure/blob/438bd34d67e7c50a29ae84e854896c63146aafbe/README.md",
+  "aliases": [
+    "quantum examples"
+  ],
+  "scope": {
+    "text": "For an injection missing one range value, recovering half the fidelity deficit of the uniform guess requires copies proportional to the number of addresses.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Sample-Index-Erasure/blob/438bd34d67e7c50a29ae84e854896c63146aafbe/README.md#L3-L8"
+  },
+  "open_question": {
+    "text": "For index erasure from copies of quantum examples of an injection, what is the sharp copy requirement as the allowed error tends to zero?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Sample-Index-Erasure/blob/438bd34d67e7c50a29ae84e854896c63146aafbe/README.md#L92-L92"
+  },
   "map": [
     "map/operator-encodings.json"
   ]

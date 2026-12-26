@@ -21,7 +21,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold/blob/3938c5c482630a409e55c0846d99c3eeecf8d028/README.md",
+  "aliases": [
+    "stabilizer learning"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Qudit-Stabilizer-Learning-Cost.json",
+      "evidence": "https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold/blob/3938c5c482630a409e55c0846d99c3eeecf8d028/README.md#L37-L37"
+    }
+  ],
+  "referenced_by": [
+    "projects/Qudit-Stabilizer-Learning-Cost.json"
+  ],
   "sisters": "sisters/primitive-stabilizer-extraction.json",
+  "joint_result": {
+    "text": "At local dimension eight with a free maximal isotropic module and at least five qudits, proves that five copies are necessary and sufficient for positive-probability primitive extraction.",
+    "evidence": "https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold/blob/3938c5c482630a409e55c0846d99c3eeecf8d028/README.md#L24-L35"
+  },
   "map": [
     "map/collective-processing.json"
   ]

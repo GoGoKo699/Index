@@ -23,5 +23,12 @@
     "visibility"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Paired-Ramsey-Calibration/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Paired-Ramsey-Calibration/blob/1cdf05bacaacc90f0f9b834e521cbb2035032618/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Paired-Ramsey-Calibration/blob/1cdf05bacaacc90f0f9b834e521cbb2035032618/README.md",
+  "aliases": [
+    "rotation angle"
+  ],
+  "scope": {
+    "text": "Two binary shots per stable preparation and readout window permit rotation-angle identification despite arbitrary changes between pairs.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Paired-Ramsey-Calibration/blob/1cdf05bacaacc90f0f9b834e521cbb2035032618/README.md#L3-L11"
+  }
 }

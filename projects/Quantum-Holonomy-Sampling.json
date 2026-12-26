@@ -21,7 +21,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Holonomy-Sampling/releases/tag/v1.4.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Holonomy-Sampling/blob/dce62110af50c8c8f714a4864e1d987dae3db057/README.md",
+  "aliases": [
+    "geometric phase"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Fidelity-Coherence.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Holonomy-Sampling/blob/dce62110af50c8c8f714a4864e1d987dae3db057/README.md#L26-L26"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Fidelity-Coherence.json"
+  ],
   "sisters": "sisters/holonomy-fidelity.json",
+  "joint_result": {
+    "text": "Proves the phase-specific tradeoff with an inverse-cube saving in total copies as the coherent run cap grows up to the inverse squared overlap scale.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Holonomy-Sampling/blob/dce62110af50c8c8f714a4864e1d987dae3db057/README.md#L17-L26"
+  },
   "map": [
     "map/collective-processing.json"
   ]

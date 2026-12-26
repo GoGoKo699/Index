@@ -8,5 +8,16 @@
   ],
   "focus": "Compile a coherent Boolean oracle from uneven IID classical stream without learning address frequencies.",
   "release": "https://github.com/GoGoKo699/Quantum-Stream-Flattening/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Stream-Flattening/blob/178712d3bd71b21f9d46a18d17c1ca741a01cc90/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Stream-Flattening/blob/178712d3bd71b21f9d46a18d17c1ca741a01cc90/README.md",
+  "aliases": [
+    "oracle simulation"
+  ],
+  "scope": {
+    "text": "Independent Boolean examples with unknown address probabilities at least b allow coherent oracle access using O(1/(bε)) samples at unhalved diamond error ε.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Stream-Flattening/blob/178712d3bd71b21f9d46a18d17c1ca741a01cc90/README.md#L3-L9"
+  },
+  "open_question": {
+    "text": "For an independent Boolean stream with unknown address probabilities bounded below by b, how does optimal sample cost depend on diamond error for one coherent oracle call?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Stream-Flattening/blob/178712d3bd71b21f9d46a18d17c1ca741a01cc90/README.md#L5-L13"
+  }
 }

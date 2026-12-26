@@ -1,8 +1,14 @@
 {
   "topic": "Imaging timing and finite calibration",
+  "shared": "A moving source pair combines Brownian centroid motion, independent unknown jitter, known photon times and finitely many point-source calibration samples.",
+  "boundary": "Closely spaced photons suppress common motion. Calibration can estimate the jitter variance but cannot remove independent physical displacements.",
   "members": {
-    "projects/Quantum-Imaging-Calibration.json": "Imaging with nuisance calibration",
-    "projects/Quantum-Imaging-Timing.json": "Temporal scheduling for imaging resolution"
+    "projects/Quantum-Imaging-Calibration.json": "The static jitter model charges the calibration source and distinguishes its four-outcome receiver from the general joint mode-resolving construction.",
+    "projects/Quantum-Imaging-Timing.json": "The schedule-dependent proof incorporates both noises and a finite calibration budget into the Brownian timing model."
+  },
+  "evidence": {
+    "projects/Quantum-Imaging-Calibration.json": "https://github.com/GoGoKo699/Quantum-Imaging-Calibration/blob/d9087c70d4b1a9f7e8dcca631ccac922d9879a3e/README.md#L7-L11",
+    "projects/Quantum-Imaging-Timing.json": "https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/README.md#L3-L7"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Imaging-Calibration/blob/d9087c70d4b1a9f7e8dcca631ccac922d9879a3e/README.md": [

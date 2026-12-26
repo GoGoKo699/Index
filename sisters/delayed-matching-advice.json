@@ -1,8 +1,14 @@
 {
   "topic": "One early bit for delayed entanglement routing",
+  "shared": "Before compressing six labeled links, a hub learns one bit about which of six equally likely pairings will be requested.",
+  "boundary": "The advice describes a future demand. This differs from revealing a hidden association of existing links, and the optimum with unrestricted late readout and one qubit remains open.",
   "members": {
-    "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
-    "projects/Entanglement-Matching-Metadata.json": "Distillation with persistent unknown matching and paid feedback"
+    "projects/Delayed-Entanglement-Routing.json": "Proves exact mean fidelity 5/8 without quantum memory and attains about 0.711294 with one qubit, optimal for binary projective readout and Pauli corrections.",
+    "projects/Entanglement-Matching-Metadata.json": "Distinguishes early demand information from link metadata and bounds the unrestricted one-qubit routing fidelity by 0.730589305."
+  },
+  "evidence": {
+    "projects/Delayed-Entanglement-Routing.json": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/41a0070954c6261619165f65bd70801c59afe155/README.md#L44-L58",
+    "projects/Entanglement-Matching-Metadata.json": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/8a6a9f7236902dcf9b8150da342ef7ae09b62140/README.md#L49-L49"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/41a0070954c6261619165f65bd70801c59afe155/README.md": [

@@ -25,7 +25,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Tree-Phase-Compilation/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Tree-Phase-Compilation/blob/f9eef554ca745d706126c68263c9e7a761baf9b0/README.md",
+  "aliases": [
+    "collective phase gates"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Distributed-Addressed-Phases.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Tree-Phase-Compilation/blob/f9eef554ca745d706126c68263c9e7a761baf9b0/README.md#L22-L22"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Distributed-Addressed-Phases.json"
+  ],
   "sisters": "sisters/fused-addressed-collective-phases.json",
+  "joint_result": {
+    "text": "Gives a fused compiler using three link CNOTs per edge for one-bit addresses and the exact 6, 7, 6 profile on a four-module path for two bits.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tree-Phase-Compilation/blob/f9eef554ca745d706126c68263c9e7a761baf9b0/README.md#L20-L22"
+  },
   "map": [
     "map/physical-realization.json"
   ]

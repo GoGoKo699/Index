@@ -1,8 +1,14 @@
 {
   "topic": "Detector calibration and logical majority failure",
+  "shared": "In a rectangular Shor block, six noisy pair comparisons on four consecutive rows support detector calibration and estimation of logical majority failure.",
+  "boundary": "For row length u², fault bound 1/u, B the least odd integer at least exp(5u) and small ρ with detector flip rates between ρ/2 and ρ, calibration still leaves a global sign ambiguity. The 6u true first-row site labels are a per-shot allowance.",
   "members": {
-    "projects/Logical-Error-Calibration-Threshold.json": "Logical error estimation",
-    "projects/Syndrome-Readout-Self-Calibration.json": "Self-calibrate both directional face-detector assignment rates from ordinary single-round 3D stabilizer toric-code syndrome records."
+    "projects/Logical-Error-Calibration-Threshold.json": "For additive error 1/8 and success 2/3, the logarithm of the minimax shot count scales as u log u + Bρ³, so at ρ = B^(−1/4) even known rates require exponentially many shots in B^(1/4).",
+    "projects/Syndrome-Readout-Self-Calibration.json": "Uses four-row comparison cycles to identify detector contrasts for unbiased inputs and bounds input-weighted errors in the biased case."
+  },
+  "evidence": {
+    "projects/Logical-Error-Calibration-Threshold.json": "https://github.com/GoGoKo699/Logical-Error-Calibration-Threshold/blob/d5ef8ce7acfeaf32cdc97c4376fb112ad22bd39a/README.md#L9-L17",
+    "projects/Syndrome-Readout-Self-Calibration.json": "https://github.com/GoGoKo699/Syndrome-Readout-Self-Calibration/blob/c21b043b7ae90470a3388212e7b64d49693cf38e/README.md#L14-L24"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Logical-Error-Calibration-Threshold/blob/d5ef8ce7acfeaf32cdc97c4376fb112ad22bd39a/README.md": [
@@ -11,5 +17,6 @@
     "https://github.com/GoGoKo699/Syndrome-Readout-Self-Calibration/blob/c21b043b7ae90470a3388212e7b64d49693cf38e/README.md": [
       "projects/Logical-Error-Calibration-Threshold.json"
     ]
-  }
+  },
+  "comparison": "comparisons/noisy-shor-comparisons.json"
 }

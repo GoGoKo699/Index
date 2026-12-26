@@ -24,5 +24,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Flux-Observability/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Flux-Observability/blob/88bb1d0f954af38544eeea67be53e771c924f20e/README.md",
-  "sisters": "sisters/two-loop-site-readout-drive-cost.json"
+  "aliases": [
+    "magnetic flux readout"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Holonomy-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Flux-Observability/blob/88bb1d0f954af38544eeea67be53e771c924f20e/README.md#L28-L28"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Holonomy-Readout.json"
+  ],
+  "sisters": "sisters/two-loop-site-readout-drive-cost.json",
+  "joint_result": {
+    "text": "A sitewise drive of rescaled peak π attains the clean inverse-eighth-power shot law for site-only readout.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Flux-Observability/blob/88bb1d0f954af38544eeea67be53e771c924f20e/README.md#L26-L28"
+  }
 }

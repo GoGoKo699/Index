@@ -19,5 +19,12 @@
     "oracle calls"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Search-Memory-Laws/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Search-Memory-Laws/blob/cb9cffdffbdf18bf6e2c75ff52236a09e4557c34/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Search-Memory-Laws/blob/cb9cffdffbdf18bf6e2c75ff52236a09e4557c34/README.md",
+  "aliases": [
+    "correlated faults"
+  ],
+  "scope": {
+    "text": "For at most one mark and a hidden switching oracle, the model distinguishes elapsed slots from paid calls because idling advances the fault process.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Search-Memory-Laws/blob/cb9cffdffbdf18bf6e2c75ff52236a09e4557c34/README.md#L3-L5"
+  }
 }

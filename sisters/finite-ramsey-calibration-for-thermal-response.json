@@ -1,8 +1,14 @@
 {
   "topic": "Finite-band KMS phase prediction",
+  "shared": "Known finite bandwidth and a positive observation-time cap allow thermal response inference through short-time cosine moments.",
+  "boundary": "Two measurements on a Gibbs copy provide an equilibrium autocorrelation. Free Ramsey trials require extracting moments from a decay exponent before predicting a contact phase.",
   "members": {
-    "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
-    "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions"
+    "projects/Thermal-Fisher-Time-Resolution.json": "Obtains the finite-band minimax law for Gibbs Fisher information and relates its approximation method to Ramsey phase prediction.",
+    "projects/Thermal-Markovian-Resolution.json": "Proves the minimax shot law for a one-contact thermal response phase using positive oscillator spectra and a constructive Ramsey estimator."
+  },
+  "evidence": {
+    "projects/Thermal-Fisher-Time-Resolution.json": "https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution/blob/1c09505ff829480a642a1b613429b8d97855a44a/README.md#L3-L30",
+    "projects/Thermal-Markovian-Resolution.json": "https://github.com/GoGoKo699/Thermal-Markovian-Resolution/blob/4d99fd5f80931b287d87cfd604d3d89f049d4b08/README.md#L30-L41"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution/blob/1c09505ff829480a642a1b613429b8d97855a44a/README.md": [

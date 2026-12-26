@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/98a8b51bf8812204855bdc196740adb29e149c74/README.md",
-  "sisters": "sisters/five-qubit-partial-syndrome-feedback.json"
+  "aliases": [
+    "incomplete syndrome"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Syndrome-Covering-Radius.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/98a8b51bf8812204855bdc196740adb29e149c74/README.md#L40-L40"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Syndrome-Covering-Radius.json"
+  ],
+  "sisters": "sisters/five-qubit-partial-syndrome-feedback.json",
+  "joint_result": {
+    "text": "Shows how a gauge bit and joint recovery can identify the persistent sign and gives the resulting multi-round infidelity bounds for each layout.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/98a8b51bf8812204855bdc196740adb29e149c74/README.md#L28-L40"
+  }
 }

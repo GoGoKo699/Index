@@ -19,5 +19,13 @@
     "gradient reward"
   ],
   "release": "https://github.com/GoGoKo699/Clifford-Gradient-Alignment/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Clifford-Gradient-Alignment/blob/d2dd3f6b319d806e6925caff6a4d50595e73f58e/README.md"
+  "readme": "https://github.com/GoGoKo699/Clifford-Gradient-Alignment/blob/d2dd3f6b319d806e6925caff6a4d50595e73f58e/README.md",
+  "aliases": [
+    "Hamiltonian preconditioning",
+    "variational circuit"
+  ],
+  "scope": {
+    "text": "Optimizing a reference-preserving Clifford for the initial energy gradient can be hard even when a commuting two-local Hamiltonian has a known product ground state.",
+    "evidence": "https://github.com/GoGoKo699/Clifford-Gradient-Alignment/blob/d2dd3f6b319d806e6925caff6a4d50595e73f58e/README.md#L3-L13"
+  }
 }

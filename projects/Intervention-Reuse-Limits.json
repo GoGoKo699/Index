@@ -17,5 +17,13 @@
     "persistent state count"
   ],
   "release": "https://github.com/GoGoKo699/Intervention-Reuse-Limits/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Intervention-Reuse-Limits/blob/248fc750096a6cf07b2d8fd1cdaa1390a0063d51/README.md"
+  "readme": "https://github.com/GoGoKo699/Intervention-Reuse-Limits/blob/248fc750096a6cf07b2d8fd1cdaa1390a0063d51/README.md",
+  "aliases": [
+    "hidden relaxation",
+    "kinetic model"
+  ],
+  "scope": {
+    "text": "For two interacting equilibrium switches under rapid control, retaining the leading hidden lag needs three Markov states and preserving equilibrium structure at finer accuracy needs four.",
+    "evidence": "https://github.com/GoGoKo699/Intervention-Reuse-Limits/blob/248fc750096a6cf07b2d8fd1cdaa1390a0063d51/README.md#L3-L13"
+  }
 }

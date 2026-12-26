@@ -19,6 +19,14 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/460c334da34c45a782ef8d581a03ab2fe07aa93a/README.md",
+  "aliases": [
+    "background bursts",
+    "target detection"
+  ],
+  "scope": {
+    "text": "In the low photon-density limit with unknown common phase, a total background photon cap preserves exponential reliability while a mean bound alone permits only inverse-energy guarantees.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/460c334da34c45a782ef8d581a03ab2fe07aa93a/README.md#L3-L5"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

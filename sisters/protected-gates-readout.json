@@ -1,9 +1,16 @@
 {
   "topic": "Protected gates, syndrome readout and calibration",
+  "shared": "An odd-distance rotated planar surface code supports logical gates, syndrome readout and calibration of coherent drift.",
+  "boundary": "Learning unknown rotation signs, reversing a known unitary after syndrome measurement and maintaining a gate rate through unknown fault times impose distinct conditions.",
   "members": {
-    "projects/Coherent-Syndrome-Calibration.json": "Coherent-error calibration through a code's native syndrome",
-    "projects/Error-Transparent-Locality.json": "Error-transparent protected logical gates",
-    "projects/Syndrome-Reversibility-Distance.json": "Logical disclosure from syndrome readout"
+    "projects/Coherent-Syndrome-Calibration.json": "Shows that d trusted signed Z pulse sites along a shortest logical string suffice and are necessary to resolve the missing sign on a distance-d patch.",
+    "projects/Error-Transparent-Locality.json": "For logical Z transparent to two Pauli faults, proves native interaction order at least d + 6 at odd distance d of five or more, with equality at five and seven.",
+    "projects/Syndrome-Reversibility-Distance.json": "Shows every known product unitary on the odd rotated patch is exactly reversible after measurement of the original syndrome."
+  },
+  "evidence": {
+    "projects/Coherent-Syndrome-Calibration.json": "https://github.com/GoGoKo699/Coherent-Syndrome-Calibration/blob/851fa857d6655d0f87fa5383bca511705d231ec6/README.md#L3-L5",
+    "projects/Error-Transparent-Locality.json": "https://github.com/GoGoKo699/Error-Transparent-Locality/blob/24d3cb3d72d37340608c6f73772f0f61707386d8/README.md#L15-L17",
+    "projects/Syndrome-Reversibility-Distance.json": "https://github.com/GoGoKo699/Syndrome-Reversibility-Distance/blob/84b234427728419c36ba466c2a72fd8858c630ef/README.md#L15-L15"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Coherent-Syndrome-Calibration/blob/851fa857d6655d0f87fa5383bca511705d231ec6/README.md": [

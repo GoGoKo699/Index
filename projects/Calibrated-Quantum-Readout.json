@@ -21,7 +21,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Calibrated-Quantum-Readout/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Calibrated-Quantum-Readout/blob/d78e32a44cd99de01d00e38e8d65d0ddfc0e908b/README.md",
+  "aliases": [
+    "measurement calibration"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Readout-Rank-Threshold.json",
+      "evidence": "https://github.com/GoGoKo699/Calibrated-Quantum-Readout/blob/d78e32a44cd99de01d00e38e8d65d0ddfc0e908b/README.md#L33-L33"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Readout-Rank-Threshold.json"
+  ],
   "sisters": "sisters/calibration-coherent-readout.json",
+  "joint_result": {
+    "text": "Accounts for paid eigenbasis calibration and bounds every classically adaptive single-copy protocol by one quarter.",
+    "evidence": "https://github.com/GoGoKo699/Calibrated-Quantum-Readout/blob/d78e32a44cd99de01d00e38e8d65d0ddfc0e908b/README.md#L31-L41"
+  },
   "map": [
     "map/fixed-readouts.json"
   ]

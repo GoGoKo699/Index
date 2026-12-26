@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/98bf428f1f2c7888380883fd41e951f7243fc42b/README.md",
-  "sisters": "sisters/trine-flag-capacity-with-paid-memory.json"
+  "aliases": [
+    "trine states"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Trine-Flag-Capacity.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/98bf428f1f2c7888380883fd41e951f7243fc42b/README.md#L32-L32"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Trine-Flag-Capacity.json"
+  ],
+  "sisters": "sisters/trine-flag-capacity-with-paid-memory.json",
+  "joint_result": {
+    "text": "For independent phase errors with nonorthogonal pure flags, a measurement and residual-state compression attain the exact capacity curve.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/98bf428f1f2c7888380883fd41e951f7243fc42b/README.md#L3-L17"
+  }
 }

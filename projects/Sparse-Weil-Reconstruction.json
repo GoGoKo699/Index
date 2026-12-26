@@ -16,5 +16,9 @@
     "cardinality samples"
   ],
   "release": "https://github.com/GoGoKo699/Sparse-Weil-Reconstruction/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Sparse-Weil-Reconstruction/blob/6af1409cfda98c0da015b987c976403801f1c7ac/README.md"
+  "readme": "https://github.com/GoGoKo699/Sparse-Weil-Reconstruction/blob/6af1409cfda98c0da015b987c976403801f1c7ac/README.md",
+  "scope": {
+    "text": "Scope",
+    "evidence": "https://github.com/GoGoKo699/Sparse-Weil-Reconstruction/blob/6af1409cfda98c0da015b987c976403801f1c7ac/README.md#L185-L203"
+  }
 }

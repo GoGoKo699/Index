@@ -24,5 +24,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Spontaneous-Emission-Record-Cost/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Spontaneous-Emission-Record-Cost/blob/d01e561fd1844a2b1c85055959bc0e2775e56afe/README.md",
-  "sisters": "sisters/first-emission-exact-feedback.json"
+  "aliases": [
+    "photon counting feedback"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Fluorescence-Interference-Codes.json",
+      "evidence": "https://github.com/GoGoKo699/Spontaneous-Emission-Record-Cost/blob/d01e561fd1844a2b1c85055959bc0e2775e56afe/README.md#L20-L20"
+    }
+  ],
+  "referenced_by": [
+    "projects/Fluorescence-Interference-Codes.json"
+  ],
+  "sisters": "sisters/first-emission-exact-feedback.json",
+  "joint_result": {
+    "text": "Uses site labels for the affine two-hole code and quantifies the fidelity loss when sending only a three-bit combination of both addresses.",
+    "evidence": "https://github.com/GoGoKo699/Spontaneous-Emission-Record-Cost/blob/d01e561fd1844a2b1c85055959bc0e2775e56afe/README.md#L18-L20"
+  }
 }

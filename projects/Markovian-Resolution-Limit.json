@@ -21,5 +21,23 @@
   ],
   "release": "https://github.com/GoGoKo699/Markovian-Resolution-Limit/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/70752f3c606d7acc63ce8a83a3a3ad9a0099b8c4/README.md",
-  "sisters": "sisters/noise-control.json"
+  "aliases": [
+    "Markovian noise"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Noise-Rate-Activated-Sensing.json",
+      "evidence": "https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/70752f3c606d7acc63ce8a83a3a3ad9a0099b8c4/README.md#L5-L5"
+    }
+  ],
+  "referenced_by": [
+    "projects/Autonomous-Markovian-Noise.json",
+    "projects/Noise-Rate-Activated-Sensing.json"
+  ],
+  "sisters": "sisters/noise-control.json",
+  "joint_result": {
+    "text": "With fixed coupling, cell duration h and n cells, proves worst-case squared risk of order 1/(h²(n + m²)) with at most m interior contacts and at most n − 1 contacts overall.",
+    "evidence": "https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/70752f3c606d7acc63ce8a83a3a3ad9a0099b8c4/README.md#L88-L88"
+  }
 }

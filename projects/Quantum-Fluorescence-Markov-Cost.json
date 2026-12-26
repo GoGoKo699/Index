@@ -24,7 +24,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/580e9cdae2f4ce23fe3589897c292e1b95887956/README.md",
+  "aliases": [
+    "binned waiting times",
+    "elapsed gaps"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Waiting-Time-Aliasing.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/580e9cdae2f4ce23fe3589897c292e1b95887956/README.md#L21-L21"
+    }
+  ],
+  "referenced_by": [
+    "projects/Classical-Cost-of-Quantum-Clicks.json",
+    "projects/Quantum-Waiting-Time-Aliasing.json"
+  ],
   "sisters": "sisters/full-period-fluorescence-gap-aliasing.json",
+  "joint_result": {
+    "text": "Shows that full-period bins need at most four states without dark counts, even along a family with diverging exact timestamp cost.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/580e9cdae2f4ce23fe3589897c292e1b95887956/README.md#L17-L21"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

@@ -22,5 +22,13 @@
     "mode rotations"
   ],
   "release": "https://github.com/GoGoKo699/Boundary-Calibration-Thermometry/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Boundary-Calibration-Thermometry/blob/6491b861d1796c815f7c8f59f5dc367d9f91a4a3/README.md"
+  "readme": "https://github.com/GoGoKo699/Boundary-Calibration-Thermometry/blob/6491b861d1796c815f7c8f59f5dc367d9f91a4a3/README.md",
+  "aliases": [
+    "absolute temperature",
+    "nuisance coupling"
+  ],
+  "scope": {
+    "text": "A trusted end-site potential provides an absolute temperature reference for a free-fermion chain whose unknown coupling otherwise enters the bulk signal through a ratio.",
+    "evidence": "https://github.com/GoGoKo699/Boundary-Calibration-Thermometry/blob/6491b861d1796c815f7c8f59f5dc367d9f91a4a3/README.md#L3-L5"
+  }
 }

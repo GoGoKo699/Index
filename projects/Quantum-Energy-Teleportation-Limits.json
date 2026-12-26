@@ -21,5 +21,17 @@
     "measurement information"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits/blob/9aefb9de09f7147a367b108c14f7a7e990787ba3/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits/blob/9aefb9de09f7147a367b108c14f7a7e990787ba3/README.md",
+  "aliases": [
+    "critical Ising model",
+    "remote energy extraction"
+  ],
+  "scope": {
+    "text": "For arbitrary local instruments and outcome-dependent channels, bounds the energy response through local excitation stiffness and proves eventual optimality of Hotta’s one-site protocol in the critical Ising chain.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits/blob/9aefb9de09f7147a367b108c14f7a7e990787ba3/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "At what separation does Hotta’s protocol first attain the exact one-site energy-transfer optimum in the critical Ising model?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits/blob/9aefb9de09f7147a367b108c14f7a7e990787ba3/README.md#L74-L76"
+  }
 }

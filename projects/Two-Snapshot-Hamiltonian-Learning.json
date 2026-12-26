@@ -24,7 +24,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/51d81d11e6b2ab4201369543d9d68c6c430d45ea/README.md",
+  "aliases": [
+    "state preparation and measurement errors"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Noise-Limited-Hamiltonian-Learning.json",
+      "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/51d81d11e6b2ab4201369543d9d68c6c430d45ea/README.md#L14-L14"
+    }
+  ],
+  "referenced_by": [
+    "projects/Noise-Limited-Hamiltonian-Learning.json"
+  ],
   "sisters": "sisters/two-snapshot-fixed-patch-spam.json",
+  "joint_result": {
+    "text": "Under confinement and an invertible compressed prefix, a matrix quotient cancels the prefix and preparation gains, and a positive Gram singular gap identifies readout ratios.",
+    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/51d81d11e6b2ab4201369543d9d68c6c430d45ea/README.md#L14-L14"
+  },
   "map": [
     "map/reversible-access.json"
   ]

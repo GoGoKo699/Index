@@ -22,5 +22,17 @@
     "retained Choi halves"
   ],
   "release": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md"
+  "readme": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md",
+  "aliases": [
+    "channel discrimination",
+    "Choi spectrum"
+  ],
+  "scope": {
+    "text": "For a promised pair of unital channels in dimension 3n with unknown fixed input and output bases, the first nonzero worst-case testing advantage requires exactly 4n calls.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md#L3-L11"
+  },
+  "open_question": {
+    "text": "For the promised unital channel pair in dimension 3n, how many calls achieve constant confidence when both bases are arbitrary, fixed and unknown?",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md#L3-L11"
+  }
 }

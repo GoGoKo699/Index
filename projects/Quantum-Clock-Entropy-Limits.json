@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits/blob/09bda3c1e999cde0f9785e5f76230bfecaa8a005/README.md",
-  "sisters": "sisters/signed-clock-precision-hidden-restarts.json"
+  "aliases": [
+    "clock resets"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Clock-Restart-Limits.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits/blob/09bda3c1e999cde0f9785e5f76230bfecaa8a005/README.md#L62-L62"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Clock-Restart-Limits.json"
+  ],
+  "sisters": "sisters/signed-clock-precision-hidden-restarts.json",
+  "joint_result": {
+    "text": "An explicit qutrit improves precision by 5.326% over the optimal qubit at matched rate and budgets.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits/blob/09bda3c1e999cde0f9785e5f76230bfecaa8a005/README.md#L60-L62"
+  }
 }

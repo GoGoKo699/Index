@@ -20,5 +20,13 @@
     "reference QFI"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Design-Steering-Cost/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Design-Steering-Cost/blob/6090952cf498617ef0bbd2166659693079388c26/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Design-Steering-Cost/blob/6090952cf498617ef0bbd2166659693079388c26/README.md",
+  "aliases": [
+    "charge conservation",
+    "phase reference"
+  ],
+  "scope": {
+    "text": "To steer an exact pure-state 2-design from a maximally entangled pair of fixed total charge, the minimum reference Fisher information is four times dimension times the maximally mixed charge variance.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Design-Steering-Cost/blob/6090952cf498617ef0bbd2166659693079388c26/README.md#L3-L18"
+  }
 }

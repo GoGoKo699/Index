@@ -17,5 +17,12 @@
     "fault count"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Majority-Recovery/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Majority-Recovery/blob/412690a286713e8682f8febf71865c9300fef0c2/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Majority-Recovery/blob/412690a286713e8682f8febf71865c9300fef0c2/README.md",
+  "aliases": [
+    "orthogonal faults"
+  ],
+  "scope": {
+    "text": "With an exact majority of pure copies and entangled faults in the orthogonal complement, optimal worst-case recovery fidelity equals the qubit benchmark in every dimension.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Majority-Recovery/blob/412690a286713e8682f8febf71865c9300fef0c2/README.md#L5-L9"
+  }
 }

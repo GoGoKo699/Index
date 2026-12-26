@@ -8,5 +8,9 @@
   ],
   "focus": "BB84 Basis Information",
   "release": "https://github.com/GoGoKo699/BB84-Basis-Information/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/BB84-Basis-Information/blob/5ef6cc9fc14112d2465ddf16c82be465de5d700e/README.md"
+  "readme": "https://github.com/GoGoKo699/BB84-Basis-Information/blob/5ef6cc9fc14112d2465ddf16c82be465de5d700e/README.md",
+  "scope": {
+    "text": "Scope and resources",
+    "evidence": "https://github.com/GoGoKo699/BB84-Basis-Information/blob/5ef6cc9fc14112d2465ddf16c82be465de5d700e/README.md#L82-L88"
+  }
 }

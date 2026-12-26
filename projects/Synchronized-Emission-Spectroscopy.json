@@ -21,5 +21,12 @@
     "timestamp access"
   ],
   "release": "https://github.com/GoGoKo699/Synchronized-Emission-Spectroscopy/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Synchronized-Emission-Spectroscopy/blob/218bcfbf8a2e6940f8959e77853a23970fe987ad/README.md"
+  "readme": "https://github.com/GoGoKo699/Synchronized-Emission-Spectroscopy/blob/218bcfbf8a2e6940f8959e77853a23970fe987ad/README.md",
+  "aliases": [
+    "arrival times"
+  ],
+  "scope": {
+    "text": "Labeled exponential photons with fixed summed linewidth and line center retain all contrast experiments without a shared launch timestamp.",
+    "evidence": "https://github.com/GoGoKo699/Synchronized-Emission-Spectroscopy/blob/218bcfbf8a2e6940f8959e77853a23970fe987ad/README.md#L3-L5"
+  }
 }

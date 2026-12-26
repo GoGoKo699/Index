@@ -20,5 +20,17 @@
     "random layers"
   ],
   "release": "https://github.com/GoGoKo699/QAOA-Disorder-Relaxation/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/QAOA-Disorder-Relaxation/blob/10ef1c77484cd30cbbcbf0ce4e3b59a77707f086/README.md"
+  "readme": "https://github.com/GoGoKo699/QAOA-Disorder-Relaxation/blob/10ef1c77484cd30cbbcbf0ce4e3b59a77707f086/README.md",
+  "aliases": [
+    "first moment mixing",
+    "random Ising weights"
+  ],
+  "scope": {
+    "text": "On a random weighted star with all-plus input, independent uniform angles reproduce the Haar first moment in one layer while standard symmetric cost angles of bounded second moment fail at subquartic depth.",
+    "evidence": "https://github.com/GoGoKo699/QAOA-Disorder-Relaxation/blob/10ef1c77484cd30cbbcbf0ce4e3b59a77707f086/README.md#L7-L10"
+  },
+  "open_question": {
+    "text": "What is the optimal global first-moment mixing upper bound for random standard QAOA layers on the weighted star?",
+    "evidence": "https://github.com/GoGoKo699/QAOA-Disorder-Relaxation/blob/10ef1c77484cd30cbbcbf0ce4e3b59a77707f086/README.md#L35-L35"
+  }
 }

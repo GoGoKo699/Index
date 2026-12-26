@@ -19,6 +19,14 @@
   ],
   "release": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/blob/01a449ce9980dc717346f3aa6763f7eff7d4358f/README.md",
+  "aliases": [
+    "correlated samples",
+    "identity testing"
+  ],
+  "scope": {
+    "text": "With arbitrary correlations inside independent groups, retaining a balanced partition crossed by no group avoids the sample penalty of losing individual group labels.",
+    "evidence": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/blob/01a449ce9980dc717346f3aa6763f7eff7d4358f/README.md#L3-L5"
+  },
   "map": [
     "map/quantum-access.json"
   ]

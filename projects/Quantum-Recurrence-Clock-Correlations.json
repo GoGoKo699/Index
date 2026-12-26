@@ -24,5 +24,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Recurrence-Clock-Correlations/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Recurrence-Clock-Correlations/blob/a57411f7b8843a0de096ce9268237bb706c6ba3e/README.md",
-  "sisters": "sisters/rare-clock-repeats-near-revival.json"
+  "aliases": [
+    "return times"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-First-Detection-Cadence.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Clock-Correlations/blob/a57411f7b8843a0de096ce9268237bb706c6ba3e/README.md#L18-L18"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-First-Detection-Cadence.json"
+  ],
+  "sisters": "sisters/rare-clock-repeats-near-revival.json",
+  "joint_result": {
+    "text": "For the three-site ring with jitter amplitude ε, the mean first-return crossover occurs at a probe cap of order 1/(p ε²).",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Clock-Correlations/blob/a57411f7b8843a0de096ce9268237bb706c6ba3e/README.md#L7-L18"
+  }
 }

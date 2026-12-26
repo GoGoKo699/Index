@@ -24,5 +24,12 @@
     "private pairing"
   ],
   "release": "https://github.com/GoGoKo699/Random-Matching-Bilocality/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Random-Matching-Bilocality/blob/09ef2bcd0227799369180f8c641e93cad0419c04/README.md"
+  "readme": "https://github.com/GoGoKo699/Random-Matching-Bilocality/blob/09ef2bcd0227799369180f8c641e93cad0419c04/README.md",
+  "aliases": [
+    "entanglement swapping"
+  ],
+  "scope": {
+    "text": "Randomly pairing buffered links yields a finite-sample entanglement-swapping test against correlated source schedules when endpoint settings are fresh and records isolated.",
+    "evidence": "https://github.com/GoGoKo699/Random-Matching-Bilocality/blob/09ef2bcd0227799369180f8c641e93cad0419c04/README.md#L3-L7"
+  }
 }

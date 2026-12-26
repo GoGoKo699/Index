@@ -17,5 +17,13 @@
     "Hamiltonian bandwidth"
   ],
   "release": "https://github.com/GoGoKo699/Dephasing-Control-Geometry/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Dephasing-Control-Geometry/blob/d9c316b43b81253527b42a15f5ddac0687db05e9/README.md"
+  "readme": "https://github.com/GoGoKo699/Dephasing-Control-Geometry/blob/d9c316b43b81253527b42a15f5ddac0687db05e9/README.md",
+  "aliases": [
+    "population transfer",
+    "spectral width"
+  ],
+  "scope": {
+    "text": "With commuting Hermitian dephasing operators and bounded Hamiltonian spectral width, a shortest path between noise signatures determines the leading optimal transition error.",
+    "evidence": "https://github.com/GoGoKo699/Dephasing-Control-Geometry/blob/d9c316b43b81253527b42a15f5ddac0687db05e9/README.md#L3-L5"
+  }
 }

@@ -24,5 +24,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/b0523de1c73541fcea567529b5f06b1da5678bb1/README.md",
-  "sisters": "sisters/chirality-through-polarization-loss.json"
+  "aliases": [
+    "optical handedness"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Polarization-Loss-Coding.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/b0523de1c73541fcea567529b5f06b1da5678bb1/README.md#L29-L29"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Polarization-Loss-Coding.json"
+  ],
+  "sisters": "sisters/chirality-through-polarization-loss.json",
+  "joint_result": {
+    "text": "Compares receivers with identical survival masks and shows the advantage of retaining the two-survivor spin tag for deciding handedness.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/b0523de1c73541fcea567529b5f06b1da5678bb1/README.md#L27-L29"
+  }
 }

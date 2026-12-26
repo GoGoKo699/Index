@@ -22,7 +22,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/fe3f3eda654cbc657900373205bd7752f3b77602/README.md",
+  "aliases": [
+    "noisy quantum search"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Search-Noise-Clocks.json",
+      "evidence": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/fe3f3eda654cbc657900373205bd7752f3b77602/README.md#L15-L15"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Search-Noise-Clocks.json"
+  ],
   "sisters": "sisters/renewal-clock-bank-dephasing-search.json",
+  "joint_result": {
+    "text": "The joint search strategy parks coherence at risky ages and matches a lower bound that permits adaptive use of all bank outcomes.",
+    "evidence": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/fe3f3eda654cbc657900373205bd7752f3b77602/README.md#L13-L15"
+  },
   "map": [
     "map/noise-diagnostics.json"
   ]

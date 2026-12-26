@@ -23,5 +23,13 @@
     "disposable phase reference"
   ],
   "release": "https://github.com/GoGoKo699/Finite-Clock-Coherence-Testing/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Finite-Clock-Coherence-Testing/blob/7b0b496e2e43a3df2d0fe993967cf3ab4596761a/README.md"
+  "readme": "https://github.com/GoGoKo699/Finite-Clock-Coherence-Testing/blob/7b0b496e2e43a3df2d0fe993967cf3ab4596761a/README.md",
+  "aliases": [
+    "charge span",
+    "phase reference"
+  ],
+  "scope": {
+    "text": "With charge-conserving joint readout of a biased qubit source and a disposable aligned clock, recovering the full coherence-test exponent requires superlinear clock span in the copy count.",
+    "evidence": "https://github.com/GoGoKo699/Finite-Clock-Coherence-Testing/blob/7b0b496e2e43a3df2d0fe993967cf3ab4596761a/README.md#L3-L5"
+  }
 }

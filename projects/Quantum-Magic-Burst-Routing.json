@@ -22,7 +22,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Magic-Burst-Routing/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Magic-Burst-Routing/blob/74181396ec2353d4f9ae7b43244c4253ce1e0eb1/README.md",
+  "aliases": [
+    "magic state distillation"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Common-Mode-Magic-Distillation.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Burst-Routing/blob/74181396ec2353d4f9ae7b43244c4253ce1e0eb1/README.md#L33-L33"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Common-Mode-Magic-Distillation.json"
+  ],
   "sisters": "sisters/coherent-magic-burst-ties.json",
+  "joint_result": {
+    "text": "Extends the complementary-history checks to drifting phases and shows that four phase ties suffice for fifth-order suppression.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Burst-Routing/blob/74181396ec2353d4f9ae7b43244c4253ce1e0eb1/README.md#L31-L33"
+  },
   "map": [
     "map/physical-realization.json"
   ]

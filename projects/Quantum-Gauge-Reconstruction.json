@@ -25,5 +25,13 @@
     "precision"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Gauge-Reconstruction/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Gauge-Reconstruction/blob/656740cb1eae3d136e0f474a445d5c973c8eb286/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Gauge-Reconstruction/blob/656740cb1eae3d136e0f474a445d5c973c8eb286/README.md",
+  "aliases": [
+    "Gauss law",
+    "lattice field simulation"
+  ],
+  "scope": {
+    "text": "On a one-dimensional Schwinger chain, reconstructs electric fields locally from matter charges and erases them after use, retaining near-linear spacetime gate scaling.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Gauge-Reconstruction/blob/656740cb1eae3d136e0f474a445d5c973c8eb286/README.md#L3-L5"
+  }
 }

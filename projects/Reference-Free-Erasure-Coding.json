@@ -25,5 +25,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md",
-  "sisters": "sisters/exact-heralded-reference-free-erasure.json"
+  "aliases": [
+    "no shared reference frame"
+  ],
+  "open_question": {
+    "text": "With a common unknown rotation per block and flagged erasures, what is the optimal coding overhead as the loss rate tends to zero?",
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md#L43-L43"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Covariant-Erasure-Yield.json",
+      "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md#L26-L26"
+    }
+  ],
+  "referenced_by": [
+    "projects/Covariant-Erasure-Yield.json"
+  ],
+  "sisters": "sisters/exact-heralded-reference-free-erasure.json",
+  "joint_result": {
+    "text": "Uses the Gram-matrix criterion and Schur multiplicity filters to attain ordinary erasure capacity and the Gaussian term with exact heralded recovery.",
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md#L22-L26"
+  }
 }

@@ -20,5 +20,13 @@
     "loss"
   ],
   "release": "https://github.com/GoGoKo699/Loss-Aware-Optical-Reading/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Loss-Aware-Optical-Reading/blob/20cabd06edd36564192dec9f1413ad7fd84d15d9/README.md"
+  "readme": "https://github.com/GoGoKo699/Loss-Aware-Optical-Reading/blob/20cabd06edd36564192dec9f1413ad7fd84d15d9/README.md",
+  "aliases": [
+    "path encoding",
+    "phase discrimination"
+  ],
+  "scope": {
+    "text": "Studies single-photon phase reading with four candidate paths for a π flip or eight Walsh patterns, with input amplitudes chosen using known loss and error cost.",
+    "evidence": "https://github.com/GoGoKo699/Loss-Aware-Optical-Reading/blob/20cabd06edd36564192dec9f1413ad7fd84d15d9/README.md#L15-L32"
+  }
 }

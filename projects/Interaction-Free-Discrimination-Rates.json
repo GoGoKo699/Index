@@ -24,5 +24,13 @@
     "unconditional-error"
   ],
   "release": "https://github.com/GoGoKo699/Interaction-Free-Discrimination-Rates/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Interaction-Free-Discrimination-Rates/blob/75290a0451290c3cce206384e0875b660a205855/README.md"
+  "readme": "https://github.com/GoGoKo699/Interaction-Free-Discrimination-Rates/blob/75290a0451290c3cce206384e0875b660a205855/README.md",
+  "aliases": [
+    "absorption probability",
+    "quantum interrogation"
+  ],
+  "scope": {
+    "text": "For two known finite-dimensional channels at fixed testing error, safe input maps distinguish zero, exponentially small, inverse-linear and constant-floor interaction risks.",
+    "evidence": "https://github.com/GoGoKo699/Interaction-Free-Discrimination-Rates/blob/75290a0451290c3cce206384e0875b660a205855/README.md#L3-L3"
+  }
 }

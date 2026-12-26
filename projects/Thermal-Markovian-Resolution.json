@@ -25,7 +25,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Thermal-Markovian-Resolution/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Thermal-Markovian-Resolution/blob/4d99fd5f80931b287d87cfd604d3d89f049d4b08/README.md",
+  "aliases": [
+    "finite time thermometry"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Thermal-Fisher-Time-Resolution.json",
+      "evidence": "https://github.com/GoGoKo699/Thermal-Markovian-Resolution/blob/4d99fd5f80931b287d87cfd604d3d89f049d4b08/README.md#L41-L41"
+    }
+  ],
+  "referenced_by": [
+    "projects/Thermal-Fisher-Time-Resolution.json"
+  ],
   "sisters": "sisters/finite-ramsey-calibration-for-thermal-response.json",
+  "joint_result": {
+    "text": "Proves the minimax shot law for a one-contact thermal response phase using positive oscillator spectra and a constructive Ramsey estimator.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Markovian-Resolution/blob/4d99fd5f80931b287d87cfd604d3d89f049d4b08/README.md#L30-L41"
+  },
   "map": [
     "map/noise-diagnostics.json"
   ]

@@ -18,5 +18,13 @@
     "stored magic"
   ],
   "release": "https://github.com/GoGoKo699/Catalytic-Magic-Memory/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Catalytic-Magic-Memory/blob/6706209e5b56dcb5e48b4feb1ef335b4887acf62/README.md"
+  "readme": "https://github.com/GoGoKo699/Catalytic-Magic-Memory/blob/6706209e5b56dcb5e48b4feb1ef335b4887acf62/README.md",
+  "aliases": [
+    "CCZ distillation",
+    "stabilizer operations"
+  ],
+  "scope": {
+    "text": "At fixed sufficiently low nonzero CCZ noise and sufficient fixed input budget, exact catalyst marginal return requires quantum width logarithmic in inverse output infidelity.",
+    "evidence": "https://github.com/GoGoKo699/Catalytic-Magic-Memory/blob/6706209e5b56dcb5e48b4feb1ef335b4887acf62/README.md#L3-L11"
+  }
 }

@@ -1,8 +1,14 @@
 {
   "topic": "Exact error cancellation with local phases",
+  "shared": "Signed error cancellation can reduce to moment constraints with matching dual bounds.",
+  "boundary": "The protected observable space, noise channel and permitted correction operations change together.",
   "members": {
-    "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number",
-    "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction"
+    "projects/Particle-Number-Error-Cancellation.json": "For a fixed particle-number sector under dephasing, two continuous phase moments yield a strict separation between correction classes on five sites.",
+    "projects/Pauli-Weight-Error-Cancellation.json": "For bounded Pauli weight under independent depolarization, a finite minimax polynomial gives the optimum, which stays bounded at fixed weight as the register grows."
+  },
+  "evidence": {
+    "projects/Particle-Number-Error-Cancellation.json": "https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/8a0ce47093b8b0f4b2525371eea94e6f176afacb/README.md#L62-L62",
+    "projects/Pauli-Weight-Error-Cancellation.json": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/184e459191aec8f6681ab29c8e096d302a3b3310/README.md#L3-L9"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/8a0ce47093b8b0f4b2525371eea94e6f176afacb/README.md": [

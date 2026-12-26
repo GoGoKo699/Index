@@ -21,5 +21,12 @@
     "share dimension"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Noise-Masking/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Noise-Masking/blob/7bd2f1f98750747657bdd4a31a5a31af7b62d8ae/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Noise-Masking/blob/7bd2f1f98750747657bdd4a31a5a31af7b62d8ae/README.md",
+  "aliases": [
+    "local indistinguishability"
+  ],
+  "scope": {
+    "text": "A pure two-share encoder can suppress local evidence of channel noise even when the channel stays far from every exactly maskable channel.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Noise-Masking/blob/7bd2f1f98750747657bdd4a31a5a31af7b62d8ae/README.md#L3-L5"
+  }
 }

@@ -19,5 +19,16 @@
     "shared entanglement"
   ],
   "release": "https://github.com/GoGoKo699/Remote-Gate-Entanglement-Cost/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Remote-Gate-Entanglement-Cost/blob/05f0640ea0705df1261a0501f9ae1c356adc1034/README.md"
+  "readme": "https://github.com/GoGoKo699/Remote-Gate-Entanglement-Cost/blob/05f0640ea0705df1261a0501f9ae1c356adc1034/README.md",
+  "aliases": [
+    "controlled phase"
+  ],
+  "scope": {
+    "text": "For one simultaneous classical exchange, a controlled phase gradient on a remote n-qubit target has an entanglement cost bounded in terms of n and half-diamond error.",
+    "evidence": "https://github.com/GoGoKo699/Remote-Gate-Entanglement-Cost/blob/05f0640ea0705df1261a0501f9ae1c356adc1034/README.md#L3-L16"
+  },
+  "open_question": {
+    "text": "What is the exact minimum entanglement of formation for a remote controlled phase gradient at finite half-diamond error with one simultaneous classical exchange?",
+    "evidence": "https://github.com/GoGoKo699/Remote-Gate-Entanglement-Cost/blob/05f0640ea0705df1261a0501f9ae1c356adc1034/README.md#L5-L16"
+  }
 }

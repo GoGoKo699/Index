@@ -18,7 +18,31 @@
   ],
   "release": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/releases/tag/v1.4.0",
   "readme": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md",
+  "aliases": [
+    "hard cutoff",
+    "number dephasing",
+    "phase noise",
+    "two oscillators"
+  ],
+  "open_question": {
+    "text": "For one oscillator subjected to an unobserved random phase, what is the optimal register fidelity for an arbitrary multimodal phase density?",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md#L113-L117"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Bosonic-Phase-Noise-Capacity.json",
+      "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md#L46-L46"
+    }
+  ],
+  "referenced_by": [
+    "projects/Bosonic-Phase-Noise-Capacity.json"
+  ],
   "sisters": "sisters/two-oscillator-dephasing.json",
+  "joint_result": {
+    "text": "A balanced encoding and a converse for deterministic joint codes give optimal two-oscillator dimension √(2N) + O(1).",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md#L24-L32"
+  },
   "comparisons": [
     "comparisons/two-oscillator-dephasing.json"
   ]

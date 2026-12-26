@@ -18,5 +18,20 @@
     "integrated damping action"
   ],
   "release": "https://github.com/GoGoKo699/Fermionic-Reset-Complexity/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Fermionic-Reset-Complexity/blob/6fbc469231d083ecb2c17afd408a81f813f019ab/README.md"
+  "readme": "https://github.com/GoGoKo699/Fermionic-Reset-Complexity/blob/6fbc469231d083ecb2c17afd408a81f813f019ab/README.md",
+  "aliases": [
+    "loss action",
+    "vacuum replacement"
+  ],
+  "scope": {
+    "text": "With one Markovian vacuum-loss port and fast global control, parity-preserving interactions can reduce the loss action needed for full-register reset below the Gaussian optimum.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Reset-Complexity/blob/6fbc469231d083ecb2c17afd408a81f813f019ab/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "For interacting reset with every mode retained and no pure auxiliary workspace, what is the exact action frontier for three or more modes?",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Reset-Complexity/blob/6fbc469231d083ecb2c17afd408a81f813f019ab/README.md#L55-L57"
+  },
+  "referenced_by": [
+    "projects/Noise-Assisted-Fermionic-Reset.json"
+  ]
 }

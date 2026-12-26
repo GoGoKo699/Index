@@ -19,5 +19,15 @@
     "mean-energy"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/blob/be82b4eff9176ebd94f12721189d629b9aa9bfec/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/blob/be82b4eff9176ebd94f12721189d629b9aa9bfec/README.md",
+  "aliases": [
+    "catalytic coherence",
+    "coherent qubits",
+    "phase reference",
+    "product return"
+  ],
+  "scope": {
+    "text": "Preparing N coherent qubits with the phase reference returned in a joint product state up to half trace distance δ requires initial mean energy of order √(N/δ) for even N and δ at most 1/8.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/blob/be82b4eff9176ebd94f12721189d629b9aa9bfec/README.md#L3-L15"
+  }
 }

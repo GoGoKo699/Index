@@ -22,5 +22,16 @@
     "survival"
   ],
   "release": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation/blob/b820c3dba6e43169172167782232010a94dec4ca/README.md"
+  "readme": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation/blob/b820c3dba6e43169172167782232010a94dec4ca/README.md",
+  "aliases": [
+    "CHSH violation"
+  ],
+  "scope": {
+    "text": "With erasures flagged to Bob and a binary output on every trial, two independent unencoded Bell pairs tolerate more loss in a CHSH test than one.",
+    "evidence": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation/blob/b820c3dba6e43169172167782232010a94dec4ca/README.md#L3-L9"
+  },
+  "open_question": {
+    "text": "For three or more independent unencoded Bell pairs with flagged losses at Bob, what is the unrestricted survival threshold for CHSH violation?",
+    "evidence": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation/blob/b820c3dba6e43169172167782232010a94dec4ca/README.md#L29-L29"
+  }
 }

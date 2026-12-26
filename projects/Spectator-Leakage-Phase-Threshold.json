@@ -19,5 +19,12 @@
     "peak drive"
   ],
   "release": "https://github.com/GoGoKo699/Spectator-Leakage-Phase-Threshold/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Spectator-Leakage-Phase-Threshold/blob/539a7296bbd37fdff4de0401c490591a2f0f145b/README.md"
+  "readme": "https://github.com/GoGoKo699/Spectator-Leakage-Phase-Threshold/blob/539a7296bbd37fdff4de0401c490591a2f0f145b/README.md",
+  "aliases": [
+    "pulse shaping"
+  ],
+  "scope": {
+    "text": "For detunings ±δ in the three-level model, first-order leakage and second-order relative return phase can both be canceled exactly when δT exceeds π.",
+    "evidence": "https://github.com/GoGoKo699/Spectator-Leakage-Phase-Threshold/blob/539a7296bbd37fdff4de0401c490591a2f0f145b/README.md#L5-L17"
+  }
 }

@@ -21,6 +21,18 @@
   ],
   "release": "https://github.com/GoGoKo699/Autonomous-Entanglement-Noise-Floor/releases/tag/v1.1.1",
   "readme": "https://github.com/GoGoKo699/Autonomous-Entanglement-Noise-Floor/blob/0f529102e171b5cd013c4ab23b429e540385adc1/README.md",
+  "aliases": [
+    "dissipative stabilization",
+    "local jumps"
+  ],
+  "scope": {
+    "text": "For time-independent Markovian stabilization with strictly local-sum engineered jumps, optimal stationary infidelity scales as the square root of the noise-to-engineering ratio.",
+    "evidence": "https://github.com/GoGoKo699/Autonomous-Entanglement-Noise-Floor/blob/0f529102e171b5cd013c4ab23b429e540385adc1/README.md#L3-L10"
+  },
+  "open_question": {
+    "text": "For two qubits with local dephasing and strict local-sum engineering, what is the globally optimal prefactor of the square-root stationary infidelity law?",
+    "evidence": "https://github.com/GoGoKo699/Autonomous-Entanglement-Noise-Floor/blob/0f529102e171b5cd013c4ab23b429e540385adc1/README.md#L49-L59"
+  },
   "map": [
     "map/physical-realization.json"
   ]

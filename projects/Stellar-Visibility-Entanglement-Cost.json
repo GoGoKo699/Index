@@ -19,7 +19,33 @@
   ],
   "release": "https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/7dd10d7efd4b5ca509f6512657f790d693da19fd/README.md",
+  "aliases": [
+    "collective readout",
+    "one Bell pair",
+    "single photon events",
+    "thermal light",
+    "two photons",
+    "two telescopes"
+  ],
+  "open_question": {
+    "text": "At fixed brightness, how many initial Bell pairs are necessary and sufficient for the stellar visibility estimation guarantee?",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/7dd10d7efd4b5ca509f6512657f790d693da19fd/README.md#L37-L43"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Telescope-Entanglement-Cost.json",
+      "evidence": "https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/7dd10d7efd4b5ca509f6512657f790d693da19fd/README.md#L17-L17"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Telescope-Entanglement-Cost.json"
+  ],
   "sisters": "sisters/hidden-bin-visibility.json",
+  "joint_result": {
+    "text": "For L blocks of L bins and a total of floor(L log₂ L / 8) Bell pairs, obtains limiting information per block 2/5 one-way and 1 with return messages.",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/7dd10d7efd4b5ca509f6512657f790d693da19fd/README.md#L9-L17"
+  },
   "map": [
     "map/quantum-access.json"
   ],

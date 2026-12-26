@@ -21,5 +21,23 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Coherent-Collisions/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Coherent-Collisions/blob/f24d6e6d69d5f7b830c313318b20396bf8e58773/README.md",
-  "sisters": "sisters/coherent-powers-copy-reflection-access.json"
+  "aliases": [
+    "copy access"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Hadamard-Powers.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Coherent-Collisions/blob/f24d6e6d69d5f7b830c313318b20396bf8e58773/README.md#L60-L60"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Complement-Phase-Persistence.json",
+    "projects/Quantum-Hadamard-Powers.json"
+  ],
+  "sisters": "sisters/coherent-powers-copy-reflection-access.json",
+  "joint_result": {
+    "text": "Constructs the ordered label extraction directly from independent copies, including the off-diagonal entries of mixed states.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Coherent-Collisions/blob/f24d6e6d69d5f7b830c313318b20396bf8e58773/README.md#L56-L60"
+  }
 }

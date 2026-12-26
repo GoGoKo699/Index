@@ -1,8 +1,14 @@
 {
   "topic": "One-way visibility across hidden arrival bins",
+  "shared": "Two telescopes share Bell pairs to estimate a common sign mean at zero for independent blocks with one hidden-bin photon each.",
+  "boundary": "A finite collective advantage gives no optimality guarantee. The separate thermal-light setting includes vacuum and multiphoton events.",
   "members": {
-    "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
-    "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility"
+    "projects/Quantum-Telescope-Entanglement-Cost.json": "For two four-bin photons and one Bell pair, achieves total Fisher information 353/315 against a fixed separate-allocation ceiling of 16/15.",
+    "projects/Stellar-Visibility-Entanglement-Cost.json": "For L blocks of L bins and a total of floor(L log₂ L / 8) Bell pairs, obtains limiting information per block 2/5 one-way and 1 with return messages."
+  },
+  "evidence": {
+    "projects/Quantum-Telescope-Entanglement-Cost.json": "https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/48c54f86ade354f82f3665ed82e86994c41625c9/README.md#L7-L11",
+    "projects/Stellar-Visibility-Entanglement-Cost.json": "https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/7dd10d7efd4b5ca509f6512657f790d693da19fd/README.md#L9-L17"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/48c54f86ade354f82f3665ed82e86994c41625c9/README.md": [

@@ -22,5 +22,13 @@
     "protected dimension"
   ],
   "release": "https://github.com/GoGoKo699/Ancilla-Free-Damping-Localization/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Ancilla-Free-Damping-Localization/blob/2a1f851ca4baffb888bd95923277f9dcceade369/README.md"
+  "readme": "https://github.com/GoGoKo699/Ancilla-Free-Damping-Localization/blob/2a1f851ca4baffb888bd95923277f9dcceade369/README.md",
+  "aliases": [
+    "fault localization",
+    "protected memory"
+  ],
+  "scope": {
+    "text": "For one uniformly located amplitude-damping fault in a parallel array, improving the second success correction by a fixed fraction requires protected dimension linear in array size.",
+    "evidence": "https://github.com/GoGoKo699/Ancilla-Free-Damping-Localization/blob/2a1f851ca4baffb888bd95923277f9dcceade369/README.md#L3-L5"
+  }
 }

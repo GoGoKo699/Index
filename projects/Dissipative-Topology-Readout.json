@@ -22,5 +22,13 @@
     "walk preparations"
   ],
   "release": "https://github.com/GoGoKo699/Dissipative-Topology-Readout/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Dissipative-Topology-Readout/blob/54c7ca1c9b57f9d3692abfe478dfebcc9450400f/README.md"
+  "readme": "https://github.com/GoGoKo699/Dissipative-Topology-Readout/blob/54c7ca1c9b57f9d3692abfe478dfebcc9450400f/README.md",
+  "aliases": [
+    "SSH chain",
+    "winding number"
+  ],
+  "scope": {
+    "text": "Distinguishing opposite bond orderings on a Su–Schrieffer–Heeger chain by first loss has a deadline-dependent sample cost, including trials without clicks.",
+    "evidence": "https://github.com/GoGoKo699/Dissipative-Topology-Readout/blob/54c7ca1c9b57f9d3692abfe478dfebcc9450400f/README.md#L3-L11"
+  }
 }

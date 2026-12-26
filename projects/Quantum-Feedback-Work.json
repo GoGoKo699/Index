@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Feedback-Work/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/0e809b8092bfa95ba87825cb357d664294c8a22d/README.md",
-  "sisters": "sisters/one-bit-tied-qutrit-work.json"
+  "aliases": [
+    "one bit feedback"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Collective-Fluctuation-Work.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/0e809b8092bfa95ba87825cb357d664294c8a22d/README.md#L13-L13"
+    }
+  ],
+  "referenced_by": [
+    "projects/Collective-Fluctuation-Work.json"
+  ],
+  "sisters": "sisters/one-bit-tied-qutrit-work.json",
+  "joint_result": {
+    "text": "Quantifies the one-bit gain with leading term 0.5521796 n^(1/6) at the tie and a finite limit for populations 0.60, 0.26, 0.14.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/0e809b8092bfa95ba87825cb357d664294c8a22d/README.md#L13-L13"
+  }
 }

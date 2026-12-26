@@ -21,7 +21,30 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Program-Composition/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Program-Composition/blob/8ba036e281e4f021675367f5ec3563608a44613c/README.md",
+  "aliases": [
+    "quantum program states"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Canonical-Purification-Cost.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Program-Composition/blob/8ba036e281e4f021675367f5ec3563608a44613c/README.md#L17-L17"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Multicopy-Teleportation.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Program-Composition/blob/8ba036e281e4f021675367f5ec3563608a44613c/README.md#L38-L38"
+    }
+  ],
+  "referenced_by": [
+    "projects/Canonical-Purification-Cost.json",
+    "projects/Quantum-Multicopy-Teleportation.json"
+  ],
   "sisters": "sisters/canonical-program-contractions.json",
+  "joint_result": {
+    "text": "Proves the matching success law for composing unknown unitary Choi programs while returning all spare programs and gives an attaining Bell instrument.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Program-Composition/blob/8ba036e281e4f021675367f5ec3563608a44613c/README.md#L30-L38"
+  },
   "map": [
     "map/operator-encodings.json"
   ]

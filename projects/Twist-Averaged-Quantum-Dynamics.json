@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Twist-Averaged-Quantum-Dynamics/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Twist-Averaged-Quantum-Dynamics/blob/03033e38597b9ff4f5c2df5194e9b1485ab486e9/README.md",
-  "sisters": "sisters/odd-ring-digitized-local-occupation.json"
+  "aliases": [
+    "odd ring"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Odd-Cycle-Trotter-Processing.json",
+      "evidence": "https://github.com/GoGoKo699/Twist-Averaged-Quantum-Dynamics/blob/03033e38597b9ff4f5c2df5194e9b1485ab486e9/README.md#L17-L17"
+    }
+  ],
+  "referenced_by": [
+    "projects/Odd-Cycle-Trotter-Processing.json"
+  ],
+  "sisters": "sisters/odd-ring-digitized-local-occupation.json",
+  "joint_result": {
+    "text": "Cancels finite-ring effects through 2L − 1 bond transfers with second-order weak step bias using two orders at a real seam or four phase and order settings at ±i.",
+    "evidence": "https://github.com/GoGoKo699/Twist-Averaged-Quantum-Dynamics/blob/03033e38597b9ff4f5c2df5194e9b1485ab486e9/README.md#L13-L17"
+  }
 }

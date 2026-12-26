@@ -18,5 +18,12 @@
     "source copies"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Spectral-Readout/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Spectral-Readout/blob/5931d66c3281bdbe0ed34267e93dfffdc883201e/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Spectral-Readout/blob/5931d66c3281bdbe0ed34267e93dfffdc883201e/README.md",
+  "aliases": [
+    "energy distribution"
+  ],
+  "scope": {
+    "text": "Independent copies of a possibly coherent mixed state suffice to estimate its energy distribution in Wasserstein distance without a preparation oracle.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Readout/blob/5931d66c3281bdbe0ed34267e93dfffdc883201e/README.md#L3-L15"
+  }
 }

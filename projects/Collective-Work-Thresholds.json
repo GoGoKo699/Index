@@ -20,7 +20,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Collective-Work-Thresholds/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Collective-Work-Thresholds/blob/79689300d19dc8cda1d8ddd3f02fd755ef1d0ee8/README.md",
+  "aliases": [
+    "work activation"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Work-Activation.json",
+      "evidence": "https://github.com/GoGoKo699/Collective-Work-Thresholds/blob/79689300d19dc8cda1d8ddd3f02fd755ef1d0ee8/README.md#L24-L24"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Work-Activation.json"
+  ],
   "sisters": "sisters/work-threshold-detuning.json",
+  "joint_result": {
+    "text": "A finite entropy comparison gives a tenth-work threshold of order δ^(−2) along the specified detuning path.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Work-Thresholds/blob/79689300d19dc8cda1d8ddd3f02fd755ef1d0ee8/README.md#L26-L33"
+  },
   "map": [
     "map/collective-processing.json"
   ]

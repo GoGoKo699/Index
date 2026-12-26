@@ -22,7 +22,36 @@
   ],
   "release": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md",
+  "aliases": [
+    "cat state",
+    "Greenberger Horne Zeilinger",
+    "one dimensional cat state"
+  ],
+  "open_question": {
+    "text": "What is the optimal mixing time for near-GHZ stabilization when the pair controls can be redesigned?",
+    "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md#L30-L30"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/GHZ-Ground-State-Gap.json",
+      "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md#L9-L9"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/GHZ-Stabilization-Speed-Limit.json",
+      "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md#L30-L30"
+    }
+  ],
+  "referenced_by": [
+    "projects/GHZ-Ground-State-Gap.json",
+    "projects/GHZ-Stabilization-Speed-Limit.json"
+  ],
   "sisters": "sisters/ghz-gap-boundary-relaxation.json",
+  "joint_result": {
+    "text": "For the fixed positive path Hamiltonian and bounded adjacent dark jumps, proves optimal mixing time of order n³/ε at fixed tolerance.",
+    "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md#L9-L16"
+  },
   "map": [
     "map/local-targets.json"
   ]

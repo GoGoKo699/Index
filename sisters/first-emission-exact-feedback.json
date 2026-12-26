@@ -1,8 +1,14 @@
 {
   "topic": "Exact feedback after first emission",
+  "shared": "Two arrays of eight emitters each store seven logical levels. After the first emission in each array, exact recovery of the joint register needs 64 messages.",
+  "boundary": "The two-hole encoding can use site labels. The one-hole encoding instead needs interferometric readout to protect all seven levels.",
   "members": {
-    "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
-    "projects/Spontaneous-Emission-Record-Cost.json": "Coherent affine two-hole decoding and the cost of a detector message"
+    "projects/Fluorescence-Interference-Codes.json": "Shows how coherent optical port labels restore a one-hole code and proves that joint measurements cannot reduce the six-bit cost for two arrays.",
+    "projects/Spontaneous-Emission-Record-Cost.json": "Uses site labels for the affine two-hole code and quantifies the fidelity loss when sending only a three-bit combination of both addresses."
+  },
+  "evidence": {
+    "projects/Fluorescence-Interference-Codes.json": "https://github.com/GoGoKo699/Fluorescence-Interference-Codes/blob/868085a10eb76d8936cc41ebcbfaa259ebda7b37/README.md#L3-L7",
+    "projects/Spontaneous-Emission-Record-Cost.json": "https://github.com/GoGoKo699/Spontaneous-Emission-Record-Cost/blob/d01e561fd1844a2b1c85055959bc0e2775e56afe/README.md#L18-L20"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Fluorescence-Interference-Codes/blob/868085a10eb76d8936cc41ebcbfaa259ebda7b37/README.md": [

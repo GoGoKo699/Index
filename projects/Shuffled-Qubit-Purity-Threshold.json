@@ -20,7 +20,31 @@
   ],
   "release": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/018ec675298e26dccbbb1adc54b077cedcf9bcf0/README.md",
+  "aliases": [
+    "Bell halves",
+    "clean qubits",
+    "hidden permutation",
+    "loss of correspondence"
+  ],
+  "open_question": {
+    "text": "What is the exact positive distillation rate above the clean-qubit threshold with phase-flip probability 1/8 and unflagged replacement probability 1/5?",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/018ec675298e26dccbbb1adc54b077cedcf9bcf0/README.md#L9-L13"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Anonymous-Bell-Distillation.json",
+      "evidence": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/018ec675298e26dccbbb1adc54b077cedcf9bcf0/README.md#L13-L13"
+    }
+  ],
+  "referenced_by": [
+    "projects/Anonymous-Bell-Distillation.json"
+  ],
   "sisters": "sisters/shuffled-spin-purity.json",
+  "joint_result": {
+    "text": "The spin preparation cost and converse apply to every encoder even if the receiver uses all output spin information.",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/018ec675298e26dccbbb1adc54b077cedcf9bcf0/README.md#L11-L13"
+  },
   "map": [
     "map/symmetry-information.json"
   ]

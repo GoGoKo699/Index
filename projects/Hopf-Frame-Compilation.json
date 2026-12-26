@@ -20,7 +20,40 @@
   ],
   "release": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/9fb3ae1c823209bbd30a1503298771cd3b260585/README.md",
+  "aliases": [
+    "Hopf tree",
+    "tangent frame"
+  ],
+  "open_question": {
+    "text": "Can complete Hopf frames be compiled at constant T-depth under all simultaneous resource bounds of Theorem 2?",
+    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/9fb3ae1c823209bbd30a1503298771cd3b260585/README.md#L181-L187"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Borrowed-Qubit-State-Preparation.json",
+      "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/9fb3ae1c823209bbd30a1503298771cd3b260585/README.md#L113-L113"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Hopf-QBP.json",
+      "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/9fb3ae1c823209bbd30a1503298771cd3b260585/README.md#L252-L252"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Hopf-ansatz.json",
+      "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/9fb3ae1c823209bbd30a1503298771cd3b260585/README.md#L251-L251"
+    }
+  ],
+  "referenced_by": [
+    "projects/Borrowed-Qubit-State-Preparation.json",
+    "projects/Hopf-Coherent-Updates.json"
+  ],
   "sisters": "sisters/hopf-geometry-records-compilation.json",
+  "joint_result": {
+    "text": "Compiles entire real or phase-dressed complex magnitude frames at operator error 1/64 with sublogarithmic T-depth and no measurements.",
+    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/9fb3ae1c823209bbd30a1503298771cd3b260585/README.md#L7-L16"
+  },
   "map": [
     "map/returned-resources.json"
   ]

@@ -19,6 +19,13 @@
   ],
   "release": "https://github.com/GoGoKo699/SWAP-Measurement-Feedback/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/SWAP-Measurement-Feedback/blob/28ad54f126bc6a1ffac96c2b8a425bcf3931bc6f/README.md",
+  "aliases": [
+    "distributed measurement"
+  ],
+  "scope": {
+    "text": "For the stated shared state and two inputs of n qubits each with n at least two, exact SWAP measurement requires n bits from Bob to Alice.",
+    "evidence": "https://github.com/GoGoKo699/SWAP-Measurement-Feedback/blob/28ad54f126bc6a1ffac96c2b8a425bcf3931bc6f/README.md#L3-L5"
+  },
   "map": [
     "map/quantum-access.json"
   ]

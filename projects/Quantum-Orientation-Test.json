@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Orientation-Test/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/3606fa8f45d02a8800339a2ed3e214a0f3ae680a/README.md",
-  "sisters": "sisters/real-frame-inverse-gate-adaptivity.json"
+  "aliases": [
+    "orthogonal transformations"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Spectral-Handedness.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/3606fa8f45d02a8800339a2ed3e214a0f3ae680a/README.md#L22-L22"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Spectral-Handedness.json"
+  ],
+  "sisters": "sisters/real-frame-inverse-gate-adaptivity.json",
+  "joint_result": {
+    "text": "The Hodge test determines real orientation exactly in d/2 calls for even d. A separate two-call witness addresses inversion.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/3606fa8f45d02a8800339a2ed3e214a0f3ae680a/README.md#L3-L22"
+  }
 }

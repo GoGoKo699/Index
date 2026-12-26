@@ -16,5 +16,16 @@
     "exact-score-preservation"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Clustering-Early-Readout/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Clustering-Early-Readout/blob/d174cf51f450ef2fb074f8668ff40ac10f4da688/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Clustering-Early-Readout/blob/d174cf51f450ef2fb074f8668ff40ac10f4da688/README.md",
+  "aliases": [
+    "cluster assignment",
+    "early classification",
+    "early grouping",
+    "unlabeled specimens",
+    "unlabelled samples"
+  ],
+  "scope": {
+    "text": "For two Haar-random pure templates with independent fair labels, no early outcome can reveal partition information with two or more specimens outstanding while preserving optimal whole-partition accuracy.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clustering-Early-Readout/blob/d174cf51f450ef2fb074f8668ff40ac10f4da688/README.md#L3-L13"
+  }
 }

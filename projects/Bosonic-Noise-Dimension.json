@@ -9,5 +9,22 @@
   "focus": "How does fine-scale displacement-noise geometry determine an oscillator's unassisted quantum rate under a mean-photon budget?",
   "release": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md",
-  "sisters": "sisters/critical-bosonic-displacement-capacity.json"
+  "aliases": [
+    "bosonic displacement noise"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Discrete-Phase-Loss-Capacity.json",
+      "evidence": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md#L59-L59"
+    }
+  ],
+  "referenced_by": [
+    "projects/Discrete-Phase-Loss-Capacity.json"
+  ],
+  "sisters": "sisters/critical-bosonic-displacement-capacity.json",
+  "joint_result": {
+    "text": "Provides the logarithmically growing displacement-only baseline against the finite limit with cyclic phase noise.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md#L57-L59"
+  }
 }

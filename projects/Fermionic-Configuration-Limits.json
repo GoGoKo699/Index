@@ -17,5 +17,13 @@
     "configuration expansion length"
   ],
   "release": "https://github.com/GoGoKo699/Fermionic-Configuration-Limits/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Fermionic-Configuration-Limits/blob/c152fae7a895c555e529f4f08eebe78af200d515/README.md"
+  "readme": "https://github.com/GoGoKo699/Fermionic-Configuration-Limits/blob/c152fae7a895c555e529f4f08eebe78af200d515/README.md",
+  "aliases": [
+    "configuration expansion",
+    "correlated pairs"
+  ],
+  "scope": {
+    "text": "In an explicit local fermionic model every state below a fixed energy density requires exponentially many Gaussian terms, even allowing independent orbital choices and nonorthogonal terms.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Configuration-Limits/blob/c152fae7a895c555e529f4f08eebe78af200d515/README.md#L3-L9"
+  }
 }

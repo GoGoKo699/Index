@@ -25,5 +25,12 @@
     "tracking error"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Observer-Redundancy/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Observer-Redundancy/blob/c526b4eeca1364678f8ccaeacf4c54ea2676955c/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Observer-Redundancy/blob/c526b4eeca1364678f8ccaeacf4c54ea2676955c/README.md",
+  "aliases": [
+    "homodyne detection"
+  ],
+  "scope": {
+    "text": "For a driven dephasing source, one-bit displaced counting attains the leading tracking limit while adaptive homodyne detection retains a logarithmic error penalty.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Observer-Redundancy/blob/c526b4eeca1364678f8ccaeacf4c54ea2676955c/README.md#L3-L3"
+  }
 }

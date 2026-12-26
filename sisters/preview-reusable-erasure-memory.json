@@ -1,8 +1,14 @@
 {
   "topic": "Advance warning for a reusable quantum memory",
+  "shared": "A forecast selects the encoder before each loss round in a reusable array. The full loss mask arrives afterward and only vacancies receive fresh zeros.",
+  "boundary": "A one-round guarantee for any two losses differs from long-term storage under independent losses. Forecast bits are charged per site each round.",
   "members": {
-    "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
-    "projects/Quantum-Memory-Record-Capacity.json": "Quantum storage with delayed records and previews"
+    "projects/Predictive-Erasure-Memory.json": "Shows three labels suffice and are necessary on eight sites to preserve four logical qubits and replenish two zeros after any pair of losses.",
+    "projects/Quantum-Memory-Record-Capacity.json": "Derives the full preview-rate curve and the price of raising storage from 1/4 to 1/2 qubit per site at 25% loss, about 0.0737613 bits per site per round."
+  },
+  "evidence": {
+    "projects/Predictive-Erasure-Memory.json": "https://github.com/GoGoKo699/Predictive-Erasure-Memory/blob/92c576bd6e8e53c7001a84e7042483070ec0e67d/README.md#L19-L25",
+    "projects/Quantum-Memory-Record-Capacity.json": "https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/b324e6da1cb1197d104349e6067efadd7809a614/README.md#L7-L14"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Predictive-Erasure-Memory/blob/92c576bd6e8e53c7001a84e7042483070ec0e67d/README.md": [

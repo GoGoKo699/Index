@@ -22,5 +22,13 @@
     "known membership"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-First-Return-Search/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-First-Return-Search/blob/75639821fdc744bec68052167139d40e2f9426c8/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-First-Return-Search/blob/75639821fdc744bec68052167139d40e2f9426c8/README.md",
+  "aliases": [
+    "checkpoint dynamics",
+    "forward calls"
+  ],
+  "scope": {
+    "text": "Given a fixed reversible evolution and a known upper bound on return time, two traversals implement a clean first-return operation on the checkpoint set.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-First-Return-Search/blob/75639821fdc744bec68052167139d40e2f9426c8/README.md#L3-L10"
+  }
 }

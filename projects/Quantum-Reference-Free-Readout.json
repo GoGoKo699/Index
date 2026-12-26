@@ -25,5 +25,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/6d7bd9f439fe85684842804c8b3d58107158acdd/README.md",
-  "sisters": "sisters/source-only-temporal-parity.json"
+  "aliases": [
+    "temporal parity"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Temporal-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/6d7bd9f439fe85684842804c8b3d58107158acdd/README.md#L33-L33"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Temporal-Readout.json"
+  ],
+  "sisters": "sisters/source-only-temporal-parity.json",
+  "joint_result": {
+    "text": "The source-only analysis connects trusted joint preprocessing to parity contrast and separates the resulting scaling from independent width-two calls.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/6d7bd9f439fe85684842804c8b3d58107158acdd/README.md#L31-L33"
+  }
 }

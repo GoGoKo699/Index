@@ -9,5 +9,9 @@
   ],
   "focus": "Lattice Hidden Metrology",
   "release": "https://github.com/GoGoKo699/Lattice-Hidden-Metrology/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Lattice-Hidden-Metrology/blob/8cdd6230160d588681377b8cff001151fd35d4fb/README.md"
+  "readme": "https://github.com/GoGoKo699/Lattice-Hidden-Metrology/blob/8cdd6230160d588681377b8cff001151fd35d4fb/README.md",
+  "scope": {
+    "text": "Consequential scope",
+    "evidence": "https://github.com/GoGoKo699/Lattice-Hidden-Metrology/blob/8cdd6230160d588681377b8cff001151fd35d4fb/README.md#L48-L52"
+  }
 }

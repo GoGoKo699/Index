@@ -21,5 +21,17 @@
     "uniform process error"
   ],
   "release": "https://github.com/GoGoKo699/Hamiltonian-Quantum-Memory/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Hamiltonian-Quantum-Memory/blob/07c4bab22fad1c8f0ad19c9794d943402c0417b3/README.md"
+  "readme": "https://github.com/GoGoKo699/Hamiltonian-Quantum-Memory/blob/07c4bab22fad1c8f0ad19c9794d943402c0417b3/README.md",
+  "aliases": [
+    "environment simulation",
+    "persistent memory"
+  ],
+  "scope": {
+    "text": "Determines the coherent memory needed to emulate one known finite static system–bath Hamiltonian under arbitrary finite-duration experiments with complete local control.",
+    "evidence": "https://github.com/GoGoKo699/Hamiltonian-Quantum-Memory/blob/07c4bab22fad1c8f0ad19c9794d943402c0417b3/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "For a general finite static bath under ideal local controls, what is the minimum persistent quantum memory needed to emulate the dynamics over a finite time horizon?",
+    "evidence": "https://github.com/GoGoKo699/Hamiltonian-Quantum-Memory/blob/07c4bab22fad1c8f0ad19c9794d943402c0417b3/README.md#L71-L75"
+  }
 }

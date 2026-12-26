@@ -1,8 +1,14 @@
 {
   "topic": "One-bit feedback for tied qutrit work",
+  "shared": "One global bit from the purifier selects between two permutation-symmetric operations on passive qutrits with energy levels 0, 1, 2.",
+  "boundary": "The increment over optimal zero-message work includes isolated reset at fixed temperature. A tie in the upper populations changes its growth.",
   "members": {
-    "projects/Collective-Fluctuation-Work.json": "Symmetric work near population ties and the uniform state",
-    "projects/Quantum-Feedback-Work.json": "Maximize mean work from a known pure battery-controller source using a hard finite classical message alphabet, with optional isolated reset of the classical record."
+    "projects/Collective-Fluctuation-Work.json": "For populations 0.60, 0.20, 0.20, derives the tied-sector fluctuation law with zero-message work of order √n.",
+    "projects/Quantum-Feedback-Work.json": "Quantifies the one-bit gain with leading term 0.5521796 n^(1/6) at the tie and a finite limit for populations 0.60, 0.26, 0.14."
+  },
+  "evidence": {
+    "projects/Collective-Fluctuation-Work.json": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/83ac82848122e3b1235b78524c7c02f269292287/README.md#L95-L97",
+    "projects/Quantum-Feedback-Work.json": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/0e809b8092bfa95ba87825cb357d664294c8a22d/README.md#L13-L13"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/83ac82848122e3b1235b78524c7c02f269292287/README.md": [

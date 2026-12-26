@@ -20,5 +20,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/blob/f814f1e2df0b8e4a83df3b97bc1b50a0e1cd89b1/README.md",
-  "sisters": "sisters/memory-width-purity.json"
+  "aliases": [
+    "quantum learning memory"
+  ],
+  "open_question": {
+    "text": "What is the exact leading constant in the required initial purity for weight-one Pauli detection at retained coefficient 1/2 without resets?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/blob/f814f1e2df0b8e4a83df3b97bc1b50a0e1cd89b1/README.md#L40-L57"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Pauli-Learning-Memory-Thresholds.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/blob/f814f1e2df0b8e4a83df3b97bc1b50a0e1cd89b1/README.md#L5-L5"
+    }
+  ],
+  "referenced_by": [
+    "projects/Pauli-Learning-Memory-Thresholds.json"
+  ],
+  "sisters": "sisters/memory-width-purity.json",
+  "joint_result": {
+    "text": "Proves that without resets any finite query count requires initial entropy deficit at least 4n/3 bits, hence at least n/3 side qubits when all records count.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/blob/f814f1e2df0b8e4a83df3b97bc1b50a0e1cd89b1/README.md#L40-L46"
+  }
 }

@@ -24,5 +24,13 @@
     "target Schmidt spectrum"
   ],
   "release": "https://github.com/GoGoKo699/Heralded-Entanglement-Borrowing/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Heralded-Entanglement-Borrowing/blob/8798a229f07a7d02b85a27228706dcfac80d0976/README.md"
+  "readme": "https://github.com/GoGoKo699/Heralded-Entanglement-Borrowing/blob/8798a229f07a7d02b85a27228706dcfac80d0976/README.md",
+  "aliases": [
+    "energy budget",
+    "Schmidt spectrum"
+  ],
+  "scope": {
+    "text": "With fixed oscillator mode counts, the target Schmidt spectrum sets the critical success probability for heralded borrowing when failure may consume the catalyst.",
+    "evidence": "https://github.com/GoGoKo699/Heralded-Entanglement-Borrowing/blob/8798a229f07a7d02b85a27228706dcfac80d0976/README.md#L3-L15"
+  }
 }

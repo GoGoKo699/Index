@@ -26,5 +26,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Photonic-Swapping-Fidelity/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Photonic-Swapping-Fidelity/blob/00301839711a66e2706bb481cc0851f1a6752331/README.md",
-  "sisters": "sisters/one-auxiliary-qutrit-optics.json"
+  "aliases": [
+    "entanglement swapping"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Repeater-Cut-Law.json",
+      "evidence": "https://github.com/GoGoKo699/Photonic-Swapping-Fidelity/blob/00301839711a66e2706bb481cc0851f1a6752331/README.md#L15-L15"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Repeater-Cut-Law.json"
+  ],
+  "sisters": "sisters/one-auxiliary-qutrit-optics.json",
+  "joint_result": {
+    "text": "Certifies about 3.4283% success with a fixed twelve-mode analyzer and bounds adaptive optical success by 10.4830% at unit fidelity.",
+    "evidence": "https://github.com/GoGoKo699/Photonic-Swapping-Fidelity/blob/00301839711a66e2706bb481cc0851f1a6752331/README.md#L13-L15"
+  }
 }

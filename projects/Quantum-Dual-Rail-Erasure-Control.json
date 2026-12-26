@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Dual-Rail-Erasure-Control/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Dual-Rail-Erasure-Control/blob/078ff88a6e0d7bcf7eab875ffc9e18ae0d9aa640/README.md",
-  "sisters": "sisters/detuning-compatible-erasure-frontier.json"
+  "aliases": [
+    "loss tolerant sensing"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Erasure-Budget-Metrology.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Dual-Rail-Erasure-Control/blob/078ff88a6e0d7bcf7eab875ffc9e18ae0d9aa640/README.md#L18-L18"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Erasure-Budget-Metrology.json"
+  ],
+  "sisters": "sisters/detuning-compatible-erasure-frontier.json",
+  "joint_result": {
+    "text": "Determines the optimal pulse for state-independent erasure and its deadline-dependent worst-case survival, including the single-sensor application.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Dual-Rail-Erasure-Control/blob/078ff88a6e0d7bcf7eab875ffc9e18ae0d9aa640/README.md#L3-L18"
+  }
 }

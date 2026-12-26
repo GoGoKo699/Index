@@ -20,5 +20,17 @@
     "Ramsey settings"
   ],
   "release": "https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk/blob/6cb30f63f0f4f7b12da8f360b3ceebd251e1d2bf/README.md"
+  "readme": "https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk/blob/6cb30f63f0f4f7b12da8f360b3ceebd251e1d2bf/README.md",
+  "aliases": [
+    "CZ gates",
+    "Ramsey interference"
+  ],
+  "scope": {
+    "text": "Predicts the leading four-atom phase from a single isolated pair’s excitation history and shows how delaying one controlled-Z gate can cancel it during overlap.",
+    "evidence": "https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk/blob/6cb30f63f0f4f7b12da8f360b3ceebd251e1d2bf/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "Can an experiment resolve the predicted separation between the Ramsey signal and return-phase zero crossings near 16.07% delay in the phase-only example?",
+    "evidence": "https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk/blob/6cb30f63f0f4f7b12da8f360b3ceebd251e1d2bf/README.md#L26-L28"
+  }
 }

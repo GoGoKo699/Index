@@ -20,5 +20,13 @@
     "sign retention"
   ],
   "release": "https://github.com/GoGoKo699/Lossy-SWAP-Entanglement-Certification/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Lossy-SWAP-Entanglement-Certification/blob/93430b0e61ccc5b507572e1b4d666862e1e15eb0/README.md"
+  "readme": "https://github.com/GoGoKo699/Lossy-SWAP-Entanglement-Certification/blob/93430b0e61ccc5b507572e1b4d666862e1e15eb0/README.md",
+  "aliases": [
+    "genuine multipartite entanglement",
+    "missed detections"
+  ],
+  "scope": {
+    "text": "For even qubit counts and fixed local sign retention strictly between one third and one, removing the purity promise doubles the exponential shot rate for certifying typical Haar states against biseparable alternatives.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-SWAP-Entanglement-Certification/blob/93430b0e61ccc5b507572e1b4d666862e1e15eb0/README.md#L5-L14"
+  }
 }

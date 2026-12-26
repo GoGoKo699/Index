@@ -22,5 +22,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Non-Clifford-Work-Extraction/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Non-Clifford-Work-Extraction/blob/be0985acd6bc35ee835a9261fe7513ce00b44fd3/README.md",
-  "sisters": "sisters/work-from-noisy-parity.json"
+  "aliases": [
+    "work extraction"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Noise-Limited-Work-Extraction.json",
+      "evidence": "https://github.com/GoGoKo699/Non-Clifford-Work-Extraction/blob/be0985acd6bc35ee835a9261fe7513ce00b44fd3/README.md#L21-L21"
+    }
+  ],
+  "referenced_by": [
+    "projects/Noise-Limited-Work-Extraction.json"
+  ],
+  "sisters": "sisters/work-from-noisy-parity.json",
+  "joint_result": {
+    "text": "The constructive analysis supplies the exact cost of gathering parity and a linear-depth inverse rank circuit.",
+    "evidence": "https://github.com/GoGoKo699/Non-Clifford-Work-Extraction/blob/be0985acd6bc35ee835a9261fe7513ce00b44fd3/README.md#L17-L21"
+  }
 }

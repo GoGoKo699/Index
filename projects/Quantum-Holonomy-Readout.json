@@ -24,5 +24,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Holonomy-Readout/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Holonomy-Readout/blob/f7f0d9447ffc3bfa73019c588d8b916589523c86/README.md",
-  "sisters": "sisters/two-loop-site-readout-drive-cost.json"
+  "aliases": [
+    "magnetic flux readout"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Flux-Observability.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Holonomy-Readout/blob/f7f0d9447ffc3bfa73019c588d8b916589523c86/README.md#L18-L18"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Flux-Observability.json"
+  ],
+  "sisters": "sisters/two-loop-site-readout-drive-cost.json",
+  "joint_result": {
+    "text": "The photon model requires exactly eight photons in one stable window for the two linked triangles and supplies the mixed-loop observable.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Holonomy-Readout/blob/f7f0d9447ffc3bfa73019c588d8b916589523c86/README.md#L3-L18"
+  }
 }

@@ -25,5 +25,13 @@
     "sensing-time"
   ],
   "release": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/3e41d4d8079d779e7841c8a629ade37aaafdc3eb/README.md"
+  "readme": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/3e41d4d8079d779e7841c8a629ade37aaafdc3eb/README.md",
+  "aliases": [
+    "correction budget",
+    "Heisenberg precision"
+  ],
+  "scope": {
+    "text": "For the four-level cubic sensor with known commuting dephasing, order T² correction cells are needed for inverse-square mean-squared frequency error over time T.",
+    "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/3e41d4d8079d779e7841c8a629ade37aaafdc3eb/README.md#L5-L13"
+  }
 }

@@ -20,5 +20,13 @@
     "coherent-jump-access"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Decay-Fast-Forwarding/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Decay-Fast-Forwarding/blob/2087d9c1fa58a2c7b34a8f819dfb97b916b9d0dd/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Decay-Fast-Forwarding/blob/2087d9c1fa58a2c7b34a8f819dfb97b916b9d0dd/README.md",
+  "aliases": [
+    "dissipative simulation",
+    "spontaneous emission"
+  ],
+  "scope": {
+    "text": "Simulates purely dissipative dynamics of bounded decay depth with square-root duration dependence up to logarithms given controlled and inverse access to the encoded jump operators.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Decay-Fast-Forwarding/blob/2087d9c1fa58a2c7b34a8f819dfb97b916b9d0dd/README.md#L3-L18"
+  }
 }

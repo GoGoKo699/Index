@@ -16,5 +16,13 @@
     "Haar-state circuits"
   ],
   "release": "https://github.com/GoGoKo699/Gate-Entanglement-Covariance/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Gate-Entanglement-Covariance/blob/2238b1a1bd0b598f801bb5ba5f5f22bde8f5d5dc/README.md"
+  "readme": "https://github.com/GoGoKo699/Gate-Entanglement-Covariance/blob/2238b1a1bd0b598f801bb5ba5f5f22bde8f5d5dc/README.md",
+  "aliases": [
+    "boundary gates",
+    "entropy fluctuations"
+  ],
+  "scope": {
+    "text": "For balanced growing systems with Haar-random inputs and fixed boundary access, the gate’s operator Schmidt spectrum determines the limiting Rényi entropy covariance.",
+    "evidence": "https://github.com/GoGoKo699/Gate-Entanglement-Covariance/blob/2238b1a1bd0b598f801bb5ba5f5f22bde8f5d5dc/README.md#L3-L9"
+  }
 }

@@ -23,5 +23,13 @@
     "physical channels"
   ],
   "release": "https://github.com/GoGoKo699/Ballistic-Density-Monitoring/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Ballistic-Density-Monitoring/blob/7a95ddd34d2b62a719ac58799930b44a5a24aed1/README.md"
+  "readme": "https://github.com/GoGoKo699/Ballistic-Density-Monitoring/blob/7a95ddd34d2b62a719ac58799930b44a5a24aed1/README.md",
+  "aliases": [
+    "density waves",
+    "homodyne detection"
+  ],
+  "scope": {
+    "text": "At fixed gain and with a translation-invariant coupling Gram matrix, recovering the free-fermion ballistic covariance requires and permits detector span growing faster than the cube root of chain length.",
+    "evidence": "https://github.com/GoGoKo699/Ballistic-Density-Monitoring/blob/7a95ddd34d2b62a719ac58799930b44a5a24aed1/README.md#L3-L11"
+  }
 }

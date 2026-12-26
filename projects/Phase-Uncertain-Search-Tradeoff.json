@@ -20,7 +20,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/f942099a1d163dbc935fb521a86e25f0ce6ef4e6/README.md",
+  "aliases": [
+    "phase oracle"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Forward-Only-Oracle-Phase-Cleaning.json",
+      "evidence": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/f942099a1d163dbc935fb521a86e25f0ce6ef4e6/README.md#L55-L55"
+    }
+  ],
+  "referenced_by": [
+    "projects/Forward-Only-Oracle-Phase-Cleaning.json"
+  ],
   "sisters": "sisters/quadratic-phase-search.json",
+  "joint_result": {
+    "text": "Uses paid calibration and randomized resonance transport to attain the product frontier of order N for forward and inverse budgets, each augmented by one.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/f942099a1d163dbc935fb521a86e25f0ce6ef4e6/README.md#L41-L55"
+  },
   "map": [
     "map/reversible-access.json"
   ]

@@ -22,5 +22,12 @@
     "factor widths and sign balance"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Spectral-Shift-Counting/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Spectral-Shift-Counting/blob/99dd743834dbda0b1f50f5273f54593f7fa09b02/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Spectral-Shift-Counting/blob/99dd743834dbda0b1f50f5273f54593f7fa09b02/README.md",
+  "aliases": [
+    "eigenvalue crossings"
+  ],
+  "scope": {
+    "text": "For a low-rank Hermitian update with gapped endpoints, counting net level crossings costs queries governed by rank and gap independently of ambient dimension.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Shift-Counting/blob/99dd743834dbda0b1f50f5273f54593f7fa09b02/README.md#L3-L9"
+  }
 }

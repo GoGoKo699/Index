@@ -21,7 +21,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md",
+  "aliases": [
+    "angular momentum"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Thermal-Bath-Branching-Cost.json",
+      "evidence": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md#L58-L58"
+    }
+  ],
+  "referenced_by": [
+    "projects/Thermal-Bath-Branching-Cost.json"
+  ],
   "sisters": "sisters/critical-spin-one-branching.json",
+  "joint_result": {
+    "text": "Shows that longitudinal and full spin conservation share the leading error for independent bath spins and separates the two at four spins.",
+    "evidence": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md#L45-L58"
+  },
   "map": [
     "map/symmetry-information.json"
   ]

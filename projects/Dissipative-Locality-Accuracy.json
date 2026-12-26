@@ -22,7 +22,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md",
+  "aliases": [
+    "Gibbs state preparation"
+  ],
+  "open_question": {
+    "text": "For the certified five-qubit Gibbs target with global coherent control, which inverse temperatures strictly between 0.01 and 2.4 permit genuine dissipative stationarity?",
+    "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md#L45-L47"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Gibbs-Cancellation-Obstruction.json",
+      "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md#L47-L47"
+    }
+  ],
+  "referenced_by": [
+    "projects/Gibbs-Cancellation-Obstruction.json"
+  ],
   "sisters": "sisters/gibbs-locality-accuracy.json",
+  "joint_result": {
+    "text": "Supplies the pure-target bound used to certify a stationary half-trace distance above 0.00002978 at inverse temperature 4.",
+    "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md#L47-L47"
+  },
   "map": [
     "map/local-targets.json"
   ]

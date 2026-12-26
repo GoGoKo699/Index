@@ -1,8 +1,14 @@
 {
   "topic": "Sharp auxiliary-photon threshold for weak-light readout",
+  "shared": "Two stations use a lossy shared optical reference and local number-conserving measurements to recover phase information.",
+  "boundary": "A guaranteed single signal photon differs from a weak source with vacuum slots. The latter must charge tag losses and identify occupancy without learning the photon path.",
   "members": {
-    "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference",
-    "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot"
+    "projects/Loss-Limited-Quantum-Phase-Reference.json": "For fixed imperfect reference links and a guaranteed signal, the optimal information deficit scales inversely with launched photon count.",
+    "projects/Weak-Light-Loss-Readout.json": "At equal fixed transmission, a correlated tag with logarithmically many auxiliary photons recovers the leading heralded precision, with sharp logarithmic coefficient 2/log(1/(1−η))."
+  },
+  "evidence": {
+    "projects/Loss-Limited-Quantum-Phase-Reference.json": "https://github.com/GoGoKo699/Loss-Limited-Quantum-Phase-Reference/blob/1d2399330ec4dca869ae69a156c12fbdb0ca5cba/README.md#L3-L22",
+    "projects/Weak-Light-Loss-Readout.json": "https://github.com/GoGoKo699/Weak-Light-Loss-Readout/blob/ea67afb614cf2557527b6f8ad52ebeeb291e98f0/README.md#L16-L18"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Weak-Light-Loss-Readout/blob/ea67afb614cf2557527b6f8ad52ebeeb291e98f0/README.md": [

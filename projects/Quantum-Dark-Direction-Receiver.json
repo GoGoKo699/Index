@@ -23,6 +23,14 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/de69bb7eb6f3c2da8e1e1bb8e9a15764b93c96b8/README.md",
+  "aliases": [
+    "empty direction",
+    "ray estimation"
+  ],
+  "scope": {
+    "text": "For states uniform on the complement of an unknown ray in dimension d of at least three, separate measurements suffice through d − 1 specimens but optimal estimation at d specimens requires a joint measurement across all d.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/de69bb7eb6f3c2da8e1e1bb8e9a15764b93c96b8/README.md#L3-L5"
+  },
   "map": [
     "map/fixed-readouts.json"
   ]

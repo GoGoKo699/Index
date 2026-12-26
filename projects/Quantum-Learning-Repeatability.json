@@ -8,5 +8,13 @@
   ],
   "focus": "How nonlinear conditional training risk makes passive same-context repetitions necessary as accuracy increases.",
   "release": "https://github.com/GoGoKo699/Quantum-Learning-Repeatability/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Repeatability/blob/aa2741995b0a2b4ba3bb19cae7609d0b5b480141/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Repeatability/blob/aa2741995b0a2b4ba3bb19cae7609d0b5b480141/README.md",
+  "aliases": [
+    "passive examples",
+    "tilted risk"
+  ],
+  "scope": {
+    "text": "For a fixed finite measurement menu with uniform classical contexts and one conditional state per example, the sample exponent for nonlinear training loss depends on required accuracy.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Repeatability/blob/aa2741995b0a2b4ba3bb19cae7609d0b5b480141/README.md#L3-L10"
+  }
 }

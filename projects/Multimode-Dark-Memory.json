@@ -26,7 +26,25 @@
   ],
   "release": "https://github.com/GoGoKo699/Multimode-Dark-Memory/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/d03ce80cbc833b353fa97785b65008461fc87e67/README.md",
+  "aliases": [
+    "collective decay",
+    "dark states"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Loss-Limited-Dark-Memory.json",
+      "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/d03ce80cbc833b353fa97785b65008461fc87e67/README.md#L16-L16"
+    }
+  ],
+  "referenced_by": [
+    "projects/Loss-Limited-Dark-Memory.json"
+  ],
   "sisters": "sisters/dark-memory-loss-crossover.json",
+  "joint_result": {
+    "text": "Bounds dark-code redundancy for arbitrary profiles and exhibits a finite extra penalty from overlapping modes.",
+    "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/d03ce80cbc833b353fa97785b65008461fc87e67/README.md#L5-L16"
+  },
   "comparisons": [
     "comparisons/dark-memory-loss-crossover.json"
   ]

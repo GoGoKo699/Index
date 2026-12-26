@@ -20,5 +20,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Bounded-Unbiased-Amplitude-Estimation/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Bounded-Unbiased-Amplitude-Estimation/blob/231feac78ac96e59fd95b4bb678fecea9652e6ab/README.md",
-  "sisters": "sisters/bounded-unbiased-simplex.json"
+  "aliases": [
+    "unbiased estimators"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Simplex-Estimation.json",
+      "evidence": "https://github.com/GoGoKo699/Bounded-Unbiased-Amplitude-Estimation/blob/231feac78ac96e59fd95b4bb678fecea9652e6ab/README.md#L26-L26"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Simplex-Estimation.json"
+  ],
+  "sisters": "sisters/bounded-unbiased-simplex.json",
+  "joint_result": {
+    "text": "Supplies a bounded sine-clock estimator for one probability and describes its use in the three-label construction.",
+    "evidence": "https://github.com/GoGoKo699/Bounded-Unbiased-Amplitude-Estimation/blob/231feac78ac96e59fd95b4bb678fecea9652e6ab/README.md#L3-L26"
+  }
 }

@@ -8,5 +8,12 @@
   ],
   "focus": "Shared entanglement needed to simulate a diffusive recorded instrument despite free unread parity dephasing.",
   "release": "https://github.com/GoGoKo699/Quantum-Unraveling-Cost/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Unraveling-Cost/blob/d52929c47f7f0a5e7971ea41d5dbb467cb7652f3/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Unraveling-Cost/blob/d52929c47f7f0a5e7971ea41d5dbb467cb7652f3/README.md",
+  "aliases": [
+    "continuous monitoring"
+  ],
+  "scope": {
+    "text": "For two remote qubits under parity dephasing, reproducing the efficient diffusive record with intermediate interventions requires growing shared entanglement despite free unread evolution.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Unraveling-Cost/blob/d52929c47f7f0a5e7971ea41d5dbb467cb7652f3/README.md#L3-L7"
+  }
 }

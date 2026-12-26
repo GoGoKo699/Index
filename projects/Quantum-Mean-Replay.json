@@ -21,7 +21,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Mean-Replay/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Mean-Replay/blob/4d4687ee917da7dc239ad279c33a8ef7b2d6643c/README.md",
+  "aliases": [
+    "anytime confidence"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Anytime-Quantum-Estimation.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Mean-Replay/blob/4d4687ee917da7dc239ad279c33a8ef7b2d6643c/README.md#L7-L7"
+    }
+  ],
+  "referenced_by": [
+    "projects/Anytime-Quantum-Estimation.json"
+  ],
   "sisters": "sisters/replay-anytime.json",
+  "joint_result": {
+    "text": "The joint sampler proof and construction account for changing sources and the local limit on replay calls.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mean-Replay/blob/4d4687ee917da7dc239ad279c33a8ef7b2d6643c/README.md#L5-L7"
+  },
   "map": [
     "map/reversible-access.json"
   ]

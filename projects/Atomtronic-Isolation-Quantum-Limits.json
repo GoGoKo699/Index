@@ -17,5 +17,13 @@
     "output collection"
   ],
   "release": "https://github.com/GoGoKo699/Atomtronic-Isolation-Quantum-Limits/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Atomtronic-Isolation-Quantum-Limits/blob/a06f3c5f5f8d87b52654b3b692fc72291ecc3362/README.md"
+  "readme": "https://github.com/GoGoKo699/Atomtronic-Isolation-Quantum-Limits/blob/a06f3c5f5f8d87b52654b3b692fc72291ecc3362/README.md",
+  "aliases": [
+    "directional transport",
+    "matter waves"
+  ],
+  "scope": {
+    "text": "With complete sender access to reflections, a stable pumped matter-wave model achieves a linear-order two-way communication rate near perfect reverse isolation.",
+    "evidence": "https://github.com/GoGoKo699/Atomtronic-Isolation-Quantum-Limits/blob/a06f3c5f5f8d87b52654b3b692fc72291ecc3362/README.md#L7-L12"
+  }
 }

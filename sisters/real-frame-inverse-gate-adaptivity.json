@@ -1,8 +1,14 @@
 {
   "topic": "Inverse gates in a fixed unknown real frame",
+  "shared": "How does a real orthogonal structure affect gate discrimination with ordinary channel calls?",
+  "boundary": "The sign of a real determinant differs from the forward versus inverse label of a gate in an unknown real basis.",
   "members": {
-    "projects/Quantum-Orientation-Test.json": "Known-real determinant testing and a matched unknown-frame inverse-gate case",
-    "projects/Quantum-Spectral-Handedness.json": "Inverse unitary query invariants and exact causal gain in an unknown real frame"
+    "projects/Quantum-Orientation-Test.json": "The Hodge test determines real orientation exactly in d/2 calls for even d. A separate two-call witness addresses inversion.",
+    "projects/Quantum-Spectral-Handedness.json": "For a particular four-level inversion test with an unknown orthogonal basis, the optimal two-call worst-case success rises from about 0.7653 in parallel to 0.8548 with adaptive processing."
+  },
+  "evidence": {
+    "projects/Quantum-Orientation-Test.json": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/3606fa8f45d02a8800339a2ed3e214a0f3ae680a/README.md#L3-L22",
+    "projects/Quantum-Spectral-Handedness.json": "https://github.com/GoGoKo699/Quantum-Spectral-Handedness/blob/db230e2bc3693095f89f041cb7d3ef5e0813bdf5/README.md#L27-L29"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/3606fa8f45d02a8800339a2ed3e214a0f3ae680a/README.md": [

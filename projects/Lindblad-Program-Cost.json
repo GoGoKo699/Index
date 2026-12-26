@@ -18,6 +18,14 @@
   ],
   "release": "https://github.com/GoGoKo699/Lindblad-Program-Cost/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Lindblad-Program-Cost/blob/bb9f499143ef5d786d1c5b86ec0011c777f738f8/README.md",
+  "aliases": [
+    "dissipator",
+    "program states"
+  ],
+  "scope": {
+    "text": "For an unknown Frobenius-normalized Lindblad jump supplied as state copies, the optimal copy cost for dissipative simulation grows linearly with dimension.",
+    "evidence": "https://github.com/GoGoKo699/Lindblad-Program-Cost/blob/bb9f499143ef5d786d1c5b86ec0011c777f738f8/README.md#L3-L11"
+  },
   "map": [
     "map/operator-encodings.json"
   ]

@@ -25,7 +25,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/releases/tag/v1.4.0",
   "readme": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md",
+  "aliases": [
+    "bosonic displacement noise"
+  ],
+  "open_question": {
+    "text": "What is the exact two-way capacity at finite energy for an exact cyclic phase alphabet and fixed positive loss?",
+    "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md#L105-L107"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Bosonic-Noise-Dimension.json",
+      "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md#L59-L59"
+    }
+  ],
+  "referenced_by": [
+    "projects/Bosonic-Noise-Dimension.json"
+  ],
   "sisters": "sisters/critical-bosonic-displacement-capacity.json",
+  "joint_result": {
+    "text": "Derives a limiting capacity with displacement variance of order 1/J that accounts for information retained within each net shift.",
+    "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md#L55-L59"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

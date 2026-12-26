@@ -7,5 +7,9 @@
   ],
   "focus": "Quotient Leakage in Module-LWE",
   "release": "https://github.com/GoGoKo699/LWE-Quotient-Leakage/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/LWE-Quotient-Leakage/blob/b93c045763c2aa0a16c968f2bcfae0d86d13c077/README.md"
+  "readme": "https://github.com/GoGoKo699/LWE-Quotient-Leakage/blob/b93c045763c2aa0a16c968f2bcfae0d86d13c077/README.md",
+  "scope": {
+    "text": "Scope",
+    "evidence": "https://github.com/GoGoKo699/LWE-Quotient-Leakage/blob/b93c045763c2aa0a16c968f2bcfae0d86d13c077/README.md#L73-L77"
+  }
 }

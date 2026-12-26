@@ -21,6 +21,18 @@
   ],
   "release": "https://github.com/GoGoKo699/Hamiltonian-Compression-Locality/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Hamiltonian-Compression-Locality/blob/2053ad0723ff46f00a52e7731d5659262f2a0cd1/README.md",
+  "aliases": [
+    "encoded rotations",
+    "spare qubits"
+  ],
+  "scope": {
+    "text": "At fixed rotation angle and small constant error, compressing good binary linear codes with a fixed number of spare qubits forces linear mean two-qubit gate count for local field rotations.",
+    "evidence": "https://github.com/GoGoKo699/Hamiltonian-Compression-Locality/blob/2053ad0723ff46f00a52e7731d5659262f2a0cd1/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "How many spare qubits first allow constant mean two-qubit depth for good codes at the prescribed angle and accuracy?",
+    "evidence": "https://github.com/GoGoKo699/Hamiltonian-Compression-Locality/blob/2053ad0723ff46f00a52e7731d5659262f2a0cd1/README.md#L64-L66"
+  },
   "map": [
     "map/physical-realization.json"
   ]

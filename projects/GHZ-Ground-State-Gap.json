@@ -21,7 +21,36 @@
   ],
   "release": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md",
+  "aliases": [
+    "cat state",
+    "Greenberger Horne Zeilinger",
+    "one dimensional cat state"
+  ],
+  "open_question": {
+    "text": "Can two-qubit interactions alone attain the optimal order of the near-GHZ ground-state gap fraction achieved with a multilevel auxiliary site?",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md#L21-L27"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/GHZ-Stabilization-Speed-Limit.json",
+      "evidence": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md#L41-L41"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Local-GHZ-Stabilization.json",
+      "evidence": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md#L33-L33"
+    }
+  ],
+  "referenced_by": [
+    "projects/GHZ-Stabilization-Speed-Limit.json",
+    "projects/Local-GHZ-Stabilization.json"
+  ],
   "sisters": "sisters/ghz-gap-boundary-relaxation.json",
+  "joint_result": {
+    "text": "For the prescribed wall state, derives an optimal two-site gap fraction of order ε/n³ and a chain with absolute gap of order ε/n².",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md#L29-L33"
+  },
   "map": [
     "map/local-targets.json"
   ]

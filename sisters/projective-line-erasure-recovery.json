@@ -1,8 +1,14 @@
 {
   "topic": "Projective-line recovery and filtered erasure capacity",
+  "shared": "A projective-plane code with q a power of two retains a full line and chooses a surviving output site after the erasure flag.",
+  "boundary": "Installed couplers are a hardware budget. The capacity calculation filters incomplete and unsupported lines into flagged erasures.",
   "members": {
-    "projects/Correlated-Erasure-Capacity.json": "What quantum-capacity range is compatible with a fixed identical survival probability at every physical qubit when losses within a flagged block may correlate?",
-    "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure"
+    "projects/Correlated-Erasure-Capacity.json": "Derives the capacity of the filtered uniform-line channel as a function of installed couplers and independent retention within the selected line.",
+    "projects/Quantum-Erasure-Recovery-Compiler.json": "Gives the optimal static design with (q² + q + 1)q/2 installed couplers to extract the qubit on any full line using q/2 CNOTs."
+  },
+  "evidence": {
+    "projects/Correlated-Erasure-Capacity.json": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/80e01317d45c7bb7538228cab5504939a157ad84/README.md#L64-L72",
+    "projects/Quantum-Erasure-Recovery-Compiler.json": "https://github.com/GoGoKo699/Quantum-Erasure-Recovery-Compiler/blob/f3085ffc6ace676b8bdbec51e4cacfa81ced061d/README.md#L23-L23"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/80e01317d45c7bb7538228cab5504939a157ad84/README.md": [

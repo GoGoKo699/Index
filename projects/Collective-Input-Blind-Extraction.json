@@ -20,5 +20,17 @@
     "success probability"
   ],
   "release": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction/blob/52c67f36620656e1874d0c88e9be3cbadbda59a9/README.md"
+  "readme": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction/blob/52c67f36620656e1874d0c88e9be3cbadbda59a9/README.md",
+  "aliases": [
+    "environment assistance",
+    "postselection"
+  ],
+  "scope": {
+    "text": "Joint screening of independent ternary environment records can raise the chance of making the accepted channel exactly independent of its input without touching its output.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction/blob/52c67f36620656e1874d0c88e9be3cbadbda59a9/README.md#L3-L9"
+  },
+  "open_question": {
+    "text": "What is the exact regularized success base for the ternary example of collective input-blind extraction?",
+    "evidence": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction/blob/52c67f36620656e1874d0c88e9be3cbadbda59a9/README.md#L61-L63"
+  }
 }

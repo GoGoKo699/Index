@@ -17,5 +17,12 @@
     "observation time"
   ],
   "release": "https://github.com/GoGoKo699/Resonant-Dimer-Transport/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/f7467bb5328069f0c978813b90d593102de76c49/README.md"
+  "readme": "https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/f7467bb5328069f0c978813b90d593102de76c49/README.md",
+  "aliases": [
+    "bound pair"
+  ],
+  "scope": {
+    "text": "On a fractional kinetic lattice at the rest-binding threshold, local same-site creation and detection reveal an algebraic tail of unbounded pair velocities.",
+    "evidence": "https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/f7467bb5328069f0c978813b90d593102de76c49/README.md#L3-L7"
+  }
 }

@@ -19,5 +19,23 @@
     "state copies"
   ],
   "release": "https://github.com/GoGoKo699/Noisy-Local-Certification/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Noisy-Local-Certification/blob/f6854c29402fd0385f2e578a40ddd6d86c996a06/README.md"
+  "readme": "https://github.com/GoGoKo699/Noisy-Local-Certification/blob/f6854c29402fd0385f2e578a40ddd6d86c996a06/README.md",
+  "aliases": [
+    "detector noise",
+    "state verification"
+  ],
+  "scope": {
+    "text": "Independent local bit flips at fixed probability strictly between zero and one half make a Haar-typical pure target exponentially costly to distinguish from a maximally mixed state, even with classical feedback.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Local-Certification/blob/f6854c29402fd0385f2e578a40ddd6d86c996a06/README.md#L3-L12"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Shallow-Circuit-Certification.json",
+      "evidence": "https://github.com/GoGoKo699/Noisy-Local-Certification/blob/f6854c29402fd0385f2e578a40ddd6d86c996a06/README.md#L35-L35"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Shallow-Circuit-Certification.json"
+  ]
 }

@@ -24,7 +24,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/73dc47170d7373546a88a4b646613179a79aefde/README.md",
+  "aliases": [
+    "locally thermal states"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Locally-Thermal-Memory.json",
+      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/73dc47170d7373546a88a4b646613179a79aefde/README.md#L17-L17"
+    }
+  ],
+  "referenced_by": [
+    "projects/Locally-Thermal-Memory.json"
+  ],
   "sisters": "sisters/stored-thermal-reset.json",
+  "joint_result": {
+    "text": "A sector permutation and block exchange attain a limit of Φ(x)/2 for one minus optimal half-diamond error when √n r − 2√(ln n) tends to x.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/73dc47170d7373546a88a4b646613179a79aefde/README.md#L9-L17"
+  },
   "map": [
     "map/collective-processing.json"
   ]

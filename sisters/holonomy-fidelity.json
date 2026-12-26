@@ -1,8 +1,14 @@
 {
   "topic": "Coherent runs and loop-phase estimation",
+  "shared": "How many copies must a coherent run consume to estimate a four-state loop phase efficiently when only classical records persist between runs?",
+  "boundary": "The relevant cap counts copies consumed between resets. The matching short-run lower bound requires sufficiently large dimension.",
   "members": {
-    "projects/Quantum-Fidelity-Coherence.json": "Fidelity estimation with bounded coherent runs",
-    "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime"
+    "projects/Quantum-Fidelity-Coherence.json": "Supplies the adaptive transcript comparison for fixed unknown pure sources used to bound coherence for the loop phase.",
+    "projects/Quantum-Holonomy-Sampling.json": "Proves the phase-specific tradeoff with an inverse-cube saving in total copies as the coherent run cap grows up to the inverse squared overlap scale."
+  },
+  "evidence": {
+    "projects/Quantum-Fidelity-Coherence.json": "https://github.com/GoGoKo699/Quantum-Fidelity-Coherence/blob/48f5bd750329907616ece1d9194cac84f3d9ad02/README.md#L7-L11",
+    "projects/Quantum-Holonomy-Sampling.json": "https://github.com/GoGoKo699/Quantum-Holonomy-Sampling/blob/dce62110af50c8c8f714a4864e1d987dae3db057/README.md#L17-L26"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Fidelity-Coherence/blob/48f5bd750329907616ece1d9194cac84f3d9ad02/README.md": [

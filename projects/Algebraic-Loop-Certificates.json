@@ -15,5 +15,13 @@
     "classical computation"
   ],
   "release": "https://github.com/GoGoKo699/Algebraic-Loop-Certificates/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Algebraic-Loop-Certificates/blob/4384584147e54bec2fe8b46bf5ef9ea320f8db8a/README.md"
+  "readme": "https://github.com/GoGoKo699/Algebraic-Loop-Certificates/blob/4384584147e54bec2fe8b46bf5ef9ea320f8db8a/README.md",
+  "aliases": [
+    "finite-state recurrence",
+    "reachability"
+  ],
+  "scope": {
+    "text": "Checks all target-hit times of a finite-state recurrence against a problem supplied independently of the certificate.",
+    "evidence": "https://github.com/GoGoKo699/Algebraic-Loop-Certificates/blob/4384584147e54bec2fe8b46bf5ef9ea320f8db8a/README.md#L5-L13"
+  }
 }

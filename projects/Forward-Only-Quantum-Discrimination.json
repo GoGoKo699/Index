@@ -18,5 +18,13 @@
     "forward queries"
   ],
   "release": "https://github.com/GoGoKo699/Forward-Only-Quantum-Discrimination/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Forward-Only-Quantum-Discrimination/blob/8d9f181627c45623194fafe16a809b006b62aec6/README.md"
+  "readme": "https://github.com/GoGoKo699/Forward-Only-Quantum-Discrimination/blob/8d9f181627c45623194fafe16a809b006b62aec6/README.md",
+  "aliases": [
+    "near identity",
+    "weak transition"
+  ],
+  "scope": {
+    "text": "For the two promised unitary columns under a global distance bound of 0.01 from identity, optimal forward query count scales as 1/ε independently of dimension.",
+    "evidence": "https://github.com/GoGoKo699/Forward-Only-Quantum-Discrimination/blob/8d9f181627c45623194fafe16a809b006b62aec6/README.md#L3-L10"
+  }
 }

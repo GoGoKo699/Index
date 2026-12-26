@@ -9,5 +9,12 @@
   ],
   "focus": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
   "release": "https://github.com/GoGoKo699/Quantum-Tomography-Disturbance/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Tomography-Disturbance/blob/b6c55f3825d89e6b838c9dfd148f2e82d1ec666f/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Tomography-Disturbance/blob/b6c55f3825d89e6b838c9dfd148f2e82d1ec666f/README.md",
+  "aliases": [
+    "measurement backaction"
+  ],
+  "scope": {
+    "text": "At final infidelity A/T for sufficiently large fixed A, adaptive projective tomography of known-radius qubits incurs logarithmic cumulative disturbance for pure inputs and linear disturbance at fixed nonzero mixedness.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tomography-Disturbance/blob/b6c55f3825d89e6b838c9dfd148f2e82d1ec666f/README.md#L3-L15"
+  }
 }

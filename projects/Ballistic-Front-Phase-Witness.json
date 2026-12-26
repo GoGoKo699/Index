@@ -23,5 +23,13 @@
     "readout depth"
   ],
   "release": "https://github.com/GoGoKo699/Ballistic-Front-Phase-Witness/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Ballistic-Front-Phase-Witness/blob/0f335616ba508cd7d632e9894234af44a77e2afa/README.md"
+  "readme": "https://github.com/GoGoKo699/Ballistic-Front-Phase-Witness/blob/0f335616ba508cd7d632e9894234af44a77e2afa/README.md",
+  "aliases": [
+    "occupation readout",
+    "phase mask"
+  ],
+  "scope": {
+    "text": "At nonzero filling in a nearest-neighbor free-fermion chain, coherently mixing nearby detector modes reduces the shots needed to resolve an onsite phase pulse.",
+    "evidence": "https://github.com/GoGoKo699/Ballistic-Front-Phase-Witness/blob/0f335616ba508cd7d632e9894234af44a77e2afa/README.md#L3-L5"
+  }
 }

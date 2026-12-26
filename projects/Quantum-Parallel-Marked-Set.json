@@ -23,7 +23,34 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/releases/tag/v1.6.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/f30d0967af27c20abcd1774a47f3b34ac36168e0/README.md",
+  "aliases": [
+    "marked set size"
+  ],
+  "open_question": {
+    "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/f30d0967af27c20abcd1774a47f3b34ac36168e0/README.md#L51-L66"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Hamming-Weight-Query-Depth.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/f30d0967af27c20abcd1774a47f3b34ac36168e0/README.md#L9-L9"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Phase-Gate-Erasure.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/f30d0967af27c20abcd1774a47f3b34ac36168e0/README.md#L77-L77"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Hamming-Weight-Query-Depth.json",
+    "projects/Quantum-Phase-Gate-Erasure.json"
+  ],
   "sisters": "sisters/two-port-counting.json",
+  "joint_result": {
+    "text": "Two protected checksums recover the lost address and response labels without measuring the parity mask, yielding a finite optimization.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/f30d0967af27c20abcd1774a47f3b34ac36168e0/README.md#L9-L9"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

@@ -19,5 +19,9 @@
     "label collision probability"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Example-Entropy/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Example-Entropy/blob/d1077fac179d33972a63f57d60d54b822721b328/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Example-Entropy/blob/d1077fac179d33972a63f57d60d54b822721b328/README.md",
+  "scope": {
+    "text": "Scope",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Example-Entropy/blob/d1077fac179d33972a63f57d60d54b822721b328/README.md#L91-L95"
+  }
 }

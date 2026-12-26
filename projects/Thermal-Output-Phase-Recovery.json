@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/6565a994495baed7942901f606ed9f4a8cb7aa13/README.md",
-  "sisters": "sisters/thermal-token-charge-span.json"
+  "aliases": [
+    "finite phase standard"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Streaming-Phase-Reference-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/6565a994495baed7942901f606ed9f4a8cb7aa13/README.md#L25-L25"
+    }
+  ],
+  "referenced_by": [
+    "projects/Streaming-Phase-Reference-Readout.json"
+  ],
+  "sisters": "sisters/thermal-token-charge-span.json",
+  "joint_result": {
+    "text": "The two-call calculation gives optimal full-record Fisher information about 2.208451840839 at width one and exactly 500/219 at width two.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/6565a994495baed7942901f606ed9f4a8cb7aa13/README.md#L23-L25"
+  }
 }

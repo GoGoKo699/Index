@@ -21,5 +21,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Spectral-Memory/releases/tag/v1.4.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Spectral-Memory/blob/39401e5fb03361525970b2e4c6ce5a2f863bbcf2/README.md",
-  "sisters": "sisters/memory-calibration-spectral-memory.json"
+  "aliases": [
+    "inhomogeneous broadening"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Inhomogeneous-Collective-Memory.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Memory/blob/39401e5fb03361525970b2e4c6ce5a2f863bbcf2/README.md#L90-L90"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Memory-Calibration.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Memory/blob/39401e5fb03361525970b2e4c6ce5a2f863bbcf2/README.md#L61-L61"
+    }
+  ],
+  "referenced_by": [
+    "projects/Inhomogeneous-Collective-Memory.json",
+    "projects/Quantum-Memory-Calibration.json"
+  ],
+  "sisters": "sisters/memory-calibration-spectral-memory.json",
+  "joint_result": {
+    "text": "Uses a Schur comparison to bound the storage rate under a transcript describing the unknown binary profile.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Memory/blob/39401e5fb03361525970b2e4c6ce5a2f863bbcf2/README.md#L88-L90"
+  }
 }

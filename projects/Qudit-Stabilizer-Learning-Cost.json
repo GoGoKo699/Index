@@ -21,7 +21,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/README.md",
+  "aliases": [
+    "stabilizer learning"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Stabilizer-Generator-Copy-Threshold.json",
+      "evidence": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/README.md#L35-L35"
+    }
+  ],
+  "referenced_by": [
+    "projects/Stabilizer-Generator-Copy-Threshold.json"
+  ],
   "sisters": "sisters/primitive-stabilizer-extraction.json",
+  "joint_result": {
+    "text": "Gives an optimal copy bound for learning all unsigned Weyl symmetries of a gapped pure-state input while measuring at most five copies together.",
+    "evidence": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/README.md#L3-L11"
+  },
   "map": [
     "map/collective-processing.json"
   ]

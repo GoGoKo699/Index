@@ -18,5 +18,13 @@
     "success probability"
   ],
   "release": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/blob/fe017c578b3f9451195a5acf9d18090539e9a2ae/README.md"
+  "readme": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/blob/fe017c578b3f9451195a5acf9d18090539e9a2ae/README.md",
+  "aliases": [
+    "heralded photon",
+    "indistinguishability"
+  ],
+  "scope": {
+    "text": "Bounds the photon cost of suppressing distinguishability error when fixed passive optics, vacuum inputs and ideal number-resolving detectors herald one preselected output, counting failed attempts.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/blob/fe017c578b3f9451195a5acf9d18090539e9a2ae/README.md#L3-L14"
+  }
 }

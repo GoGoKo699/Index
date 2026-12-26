@@ -20,5 +20,13 @@
     "prefix-replay"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Impurity-Feedback/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Impurity-Feedback/blob/e4922023dd4e4b63c63a952f2a1b054fe80e9f25/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Impurity-Feedback/blob/e4922023dd4e4b63c63a952f2a1b054fe80e9f25/README.md",
+  "aliases": [
+    "charge dynamics",
+    "mean field"
+  ],
+  "scope": {
+    "text": "Estimates the final charge of a driven impurity with a self-consistent field, achieving inverse-linear logical-gate scaling in accuracy up to logarithms at fixed physical parameters and failure probability.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Impurity-Feedback/blob/e4922023dd4e4b63c63a952f2a1b054fe80e9f25/README.md#L5-L10"
+  }
 }

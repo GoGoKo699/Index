@@ -16,5 +16,17 @@
     "unknown-eigenbasis"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Exponential-Update-Cost/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Exponential-Update-Cost/blob/278710a6d746a1b1af0f5e43ed765ba0938999b6/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Exponential-Update-Cost/blob/278710a6d746a1b1af0f5e43ed765ba0938999b6/README.md",
+  "aliases": [
+    "Esscher transform",
+    "matrix exponential"
+  ],
+  "scope": {
+    "text": "Producing one normalized Esscher update can require linearly many copies in dimension even at half-trace error 0.001 with the exact two-level spectrum and fixed one-qubit tilt supplied.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exponential-Update-Cost/blob/278710a6d746a1b1af0f5e43ed765ba0938999b6/README.md#L3-L13"
+  },
+  "open_question": {
+    "text": "For one normalized Esscher output at fixed tilt, accuracy and spectral scale, what collective copy count closes the gap between linear and quadratic dimension dependence?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exponential-Update-Cost/blob/278710a6d746a1b1af0f5e43ed765ba0938999b6/README.md#L17-L25"
+  }
 }

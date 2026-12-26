@@ -20,5 +20,16 @@
     "selector width"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Polynomial-Dilation-Workspace/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Polynomial-Dilation-Workspace/blob/c31cb23a05806a38e208f0092a441b1bf1d76bfb/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Polynomial-Dilation-Workspace/blob/c31cb23a05806a38e208f0092a441b1bf1d76bfb/README.md",
+  "aliases": [
+    "block encoding"
+  ],
+  "scope": {
+    "text": "For a block-encoded contraction, the task is to implement ordinary analytic matrix polynomials with controlled forward calls, even when the matrix is nonnormal.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Polynomial-Dilation-Workspace/blob/c31cb23a05806a38e208f0092a441b1bf1d76bfb/README.md#L3-L13"
+  },
+  "open_question": {
+    "text": "For a nonzero contraction, how does the minimum dimension of a scalar-uniform approximate dilation depend on defect, polynomial degree and accuracy?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Polynomial-Dilation-Workspace/blob/c31cb23a05806a38e208f0092a441b1bf1d76bfb/README.md#L86-L88"
+  }
 }

@@ -19,5 +19,27 @@
   ],
   "release": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md",
-  "sisters": "sisters/affine-drift-kerr-query-threshold.json"
+  "aliases": [
+    "frequency drift",
+    "Kerr nonlinearity"
+  ],
+  "open_question": {
+    "text": "With three identical calls, a fixed absolutely continuous target-phase prior and independent linear phase uniform on a known-center interval, what is the optimal estimation rate as the interval shrinks?",
+    "evidence": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md#L80-L80"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Detuning-Coding.json",
+      "evidence": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md#L5-L5"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Detuning-Coding.json"
+  ],
+  "sisters": "sisters/affine-drift-kerr-query-threshold.json",
+  "joint_result": {
+    "text": "Proves five forward calls are necessary and sufficient for global Kerr estimation with affine drift using a code that fixes both moments.",
+    "evidence": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md#L5-L5"
+  }
 }

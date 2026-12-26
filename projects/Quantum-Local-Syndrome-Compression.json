@@ -25,6 +25,13 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/blob/89560c843af28ea42e69181b806c7745c12a69c3/README.md",
+  "aliases": [
+    "toric code"
+  ],
+  "scope": {
+    "text": "For sparse toric-code faults and local stabilizer products, randomized screening recovers the logarithmic saving that exact deterministic adaptation loses at two faults.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/blob/89560c843af28ea42e69181b806c7745c12a69c3/README.md#L3-L5"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

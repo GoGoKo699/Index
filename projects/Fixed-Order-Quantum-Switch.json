@@ -22,5 +22,13 @@
     "query order"
   ],
   "release": "https://github.com/GoGoKo699/Fixed-Order-Quantum-Switch/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Fixed-Order-Quantum-Switch/blob/189c50470142bda1aa088416906dd19fb98db347/README.md"
+  "readme": "https://github.com/GoGoKo699/Fixed-Order-Quantum-Switch/blob/189c50470142bda1aa088416906dd19fb98db347/README.md",
+  "aliases": [
+    "causal order",
+    "channel learning"
+  ],
+  "scope": {
+    "text": "When all calls to A precede one call to B, optimal worst-case half-diamond switch simulation error equals the error of learning A for later use.",
+    "evidence": "https://github.com/GoGoKo699/Fixed-Order-Quantum-Switch/blob/189c50470142bda1aa088416906dd19fb98db347/README.md#L3-L5"
+  }
 }

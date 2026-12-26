@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Single-Time-Ising-Calibration/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Single-Time-Ising-Calibration/blob/ae32d33c36e145359bf1c54990e2ab7e7355f0e5/README.md",
-  "sisters": "sisters/calibrated-weighted-ising-layers.json"
+  "aliases": [
+    "Ising couplings"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Refocusing-Pulse-Cost.json",
+      "evidence": "https://github.com/GoGoKo699/Single-Time-Ising-Calibration/blob/ae32d33c36e145359bf1c54990e2ab7e7355f0e5/README.md#L29-L29"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Refocusing-Pulse-Cost.json"
+  ],
+  "sisters": "sisters/calibrated-weighted-ising-layers.json",
+  "joint_result": {
+    "text": "Uses local outcomes at one duration to learn all signed couplings and relates the shot budget to the time allowed for the gate layer.",
+    "evidence": "https://github.com/GoGoKo699/Single-Time-Ising-Calibration/blob/ae32d33c36e145359bf1c54990e2ab7e7355f0e5/README.md#L3-L29"
+  }
 }

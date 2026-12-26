@@ -24,7 +24,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Temporal-Parity-Memory/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Temporal-Parity-Memory/blob/225b1b037bbca486dae1867c5abf390e2a758389/README.md",
+  "aliases": [
+    "parity information"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Parity-Under-Erasure.json",
+      "evidence": "https://github.com/GoGoKo699/Temporal-Parity-Memory/blob/225b1b037bbca486dae1867c5abf390e2a758389/README.md#L42-L42"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Parity-Under-Erasure.json"
+  ],
   "sisters": "sisters/weak-parity-fisher-after-erasure.json",
+  "joint_result": {
+    "text": "The joint calculation for fresh probes gives three-site two-layer endpoint information sin⁴(θ)/4, matching the unrestricted angle exponent.",
+    "evidence": "https://github.com/GoGoKo699/Temporal-Parity-Memory/blob/225b1b037bbca486dae1867c5abf390e2a758389/README.md#L40-L42"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

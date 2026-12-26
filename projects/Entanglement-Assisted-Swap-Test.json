@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Entanglement-Assisted-Swap-Test/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Entanglement-Assisted-Swap-Test/blob/73835519e229350df0cc20b4fe5d591635878554/README.md",
-  "sisters": "sisters/distributed-two-specimen-drift-learning.json"
+  "aliases": [
+    "two sample measurements"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Learning-Under-Drift.json",
+      "evidence": "https://github.com/GoGoKo699/Entanglement-Assisted-Swap-Test/blob/73835519e229350df0cc20b4fe5d591635878554/README.md#L37-L37"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Learning-Under-Drift.json"
+  ],
+  "sisters": "sisters/distributed-two-specimen-drift-learning.json",
+  "joint_result": {
+    "text": "Applies the one-Bell distributed SWAP comparison to the two-past-specimen prediction problem.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Assisted-Swap-Test/blob/73835519e229350df0cc20b4fe5d591635878554/README.md#L32-L37"
+  }
 }

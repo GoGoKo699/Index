@@ -22,5 +22,23 @@
     "sample complexity"
   ],
   "release": "https://github.com/GoGoKo699/Collective-Purity-Advantage/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Collective-Purity-Advantage/blob/05730a0509b3f83e544b2709fa9fe685339e011d/README.md"
+  "readme": "https://github.com/GoGoKo699/Collective-Purity-Advantage/blob/05730a0509b3f83e544b2709fa9fe685339e011d/README.md",
+  "aliases": [
+    "Haar state",
+    "mixedness testing"
+  ],
+  "scope": {
+    "text": "Even joint readout needs exponentially many copies to distinguish a fixed Haar-random pure source from a maximally mixed source under independent local depolarization of fixed nonzero strength.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Purity-Advantage/blob/05730a0509b3f83e544b2709fa9fe685339e011d/README.md#L5-L14"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Purity-Noise-Budget.json",
+      "evidence": "https://github.com/GoGoKo699/Collective-Purity-Advantage/blob/05730a0509b3f83e544b2709fa9fe685339e011d/README.md#L72-L72"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Purity-Noise-Budget.json"
+  ]
 }

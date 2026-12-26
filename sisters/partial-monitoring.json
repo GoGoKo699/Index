@@ -1,8 +1,14 @@
 {
   "topic": "Detector resources and partial monitoring",
+  "shared": "A helper monitors part of a vacuum optical splitter output and sends a classical record to the receiver.",
+  "boundary": "Average signal energy, prepared reference photons and the number of jointly measured modes are separate budgets. Photon counting has different consequences for qubits and oscillators.",
   "members": {
-    "projects/Optical-Detector-Capacity.json": "Environment-assisted optical capacity",
-    "projects/Partial-Monitoring-Capacity.json": "Capacity with partial environment monitoring"
+    "projects/Optical-Detector-Capacity.json": "Quantifies how detector block width and prepared reference photons jointly determine the number-conserving detector rate up to bounded additive error.",
+    "projects/Partial-Monitoring-Capacity.json": "Gives the collective optical capacity and its high-energy ceiling of log₂(a/b) qubits per mode when receiver fraction a exceeds positive inaccessible fraction b."
+  },
+  "evidence": {
+    "projects/Optical-Detector-Capacity.json": "https://github.com/GoGoKo699/Optical-Detector-Capacity/blob/4184abe539bfaa6f8f73086d5fd5a5992efad2ae/README.md#L57-L66",
+    "projects/Partial-Monitoring-Capacity.json": "https://github.com/GoGoKo699/Partial-Monitoring-Capacity/blob/8d1970ffa3dd0b3e5b4cf661911e8b5c1ea5549e/README.md#L95-L113"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Optical-Detector-Capacity/blob/4184abe539bfaa6f8f73086d5fd5a5992efad2ae/README.md": [

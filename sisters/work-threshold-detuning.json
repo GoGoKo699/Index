@@ -1,8 +1,14 @@
 {
   "topic": "Collective work and spectral detuning",
+  "shared": "For a qutrit with gap ratio 2 + νδ^(3/2), the state and equal-entropy Gibbs work benchmark use the same detuned Hamiltonian at fixed positive ν and β.",
+  "boundary": "First positive work and recovery of one tenth can occur at different copy counts. The stated detuning path leaves the full crossover unresolved.",
   "members": {
-    "projects/Collective-Work-Thresholds.json": "Two sharp collective-work thresholds on energy lattices",
-    "projects/Quantum-Work-Activation.json": "Arithmetic and calibration in collective work extraction"
+    "projects/Collective-Work-Thresholds.json": "A finite entropy comparison gives a tenth-work threshold of order δ^(−2) along the specified detuning path.",
+    "projects/Quantum-Work-Activation.json": "Two copies give positive work but recover a vanishing fraction on this path, whereas a different harmonic-gap detuning can already yield one tenth."
+  },
+  "evidence": {
+    "projects/Collective-Work-Thresholds.json": "https://github.com/GoGoKo699/Collective-Work-Thresholds/blob/79689300d19dc8cda1d8ddd3f02fd755ef1d0ee8/README.md#L26-L33",
+    "projects/Quantum-Work-Activation.json": "https://github.com/GoGoKo699/Quantum-Work-Activation/blob/64bcd8d61fea7ead061a137c65261c75e7ac7c6c/README.md#L49-L54"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Collective-Work-Thresholds/blob/79689300d19dc8cda1d8ddd3f02fd755ef1d0ee8/README.md": [

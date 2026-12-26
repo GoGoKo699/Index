@@ -19,5 +19,13 @@
     "images"
   ],
   "release": "https://github.com/GoGoKo699/Hidden-Vacancy-Spectroscopy/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Hidden-Vacancy-Spectroscopy/blob/817296b6f0bc6b095dcbffc1021e5fb7ed31740f/README.md"
+  "readme": "https://github.com/GoGoKo699/Hidden-Vacancy-Spectroscopy/blob/817296b6f0bc6b095dcbffc1021e5fb7ed31740f/README.md",
+  "aliases": [
+    "empty trap",
+    "Ramsey imaging"
+  ],
+  "scope": {
+    "text": "In a four-site Ramsey experiment where full occupancy hides the bond map, a secret uniformly random vacancy allows 95% discrimination success with exactly 61 images at fixed readout.",
+    "evidence": "https://github.com/GoGoKo699/Hidden-Vacancy-Spectroscopy/blob/817296b6f0bc6b095dcbffc1021e5fb7ed31740f/README.md#L3-L3"
+  }
 }

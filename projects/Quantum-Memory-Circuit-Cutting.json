@@ -19,5 +19,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Memory-Circuit-Cutting/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Memory-Circuit-Cutting/blob/458ed6eb28f992aee32ce68791049aea5122b726/README.md",
-  "sisters": "sisters/matched-diagnostics-causal-cutting.json"
+  "aliases": [
+    "quantum circuit cutting"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/LWE-Noise-Geometry.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Circuit-Cutting/blob/458ed6eb28f992aee32ce68791049aea5122b726/README.md#L9-L9"
+    }
+  ],
+  "referenced_by": [
+    "projects/LWE-Noise-Geometry.json"
+  ],
+  "sisters": "sisters/matched-diagnostics-causal-cutting.json",
+  "joint_result": {
+    "text": "Proves exact extent 49 for both channels and gives the streaming construction with a complete parity instrument.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Circuit-Cutting/blob/458ed6eb28f992aee32ce68791049aea5122b726/README.md#L9-L9"
+  }
 }

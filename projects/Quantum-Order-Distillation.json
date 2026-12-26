@@ -19,5 +19,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Order-Distillation/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Order-Distillation/blob/2f00d79bafb4d8bc0481678bf503b19605a7ecc1/README.md",
-  "sisters": "sisters/coherent-order.json"
+  "aliases": [
+    "coherent causal order"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Order-Entanglement.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Order-Distillation/blob/2f00d79bafb4d8bc0481678bf503b19605a7ecc1/README.md#L5-L5"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Order-Entanglement.json"
+  ],
+  "sisters": "sisters/coherent-order.json",
+  "joint_result": {
+    "text": "Determines the four-call Bell fidelity versus acceptance frontier at orthogonal axes and proves robustness of the optimal readout to the stated small tilts.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Order-Distillation/blob/2f00d79bafb4d8bc0481678bf503b19605a7ecc1/README.md#L75-L86"
+  }
 }

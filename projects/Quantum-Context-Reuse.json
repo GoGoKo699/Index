@@ -23,7 +23,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Context-Reuse/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/ee530c461b70e0aad6cda84280b1d151f9809a7d/README.md",
+  "aliases": [
+    "early measurement"
+  ],
+  "open_question": {
+    "text": "For the learned cubic query, how many classical bits suffice and are necessary at intermediate answer counts with mean conditional total variation at most 1/64 on the whole batch?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/ee530c461b70e0aad6cda84280b1d151f9809a7d/README.md#L15-L17"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Early-Quantum-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/ee530c461b70e0aad6cda84280b1d151f9809a7d/README.md#L30-L30"
+    }
+  ],
+  "referenced_by": [
+    "projects/Early-Quantum-Readout.json"
+  ],
   "sisters": "sisters/two-copy-early-readout-parity-compression.json",
+  "joint_result": {
+    "text": "Parity coordinates compress the two-copy setup to 29 labels, with unrestricted visibility about 0.893027424 for both query families.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/ee530c461b70e0aad6cda84280b1d151f9809a7d/README.md#L28-L30"
+  },
   "map": [
     "map/composition-reuse.json"
   ]

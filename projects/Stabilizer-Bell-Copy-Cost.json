@@ -22,5 +22,12 @@
     "supplied mixed-state copies"
   ],
   "release": "https://github.com/GoGoKo699/Stabilizer-Bell-Copy-Cost/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Stabilizer-Bell-Copy-Cost/blob/0b127733b38b53f03de4746bca06ba8383be4cc7/README.md"
+  "readme": "https://github.com/GoGoKo699/Stabilizer-Bell-Copy-Cost/blob/0b127733b38b53f03de4746bca06ba8383be4cc7/README.md",
+  "aliases": [
+    "Bell distillation"
+  ],
+  "scope": {
+    "text": "For a known distributed mixed stabilizer state under local Clifford processing and Pauli measurements, minimum copies for one exact Bell pair equal half a constrained alternating matrix rank.",
+    "evidence": "https://github.com/GoGoKo699/Stabilizer-Bell-Copy-Cost/blob/0b127733b38b53f03de4746bca06ba8383be4cc7/README.md#L3-L8"
+  }
 }

@@ -23,7 +23,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Temporal-Readout/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Temporal-Readout/blob/6cade57da12831aaf9ad42c71fe95d7e990cdc0e/README.md",
+  "aliases": [
+    "temporal parity"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Reference-Free-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Temporal-Readout/blob/6cade57da12831aaf9ad42c71fe95d7e990cdc0e/README.md#L32-L32"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Reference-Free-Readout.json"
+  ],
   "sisters": "sisters/source-only-temporal-parity.json",
+  "joint_result": {
+    "text": "A circuit on fresh copies encodes two moments in corrected parity and charges both pilot and data copies.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Temporal-Readout/blob/6cade57da12831aaf9ad42c71fe95d7e990cdc0e/README.md#L30-L38"
+  },
   "map": [
     "map/fixed-readouts.json"
   ]

@@ -23,7 +23,17 @@
   ],
   "release": "https://github.com/GoGoKo699/Loss-Limited-Quantum-Phase-Reference/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Loss-Limited-Quantum-Phase-Reference/blob/1d2399330ec4dca869ae69a156c12fbdb0ca5cba/README.md",
+  "aliases": [
+    "faint light"
+  ],
+  "referenced_by": [
+    "projects/Weak-Light-Loss-Readout.json"
+  ],
   "sisters": "sisters/weak-light-auxiliary-photon-threshold.json",
+  "joint_result": {
+    "text": "For fixed imperfect reference links and a guaranteed signal, the optimal information deficit scales inversely with launched photon count.",
+    "evidence": "https://github.com/GoGoKo699/Loss-Limited-Quantum-Phase-Reference/blob/1d2399330ec4dca869ae69a156c12fbdb0ca5cba/README.md#L3-L22"
+  },
   "map": [
     "map/physical-realization.json"
   ]

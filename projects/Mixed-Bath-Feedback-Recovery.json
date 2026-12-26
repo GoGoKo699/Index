@@ -21,5 +21,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery/blob/f41281b0f8e25fe1c307d37701a36d2343113c2b/README.md",
-  "sisters": "sisters/hidden-replacement-feedback.json"
+  "aliases": [
+    "environment assisted recovery"
+  ],
+  "open_question": {
+    "text": "For the qubit partial-SWAP collision with hidden report replacement, what is the optimum entanglement fidelity attainable with separable effects on the bath and purifier?",
+    "evidence": "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery/blob/f41281b0f8e25fe1c307d37701a36d2343113c2b/README.md#L88-L99"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Noisy-Environment-Feedback.json",
+      "evidence": "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery/blob/f41281b0f8e25fe1c307d37701a36d2343113c2b/README.md#L101-L101"
+    }
+  ],
+  "referenced_by": [
+    "projects/Noisy-Environment-Feedback.json"
+  ],
+  "sisters": "sisters/hidden-replacement-feedback.json",
+  "joint_result": {
+    "text": "Constructs four separable effects on bath and purifier with all-trial entanglement fidelity about 0.501259, above the fixed local Z/X benchmark.",
+    "evidence": "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery/blob/f41281b0f8e25fe1c307d37701a36d2343113c2b/README.md#L88-L99"
+  }
 }

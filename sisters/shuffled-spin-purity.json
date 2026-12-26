@@ -1,8 +1,14 @@
 {
   "topic": "Clean qubits for distillation after shuffling",
+  "shared": "Traveling qubits lose their labels after independent phase flips of probability 1/8 and unflagged replacement of probability 1/5.",
+  "boundary": "The critical clean fraction rounds to 14.759482% with zero yield at equality. The exact positive rate above threshold remains open.",
   "members": {
-    "projects/Anonymous-Bell-Distillation.json": "Anonymous noisy Bell pairs",
-    "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss"
+    "projects/Anonymous-Bell-Distillation.json": "A two-level recovery on a polarized spin yields a positive distillation rate above the clean-qubit threshold.",
+    "projects/Shuffled-Qubit-Purity-Threshold.json": "The spin preparation cost and converse apply to every encoder even if the receiver uses all output spin information."
+  },
+  "evidence": {
+    "projects/Anonymous-Bell-Distillation.json": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/5edafc4700a29580f87958a2e389642909b26087/README.md#L9-L11",
+    "projects/Shuffled-Qubit-Purity-Threshold.json": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/018ec675298e26dccbbb1adc54b077cedcf9bcf0/README.md#L11-L13"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/5edafc4700a29580f87958a2e389642909b26087/README.md": [

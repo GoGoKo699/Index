@@ -21,7 +21,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md",
+  "aliases": [
+    "angular momentum"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Noncommuting-Charge-Cooling.json",
+      "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md#L44-L44"
+    }
+  ],
+  "referenced_by": [
+    "projects/Noncommuting-Charge-Cooling.json"
+  ],
   "sisters": "sisters/critical-spin-one-branching.json",
+  "joint_result": {
+    "text": "Compares optimized thermal log dimension of order 1/ε with the order 1/ε² required by independent spins.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md#L44-L53"
+  },
   "map": [
     "map/physical-realization.json"
   ]

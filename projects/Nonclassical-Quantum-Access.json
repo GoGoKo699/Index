@@ -20,5 +20,13 @@
     "recovery probability"
   ],
   "release": "https://github.com/GoGoKo699/Nonclassical-Quantum-Access/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Nonclassical-Quantum-Access/blob/195bc71936d298f01815629d7ca4fc137d022a9e/README.md"
+  "readme": "https://github.com/GoGoKo699/Nonclassical-Quantum-Access/blob/195bc71936d298f01815629d7ca4fc137d022a9e/README.md",
+  "aliases": [
+    "erasure pattern",
+    "heralded recovery"
+  ],
+  "scope": {
+    "text": "For an unknown qubit encoded on a five-cycle of eight-dimensional carriers, every adjacent pair recovers it exactly with probability about 0.40362, above the 0.4 average ceiling for mixtures of binary access protocols.",
+    "evidence": "https://github.com/GoGoKo699/Nonclassical-Quantum-Access/blob/195bc71936d298f01815629d7ca4fc137d022a9e/README.md#L5-L16"
+  }
 }

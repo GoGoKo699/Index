@@ -1,8 +1,14 @@
 {
   "topic": "Feedback from partial repetition-code syndromes",
+  "shared": "Five-qubit repetition encoding under a common rotation with known magnitude and hidden sign permits either adjacent or disjoint parity checks.",
+  "boundary": "The one-round exponent depends on the check layout. Repeated feedback additionally relies on a persistent sign, re-encoding and access to a gauge record.",
   "members": {
-    "projects/Quantum-Syndrome-Covering-Radius.json": "Sharp logical error from the geometry of partial syndrome measurements",
-    "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation"
+    "projects/Quantum-Syndrome-Covering-Radius.json": "Derives the covering-radius law and finds eighth-order error for two adjacent checks versus sixth order for two disjoint checks.",
+    "projects/Quantum-Syndrome-Feedback.json": "Shows how a gauge bit and joint recovery can identify the persistent sign and gives the resulting multi-round infidelity bounds for each layout."
+  },
+  "evidence": {
+    "projects/Quantum-Syndrome-Covering-Radius.json": "https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius/blob/9df990f1b8fdd4f656a88d0a989570203637466b/README.md#L11-L25",
+    "projects/Quantum-Syndrome-Feedback.json": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/98a8b51bf8812204855bdc196740adb29e149c74/README.md#L28-L40"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius/blob/9df990f1b8fdd4f656a88d0a989570203637466b/README.md": [

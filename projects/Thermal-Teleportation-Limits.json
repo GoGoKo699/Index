@@ -8,5 +8,12 @@
   ],
   "focus": "When collective thermal entanglement yields fixed one-copy teleportation advantage under different helper access.",
   "release": "https://github.com/GoGoKo699/Thermal-Teleportation-Limits/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Thermal-Teleportation-Limits/blob/0820fd0a13b7dd305e214c1f972c467da8c5994c/README.md"
+  "readme": "https://github.com/GoGoKo699/Thermal-Teleportation-Limits/blob/0820fd0a13b7dd305e214c1f972c467da8c5994c/README.md",
+  "aliases": [
+    "antiferromagnet"
+  ],
+  "scope": {
+    "text": "For a collective antiferromagnet, single-spin entanglement appears at a higher temperature than a nonvanishing one-copy teleportation advantage even with joint receiver processing.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Teleportation-Limits/blob/0820fd0a13b7dd305e214c1f972c467da8c5994c/README.md#L3-L5"
+  }
 }

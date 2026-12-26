@@ -23,7 +23,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md",
+  "aliases": [
+    "joint fidelity"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Magic-Batch-Fidelity.json",
+      "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md#L39-L39"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Magic-Batch-Fidelity.json"
+  ],
   "sisters": "sisters/fermionic-magic-terminal-fidelity.json",
+  "joint_result": {
+    "text": "Estimates fidelity to a signed Majorana matching using one Gaussian link layer even when many target dimers cross.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md#L35-L39"
+  },
   "map": [
     "map/collective-processing.json"
   ]

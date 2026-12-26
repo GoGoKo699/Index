@@ -1,0 +1,138 @@
+{
+  "projects/Classical-Cost-of-Quantum-Clicks.json": {
+    "text": "At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?",
+    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/82deada890ddf65f4a7d2a98a2e98c72db6aeba6/README.md#L9-L22"
+  },
+  "projects/Coherent-Block-Process-Tomography.json": {
+    "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md#L38-L40"
+  },
+  "projects/Entanglement-Breaking-Query-Threshold.json": {
+    "text": "For the promised unital channel pair in dimension 3n, how many calls achieve constant confidence when both bases are arbitrary, fixed and unknown?",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md#L3-L11"
+  },
+  "projects/Pauli-Learning-Memory-Thresholds.json": {
+    "text": "Does the stronger extremal formula proposed by Kim and Oh hold for the weighted Pauli bounds?",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/blob/3fbe052a28e46e8779eeaba9ec94278650da5fd8/README.md#L106-L108"
+  },
+  "projects/Photon-Mismatch-Under-Loss.json": {
+    "text": "For zero false alarms and any finite even photon batch, at what transmission probability do balanced pairs cease to be optimal among fixed passive networks?",
+    "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/430266c4a0c33bd968ce1e3e441d0f8698b25c38/README.md#L15-L22"
+  },
+  "projects/Photonic-Cycle-Phase-Cost.json": {
+    "text": "At fixed nonzero neighbor overlap, what is the optimal shot cost of reading the cycle phase with general non-flat passive networks acting separately on each photon batch?",
+    "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/README.md#L24-L24"
+  },
+  "projects/Quantum-Context-Reuse.json": {
+    "text": "For the learned cubic query, how many classical bits suffice and are necessary at intermediate answer counts with mean conditional total variation at most 1/64 on the whole batch?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/ee530c461b70e0aad6cda84280b1d151f9809a7d/README.md#L15-L17"
+  },
+  "projects/Quantum-Delayed-Syndrome-Decoder.json": {
+    "text": "How much quantum memory is necessary for delayed syndrome decoding with one fixed prior and several logical labels?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md#L41-L41"
+  },
+  "projects/Quantum-Detailed-Balance-Readout.json": {
+    "text": "Can detailed balance at the maximally mixed state be reconstructed efficiently in large dimension with ideal matched-basis experiments and no ancillary system or control during a shot?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/blob/b8bf357b9ead3f5699ee1654c2dc44cf3a33b9a4/README.md#L32-L32"
+  },
+  "projects/Quantum-Echo-Memory-Cost.json": {
+    "text": "What is the exact finite-dimensional sequential memory frontier for inverse-versus-independent echo detection when classical Bell flags are allowed?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L70-L70"
+  },
+  "projects/Quantum-Ergotropy-Copy-Cost.json": {
+    "text": "For a battery with a thermal energy histogram, what control cost is necessary to extract the work whose presence is detected by the copy test?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/blob/840a6fbd360101fef8b9efdd2bc438e9390ffeb6/README.md#L58-L58"
+  },
+  "projects/Quantum-Exponential-Update-Cost.json": {
+    "text": "For one normalized Esscher output at fixed tilt, accuracy and spectral scale, what collective copy count closes the gap between linear and quadratic dimension dependence?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exponential-Update-Cost/blob/278710a6d746a1b1af0f5e43ed765ba0938999b6/README.md#L17-L25"
+  },
+  "projects/Quantum-Fluid-Flux-Readout.json": {
+    "text": "Can measurements on separate copies achieve the collective copy complexity throughout the high-precision regime for instantaneous flux estimation?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Fluid-Flux-Readout/blob/6fbca1b70a7c820d4fc409ffcb1eeb24caab1f5a/README.md#L23-L31"
+  },
+  "projects/Quantum-Heavy-Tail-Debiasing.json": {
+    "text": "Is there a matching quantum query lower bound for convex stochastic optimization under the heavy-tail sampling assumptions?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md#L68-L70"
+  },
+  "projects/Quantum-Hidden-Source-Pairing.json": {
+    "text": "How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/5eeca0be91334f73e80f2a2332ab905562d3ee3b/README.md#L12-L14"
+  },
+  "projects/Quantum-Interface-Cost.json": {
+    "text": "What is the optimal common accuracy for delayed local X or Z measurement of five input qubits with two retained qubits and free classical storage?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Interface-Cost/blob/a6b183cc31bbc4b94c271ff3d25766440576aba4/README.md#L131-L134"
+  },
+  "projects/Quantum-Learning-Batch-Threshold.json": {
+    "text": "What is the minimum storage required for preplanned block measurements of marked payloads encoding signed Pauli contrast?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md#L85-L85"
+  },
+  "projects/Quantum-Learning-Class-Imbalance.json": {
+    "text": "For fixed interior class imbalance and Haar qubit prototypes, what is the exact leading coefficient of the order 1/n prediction risk gap between classical and retained quantum training records?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Class-Imbalance/blob/3349110fa9ac16fc8c57b9f7e369a10351766db7/README.md#L29-L36"
+  },
+  "projects/Quantum-Learning-Dissipation.json": {
+    "text": "What is the exact optimal work deficit for sequential processing of a fixed pure qubit source below the coherent memory threshold with all records reset?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/blob/8fb43e5cd5a67c9987a40ecd373e771767dbec1c/README.md#L74-L74"
+  },
+  "projects/Quantum-Learning-Privacy.json": {
+    "text": "For signed Pauli learning under privacy with an intermediate reference dimension k, what is the optimal adaptive training sample count?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Privacy/blob/84a9dade33acd9c8d4edf5cbd80fb11d8150cef4/README.md#L5-L13"
+  },
+  "projects/Quantum-Learning-Without-Resets.json": {
+    "text": "What is the exact leading constant in the required initial purity for weight-one Pauli detection at retained coefficient 1/2 without resets?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/blob/f814f1e2df0b8e4a83df3b97bc1b50a0e1cd89b1/README.md#L40-L57"
+  },
+  "projects/Quantum-Predictive-Work-Hierarchy.json": {
+    "text": "For noncommuting signals with a randomly switching, temporally correlated source bit, how large is the gain in optimal mean work from doubling coherent memory dimension?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L5-L21"
+  },
+  "projects/Quantum-Recurrence-Query-Depth.json": {
+    "text": "In dimension eight, do three retained coherent levels suffice to distinguish the two recurrence promises with two forward calls and worst-case success at least two thirds?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/175af696aad4e3264cf62bd537ae16ba098e2e49/README.md#L28-L43"
+  },
+  "projects/Quantum-Reference-Coupon-Collection.json": {
+    "text": "For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md#L30-L42"
+  },
+  "projects/Quantum-Sample-Index-Erasure.json": {
+    "text": "For index erasure from copies of quantum examples of an injection, what is the sharp copy requirement as the allowed error tends to zero?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Sample-Index-Erasure/blob/438bd34d67e7c50a29ae84e854896c63146aafbe/README.md#L92-L92"
+  },
+  "projects/Quantum-Stream-Flattening.json": {
+    "text": "For an independent Boolean stream with unknown address probabilities bounded below by b, how does optimal sample cost depend on diamond error for one coherent oracle call?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Stream-Flattening/blob/178712d3bd71b21f9d46a18d17c1ca741a01cc90/README.md#L5-L13"
+  },
+  "projects/Quantum-Superresolution-Memory.json": {
+    "text": "In the 4-to-1 telescope experiment, what is the exact limiting success probability with only classical information retained between the two exposure halves?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/blob/86bb6b5ff003d04b2659218c6d0e7f0fd32edbca/README.md#L9-L19"
+  },
+  "projects/Quantum-Trajectory-Cloning-Cost.json": {
+    "text": "Can a linear versus square-root copy separation be proved for reproducing two conditional trajectory outputs when the assignment of probabilities to labels is hidden versus known?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trajectory-Cloning-Cost/blob/94798b20a91637dbbed6ddfb0b9d0dd92560040e/README.md#L3-L9"
+  },
+  "projects/Raw-Bell-Erasure-Activation.json": {
+    "text": "For three or more independent unencoded Bell pairs with flagged losses at Bob, what is the unrestricted survival threshold for CHSH violation?",
+    "evidence": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation/blob/b820c3dba6e43169172167782232010a94dec4ca/README.md#L29-L29"
+  },
+  "projects/Sequential-Bell-Limits.json": {
+    "text": "What polynomial correction accompanies the exponential base 1/2 in the optimal common CHSH gap for sequential quantum observers?",
+    "evidence": "https://github.com/GoGoKo699/Sequential-Bell-Limits/blob/bd0319d4c3e07393af8ff98577aa3e2365d6f0e8/README.md#L19-L22"
+  },
+  "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": {
+    "text": "For certification with a k-local residual and ideal preparation and readout, what is the optimal exponential base in k for the evolution-time bound?",
+    "evidence": "https://github.com/GoGoKo699/Spectral-Kurtosis-Hamiltonian-Certification/blob/f95ba14a589c0f810d3e5078c1eabc50aa1aa45d/README.md#L35-L37"
+  },
+  "projects/Temporal-Pauli-Correlations.json": {
+    "text": "How does allowing coherent retention of a noisy reference across independent blocks affect the sample cost for detecting an unknown full-order temporal Pauli correlation?",
+    "evidence": "https://github.com/GoGoKo699/Temporal-Pauli-Correlations/blob/bac72d6d6d9b2713f0b070dae8d9ec8eb4c96d30/README.md#L14-L20"
+  },
+  "projects/Tetrahedral-Dephasing-Threshold.json": {
+    "text": "Can finite-round local operations and classical communication recover the split tetrahedral phase exactly using one shared qubit pair with larger Schmidt probability 3/4?",
+    "evidence": "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold/blob/55e5500757b422eadeb78f8cc86375506bffc47d/README.md#L21-L23"
+  },
+  "projects/Weak-Drive-Work-Readout.json": {
+    "text": "What closed form gives the common limiting product of flip probability and minimum copy count for work and energy-pair readout under weak cyclic drives?",
+    "evidence": "https://github.com/GoGoKo699/Weak-Drive-Work-Readout/blob/1da4633a969f2f9951cd6d9f3d451c955ba3ce15/README.md#L7-L17"
+  }
+}

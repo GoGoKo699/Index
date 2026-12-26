@@ -21,7 +21,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Forward-Only-Oracle-Phase-Cleaning/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Forward-Only-Oracle-Phase-Cleaning/blob/9030e4dc7fa76d5396b276a37e4dc6d67a0f998f/README.md",
+  "aliases": [
+    "phase oracle"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Phase-Uncertain-Search-Tradeoff.json",
+      "evidence": "https://github.com/GoGoKo699/Forward-Only-Oracle-Phase-Cleaning/blob/9030e4dc7fa76d5396b276a37e4dc6d67a0f998f/README.md#L47-L47"
+    }
+  ],
+  "referenced_by": [
+    "projects/Phase-Uncertain-Search-Tradeoff.json"
+  ],
   "sisters": "sisters/quadratic-phase-search.json",
+  "joint_result": {
+    "text": "Transfers signed phase moments to exact grouped nuisance cancellation, using five forward calls and one inverse at four address bits.",
+    "evidence": "https://github.com/GoGoKo699/Forward-Only-Oracle-Phase-Cleaning/blob/9030e4dc7fa76d5396b276a37e4dc6d67a0f998f/README.md#L47-L49"
+  },
   "map": [
     "map/reversible-access.json"
   ]

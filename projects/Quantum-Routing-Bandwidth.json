@@ -19,5 +19,12 @@
     "interaction time"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Routing-Bandwidth/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Routing-Bandwidth/blob/03435de579e4a051907775300a486e1c39b317fd/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Routing-Bandwidth/blob/03435de579e4a051907775300a486e1c39b317fd/README.md",
+  "aliases": [
+    "quantum bus"
+  ],
+  "scope": {
+    "text": "In register exchange through a one-qubit bus with bounded pairwise contacts, occupied qubits can assist transfers without losing their payload.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Routing-Bandwidth/blob/03435de579e4a051907775300a486e1c39b317fd/README.md#L3-L5"
+  }
 }

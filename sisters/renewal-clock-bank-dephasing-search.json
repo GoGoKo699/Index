@@ -1,8 +1,14 @@
 {
   "topic": "Quantum search under renewal bank dephasing",
+  "shared": "Search a partitioned address register under stationary alternating renewal measurements with the initial clock age revealed.",
+  "boundary": "The exponent 27/40 belongs to one heterogeneous partition and clock. Other bank sizes require a partition-dependent threshold.",
   "members": {
-    "projects/Coarse-Dephasing-Quantum-Search.json": "Optimal quantum search under bank-selective and renewal-clock dephasing",
-    "projects/Quantum-Search-Noise-Clocks.json": "Search with renewal-clock dephasing"
+    "projects/Coarse-Dephasing-Quantum-Search.json": "The joint search strategy parks coherence at risky ages and matches a lower bound that permits adaptive use of all bank outcomes.",
+    "projects/Quantum-Search-Noise-Clocks.json": "At clock parameters α = 3 and β = 4, the joint analysis gives an optimal cost of order N^(27/40) for the specified two bank sizes."
+  },
+  "evidence": {
+    "projects/Coarse-Dephasing-Quantum-Search.json": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/fe3f3eda654cbc657900373205bd7752f3b77602/README.md#L13-L15",
+    "projects/Quantum-Search-Noise-Clocks.json": "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks/blob/a7e2a443458389233f3b7be96e39ec584886a75d/README.md#L41-L41"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/fe3f3eda654cbc657900373205bd7752f3b77602/README.md": [

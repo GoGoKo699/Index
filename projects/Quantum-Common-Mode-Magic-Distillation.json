@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Common-Mode-Magic-Distillation/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Common-Mode-Magic-Distillation/blob/db8ba623fdd3d57ae39a7ce8da66d4e39522b334/README.md",
-  "sisters": "sisters/coherent-magic-burst-ties.json"
+  "aliases": [
+    "magic state distillation"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Magic-Burst-Routing.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Common-Mode-Magic-Distillation/blob/db8ba623fdd3d57ae39a7ce8da66d4e39522b334/README.md#L9-L9"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Magic-Burst-Routing.json"
+  ],
+  "sisters": "sisters/coherent-magic-burst-ties.json",
+  "joint_result": {
+    "text": "Proves the first-order limit with independent offsets and excludes sixth-order suppression even when phases are tied.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Common-Mode-Magic-Distillation/blob/db8ba623fdd3d57ae39a7ce8da66d4e39522b334/README.md#L9-L9"
+  }
 }

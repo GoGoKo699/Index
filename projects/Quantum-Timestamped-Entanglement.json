@@ -27,5 +27,23 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/cd01e2bf7208c2591c3d3970ed057fa2afa771d4/README.md",
-  "sisters": "sisters/phase-drift-timestamped-entanglement.json"
+  "aliases": [
+    "phase diffusion",
+    "random phase drift"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Phase-Drift-Capacity.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/cd01e2bf7208c2591c3d3970ed057fa2afa771d4/README.md#L28-L28"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Phase-Drift-Capacity.json"
+  ],
+  "sisters": "sisters/phase-drift-timestamped-entanglement.json",
+  "joint_result": {
+    "text": "For the matched three-herald example, shows that four heralds reveal different clocks and derives distinct long-stream distillation losses.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/cd01e2bf7208c2591c3d3970ed057fa2afa771d4/README.md#L24-L28"
+  }
 }

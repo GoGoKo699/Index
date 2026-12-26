@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius/blob/9df990f1b8fdd4f656a88d0a989570203637466b/README.md",
-  "sisters": "sisters/five-qubit-partial-syndrome-feedback.json"
+  "aliases": [
+    "incomplete syndrome"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Syndrome-Feedback.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius/blob/9df990f1b8fdd4f656a88d0a989570203637466b/README.md#L25-L25"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Syndrome-Feedback.json"
+  ],
+  "sisters": "sisters/five-qubit-partial-syndrome-feedback.json",
+  "joint_result": {
+    "text": "Derives the covering-radius law and finds eighth-order error for two adjacent checks versus sixth order for two disjoint checks.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius/blob/9df990f1b8fdd4f656a88d0a989570203637466b/README.md#L11-L25"
+  }
 }

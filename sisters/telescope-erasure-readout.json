@@ -1,8 +1,14 @@
 {
   "topic": "Telescope discrimination through a lossy qubit",
+  "shared": "A receiver carries a qubit and a classical record across a cut, then learns whether the qubit survived.",
+  "boundary": "Uniform input orientation permits a survival-optimal encoder over a range of erasure risks. Fixed telescope directions favor changing it at any positive risk.",
   "members": {
-    "projects/Erasure-Hedged-Quantum-Readout.json": "Haar-state comparison with visible or hidden memory resets",
-    "projects/Quantum-Superresolution-Memory.json": "Optical discrimination with coherent memory"
+    "projects/Erasure-Hedged-Quantum-Readout.json": "For two Haar-distributed qutrits, a survival-optimal encoder stays optimal down to survival probability 73/121.",
+    "projects/Quantum-Superresolution-Memory.json": "At 90% survival in the telescope test, a four-record receiver achieves success 0.872905696, beating the mixture bound of 0.872250925."
+  },
+  "evidence": {
+    "projects/Erasure-Hedged-Quantum-Readout.json": "https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/blob/5e5c69f1c25074ec69b98138385aa3e0c1858665/README.md#L17-L17",
+    "projects/Quantum-Superresolution-Memory.json": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/blob/86bb6b5ff003d04b2659218c6d0e7f0fd32edbca/README.md#L27-L29"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/blob/5e5c69f1c25074ec69b98138385aa3e0c1858665/README.md": [

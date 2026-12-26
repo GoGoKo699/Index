@@ -1,8 +1,14 @@
 {
   "topic": "Coherent powers across source-access models",
+  "shared": "An ordered collision filter extracts a normalized entrywise power while retaining the phases of the input.",
+  "boundary": "Identical target states can require different resources depending on whether the source supplies copies, ordinary forward calls or reversible preparation.",
   "members": {
-    "projects/Quantum-Coherent-Collisions.json": "Copy-based nonlinear state transformation",
-    "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations"
+    "projects/Quantum-Coherent-Collisions.json": "Constructs the ordered label extraction directly from independent copies, including the off-diagonal entries of mixed states.",
+    "projects/Quantum-Hadamard-Powers.json": "Uses reversible preparation to accelerate coherent squaring and extends the same ordered mark to purification access."
+  },
+  "evidence": {
+    "projects/Quantum-Coherent-Collisions.json": "https://github.com/GoGoKo699/Quantum-Coherent-Collisions/blob/f24d6e6d69d5f7b830c313318b20396bf8e58773/README.md#L56-L60",
+    "projects/Quantum-Hadamard-Powers.json": "https://github.com/GoGoKo699/Quantum-Hadamard-Powers/blob/601cbc3d30992bae22b44d176e129b51fdd5388e/README.md#L11-L22"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Coherent-Collisions/blob/f24d6e6d69d5f7b830c313318b20396bf8e58773/README.md": [

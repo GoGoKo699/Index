@@ -18,5 +18,12 @@
     "state fidelity"
   ],
   "release": "https://github.com/GoGoKo699/Upstream-Electron-Preparation/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Upstream-Electron-Preparation/blob/994c845fca95f065625be0e1852b9096c6f138e2/README.md"
+  "readme": "https://github.com/GoGoKo699/Upstream-Electron-Preparation/blob/994c845fca95f065625be0e1852b9096c6f138e2/README.md",
+  "aliases": [
+    "quantum Hall"
+  ],
+  "scope": {
+    "text": "With only one driven upstream contact, an energy–fidelity bound governs preparation of a prescribed Lorentzian electron after two interacting quantum Hall edge channels.",
+    "evidence": "https://github.com/GoGoKo699/Upstream-Electron-Preparation/blob/994c845fca95f065625be0e1852b9096c6f138e2/README.md#L3-L8"
+  }
 }

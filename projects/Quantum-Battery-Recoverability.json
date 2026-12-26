@@ -20,5 +20,13 @@
     "native exchange strength"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Battery-Recoverability/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Battery-Recoverability/blob/dda67a41ffa79568ae38fe9f610cc1fc5a593be0/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Battery-Recoverability/blob/dda67a41ffa79568ae38fe9f610cc1fc5a593be0/README.md",
+  "aliases": [
+    "photon loss",
+    "shared oscillator"
+  ],
+  "scope": {
+    "text": "In the fixed-excitation interface with Ω = g√N and bounded κ/Ω, vanishing recovery error on the inverse-Ω time scale requires κn²/(NΩ) to vanish.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Battery-Recoverability/blob/dda67a41ffa79568ae38fe9f610cc1fc5a593be0/README.md#L5-L17"
+  }
 }

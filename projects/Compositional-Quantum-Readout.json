@@ -22,5 +22,20 @@
     "signed calibrations"
   ],
   "release": "https://github.com/GoGoKo699/Compositional-Quantum-Readout/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Compositional-Quantum-Readout/blob/5258833e405a2afe4aba2ac7693ae154ca86bef3/README.md"
+  "readme": "https://github.com/GoGoKo699/Compositional-Quantum-Readout/blob/5258833e405a2afe4aba2ac7693ae154ca86bef3/README.md",
+  "aliases": [
+    "known sign calibration",
+    "paired demonstrations",
+    "paired specimens",
+    "Pauli measurements",
+    "signed Pauli measurements"
+  ],
+  "scope": {
+    "text": "For two unknown Clifford gates at ideal visibility, coherent readout of paired specimens learns unsigned actions and 4n known-sign examples suffice to decode either order.",
+    "evidence": "https://github.com/GoGoKo699/Compositional-Quantum-Readout/blob/5258833e405a2afe4aba2ac7693ae154ca86bef3/README.md#L3-L11"
+  },
+  "result": {
+    "text": "Hidden-sign pairs alone leave every sign parity undetermined. After learning the axes, 4n known-sign single-gate calibrations suffice.",
+    "evidence": "https://github.com/GoGoKo699/Compositional-Quantum-Readout/blob/5258833e405a2afe4aba2ac7693ae154ca86bef3/science/signed-composition.md#L3-L9"
+  }
 }
