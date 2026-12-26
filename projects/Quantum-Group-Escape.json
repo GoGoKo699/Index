@@ -17,5 +17,13 @@
     "word-length-quantiles"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Group-Escape/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Group-Escape/blob/116ba5fcdeee44c1df9357c9512476d2c58f5522/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Group-Escape/blob/116ba5fcdeee44c1df9357c9512476d2c58f5522/README.md",
+  "aliases": [
+    "random unitary noise",
+    "word distance"
+  ],
+  "scope": {
+    "text": "For a known finite group with an unknown unitary representation, relates optimal simulation error at a hard generator-call cap to twice the probability that shortest word length exceeds the cap.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Group-Escape/blob/116ba5fcdeee44c1df9357c9512476d2c58f5522/README.md#L5-L18"
+  }
 }

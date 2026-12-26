@@ -24,7 +24,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Waiting-Time-Aliasing/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Waiting-Time-Aliasing/blob/e26c00b483f778496be1815f2011505a9f0875f8/README.md",
+  "aliases": [
+    "binned timestamps",
+    "binned waiting times",
+    "detector binning",
+    "elapsed gaps"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Fluorescence-Markov-Cost.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Waiting-Time-Aliasing/blob/e26c00b483f778496be1815f2011505a9f0875f8/README.md#L48-L48"
+    }
+  ],
+  "referenced_by": [
+    "projects/Classical-Cost-of-Quantum-Clicks.json",
+    "projects/Quantum-Fluorescence-Markov-Cost.json"
+  ],
   "sisters": "sisters/full-period-fluorescence-gap-aliasing.json",
+  "joint_result": {
+    "text": "Derives the aliased frequency for elapsed gaps with signs and gives the exact state count, including two states at full period with positive dephasing.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Waiting-Time-Aliasing/blob/e26c00b483f778496be1815f2011505a9f0875f8/README.md#L16-L36"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

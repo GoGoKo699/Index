@@ -22,5 +22,13 @@
     "unconditional logical infidelity"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Burst-Erasure-Exponents/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Burst-Erasure-Exponents/blob/c827f22333296b9d7fbe4d66874c5f567b4392c8/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Burst-Erasure-Exponents/blob/c827f22333296b9d7fbe4d66874c5f567b4392c8/README.md",
+  "aliases": [
+    "correlated loss",
+    "spatial faults"
+  ],
+  "scope": {
+    "text": "In modular memories with dilute power-law erasure bursts, the optimal suppression exponent depends on which modules a burst can strike jointly even at identical per-module exposure.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Burst-Erasure-Exponents/blob/c827f22333296b9d7fbe4d66874c5f567b4392c8/README.md#L3-L5"
+  }
 }

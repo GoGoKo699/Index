@@ -25,5 +25,12 @@
     "normalization"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Local-Correlation-Energy/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Local-Correlation-Energy/blob/82520095f93e8420e279761ec06d95c7205d9f69/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Local-Correlation-Energy/blob/82520095f93e8420e279761ec06d95c7205d9f69/README.md",
+  "aliases": [
+    "coupled cluster"
+  ],
+  "scope": {
+    "text": "Compiles a scalar LCCSD energy estimate with volume-independent operator and source normalizations for a nonuniform discrete Poisson model.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Local-Correlation-Energy/blob/82520095f93e8420e279761ec06d95c7205d9f69/README.md#L3-L7"
+  }
 }

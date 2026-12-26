@@ -25,5 +25,13 @@
     "photon-tail-promise"
   ],
   "release": "https://github.com/GoGoKo699/Photon-Loss-Certification/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Photon-Loss-Certification/blob/37e26c5b3702ca73c660e5d501d7baf77a66c4de/README.md"
+  "readme": "https://github.com/GoGoKo699/Photon-Loss-Certification/blob/37e26c5b3702ca73c660e5d501d7baf77a66c4de/README.md",
+  "aliases": [
+    "displaced parity",
+    "Wigner negativity"
+  ],
+  "scope": {
+    "text": "With only received copies of an energy-limited optical mode, uncertain transmission can make Wigner-positive and Wigner-negative sources produce identical states.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Loss-Certification/blob/37e26c5b3702ca73c660e5d501d7baf77a66c4de/README.md#L3-L5"
+  }
 }

@@ -17,5 +17,16 @@
     "reporting error"
   ],
   "release": "https://github.com/GoGoKo699/Measurement-Geometry-Superadditivity/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Measurement-Geometry-Superadditivity/blob/df7f253c1fea439712ff64ebedade3f797bf6d0a/README.md"
+  "readme": "https://github.com/GoGoKo699/Measurement-Geometry-Superadditivity/blob/df7f253c1fea439712ff64ebedade3f797bf6d0a/README.md",
+  "aliases": [
+    "coherent information",
+    "destructive measurement"
+  ],
+  "scope": {
+    "text": "For finite qubit measurement ensembles spanning all Bloch directions with common symmetric report error strictly between zero and one half, some measurement probabilities permit positive capacity at zero optimized single-use coherent information.",
+    "evidence": "https://github.com/GoGoKo699/Measurement-Geometry-Superadditivity/blob/df7f253c1fea439712ff64ebedade3f797bf6d0a/README.md#L3-L11"
+  },
+  "referenced_by": [
+    "projects/Quantum-Monitoring-Thresholds.json"
+  ]
 }

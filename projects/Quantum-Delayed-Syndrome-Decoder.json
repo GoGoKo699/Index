@@ -23,5 +23,32 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/releases/tag/v1.4.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md",
-  "sisters": "sisters/delayed-syndrome-ray-register.json"
+  "aliases": [
+    "erasure locations"
+  ],
+  "open_question": {
+    "text": "How much quantum memory is necessary for delayed syndrome decoding with one fixed prior and several logical labels?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md#L41-L41"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Erasure-Flag-Compression.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md#L19-L19"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Singleton-Metadata-Cost.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md#L23-L23"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Erasure-Flag-Compression.json",
+    "projects/Quantum-Singleton-Metadata-Cost.json"
+  ],
+  "sisters": "sisters/delayed-syndrome-ray-register.json",
+  "joint_result": {
+    "text": "Shows that one retained qubit and a classical index suffice for the delayed decision with pure nonorthogonal repetition-code flags.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md#L3-L11"
+  }
 }

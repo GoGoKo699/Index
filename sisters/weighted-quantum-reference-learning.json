@@ -1,8 +1,14 @@
 {
   "topic": "Prior-weighted classification and delayed quantum references",
+  "shared": "A receiver learns labeled quantum references before seeing t copies of a query with unequal label probabilities.",
+  "boundary": "Beating the most probable guess is a threshold question. Achieving a specified fractional risk reduction for a rare class is a sample-cost question.",
   "members": {
-    "projects/Quantum-Learning-Class-Imbalance.json": "When does deployment class imbalance make retaining native quantum training examples strictly better than any classical training record?",
-    "projects/Quantum-Reference-Identification.json": "Identification with retained quantum references"
+    "projects/Quantum-Learning-Class-Imbalance.json": "At fixed t and the specified risk targets, classical reference cost grows as q^(−1/t) for rare-class probability q while retained quantum references have constant cost.",
+    "projects/Quantum-Reference-Identification.json": "With m reference copies, classical training helps exactly when the largest prior is less than the second largest times the binomial coefficient for choosing m from m + t."
+  },
+  "evidence": {
+    "projects/Quantum-Learning-Class-Imbalance.json": "https://github.com/GoGoKo699/Quantum-Learning-Class-Imbalance/blob/3349110fa9ac16fc8c57b9f7e369a10351766db7/README.md#L38-L40",
+    "projects/Quantum-Reference-Identification.json": "https://github.com/GoGoKo699/Quantum-Reference-Identification/blob/0cde9148ccd366266ba876c07ab3b6dabe40e7c6/README.md#L31-L33"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Learning-Class-Imbalance/blob/3349110fa9ac16fc8c57b9f7e369a10351766db7/README.md": [

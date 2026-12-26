@@ -18,5 +18,12 @@
     "oracle queries"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Markov-Powering/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Markov-Powering/blob/b05b36d051ddc6406886f35640d177ed75d55fcc/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Markov-Powering/blob/b05b36d051ddc6406886f35640d177ed75d55fcc/README.md",
+  "aliases": [
+    "coherent sampling"
+  ],
+  "scope": {
+    "text": "An explicit chain mixes classically in two steps but costs more to implement as a clean quantum transition after squaring.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Markov-Powering/blob/b05b36d051ddc6406886f35640d177ed75d55fcc/README.md#L3-L5"
+  }
 }

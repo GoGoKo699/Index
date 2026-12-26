@@ -22,7 +22,29 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/48c54f86ade354f82f3665ed82e86994c41625c9/README.md",
+  "aliases": [
+    "collective readout",
+    "one Bell pair",
+    "single photon events",
+    "thermal light",
+    "two photons",
+    "two telescopes"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Stellar-Visibility-Entanglement-Cost.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/48c54f86ade354f82f3665ed82e86994c41625c9/README.md#L11-L11"
+    }
+  ],
+  "referenced_by": [
+    "projects/Stellar-Visibility-Entanglement-Cost.json"
+  ],
   "sisters": "sisters/hidden-bin-visibility.json",
+  "joint_result": {
+    "text": "For two four-bin photons and one Bell pair, achieves total Fisher information 353/315 against a fixed separate-allocation ceiling of 16/15.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/48c54f86ade354f82f3665ed82e86994c41625c9/README.md#L7-L11"
+  },
   "map": [
     "map/quantum-access.json"
   ],

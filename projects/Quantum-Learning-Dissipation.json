@@ -22,5 +22,17 @@
     "sequential specimens"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/blob/8fb43e5cd5a67c9987a40ecd373e771767dbec1c/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/blob/8fb43e5cd5a67c9987a40ecd373e771767dbec1c/README.md",
+  "aliases": [
+    "controller memory",
+    "work extraction"
+  ],
+  "scope": {
+    "text": "For sequential copies of a fixed unknown pure qubit with controller reset, coherent storage reduces the optimal work deficit from squared-logarithmic to logarithmic order.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/blob/8fb43e5cd5a67c9987a40ecd373e771767dbec1c/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "What is the exact optimal work deficit for sequential processing of a fixed pure qubit source below the coherent memory threshold with all records reset?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/blob/8fb43e5cd5a67c9987a40ecd373e771767dbec1c/README.md#L74-L74"
+  }
 }

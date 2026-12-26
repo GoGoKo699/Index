@@ -21,5 +21,20 @@
     "tangent access"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Backpropagation-Frames/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Backpropagation-Frames/blob/33dfa7099b111c76b13244c061e570cc3c8ef774/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Backpropagation-Frames/blob/33dfa7099b111c76b13244c061e570cc3c8ef774/README.md",
+  "aliases": [
+    "gradient estimation",
+    "tangent vectors"
+  ],
+  "scope": {
+    "text": "Uses known tangent directions and reference interference to estimate all coordinate derivatives from shared measurement records of an unknown response state, including redundant directions.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Backpropagation-Frames/blob/33dfa7099b111c76b13244c061e570cc3c8ef774/README.md#L15-L23"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Hopf-QBP.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Backpropagation-Frames/blob/33dfa7099b111c76b13244c061e570cc3c8ef774/README.md#L28-L28"
+    }
+  ]
 }

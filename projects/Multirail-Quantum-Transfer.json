@@ -21,5 +21,13 @@
     "exchange-control cap"
   ],
   "release": "https://github.com/GoGoKo699/Multirail-Quantum-Transfer/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Multirail-Quantum-Transfer/blob/d0013bf07a7b2c1f4177331973494ec166bc1850/README.md"
+  "readme": "https://github.com/GoGoKo699/Multirail-Quantum-Transfer/blob/d0013bf07a7b2c1f4177331973494ec166bc1850/README.md",
+  "aliases": [
+    "bus lifetime",
+    "state transfer"
+  ],
+  "scope": {
+    "text": "For single-excitation transfer through lossy bus modes, multiple long lifetimes contribute under an operator-norm coupling cap while the longest lifetime suffices at leading order under a total squared-coupling cap.",
+    "evidence": "https://github.com/GoGoKo699/Multirail-Quantum-Transfer/blob/d0013bf07a7b2c1f4177331973494ec166bc1850/README.md#L3-L5"
+  }
 }

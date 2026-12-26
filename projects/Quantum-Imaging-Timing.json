@@ -22,5 +22,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Imaging-Timing/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/README.md",
-  "sisters": "sisters/timing-calibration.json"
+  "aliases": [
+    "timing uncertainty"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Imaging-Calibration.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/README.md#L5-L5"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Imaging-Calibration.json"
+  ],
+  "sisters": "sisters/timing-calibration.json",
+  "joint_result": {
+    "text": "The schedule-dependent proof incorporates both noises and a finite calibration budget into the Brownian timing model.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/README.md#L3-L7"
+  }
 }

@@ -20,5 +20,21 @@
     "peak photon number"
   ],
   "release": "https://github.com/GoGoKo699/Monitored-Loss-Capacity-Plateau/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Monitored-Loss-Capacity-Plateau/blob/51012e0350d941c5a4960498e8a7087fb6db8cbb/README.md"
+  "readme": "https://github.com/GoGoKo699/Monitored-Loss-Capacity-Plateau/blob/51012e0350d941c5a4960498e8a7087fb6db8cbb/README.md",
+  "aliases": [
+    "energy constraint",
+    "photon counting"
+  ],
+  "scope": {
+    "text": "For a vacuum splitter with exact counts on the monitored output and positive inaccessible loss below the received fraction, finite mean energy reaches capacity but any finite per-mode photon ceiling reduces it.",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Loss-Capacity-Plateau/blob/51012e0350d941c5a4960498e8a7087fb6db8cbb/README.md#L3-L7"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Optical-Detector-Capacity.json",
+      "text": "Uses the earlier counting formula in the analysis of exact attainment.",
+      "evidence": "https://github.com/GoGoKo699/Monitored-Loss-Capacity-Plateau/blob/51012e0350d941c5a4960498e8a7087fb6db8cbb/README.md#L33-L33"
+    }
+  ]
 }

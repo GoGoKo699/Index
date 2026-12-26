@@ -8,5 +8,12 @@
   ],
   "focus": "Whether prescribed hidden-graph quantum traversal survives microscopic symmetry-breaking onsite disorder.",
   "release": "https://github.com/GoGoKo699/Sublattice-Disorder-Quantum-Walks/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Sublattice-Disorder-Quantum-Walks/blob/69bb3caf9eed8c0a94b1265645f84eadf8dc1d0b/README.md"
+  "readme": "https://github.com/GoGoKo699/Sublattice-Disorder-Quantum-Walks/blob/69bb3caf9eed8c0a94b1265645f84eadf8dc1d0b/README.md",
+  "aliases": [
+    "onsite potential"
+  ],
+  "scope": {
+    "text": "An explicit graph admits polynomial traversal despite nonuniform bounded positive onsite potentials confined to one sublattice.",
+    "evidence": "https://github.com/GoGoKo699/Sublattice-Disorder-Quantum-Walks/blob/69bb3caf9eed8c0a94b1265645f84eadf8dc1d0b/README.md#L3-L5"
+  }
 }

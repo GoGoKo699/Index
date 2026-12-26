@@ -20,5 +20,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Spin-Diffusion-Classicalization/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Spin-Diffusion-Classicalization/blob/0b981c2bf70d8da17e81ec7686d1133cc38de87f/README.md",
-  "sisters": "sisters/spin-nonlinear.json"
+  "aliases": [
+    "spin diffusion"
+  ],
+  "open_question": {
+    "text": "For rank-two spin diffusion, is divergence of n^(2/3)t sufficient for the whole channel to approach the entanglement-breaking set?",
+    "evidence": "https://github.com/GoGoKo699/Spin-Diffusion-Classicalization/blob/0b981c2bf70d8da17e81ec7686d1133cc38de87f/README.md#L9-L11"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Nonlinear-Diffusion-Entanglement.json",
+      "evidence": "https://github.com/GoGoKo699/Spin-Diffusion-Classicalization/blob/0b981c2bf70d8da17e81ec7686d1133cc38de87f/README.md#L9-L9"
+    }
+  ],
+  "referenced_by": [
+    "projects/Nonlinear-Diffusion-Entanglement.json"
+  ],
+  "sisters": "sisters/spin-nonlinear.json",
+  "joint_result": {
+    "text": "Controlled contraction transfers the witnesses to finite spins and shows that vanishing distance requires n^(2/3)t to diverge.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Diffusion-Classicalization/blob/0b981c2bf70d8da17e81ec7686d1133cc38de87f/README.md#L7-L11"
+  }
 }

@@ -22,5 +22,17 @@
     "per-specimen success"
   ],
   "release": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md"
+  "readme": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md",
+  "aliases": [
+    "non-Hermitian evolution",
+    "Slater determinant"
+  ],
+  "scope": {
+    "text": "For one unknown input at fixed filling and ballistic time in a uniform Hatano–Nelson chain, the asymmetry threshold differs for Slater determinants and arbitrary correlated states.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md#L3-L28"
+  },
+  "open_question": {
+    "text": "At fixed filling and ballistic time, what is the success probability curve for an unknown pure Slater determinant through intermediate asymmetry in the Hatano–Nelson chain?",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md#L18-L28"
+  }
 }

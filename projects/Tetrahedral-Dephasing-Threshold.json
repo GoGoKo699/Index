@@ -24,5 +24,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold/blob/55e5500757b422eadeb78f8cc86375506bffc47d/README.md",
-  "sisters": "sisters/split-tetrahedral-phase-recovery.json"
+  "aliases": [
+    "dephasing recovery"
+  ],
+  "open_question": {
+    "text": "Can finite-round local operations and classical communication recover the split tetrahedral phase exactly using one shared qubit pair with larger Schmidt probability 3/4?",
+    "evidence": "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold/blob/55e5500757b422eadeb78f8cc86375506bffc47d/README.md#L21-L23"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Tetrahedral-Environment-Erasure.json",
+      "evidence": "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold/blob/55e5500757b422eadeb78f8cc86375506bffc47d/README.md#L23-L23"
+    }
+  ],
+  "referenced_by": [
+    "projects/Tetrahedral-Environment-Erasure.json"
+  ],
+  "sisters": "sisters/split-tetrahedral-phase-recovery.json",
+  "joint_result": {
+    "text": "The boundary proof fixes the four equally weighted phase settings and establishes the two-bit communication cost to the system receiver.",
+    "evidence": "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold/blob/55e5500757b422eadeb78f8cc86375506bffc47d/README.md#L21-L23"
+  }
 }

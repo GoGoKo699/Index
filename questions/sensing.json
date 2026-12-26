@@ -1,0 +1,70 @@
+{
+  "projects/Finite-Phase-Reference-Tradeoff.json": {
+    "text": "As signal count and reference charge span grow equally with no wrong labels allowed, does the ratio of optimal exact-return to disposable abstention tend to one?",
+    "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/8e7e968afd0d9c60cc23e41010fa63e69525e360/README.md#L18-L26"
+  },
+  "projects/Fock-Coherence-Readout.json": {
+    "text": "At positive scaled photon loss, does tripling the leading readout duration suffice for a shared displacement drive to match the bias of independent nearest-neighbor controls?",
+    "evidence": "https://github.com/GoGoKo699/Fock-Coherence-Readout/blob/2a9233d6b54c66d15f213d4914124a40458828d1/README.md#L16-L21"
+  },
+  "projects/Fourier-Measurement-Compression.json": {
+    "text": "How does the excess compatibility threshold for binary reports over the full Fourier measurement threshold scale with dimension within the logarithmic gap?",
+    "evidence": "https://github.com/GoGoKo699/Fourier-Measurement-Compression/blob/b7d9f2646744c838da9a9d3715bd6c18d8952889/README.md#L32-L34"
+  },
+  "projects/Kerr-Phase-Query-Thresholds.json": {
+    "text": "With three identical calls, a fixed absolutely continuous target-phase prior and independent linear phase uniform on a known-center interval, what is the optimal estimation rate as the interval shrinks?",
+    "evidence": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md#L80-L80"
+  },
+  "projects/Noisy-Readout-Depth.json": {
+    "text": "With ideal two-qubit gates and independent terminal bit flips, what is the leading coefficient of the log log N all-to-all readout depth needed for Heisenberg precision?",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Readout-Depth/blob/3de17f2f6900ab5cefe9c4ed8475d2415781e1d8/README.md#L18-L18"
+  },
+  "projects/Parallel-Rydberg-Phase-Crosstalk.json": {
+    "text": "Can an experiment resolve the predicted separation between the Ramsey signal and return-phase zero crossings near 16.07% delay in the phase-only example?",
+    "evidence": "https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk/blob/6cb30f63f0f4f7b12da8f360b3ceebd251e1d2bf/README.md#L26-L28"
+  },
+  "projects/Photon-Mismatch-Under-Loss.json": {
+    "text": "For zero false alarms and any finite even photon batch, at what transmission probability do balanced pairs cease to be optimal among fixed passive networks?",
+    "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/430266c4a0c33bd968ce1e3e441d0f8698b25c38/README.md#L15-L22"
+  },
+  "projects/Photonic-Cycle-Phase-Cost.json": {
+    "text": "At fixed nonzero neighbor overlap, what is the optimal shot cost of reading the cycle phase with general non-flat passive networks acting separately on each photon batch?",
+    "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/README.md#L24-L24"
+  },
+  "projects/Quantum-Feedback-Budget-Metrology.json": {
+    "text": "With a hard budget on changes to the physical signal observables, what local frequency precision can general coherent controls attain under delayed or incomplete reports?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Budget-Metrology/blob/d624d1522eb742b364f7ce6e3ac2abffb918dd1e/README.md#L48-L48"
+  },
+  "projects/Quantum-Heralded-Phase-Reference.json": {
+    "text": "When the batch and reference sizes both equal n, what is the limiting ratio of optimal failure probabilities with exact return versus disposable use of separately optimized tokens?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/README.md#L17-L25"
+  },
+  "projects/Quantum-Phase-Drift-Capacity.json": {
+    "text": "How large a block of carriers is needed to estimate phase-drift redundancy 1 − Q to prescribed relative accuracy for stationary independent increments?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md#L13-L19"
+  },
+  "projects/Quantum-Superresolution-Memory.json": {
+    "text": "In the 4-to-1 telescope experiment, what is the exact limiting success probability with only classical information retained between the two exposure halves?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/blob/86bb6b5ff003d04b2659218c6d0e7f0fd32edbca/README.md#L9-L19"
+  },
+  "projects/Quantum-Thermometry-Feedback.json": {
+    "text": "For a fixed number of Gibbs preparation batches and a pathwise budget of thermalized qubits, what are the optimal leading constants in worst-case squared log-temperature risk?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Feedback/blob/6e1753171c1a235449fc7e7a60650cf5011849fb/README.md#L55-L59"
+  },
+  "projects/Quantum-Thermometry-Locality.json": {
+    "text": "What are the exact minimax coefficients for estimating the initial temperature of a one-dimensional finite-bandwidth bath with fixed spatial access?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L78-L82"
+  },
+  "projects/Shuffled-Dimer-Thermometry.json": {
+    "text": "What are the exact exponential constants in inverse-temperature risk below the logarithmic preparation scale with one bit per tray of randomly permuted dimers?",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/5fd80f40b788df11bb75124614ee12faabf11fa0/README.md#L9-L23"
+  },
+  "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": {
+    "text": "For certification with a k-local residual and ideal preparation and readout, what is the optimal exponential base in k for the evolution-time bound?",
+    "evidence": "https://github.com/GoGoKo699/Spectral-Kurtosis-Hamiltonian-Certification/blob/f95ba14a589c0f810d3e5078c1eabc50aa1aa45d/README.md#L35-L37"
+  },
+  "projects/Stellar-Visibility-Entanglement-Cost.json": {
+    "text": "At fixed brightness, how many initial Bell pairs are necessary and sufficient for the stellar visibility estimation guarantee?",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/7dd10d7efd4b5ca509f6512657f790d693da19fd/README.md#L37-L43"
+  }
+}

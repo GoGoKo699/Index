@@ -1,15 +1,23 @@
 # Scientific index
 
-Start with index.json. All paths are relative to this directory. Read only the files needed for the question.
+Start with index.json. Paths are relative to this directory. Read only the records needed for the scientific question.
 
-- Known repository → projects/{exact repository name}.json. Preserve capitalization and omit the owner.
-- Topic → choose a subject and read its small alphabetical pages. A project can appear under several subjects.
-- Scientific question → choose a theme or a narrower question. Each map file gives a check to make before comparing results.
-- Sister projects → open the project's sisters file or sisters/index.json. Each source URL points to the projects that its README actually cites within that group. The citation can be one-way.
-- Similar claims → open a comparison. Match the model and units, then check the cited lines. A comparison can connect independent projects.
+- Known project → projects/{exact repository name}.json. Preserve capitalization and omit the owner.
+- Topic → open a subject and its alphabetical pages. For a scientific question follow themes to narrower map files and check the model before applying a result.
+- Related work → aliases give alternative search terms. A card’s references point from the citing work to its sources. Each edge supplies pinned evidence. uses_method records a specific transfer. cites records a mention. For the opposite direction, open referenced_by cards. A link alone establishes neither common results nor sister membership.
+- Sister projects → open the sisters file on a card or sisters/index.json. Read shared and boundary together. Match each members entry with its evidence under the same project path. readme_cross_references preserves the actual directions of README citations.
+- Similar claims → open a comparison. Check assumptions, units, allowed operations and evidence separately for each case. A comparison can include independent projects.
+- Unresolved questions → follow open_questions by subject. Check the source lines at the recorded revision, then check newer work. A question can appear under several subjects. Deduplicate by project path.
 
-Project cards give discovery terms and links to the public repository, a recorded release and its README. Check the source for the exact theorem, assumptions and proof. Follow its internal paths at the same revision. Cite the scientific source. If a newer version matters, check its changes.
+Scope, joint results and open questions are selective. Missing entries mean no conclusion. Follow evidence links to the public source, reopen the proof at that revision and check subsequent versions and independent literature. Check each premise before reusing a method. Credit the original result once. Cite the scientific owners.
 
-Shared subjects, map entries and citations serve different purposes. None implies that a proof transfers or that two results are independent. Count shared results once. A missing connection leaves the question open.
+## Local lookup
 
-For local text search, run python3 lookup.py "dark memory" or python3 lookup.py --subject sensing "time bin". Use --project with the exact repository name to open a single card. No installation or network access is required.
+Use Python 3.9 or newer. No installation or network access is required.
+
+- python3 lookup.py --project Diffusive-Quantum-Storage
+- python3 lookup.py --explain "cat state" "mixing"
+- python3 lookup.py --subject sensing "time bin"
+- python3 lookup.py --open "adjacent"
+
+Phrase matching uses whole words, accepts a trailing plural s, and ignores case and punctuation. Try synonyms and shorter queries. With several phrases, a shared record matches only if its shared text and a single eligible member together cover every phrase. --explain separates common terms from member matches. --open returns only projects with a source-stated question, using all their search terms.

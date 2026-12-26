@@ -18,5 +18,12 @@
     "raw-copy budget"
   ],
   "release": "https://github.com/GoGoKo699/Universal-Magic-Noise-Cost/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Universal-Magic-Noise-Cost/blob/5543bef7ba259600efb43ec854c444a60d30a2f8/README.md"
+  "readme": "https://github.com/GoGoKo699/Universal-Magic-Noise-Cost/blob/5543bef7ba259600efb43ec854c444a60d30a2f8/README.md",
+  "aliases": [
+    "CCZ distillation"
+  ],
+  "scope": {
+    "text": "For identical independently depolarized copies of an unknown pure qubit, a fixed stabilizer factory prepares CCZ with copy cost linear in suppression order at fixed separation and acceptance.",
+    "evidence": "https://github.com/GoGoKo699/Universal-Magic-Noise-Cost/blob/5543bef7ba259600efb43ec854c444a60d30a2f8/README.md#L3-L17"
+  }
 }

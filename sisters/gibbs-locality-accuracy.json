@@ -1,8 +1,14 @@
 {
   "topic": "Thermal feasibility and local-reservoir accuracy",
+  "shared": "Can local Lindblad jumps stabilize a five-qubit Gibbs state when coherent control may act globally?",
+  "boundary": "The exact crossover remains unresolved. The global-control certificates concern one five-qubit witness.",
   "members": {
-    "projects/Dissipative-Locality-Accuracy.json": "Reservoir support and stationary target fidelity",
-    "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?"
+    "projects/Dissipative-Locality-Accuracy.json": "Supplies the pure-target bound used to certify a stationary half-trace distance above 0.00002978 at inverse temperature 4.",
+    "projects/Gibbs-Cancellation-Obstruction.json": "For the witness, certifies exact attractive preparation for inverse temperatures from 0 to 0.01 and excludes dissipative stationarity from 2.4 upward."
+  },
+  "evidence": {
+    "projects/Dissipative-Locality-Accuracy.json": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md#L47-L47",
+    "projects/Gibbs-Cancellation-Obstruction.json": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md#L11-L15"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md": [

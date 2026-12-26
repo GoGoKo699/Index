@@ -21,5 +21,12 @@
     "hidden temporal parity"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Parity-Correlated-Search/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Parity-Correlated-Search/blob/2f496e9a2c93cc698aa90c1c571628ee98fd0c96/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Parity-Correlated-Search/blob/2f496e9a2c93cc698aa90c1c571628ee98fd0c96/README.md",
+  "aliases": [
+    "Grover search"
+  ],
+  "scope": {
+    "text": "With at most one mark and length-L blocks of half-omission faults, the optimal query law depends on whole-block parity despite independent proper subsets.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Correlated-Search/blob/2f496e9a2c93cc698aa90c1c571628ee98fd0c96/README.md#L3-L9"
+  }
 }

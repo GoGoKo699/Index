@@ -1,8 +1,14 @@
 {
   "topic": "Quantum flag memory for phase and trine noise",
+  "shared": "The receiver can process flags before the noisy data arrive, retaining a classical record and q flag qubits per use.",
+  "boundary": "The binary phase-error result is a full capacity theorem. For trine flags, capacity with arbitrary encoded inputs at intermediate memory remains open.",
   "members": {
-    "projects/Quantum-Flag-Memory-Capacity.json": "Capacity with compressed quantum error flags",
-    "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags"
+    "projects/Quantum-Flag-Memory-Capacity.json": "For independent phase errors with nonorthogonal pure flags, a measurement and residual-state compression attain the exact capacity curve.",
+    "projects/Quantum-Trine-Flag-Capacity.json": "For three equally likely Pauli errors with trine flags, raw error-string hashing reaches exactly q log₂(4/3) for q between zero and one."
+  },
+  "evidence": {
+    "projects/Quantum-Flag-Memory-Capacity.json": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/98bf428f1f2c7888380883fd41e951f7243fc42b/README.md#L3-L17",
+    "projects/Quantum-Trine-Flag-Capacity.json": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L3-L18"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/98bf428f1f2c7888380883fd41e951f7243fc42b/README.md": [

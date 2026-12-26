@@ -1,8 +1,14 @@
 {
   "topic": "Two-copy early readout with parity compression",
+  "shared": "Two physical copies over eight sites precede a mandatory one-bit endpoint announcement and a later XOR or field-affine query.",
+  "boundary": "Equal unrestricted visibility leaves different one-level performance. The minimum number of coherent levels at joint total variation 0.06 remains open.",
   "members": {
-    "projects/Early-Quantum-Readout.json": "Coherent storage for a matching query after public prefix disclosure",
-    "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded"
+    "projects/Early-Quantum-Readout.json": "At joint total variation 0.06 at least four coherent levels are necessary, while ten suffice for XOR and thirteen for field-affine queries.",
+    "projects/Quantum-Context-Reuse.json": "Parity coordinates compress the two-copy setup to 29 labels, with unrestricted visibility about 0.893027424 for both query families."
+  },
+  "evidence": {
+    "projects/Early-Quantum-Readout.json": "https://github.com/GoGoKo699/Early-Quantum-Readout/blob/00a9f1ebb7f49fe1dbd3202afb9652aa266b8d71/README.md#L34-L40",
+    "projects/Quantum-Context-Reuse.json": "https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/ee530c461b70e0aad6cda84280b1d151f9809a7d/README.md#L28-L30"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Early-Quantum-Readout/blob/00a9f1ebb7f49fe1dbd3202afb9652aa266b8d71/README.md": [

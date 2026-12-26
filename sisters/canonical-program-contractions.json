@@ -1,9 +1,16 @@
 {
   "topic": "Exact return in quantum program contractions",
+  "shared": "Exact heralded output with unused resources returned leads to a common symmetric contraction norm.",
+  "boundary": "The two Bell-type tasks have the same optimal success law. A known vacuum component gives canonical purification another branch.",
   "members": {
-    "projects/Canonical-Purification-Cost.json": "Canonical purification and joint return of unused specimens",
-    "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return",
-    "projects/Quantum-Program-Composition.json": "Computational composition of unknown Choi programs with heralded exact return"
+    "projects/Canonical-Purification-Cost.json": "Obtains the distinct exact-return success probability 2/(1 + λ) from an extra extraction branch, with λ = (d + M − 1)/M.",
+    "projects/Quantum-Multicopy-Teleportation.json": "Determines exact correction-free port selection success with all unused Bell pairs restored, even allowing unused input specimens to be discarded.",
+    "projects/Quantum-Program-Composition.json": "Proves the matching success law for composing unknown unitary Choi programs while returning all spare programs and gives an attaining Bell instrument."
+  },
+  "evidence": {
+    "projects/Canonical-Purification-Cost.json": "https://github.com/GoGoKo699/Canonical-Purification-Cost/blob/fd3a10b4616f1f904618ec3c0cecf487c3d0ba5e/README.md#L51-L53",
+    "projects/Quantum-Multicopy-Teleportation.json": "https://github.com/GoGoKo699/Quantum-Multicopy-Teleportation/blob/873718a2d4d01aba1af6f952b7d9110b142bd686/README.md#L29-L41",
+    "projects/Quantum-Program-Composition.json": "https://github.com/GoGoKo699/Quantum-Program-Composition/blob/8ba036e281e4f021675367f5ec3563608a44613c/README.md#L30-L38"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Canonical-Purification-Cost/blob/fd3a10b4616f1f904618ec3c0cecf487c3d0ba5e/README.md": [

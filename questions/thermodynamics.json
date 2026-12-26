@@ -1,0 +1,70 @@
+{
+  "projects/Classical-Cost-of-Quantum-Clicks.json": {
+    "text": "At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?",
+    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/82deada890ddf65f4a7d2a98a2e98c72db6aeba6/README.md#L9-L22"
+  },
+  "projects/Dephased-Spin-Transport.json": {
+    "text": "What are the dynamical scaling limit and exact transport coefficient of the interacting spin system at fixed positive dephasing rate?",
+    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L51-L51"
+  },
+  "projects/Fermionic-Reset-Complexity.json": {
+    "text": "For interacting reset with every mode retained and no pure auxiliary workspace, what is the exact action frontier for three or more modes?",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Reset-Complexity/blob/6fbc469231d083ecb2c17afd408a81f813f019ab/README.md#L55-L57"
+  },
+  "projects/Gibbs-Cancellation-Obstruction.json": {
+    "text": "For the five-qubit witness with strictly local jumps and unrestricted global coherent control, which inverse temperatures between 1/100 and 12/5 permit genuine dissipative stationarity?",
+    "evidence": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md#L11-L15"
+  },
+  "projects/Hot-Quantum-Bus-Speed-Limit.json": {
+    "text": "For a lossless bus with finite control switching slopes, what is the optimal gate duration?",
+    "evidence": "https://github.com/GoGoKo699/Hot-Quantum-Bus-Speed-Limit/blob/113149c02c274a5908f3b189f37458599719aad6/README.md#L29-L29"
+  },
+  "projects/Noise-Assisted-Fermionic-Reset.json": {
+    "text": "Can dephasing substantially fewer than half the sites of the clean fermion path retain order N log N reset time at fixed global error?",
+    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L58-L68"
+  },
+  "projects/Quantum-Detailed-Balance-Readout.json": {
+    "text": "Can detailed balance at the maximally mixed state be reconstructed efficiently in large dimension with ideal matched-basis experiments and no ancillary system or control during a shot?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/blob/b8bf357b9ead3f5699ee1654c2dc44cf3a33b9a4/README.md#L32-L32"
+  },
+  "projects/Quantum-Energy-Teleportation-Limits.json": {
+    "text": "At what separation does Hotta’s protocol first attain the exact one-site energy-transfer optimum in the critical Ising model?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits/blob/9aefb9de09f7147a367b108c14f7a7e990787ba3/README.md#L74-L76"
+  },
+  "projects/Quantum-Ergotropy-Copy-Cost.json": {
+    "text": "For a battery with a thermal energy histogram, what control cost is necessary to extract the work whose presence is detected by the copy test?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/blob/840a6fbd360101fef8b9efdd2bc438e9390ffeb6/README.md#L58-L58"
+  },
+  "projects/Quantum-Learning-Dissipation.json": {
+    "text": "What is the exact optimal work deficit for sequential processing of a fixed pure qubit source below the coherent memory threshold with all records reset?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/blob/8fb43e5cd5a67c9987a40ecd373e771767dbec1c/README.md#L74-L74"
+  },
+  "projects/Quantum-Predictive-Work-Hierarchy.json": {
+    "text": "For noncommuting signals with a randomly switching, temporally correlated source bit, how large is the gain in optimal mean work from doubling coherent memory dimension?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L5-L21"
+  },
+  "projects/Quantum-Single-Sink-Reset.json": {
+    "text": "What are the exact order-N time offsets for fixed-error reset through one lossy endpoint when the coupling cap is at or below one quarter of the loss rate?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L11-L27"
+  },
+  "projects/Quantum-Thermometry-Feedback.json": {
+    "text": "For a fixed number of Gibbs preparation batches and a pathwise budget of thermalized qubits, what are the optimal leading constants in worst-case squared log-temperature risk?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Feedback/blob/6e1753171c1a235449fc7e7a60650cf5011849fb/README.md#L55-L59"
+  },
+  "projects/Quantum-Thermometry-Locality.json": {
+    "text": "What are the exact minimax coefficients for estimating the initial temperature of a one-dimensional finite-bandwidth bath with fixed spatial access?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L78-L82"
+  },
+  "projects/Shuffled-Dimer-Thermometry.json": {
+    "text": "What are the exact exponential constants in inverse-temperature risk below the logarithmic preparation scale with one bit per tray of randomly permuted dimers?",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/5fd80f40b788df11bb75124614ee12faabf11fa0/README.md#L9-L23"
+  },
+  "projects/Thermal-Reservoir-Rate-Flatness.json": {
+    "text": "For rate variation η_R = exp(−αR) with α strictly between zero and κ, what is the optimal leading coefficient of the superexponential stationary covariance accuracy law?",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Reservoir-Rate-Flatness/blob/92aa8b751209276ee6e29531203ce1d14af8a6a0/README.md#L20-L20"
+  },
+  "projects/Weak-Drive-Work-Readout.json": {
+    "text": "What closed form gives the common limiting product of flip probability and minimum copy count for work and energy-pair readout under weak cyclic drives?",
+    "evidence": "https://github.com/GoGoKo699/Weak-Drive-Work-Readout/blob/1da4633a969f2f9951cd6d9f3d451c955ba3ce15/README.md#L7-L17"
+  }
+}

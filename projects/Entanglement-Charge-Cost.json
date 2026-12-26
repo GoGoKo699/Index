@@ -17,5 +17,13 @@
     "charge exchange"
   ],
   "release": "https://github.com/GoGoKo699/Entanglement-Charge-Cost/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Entanglement-Charge-Cost/blob/2853849790b7179f9b0c8138d68b59e851eb9e75/README.md"
+  "readme": "https://github.com/GoGoKo699/Entanglement-Charge-Cost/blob/2853849790b7179f9b0c8138d68b59e851eb9e75/README.md",
+  "aliases": [
+    "catalyst return",
+    "charge exchange"
+  ],
+  "scope": {
+    "text": "At quarter filling across an unequal bipartition of a typical fixed-charge Haar catalyst, one unit of net exchange permits borrowing a maximally entangled qutrit pair with vanishing joint error.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Charge-Cost/blob/2853849790b7179f9b0c8138d68b59e851eb9e75/README.md#L3-L17"
+  }
 }

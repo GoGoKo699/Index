@@ -21,5 +21,13 @@
     "trace separation"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Gibbs-Testing/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Gibbs-Testing/blob/5bcde8d9f0215f5b05fc309c17e47ec108ef64e6/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Gibbs-Testing/blob/5bcde8d9f0215f5b05fc309c17e47ec108ef64e6/README.md",
+  "aliases": [
+    "thermal state comparison",
+    "two sample test"
+  ],
+  "scope": {
+    "text": "At sufficiently high known temperature with M bounded-weight Pauli interactions of bounded overlap degree, local Pauli measurements optimally test equality against trace-norm gap ε using order √M/ε² copies.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Gibbs-Testing/blob/5bcde8d9f0215f5b05fc309c17e47ec108ef64e6/README.md#L5-L13"
+  }
 }

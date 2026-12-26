@@ -22,5 +22,12 @@
     "heralded success"
   ],
   "release": "https://github.com/GoGoKo699/Stabilizer-Purification-Thresholds/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Stabilizer-Purification-Thresholds/blob/09c8db473776b4d01b1627f79d7788e0eb805577/README.md"
+  "readme": "https://github.com/GoGoKo699/Stabilizer-Purification-Thresholds/blob/09c8db473776b4d01b1627f79d7788e0eb805577/README.md",
+  "aliases": [
+    "heralded purification"
+  ],
+  "scope": {
+    "text": "For universal qubit fidelity gain over a noise interval, stabilizer processing first succeeds with four copies under heralding or five with mandatory output.",
+    "evidence": "https://github.com/GoGoKo699/Stabilizer-Purification-Thresholds/blob/09c8db473776b4d01b1627f79d7788e0eb805577/README.md#L3-L5"
+  }
 }

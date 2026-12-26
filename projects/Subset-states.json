@@ -17,5 +17,16 @@
     "support cardinality"
   ],
   "release": "https://github.com/GoGoKo699/Subset-states/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Subset-states/blob/d3729b4d4c5e6f4441da469d626c2d998500cfb8/README.md"
+  "readme": "https://github.com/GoGoKo699/Subset-states/blob/d3729b4d4c5e6f4441da469d626c2d998500cfb8/README.md",
+  "aliases": [
+    "random support"
+  ],
+  "scope": {
+    "text": "Random fixed-size supports with equal positive amplitudes admit exact mean reduced-state and purity formulas while the asymptotic entropy peak remains unresolved.",
+    "evidence": "https://github.com/GoGoKo699/Subset-states/blob/d3729b4d4c5e6f4441da469d626c2d998500cfb8/README.md#L3-L11"
+  },
+  "open_question": {
+    "text": "For random fixed-cardinality supports with equal positive amplitudes, at what support size does bipartite von Neumann entropy peak asymptotically?",
+    "evidence": "https://github.com/GoGoKo699/Subset-states/blob/d3729b4d4c5e6f4441da469d626c2d998500cfb8/README.md#L3-L5"
+  }
 }

@@ -24,5 +24,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Fermi-Sea-Preparation-Time/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Fermi-Sea-Preparation-Time/blob/d3137df64e55b04143ac46cc565a43df5f152792/README.md",
-  "sisters": "sisters/fermi-sea-jump-range-and-time.json"
+  "aliases": [
+    "fermionic reservoir engineering"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Fermi-Sea-Reservoir-Locality.json",
+      "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Preparation-Time/blob/d3137df64e55b04143ac46cc565a43df5f152792/README.md#L19-L19"
+    }
+  ],
+  "referenced_by": [
+    "projects/Fermi-Sea-Reservoir-Locality.json"
+  ],
+  "sisters": "sisters/fermi-sea-jump-range-and-time.json",
+  "joint_result": {
+    "text": "Derives the time law as a function of jump radius and shows that polynomial time requires nearly linear radius even with pairing.",
+    "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Preparation-Time/blob/d3137df64e55b04143ac46cc565a43df5f152792/README.md#L3-L19"
+  }
 }

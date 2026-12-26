@@ -22,5 +22,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Refocusing-Pulse-Cost/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Refocusing-Pulse-Cost/blob/4303f848b2d07b17f9ca91e9f6bcbd825ebd9521/README.md",
-  "sisters": "sisters/calibrated-weighted-ising-layers.json"
+  "aliases": [
+    "Ising couplings"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Single-Time-Ising-Calibration.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Refocusing-Pulse-Cost/blob/4303f848b2d07b17f9ca91e9f6bcbd825ebd9521/README.md#L40-L40"
+    }
+  ],
+  "referenced_by": [
+    "projects/Single-Time-Ising-Calibration.json"
+  ],
+  "sisters": "sisters/calibrated-weighted-ising-layers.json",
+  "joint_result": {
+    "text": "Compiles the calibrated angles into refocused stages that cancel spectator interactions and compares short and composite controls.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Refocusing-Pulse-Cost/blob/4303f848b2d07b17f9ca91e9f6bcbd825ebd9521/README.md#L38-L40"
+  }
 }

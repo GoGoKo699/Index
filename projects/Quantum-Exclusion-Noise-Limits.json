@@ -22,5 +22,13 @@
     "preparation noise"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Exclusion-Noise-Limits/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Exclusion-Noise-Limits/blob/159958a9ffbd48cf1be8eb4cf9bb2e3b8a12c767/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Exclusion-Noise-Limits/blob/159958a9ffbd48cf1be8eb4cf9bb2e3b8a12c767/README.md",
+  "aliases": [
+    "antidistinguishability",
+    "corrupted preparations"
+  ],
+  "scope": {
+    "text": "For three pure qubit states whose Bloch triangle strictly encloses the origin, exact state exclusion against t corruptions requires and permits 3t + 1 specimens.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exclusion-Noise-Limits/blob/159958a9ffbd48cf1be8eb4cf9bb2e3b8a12c767/README.md#L3-L11"
+  }
 }

@@ -22,5 +22,13 @@
     "sensing window"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Endpoint-Drift-Calibration/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Endpoint-Drift-Calibration/blob/caf162cde764468ab13284a8ceeca44a9d7234b9/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Endpoint-Drift-Calibration/blob/caf162cde764468ab13284a8ceeca44a9d7234b9/README.md",
+  "aliases": [
+    "latency",
+    "Ramsey sensing"
+  ],
+  "scope": {
+    "text": "For a drift rate bounded by L and correction delay ℓ, endpoint detunings separated by at most 2Lℓ can share an entire observed history, limiting worst-case success to one half.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Endpoint-Drift-Calibration/blob/caf162cde764468ab13284a8ceeca44a9d7234b9/README.md#L3-L9"
+  }
 }

@@ -1,8 +1,14 @@
 {
   "topic": "Symmetry memory and physical erasure",
+  "shared": "Independent flagged erasure acts on the original spin sites after a complete stationary symmetry projection.",
+  "boundary": "Finite real deformation changes the physical loss maps. Exact capacities for ordinary permutations do not transfer by an algebra basis change.",
   "members": {
-    "projects/Quantum-Group-Memory-Laws.json": "Symmetry memory and physical-erasure capacity",
-    "projects/Quantum-Permutation-Noise-Limits.json": "Communication without positional labels"
+    "projects/Quantum-Group-Memory-Laws.json": "For each fixed finite deformation r above one and erasure probability strictly between zero and one, two-way capacity per block remains positive and uniformly bounded.",
+    "projects/Quantum-Permutation-Noise-Limits.json": "The ordinary permutation case provides exact finite-block flagged-erasure capacities via a Schur and symmetric-loss reduction."
+  },
+  "evidence": {
+    "projects/Quantum-Group-Memory-Laws.json": "https://github.com/GoGoKo699/Quantum-Group-Memory-Laws/blob/0d585db681ebc66fe0f2c7acb75f0c636869beef/README.md#L7-L27",
+    "projects/Quantum-Permutation-Noise-Limits.json": "https://github.com/GoGoKo699/Quantum-Permutation-Noise-Limits/blob/1ae12780408c9b120a90a6dd55b1ea1fe74d62cd/README.md#L5-L16"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Group-Memory-Laws/blob/0d585db681ebc66fe0f2c7acb75f0c636869beef/README.md": [

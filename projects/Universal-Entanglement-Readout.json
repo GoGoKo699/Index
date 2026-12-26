@@ -20,6 +20,13 @@
   ],
   "release": "https://github.com/GoGoKo699/Universal-Entanglement-Readout/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Universal-Entanglement-Readout/blob/b29a9d73a886bffb940fe3020330ab4b165fde95/README.md",
+  "aliases": [
+    "collective POVM"
+  ],
+  "scope": {
+    "text": "For arbitrary qubit–qutrit states and exact probabilities, four outcomes are necessary for finite-copy entanglement detection and a six-copy measurement attains this minimum.",
+    "evidence": "https://github.com/GoGoKo699/Universal-Entanglement-Readout/blob/b29a9d73a886bffb940fe3020330ab4b165fde95/README.md#L3-L13"
+  },
   "map": [
     "map/fixed-readouts.json"
   ]

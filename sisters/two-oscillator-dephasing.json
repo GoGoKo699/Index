@@ -1,8 +1,14 @@
 {
   "topic": "One recovery for two independently dephasing oscillators",
+  "shared": "Each oscillator has N number levels and independently undergoes identity or full number dephasing with equal probabilities and no flag.",
+  "boundary": "Two uses at entanglement fidelity 3/4 measure total register dimension. Many uses at vanishing error measure rate per use at the same hard cutoff.",
   "members": {
-    "projects/Bosonic-Phase-Memory.json": "Oscillator memory at finite block length and under singular phase noise",
-    "projects/Bosonic-Phase-Noise-Capacity.json": "Finite-energy capacity from angular noise entropy"
+    "projects/Bosonic-Phase-Memory.json": "A balanced encoding and a converse for deterministic joint codes give optimal two-oscillator dimension √(2N) + O(1).",
+    "projects/Bosonic-Phase-Noise-Capacity.json": "The exact cutoff capacity shows that the two-use bits per use approach half the ordinary capacity in ratio as N grows."
+  },
+  "evidence": {
+    "projects/Bosonic-Phase-Memory.json": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md#L24-L32",
+    "projects/Bosonic-Phase-Noise-Capacity.json": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/646988a752a165261443b94c44f4dfcd4b5e9321/README.md#L42-L52"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md": [

@@ -19,5 +19,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Order-Entanglement/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Order-Entanglement/blob/c00e4394e916c0936b18e6300f9db78cc03f0631/README.md",
-  "sisters": "sisters/coherent-order.json"
+  "aliases": [
+    "coherent causal order"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Order-Distillation.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Order-Entanglement/blob/c00e4394e916c0936b18e6300f9db78cc03f0631/README.md#L5-L5"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Order-Distillation.json"
+  ],
+  "sisters": "sisters/coherent-order.json",
+  "joint_result": {
+    "text": "Certifies separability for the retained three-call output alongside entanglement on the accepted four-call branch throughout the stated tilt interval.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Order-Entanglement/blob/c00e4394e916c0936b18e6300f9db78cc03f0631/README.md#L34-L43"
+  }
 }

@@ -20,5 +20,13 @@
     "return error"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Gate-Battery-Return/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Gate-Battery-Return/blob/5d9d49c5cc28cdf0ac131ed01c20d2ee21243793/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Gate-Battery-Return/blob/5d9d49c5cc28cdf0ac131ed01c20d2ee21243793/README.md",
+  "aliases": [
+    "energy span",
+    "product return"
+  ],
+  "scope": {
+    "text": "For a high-accuracy bit flip, requiring the output and battery to return in product form multiplies the required battery energy span by π relative to separate inspections.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Gate-Battery-Return/blob/5d9d49c5cc28cdf0ac131ed01c20d2ee21243793/README.md#L3-L7"
+  }
 }

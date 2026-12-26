@@ -21,5 +21,13 @@
     "sparsity"
   ],
   "release": "https://github.com/GoGoKo699/Compact-Spin-Pauli-Locality/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Compact-Spin-Pauli-Locality/blob/4b023c44c217eedbd1d7aad667b0c49fe5a55ee9/README.md"
+  "readme": "https://github.com/GoGoKo699/Compact-Spin-Pauli-Locality/blob/4b023c44c217eedbd1d7aad667b0c49fe5a55ee9/README.md",
+  "aliases": [
+    "Gray code",
+    "operator sparsity"
+  ],
+  "scope": {
+    "text": "Under real signed permutations of the magnetic basis on m fully used qubits, every transverse spin generator needs at least 2^(m − 1) Pauli terms and one term of full weight.",
+    "evidence": "https://github.com/GoGoKo699/Compact-Spin-Pauli-Locality/blob/4b023c44c217eedbd1d7aad667b0c49fe5a55ee9/README.md#L5-L9"
+  }
 }

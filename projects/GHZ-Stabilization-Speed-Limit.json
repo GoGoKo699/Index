@@ -22,7 +22,36 @@
   ],
   "release": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/bb8057aaf31f7c5a1422777d88df507a94f631cc/README.md",
+  "aliases": [
+    "cat state",
+    "Greenberger Horne Zeilinger",
+    "one dimensional cat state"
+  ],
+  "open_question": {
+    "text": "Can adjacent two-qubit terms alone attain the optimal mixing time of order n/√ε for near-GHZ stabilization on long even chains?",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/bb8057aaf31f7c5a1422777d88df507a94f631cc/README.md#L36-L36"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/GHZ-Ground-State-Gap.json",
+      "evidence": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/bb8057aaf31f7c5a1422777d88df507a94f631cc/README.md#L18-L18"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Local-GHZ-Stabilization.json",
+      "evidence": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/bb8057aaf31f7c5a1422777d88df507a94f631cc/README.md#L19-L19"
+    }
+  ],
+  "referenced_by": [
+    "projects/GHZ-Ground-State-Gap.json",
+    "projects/Local-GHZ-Stabilization.json"
+  ],
   "sisters": "sisters/ghz-gap-boundary-relaxation.json",
+  "joint_result": {
+    "text": "With redesigned dynamics of fixed range at least four and unit per-site strength, attains optimal worst-input mixing time of order n/√ε on long chains.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/bb8057aaf31f7c5a1422777d88df507a94f631cc/README.md#L5-L36"
+  },
   "map": [
     "map/local-targets.json"
   ]

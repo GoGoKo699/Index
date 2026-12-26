@@ -19,5 +19,9 @@
     "sample complexity"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Learning-Label-Noise/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Label-Noise/blob/f305698454964e101311b3a337efe49c71808cff/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Label-Noise/blob/f305698454964e101311b3a337efe49c71808cff/README.md",
+  "scope": {
+    "text": "The task",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Label-Noise/blob/f305698454964e101311b3a337efe49c71808cff/README.md#L7-L23"
+  }
 }

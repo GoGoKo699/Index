@@ -23,5 +23,16 @@
     "elapsed time"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md",
+  "aliases": [
+    "spin thermometer"
+  ],
+  "scope": {
+    "text": "For a semi-infinite XX bath accessed at its first r sites, optimal squared log-temperature risk scales as 1/(r + Jt/ℏ) on a fixed temperature interval.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L3-L13"
+  },
+  "open_question": {
+    "text": "What are the exact minimax coefficients for estimating the initial temperature of a one-dimensional finite-bandwidth bath with fixed spatial access?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L78-L82"
+  }
 }

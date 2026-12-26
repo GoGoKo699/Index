@@ -23,5 +23,12 @@
     "transfer duration"
   ],
   "release": "https://github.com/GoGoKo699/Reciprocal-Lossy-Quantum-Transfer/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Reciprocal-Lossy-Quantum-Transfer/blob/ac710b02ed2c2f1721aebf5a5fc0ab6e85ac9ad5/README.md"
+  "readme": "https://github.com/GoGoKo699/Reciprocal-Lossy-Quantum-Transfer/blob/ac710b02ed2c2f1721aebf5a5fc0ab6e85ac9ad5/README.md",
+  "aliases": [
+    "state transfer"
+  ],
+  "scope": {
+    "text": "On finite chains with bounded nearest-neighbor couplings and known bulk losses, a convex program gives the arrival-probability supremum and resonant pulses approach it.",
+    "evidence": "https://github.com/GoGoKo699/Reciprocal-Lossy-Quantum-Transfer/blob/ac710b02ed2c2f1721aebf5a5fc0ab6e85ac9ad5/README.md#L3-L9"
+  }
 }

@@ -21,5 +21,12 @@
     "spatial modes"
   ],
   "release": "https://github.com/GoGoKo699/Vacancy-Chirality-Readout/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Vacancy-Chirality-Readout/blob/6b22b2a06c0c8adc53d69765fa907ebb8a6d33ef/README.md"
+  "readme": "https://github.com/GoGoKo699/Vacancy-Chirality-Readout/blob/6b22b2a06c0c8adc53d69765fa907ebb8a6d33ef/README.md",
+  "aliases": [
+    "site parity"
+  ],
+  "scope": {
+    "text": "For three spin-half bosons on four sites, interactions enable parity-based chirality estimation beyond the passive four-mode precision bound.",
+    "evidence": "https://github.com/GoGoKo699/Vacancy-Chirality-Readout/blob/6b22b2a06c0c8adc53d69765fa907ebb8a6d33ef/README.md#L3-L5"
+  }
 }

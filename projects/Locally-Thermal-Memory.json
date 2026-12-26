@@ -19,7 +19,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Locally-Thermal-Memory/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/bc2c6a536529711b467744f70be5c5f23fd45c6a/README.md",
+  "aliases": [
+    "locally thermal states"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Locally-Thermal-Correlation-Cooling.json",
+      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/bc2c6a536529711b467744f70be5c5f23fd45c6a/README.md#L19-L19"
+    }
+  ],
+  "referenced_by": [
+    "projects/Locally-Thermal-Correlation-Cooling.json"
+  ],
   "sisters": "sisters/stored-thermal-reset.json",
+  "joint_result": {
+    "text": "The rare-event theorem bounds acceptance on the stored bath by Φ(x)/2 plus a vanishing term in the same window, even for entangled inputs.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/bc2c6a536529711b467744f70be5c5f23fd45c6a/README.md#L17-L19"
+  },
   "map": [
     "map/symmetry-information.json"
   ]

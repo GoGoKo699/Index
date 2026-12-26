@@ -22,5 +22,13 @@
     "returned degenerate workspace"
   ],
   "release": "https://github.com/GoGoKo699/Catalytic-Work-Depth/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Catalytic-Work-Depth/blob/7a1852e6045e02063c6fc183716ea70be0a84cfd/README.md"
+  "readme": "https://github.com/GoGoKo699/Catalytic-Work-Depth/blob/7a1852e6045e02063c6fc183716ea70be0a84cfd/README.md",
+  "aliases": [
+    "quantum battery",
+    "work extraction"
+  ],
+  "scope": {
+    "text": "For full discharge on a 2L-site ring with odd L, the optimal uniform catalyst budget is floor((L − 1)/(2d)) qubits per site for d nearest-neighbor layers.",
+    "evidence": "https://github.com/GoGoKo699/Catalytic-Work-Depth/blob/7a1852e6045e02063c6fc183716ea70be0a84cfd/README.md#L3-L5"
+  }
 }

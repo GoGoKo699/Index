@@ -19,6 +19,18 @@
   ],
   "release": "https://github.com/GoGoKo699/Approximate-Degradability-Separation/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/README.md",
+  "aliases": [
+    "diamond distance",
+    "environment simulation"
+  ],
+  "scope": {
+    "text": "A ring channel has vanishing environment simulation error but stays at full diamond distance at least 1/400 from every exactly degradable channel on the same spaces.",
+    "evidence": "https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/README.md#L5-L17"
+  },
+  "open_question": {
+    "text": "What is the best dimension-uniform lower bound on the full diamond distance from the ring channel to exactly degradable channels on the same spaces?",
+    "evidence": "https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/README.md#L51-L51"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

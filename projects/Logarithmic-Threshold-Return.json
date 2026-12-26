@@ -14,5 +14,13 @@
     "trap depth"
   ],
   "release": "https://github.com/GoGoKo699/Logarithmic-Threshold-Return/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Logarithmic-Threshold-Return/blob/abdfc2cac57b5cae8bce1ef69c720e512ee0fa15/README.md"
+  "readme": "https://github.com/GoGoKo699/Logarithmic-Threshold-Return/blob/abdfc2cac57b5cae8bce1ef69c720e512ee0fa15/README.md",
+  "aliases": [
+    "bound state",
+    "square lattice"
+  ],
+  "scope": {
+    "text": "A particle bound to one attractive site of a square lattice can have vanishingly small return probability under a slow quadratic weakening and restoration of the trap.",
+    "evidence": "https://github.com/GoGoKo699/Logarithmic-Threshold-Return/blob/abdfc2cac57b5cae8bce1ef69c720e512ee0fa15/README.md#L3-L7"
+  }
 }

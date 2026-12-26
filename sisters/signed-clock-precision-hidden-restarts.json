@@ -1,8 +1,14 @@
 {
   "topic": "Signed clock precision under hidden restarts",
+  "shared": "A signed clock can restart unobserved at the forward landing state while its counter continues to record reverse ticks.",
+  "boundary": "The dimension comparison fixes the signed rate and budgets and applies to the specified restart family.",
   "members": {
-    "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults",
-    "projects/Quantum-Clock-Restart-Limits.json": "Precision and calibrated timing in autonomous clocks under hidden restart faults"
+    "projects/Quantum-Clock-Entropy-Limits.json": "An explicit qutrit improves precision by 5.326% over the optimal qubit at matched rate and budgets.",
+    "projects/Quantum-Clock-Restart-Limits.json": "The signed restart transform retains elapsed time and reverse ticks from interrupted attempts for an independent renewal calculation."
+  },
+  "evidence": {
+    "projects/Quantum-Clock-Entropy-Limits.json": "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits/blob/09bda3c1e999cde0f9785e5f76230bfecaa8a005/README.md#L60-L62",
+    "projects/Quantum-Clock-Restart-Limits.json": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md#L40-L42"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits/blob/09bda3c1e999cde0f9785e5f76230bfecaa8a005/README.md": [

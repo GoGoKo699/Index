@@ -1,8 +1,14 @@
 {
   "topic": "Terminal line readout for Majorana and magic fidelity",
+  "shared": "On a line, sample a projector term, pair its support in physical order and use Bell paths for terminal fidelity readout.",
+  "boundary": "The Majorana protocol uses Gaussian operations and occupation measurements. The magic-state protocol uses Clifford gates and Pauli reports. The constant copy guarantees assume ideal readout.",
   "members": {
-    "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
-    "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches"
+    "projects/Fermionic-Correlation-Readout.json": "Estimates fidelity to a signed Majorana matching using one Gaussian link layer even when many target dimers cross.",
+    "projects/Quantum-Magic-Batch-Fidelity.json": "Uses the Bell-path construction to estimate global magic-product fidelity with one layer of neighboring CNOTs and terminal measurements."
+  },
+  "evidence": {
+    "projects/Fermionic-Correlation-Readout.json": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md#L35-L39",
+    "projects/Quantum-Magic-Batch-Fidelity.json": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/e63eaaf3626feee00f261dcb3b95f50f2d0f2205/README.md#L3-L16"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md": [

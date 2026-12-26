@@ -22,7 +22,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/blob/3fbe052a28e46e8779eeaba9ec94278650da5fd8/README.md",
+  "aliases": [
+    "quantum learning memory"
+  ],
+  "open_question": {
+    "text": "Does the stronger extremal formula proposed by Kim and Oh hold for the weighted Pauli bounds?",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/blob/3fbe052a28e46e8779eeaba9ec94278650da5fd8/README.md#L106-L108"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Learning-Without-Resets.json",
+      "evidence": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/blob/3fbe052a28e46e8779eeaba9ec94278650da5fd8/README.md#L5-L5"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Learning-Without-Resets.json"
+  ],
   "sisters": "sisters/memory-width-purity.json",
+  "joint_result": {
+    "text": "Derives the correlation weight versus coherent memory frontier for fresh experiments and relates the purity obstruction to physical side width.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/blob/3fbe052a28e46e8779eeaba9ec94278650da5fd8/README.md#L3-L5"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

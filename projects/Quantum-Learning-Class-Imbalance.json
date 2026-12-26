@@ -20,5 +20,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Learning-Class-Imbalance/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Learning-Class-Imbalance/blob/3349110fa9ac16fc8c57b9f7e369a10351766db7/README.md",
-  "sisters": "sisters/weighted-quantum-reference-learning.json"
+  "aliases": [
+    "unequal class probabilities"
+  ],
+  "open_question": {
+    "text": "For fixed interior class imbalance and Haar qubit prototypes, what is the exact leading coefficient of the order 1/n prediction risk gap between classical and retained quantum training records?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Class-Imbalance/blob/3349110fa9ac16fc8c57b9f7e369a10351766db7/README.md#L29-L36"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Reference-Identification.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Class-Imbalance/blob/3349110fa9ac16fc8c57b9f7e369a10351766db7/README.md#L40-L40"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Reference-Identification.json"
+  ],
+  "sisters": "sisters/weighted-quantum-reference-learning.json",
+  "joint_result": {
+    "text": "At fixed t and the specified risk targets, classical reference cost grows as q^(−1/t) for rare-class probability q while retained quantum references have constant cost.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Class-Imbalance/blob/3349110fa9ac16fc8c57b9f7e369a10351766db7/README.md#L38-L40"
+  }
 }

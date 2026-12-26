@@ -22,5 +22,17 @@
     "energy-shell calibration"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/blob/840a6fbd360101fef8b9efdd2bc438e9390ffeb6/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/blob/840a6fbd360101fef8b9efdd2bc438e9390ffeb6/README.md",
+  "aliases": [
+    "passivity testing",
+    "thermal histogram"
+  ],
+  "scope": {
+    "text": "For equal-gap spins with a known Gibbs energy histogram, quantifies the copies needed to distinguish passivity from extensive extractable work even when coherence spans only a thermal width of energy shells.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/blob/840a6fbd360101fef8b9efdd2bc438e9390ffeb6/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "For a battery with a thermal energy histogram, what control cost is necessary to extract the work whose presence is detected by the copy test?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/blob/840a6fbd360101fef8b9efdd2bc438e9390ffeb6/README.md#L58-L58"
+  }
 }

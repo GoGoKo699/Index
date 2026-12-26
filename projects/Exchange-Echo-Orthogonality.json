@@ -22,5 +22,13 @@
     "native dwell"
   ],
   "release": "https://github.com/GoGoKo699/Exchange-Echo-Orthogonality/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Exchange-Echo-Orthogonality/blob/8cac6f27c05b9eff2e8c99935a5b9e327fd4f481/README.md"
+  "readme": "https://github.com/GoGoKo699/Exchange-Echo-Orthogonality/blob/8cac6f27c05b9eff2e8c99935a5b9e327fd4f481/README.md",
+  "aliases": [
+    "average Hamiltonian",
+    "time reversal"
+  ],
+  "scope": {
+    "text": "On a complete five-spin array with unknown static Heisenberg couplings, first-order reversal for time t costs 4t with arbitrary instantaneous local rotations and 5t with Clifford rotations.",
+    "evidence": "https://github.com/GoGoKo699/Exchange-Echo-Orthogonality/blob/8cac6f27c05b9eff2e8c99935a5b9e327fd4f481/README.md#L3-L11"
+  }
 }

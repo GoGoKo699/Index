@@ -20,5 +20,12 @@
     "classical report errors"
   ],
   "release": "https://github.com/GoGoKo699/Syndrome-Only-Loss-Localization/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Syndrome-Only-Loss-Localization/blob/d069019e89f3f09b1685ca394e7ab29667a7b264/README.md"
+  "readme": "https://github.com/GoGoKo699/Syndrome-Only-Loss-Localization/blob/d069019e89f3f09b1685ca394e7ab29667a7b264/README.md",
+  "aliases": [
+    "toric code"
+  ],
+  "scope": {
+    "text": "When missing qubits no longer participate in checks, an ordered X–Z–X stabilizer measurement reveals a parity of lost sites through measurement disturbance.",
+    "evidence": "https://github.com/GoGoKo699/Syndrome-Only-Loss-Localization/blob/d069019e89f3f09b1685ca394e7ab29667a7b264/README.md#L3-L5"
+  }
 }

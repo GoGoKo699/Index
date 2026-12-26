@@ -23,5 +23,12 @@
     "hidden seed min-entropy"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/ed32baaa6a2cd6e7e86cf9a1d80de5be3fea9d86/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/ed32baaa6a2cd6e7e86cf9a1d80de5be3fea9d86/README.md",
+  "aliases": [
+    "Pauli frame"
+  ],
+  "scope": {
+    "text": "For n equal-strength slots at fixed total coupling to a bath with memory, log₂ n + O(1) random bits suffice for process error O(1/n).",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/ed32baaa6a2cd6e7e86cf9a1d80de5be3fea9d86/README.md#L3-L5"
+  }
 }

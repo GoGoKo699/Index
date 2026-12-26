@@ -26,5 +26,12 @@
     "source brightness"
   ],
   "release": "https://github.com/GoGoKo699/Remote-Entanglement-Delay-Limits/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Remote-Entanglement-Delay-Limits/blob/703f199241e18ea7cbf7ed778771c687749f0959/README.md"
+  "readme": "https://github.com/GoGoKo699/Remote-Entanglement-Delay-Limits/blob/703f199241e18ea7cbf7ed778771c687749f0959/README.md",
+  "aliases": [
+    "propagation delay"
+  ],
+  "scope": {
+    "text": "For stationary emission without feedback, the bound concerns equal-time entanglement with a causal receiver that can coherently collect the delayed output field.",
+    "evidence": "https://github.com/GoGoKo699/Remote-Entanglement-Delay-Limits/blob/703f199241e18ea7cbf7ed778771c687749f0959/README.md#L3-L5"
+  }
 }

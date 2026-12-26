@@ -23,5 +23,27 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md",
-  "sisters": "sisters/affine-drift-kerr-query-threshold.json"
+  "aliases": [
+    "frequency drift",
+    "Kerr nonlinearity"
+  ],
+  "open_question": {
+    "text": "For affine Gaussian detuning of scale a n^(−3/2), what is the asymptotic dimension relative to the middle-weight dimension at fidelities above Λ(a)?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L34-L34"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Kerr-Phase-Query-Thresholds.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L38-L38"
+    }
+  ],
+  "referenced_by": [
+    "projects/Kerr-Phase-Query-Thresholds.json"
+  ],
+  "sisters": "sisters/affine-drift-kerr-query-threshold.json",
+  "joint_result": {
+    "text": "Quantifies the qubit redundancy for an unknown frequency offset and identifies the two occupation constraints used in the optical construction.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L30-L38"
+  }
 }

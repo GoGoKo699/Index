@@ -1,8 +1,14 @@
 {
   "topic": "Five forward Kerr calls under affine phase drift",
+  "shared": "Fixing total occupation and its first time moment cancels an unknown linear phase that drifts across slots.",
+  "boundary": "The qubit code protects information against drift. The optical code must also retain sensitivity to the nonlinear phase.",
   "members": {
-    "projects/Kerr-Phase-Query-Thresholds.json": "Globally consistent nonlinear optical phase estimation",
-    "projects/Quantum-Detuning-Coding.json": "Quantum coding against polynomial phase drift"
+    "projects/Kerr-Phase-Query-Thresholds.json": "Proves five forward calls are necessary and sufficient for global Kerr estimation with affine drift using a code that fixes both moments.",
+    "projects/Quantum-Detuning-Coding.json": "Quantifies the qubit redundancy for an unknown frequency offset and identifies the two occupation constraints used in the optical construction."
+  },
+  "evidence": {
+    "projects/Kerr-Phase-Query-Thresholds.json": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md#L5-L5",
+    "projects/Quantum-Detuning-Coding.json": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L30-L38"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md": [

@@ -21,5 +21,13 @@
     "pulse time"
   ],
   "release": "https://github.com/GoGoKo699/Loop-Phase-Quantum-Transfer/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Loop-Phase-Quantum-Transfer/blob/6de2156361007008e6424e0f0eda8372ea13e815/README.md"
+  "readme": "https://github.com/GoGoKo699/Loop-Phase-Quantum-Transfer/blob/6de2156361007008e6424e0f0eda8372ea13e815/README.md",
+  "aliases": [
+    "lossy triangle",
+    "synthetic flux"
+  ],
+  "scope": {
+    "text": "On a fixed lossy five-site network, a quarter-turn triangle phase enables quantum communication where every allowed real coupling schedule fails.",
+    "evidence": "https://github.com/GoGoKo699/Loop-Phase-Quantum-Transfer/blob/6de2156361007008e6424e0f0eda8372ea13e815/README.md#L3-L5"
+  }
 }

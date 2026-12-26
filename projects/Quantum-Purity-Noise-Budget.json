@@ -22,6 +22,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Purity-Noise-Budget/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Purity-Noise-Budget/blob/26f8a84960aa8a4321b83c599842571273b70935/README.md",
+  "aliases": [
+    "mixed state"
+  ],
+  "scope": {
+    "text": "A weighted collective test distinguishes a fixed pure source from maximal mixing at the optimal worst-case rate under calibrated local unital noise above the stated signal floor.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Purity-Noise-Budget/blob/26f8a84960aa8a4321b83c599842571273b70935/README.md#L3-L5"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Collective-Purity-Advantage.json",
+      "text": "Credits the weighted observable and centered Haar-radius argument for the homogeneous Haar-average problem. The new guarantee addresses each fixed pure source.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Purity-Noise-Budget/blob/26f8a84960aa8a4321b83c599842571273b70935/README.md#L92-L92"
+    }
+  ],
+  "referenced_by": [
+    "projects/Collective-Purity-Advantage.json"
+  ],
   "map": [
     "map/collective-processing.json"
   ]

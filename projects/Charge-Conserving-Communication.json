@@ -20,6 +20,14 @@
   ],
   "release": "https://github.com/GoGoKo699/Charge-Conserving-Communication/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/33023edae58fa4a9accd7bbe06255353ee64e138/README.md",
+  "aliases": [
+    "entanglement distribution",
+    "excitation budget"
+  ],
+  "scope": {
+    "text": "For a fixed local-charge target sector and no shared entanglement, raising the total excitations from two to three reduces transmission cost from linear to logarithmic in Schmidt rank.",
+    "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/33023edae58fa4a9accd7bbe06255353ee64e138/README.md#L3-L11"
+  },
   "map": [
     "map/symmetry-information.json"
   ]

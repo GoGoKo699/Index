@@ -19,5 +19,17 @@
     "readout depth"
   ],
   "release": "https://github.com/GoGoKo699/Noisy-Readout-Depth/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Noisy-Readout-Depth/blob/3de17f2f6900ab5cefe9c4ed8475d2415781e1d8/README.md"
+  "readme": "https://github.com/GoGoKo699/Noisy-Readout-Depth/blob/3de17f2f6900ab5cefe9c4ed8475d2415781e1d8/README.md",
+  "aliases": [
+    "detector flips",
+    "phase estimation"
+  ],
+  "scope": {
+    "text": "With independent unflagged replacement probability q per site after each two-qubit layer and noisy terminal bits, Heisenberg precision is attainable at sufficient depth exactly when Nq stays bounded.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Readout-Depth/blob/3de17f2f6900ab5cefe9c4ed8475d2415781e1d8/README.md#L3-L9"
+  },
+  "open_question": {
+    "text": "With ideal two-qubit gates and independent terminal bit flips, what is the leading coefficient of the log log N all-to-all readout depth needed for Heisenberg precision?",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Readout-Depth/blob/3de17f2f6900ab5cefe9c4ed8475d2415781e1d8/README.md#L18-L18"
+  }
 }

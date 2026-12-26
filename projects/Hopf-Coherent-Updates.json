@@ -21,6 +21,32 @@
   ],
   "release": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/releases/tag/v1.4.0",
   "readme": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/e10a8a60e1fc2da03c54845b0d2f29d98a71d9e7/README.md",
+  "aliases": [
+    "gradient step",
+    "quantum program"
+  ],
+  "scope": {
+    "text": "For one future use at fixed small step and error, a real Hopf gradient update needs constant objective calls for a quantum program versus order n calls for a classical file.",
+    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/e10a8a60e1fc2da03c54845b0d2f29d98a71d9e7/README.md#L3-L7"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Hopf-Frame-Compilation.json",
+      "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/e10a8a60e1fc2da03c54845b0d2f29d98a71d9e7/README.md#L62-L62"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Hopf-QBP.json",
+      "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/e10a8a60e1fc2da03c54845b0d2f29d98a71d9e7/README.md#L62-L62"
+    },
+    {
+      "kind": "uses_method",
+      "project": "projects/Hopf-ansatz.json",
+      "text": "Uses the tree coordinates to describe new angles determined by an objective.",
+      "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/e10a8a60e1fc2da03c54845b0d2f29d98a71d9e7/README.md#L62-L62"
+    }
+  ],
   "map": [
     "map/causal-cuts.json"
   ]

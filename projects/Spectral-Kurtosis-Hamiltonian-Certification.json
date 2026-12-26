@@ -19,5 +19,16 @@
     "total exposure time"
   ],
   "release": "https://github.com/GoGoKo699/Spectral-Kurtosis-Hamiltonian-Certification/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Spectral-Kurtosis-Hamiltonian-Certification/blob/f95ba14a589c0f810d3e5078c1eabc50aa1aa45d/README.md"
+  "readme": "https://github.com/GoGoKo699/Spectral-Kurtosis-Hamiltonian-Certification/blob/f95ba14a589c0f810d3e5078c1eabc50aa1aa45d/README.md",
+  "aliases": [
+    "Hamiltonian testing"
+  ],
+  "scope": {
+    "text": "For a traceless bounded Hamiltonian accessible only through forward evolution, residual spectral concentration controls the transition between inverse and inverse-square precision costs.",
+    "evidence": "https://github.com/GoGoKo699/Spectral-Kurtosis-Hamiltonian-Certification/blob/f95ba14a589c0f810d3e5078c1eabc50aa1aa45d/README.md#L3-L12"
+  },
+  "open_question": {
+    "text": "For certification with a k-local residual and ideal preparation and readout, what is the optimal exponential base in k for the evolution-time bound?",
+    "evidence": "https://github.com/GoGoKo699/Spectral-Kurtosis-Hamiltonian-Certification/blob/f95ba14a589c0f810d3e5078c1eabc50aa1aa45d/README.md#L35-L37"
+  }
 }

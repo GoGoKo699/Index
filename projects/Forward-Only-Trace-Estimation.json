@@ -19,5 +19,17 @@
     "forward queries"
   ],
   "release": "https://github.com/GoGoKo699/Forward-Only-Trace-Estimation/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Forward-Only-Trace-Estimation/blob/21c0bd1643bba662f6200ead80e7a5245707fcb1/README.md"
+  "readme": "https://github.com/GoGoKo699/Forward-Only-Trace-Estimation/blob/21c0bd1643bba662f6200ead80e7a5245707fcb1/README.md",
+  "aliases": [
+    "inverse-free estimation",
+    "spectral statistics"
+  ],
+  "scope": {
+    "text": "For a fixed unknown d-dimensional unitary, ordinary forward calls suffice to estimate normalized trace magnitude within ε using O(min(1/ε², √d/ε)) calls.",
+    "evidence": "https://github.com/GoGoKo699/Forward-Only-Trace-Estimation/blob/21c0bd1643bba662f6200ead80e7a5245707fcb1/README.md#L3-L20"
+  },
+  "open_question": {
+    "text": "For forward-only trace estimation at intermediate precision, what is the optimal dependence of the query count on dimension?",
+    "evidence": "https://github.com/GoGoKo699/Forward-Only-Trace-Estimation/blob/21c0bd1643bba662f6200ead80e7a5245707fcb1/README.md#L36-L40"
+  }
 }

@@ -19,5 +19,12 @@
     "coherent memory"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Syndrome-Memory/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Syndrome-Memory/blob/84530d40345838801443b2ce7f2fb06a84a820f0/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Syndrome-Memory/blob/84530d40345838801443b2ce7f2fb06a84a820f0/README.md",
+  "aliases": [
+    "linear advice"
+  ],
+  "scope": {
+    "text": "For independent pure error records, a predetermined sublinear number of early linear syndrome bits leaves the asymptotic information versus quantum memory curve unchanged.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Memory/blob/84530d40345838801443b2ce7f2fb06a84a820f0/README.md#L3-L8"
+  }
 }

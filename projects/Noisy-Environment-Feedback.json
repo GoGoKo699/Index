@@ -21,5 +21,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Noisy-Environment-Feedback/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Noisy-Environment-Feedback/blob/9f34b9e82d42f27c8f71e9d3c198c0e561246477/README.md",
-  "sisters": "sisters/hidden-replacement-feedback.json"
+  "aliases": [
+    "environment assisted recovery"
+  ],
+  "open_question": {
+    "text": "What is the exact optimum with a separable detector in the biased four-error partial-SWAP example with hidden replacement?",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Environment-Feedback/blob/9f34b9e82d42f27c8f71e9d3c198c0e561246477/README.md#L14-L14"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Mixed-Bath-Feedback-Recovery.json",
+      "evidence": "https://github.com/GoGoKo699/Noisy-Environment-Feedback/blob/9f34b9e82d42f27c8f71e9d3c198c0e561246477/README.md#L14-L14"
+    }
+  ],
+  "referenced_by": [
+    "projects/Mixed-Bath-Feedback-Recovery.json"
+  ],
+  "sisters": "sisters/hidden-replacement-feedback.json",
+  "joint_result": {
+    "text": "Gives the exact unrestricted four-symbol optimum (6 + √8)/16 for the same biased partial-SWAP example.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Environment-Feedback/blob/9f34b9e82d42f27c8f71e9d3c198c0e561246477/README.md#L14-L14"
+  }
 }

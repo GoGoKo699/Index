@@ -24,7 +24,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/8e0a7f96c883147b5aee84cebc2e2d3f464e45a0/README.md",
+  "aliases": [
+    "parity information"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Temporal-Parity-Memory.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/8e0a7f96c883147b5aee84cebc2e2d3f464e45a0/README.md#L34-L34"
+    }
+  ],
+  "referenced_by": [
+    "projects/Temporal-Parity-Memory.json"
+  ],
   "sisters": "sisters/weak-parity-fisher-after-erasure.json",
+  "joint_result": {
+    "text": "For five sites and four layers the optimal endpoint Fisher information has order θ⁸, improving on the Clifford order θ¹⁰.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/8e0a7f96c883147b5aee84cebc2e2d3f464e45a0/README.md#L34-L41"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

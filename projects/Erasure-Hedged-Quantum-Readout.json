@@ -24,5 +24,23 @@
   ],
   "release": "https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/blob/5e5c69f1c25074ec69b98138385aa3e0c1858665/README.md",
-  "sisters": "sisters/telescope-erasure-readout.json"
+  "aliases": [
+    "memory loss",
+    "optical resolution"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Superresolution-Memory.json",
+      "evidence": "https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/blob/5e5c69f1c25074ec69b98138385aa3e0c1858665/README.md#L17-L17"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Superresolution-Memory.json"
+  ],
+  "sisters": "sisters/telescope-erasure-readout.json",
+  "joint_result": {
+    "text": "For two Haar-distributed qutrits, a survival-optimal encoder stays optimal down to survival probability 73/121.",
+    "evidence": "https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/blob/5e5c69f1c25074ec69b98138385aa3e0c1858665/README.md#L17-L17"
+  }
 }

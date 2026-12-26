@@ -9,5 +9,13 @@
   ],
   "focus": "How much initial entanglement produces a dimension-independent strong temporal negativity witness under a noisy reported bit?",
   "release": "https://github.com/GoGoKo699/Entangled-Causal-Witnesses/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Entangled-Causal-Witnesses/blob/ddd1598d9a30ff6f35ee9b7903bfbc16cbe0c9a5/README.md"
+  "readme": "https://github.com/GoGoKo699/Entangled-Causal-Witnesses/blob/ddd1598d9a30ff6f35ee9b7903bfbc16cbe0c9a5/README.md",
+  "aliases": [
+    "pseudo-density matrix",
+    "temporal correlations"
+  ],
+  "scope": {
+    "text": "For a Bell projector reporting one bit with fixed flip probability strictly between zero and one half, optimal temporal negativity scales as (k/d)² for Schmidt number bound k and local dimension d.",
+    "evidence": "https://github.com/GoGoKo699/Entangled-Causal-Witnesses/blob/ddd1598d9a30ff6f35ee9b7903bfbc16cbe0c9a5/README.md#L5-L18"
+  }
 }

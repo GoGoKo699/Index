@@ -22,7 +22,27 @@
   ],
   "release": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/646988a752a165261443b94c44f4dfcd4b5e9321/README.md",
+  "aliases": [
+    "hard cutoff",
+    "number dephasing",
+    "phase noise",
+    "two oscillators"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Bosonic-Phase-Memory.json",
+      "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/646988a752a165261443b94c44f4dfcd4b5e9321/README.md#L44-L44"
+    }
+  ],
+  "referenced_by": [
+    "projects/Bosonic-Phase-Memory.json"
+  ],
   "sisters": "sisters/two-oscillator-dephasing.json",
+  "joint_result": {
+    "text": "The exact cutoff capacity shows that the two-use bits per use approach half the ordinary capacity in ratio as N grows.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/646988a752a165261443b94c44f4dfcd4b5e9321/README.md#L42-L52"
+  },
   "comparisons": [
     "comparisons/two-oscillator-dephasing.json"
   ]

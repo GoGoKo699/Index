@@ -1,8 +1,14 @@
 {
   "topic": "Channel tomography with a retained bath",
+  "shared": "Probe flips following partial-SWAP contacts can prepare a hidden bath qubit even when exchange strengths are uncalibrated.",
+  "boundary": "Tomography estimates the bath channel. Resolving a conserved shift before Ramsey sensing requires separately callable exchange contacts, with each contact charged.",
   "members": {
-    "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process",
-    "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath"
+    "projects/Quantum-Collision-Memory-Readout.json": "Recovers the channel of a retained bath at fixed accuracy and confidence with order 1/p² blocks when each transfer probability is at least p.",
+    "projects/Quantum-Sensing-Without-Bath-Resets.json": "For a conserved shift alias and fixed transfer floor p between zero and one, proves a logarithmic collision budget necessary and sufficient for uniform mean-squared error O(1/N)."
+  },
+  "evidence": {
+    "projects/Quantum-Collision-Memory-Readout.json": "https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout/blob/960dc14e9963d6eda8665358ebe3648c584e96a6/README.md#L23-L27",
+    "projects/Quantum-Sensing-Without-Bath-Resets.json": "https://github.com/GoGoKo699/Quantum-Sensing-Without-Bath-Resets/blob/163a77ea959ec73058440866ae05b9b6a7123ecb/README.md#L48-L50"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout/blob/960dc14e9963d6eda8665358ebe3648c584e96a6/README.md": [

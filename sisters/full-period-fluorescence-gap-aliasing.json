@@ -1,8 +1,14 @@
 {
   "topic": "Classical state counts for full-period fluorescence gaps",
+  "shared": "How does binning each elapsed photon gap over a whole oscillation period change the classical state count for exact simulation?",
+  "boundary": "Fluorescence uses unmarked emissions. In the signed qubit model, counting both signs in fixed clock windows preserves the full timestamp cost.",
   "members": {
-    "projects/Quantum-Fluorescence-Markov-Cost.json": "Classical memory needed to reproduce photon arrival times",
-    "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts"
+    "projects/Quantum-Fluorescence-Markov-Cost.json": "Shows that full-period bins need at most four states without dark counts, even along a family with diverging exact timestamp cost.",
+    "projects/Quantum-Waiting-Time-Aliasing.json": "Derives the aliased frequency for elapsed gaps with signs and gives the exact state count, including two states at full period with positive dephasing."
+  },
+  "evidence": {
+    "projects/Quantum-Fluorescence-Markov-Cost.json": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/580e9cdae2f4ce23fe3589897c292e1b95887956/README.md#L17-L21",
+    "projects/Quantum-Waiting-Time-Aliasing.json": "https://github.com/GoGoKo699/Quantum-Waiting-Time-Aliasing/blob/e26c00b483f778496be1815f2011505a9f0875f8/README.md#L16-L36"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/580e9cdae2f4ce23fe3589897c292e1b95887956/README.md": [

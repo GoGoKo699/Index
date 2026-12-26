@@ -1,8 +1,14 @@
 {
   "topic": "Memory between two forward calls",
+  "shared": "For d = 2ⁿ ≥ 4 and balanced second versus fourth roots, how much coherent memory must survive between two calls to recognize a unitary recurrence?",
+  "boundary": "An echo compares an inverse pair with independent draws. The spectral test repeats one fixed hidden unitary.",
   "members": {
-    "projects/Quantum-Echo-Memory-Cost.json": "Memory and confidence for detecting intermittent inverse pairs",
-    "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence"
+    "projects/Quantum-Echo-Memory-Cost.json": "Supplies the charged memory cut and block compression method transferred from echo detection to forward recurrence.",
+    "projects/Quantum-Recurrence-Query-Depth.json": "Bounds the minimum retained dimension for two forward calls and worst-case success of two thirds between d/2 − 5 and d/2."
+  },
+  "evidence": {
+    "projects/Quantum-Echo-Memory-Cost.json": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L72-L80",
+    "projects/Quantum-Recurrence-Query-Depth.json": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/175af696aad4e3264cf62bd537ae16ba098e2e49/README.md#L28-L36"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md": [

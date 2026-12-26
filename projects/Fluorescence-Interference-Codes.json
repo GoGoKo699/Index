@@ -23,5 +23,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Fluorescence-Interference-Codes/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Fluorescence-Interference-Codes/blob/868085a10eb76d8936cc41ebcbfaa259ebda7b37/README.md",
-  "sisters": "sisters/first-emission-exact-feedback.json"
+  "aliases": [
+    "photon counting feedback"
+  ],
+  "open_question": {
+    "text": "For arrays larger than nine emitters, what is the largest one-hole code dimension recoverable exactly after a single emission on every detector outcome?",
+    "evidence": "https://github.com/GoGoKo699/Fluorescence-Interference-Codes/blob/868085a10eb76d8936cc41ebcbfaa259ebda7b37/README.md#L9-L21"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Spontaneous-Emission-Record-Cost.json",
+      "evidence": "https://github.com/GoGoKo699/Fluorescence-Interference-Codes/blob/868085a10eb76d8936cc41ebcbfaa259ebda7b37/README.md#L7-L7"
+    }
+  ],
+  "referenced_by": [
+    "projects/Spontaneous-Emission-Record-Cost.json"
+  ],
+  "sisters": "sisters/first-emission-exact-feedback.json",
+  "joint_result": {
+    "text": "Shows how coherent optical port labels restore a one-hole code and proves that joint measurements cannot reduce the six-bit cost for two arrays.",
+    "evidence": "https://github.com/GoGoKo699/Fluorescence-Interference-Codes/blob/868085a10eb76d8936cc41ebcbfaa259ebda7b37/README.md#L3-L7"
+  }
 }

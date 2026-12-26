@@ -20,5 +20,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks/blob/a7e2a443458389233f3b7be96e39ec584886a75d/README.md",
-  "sisters": "sisters/renewal-clock-bank-dephasing-search.json"
+  "aliases": [
+    "noisy quantum search"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Coarse-Dephasing-Quantum-Search.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks/blob/a7e2a443458389233f3b7be96e39ec584886a75d/README.md#L41-L41"
+    }
+  ],
+  "referenced_by": [
+    "projects/Coarse-Dephasing-Quantum-Search.json"
+  ],
+  "sisters": "sisters/renewal-clock-bank-dephasing-search.json",
+  "joint_result": {
+    "text": "At clock parameters α = 3 and β = 4, the joint analysis gives an optimal cost of order N^(27/40) for the specified two bank sizes.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks/blob/a7e2a443458389233f3b7be96e39ec584886a75d/README.md#L41-L41"
+  }
 }

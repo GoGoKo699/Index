@@ -24,5 +24,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution/blob/1c09505ff829480a642a1b613429b8d97855a44a/README.md",
-  "sisters": "sisters/finite-ramsey-calibration-for-thermal-response.json"
+  "aliases": [
+    "finite time thermometry"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Thermal-Markovian-Resolution.json",
+      "evidence": "https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution/blob/1c09505ff829480a642a1b613429b8d97855a44a/README.md#L30-L30"
+    }
+  ],
+  "referenced_by": [
+    "projects/Thermal-Markovian-Resolution.json"
+  ],
+  "sisters": "sisters/finite-ramsey-calibration-for-thermal-response.json",
+  "joint_result": {
+    "text": "Obtains the finite-band minimax law for Gibbs Fisher information and relates its approximation method to Ramsey phase prediction.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution/blob/1c09505ff829480a642a1b613429b8d97855a44a/README.md#L3-L30"
+  }
 }

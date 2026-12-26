@@ -25,5 +25,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md",
-  "sisters": "sisters/signed-clock-precision-hidden-restarts.json"
+  "aliases": [
+    "clock resets"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Clock-Entropy-Limits.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md#L42-L42"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Clock-Entropy-Limits.json"
+  ],
+  "sisters": "sisters/signed-clock-precision-hidden-restarts.json",
+  "joint_result": {
+    "text": "The signed restart transform retains elapsed time and reverse ticks from interrupted attempts for an independent renewal calculation.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md#L40-L42"
+  }
 }

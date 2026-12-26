@@ -23,7 +23,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Heralded-Gate-Battery/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/f0a99a154a73a007b4995bd7cba9c76682147a40/README.md",
+  "aliases": [
+    "heralded gate implementation"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Control-Coherence.json",
+      "evidence": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/f0a99a154a73a007b4995bd7cba9c76682147a40/README.md#L26-L26"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Control-Coherence.json"
+  ],
   "sisters": "sisters/exact-flag-with-approximate-fallback.json",
+  "joint_result": {
+    "text": "Uses a sector filter to determine the joint tradeoff at five, seven and nine battery levels and analyze its dependence on ladder parity.",
+    "evidence": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/f0a99a154a73a007b4995bd7cba9c76682147a40/README.md#L20-L26"
+  },
   "map": [
     "map/physical-realization.json"
   ]

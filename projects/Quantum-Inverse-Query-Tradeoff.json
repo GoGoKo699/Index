@@ -18,6 +18,15 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Inverse-Query-Tradeoff/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Inverse-Query-Tradeoff/blob/8c1b14f3291758d8b6816632b6e84f93bddce063/README.md",
+  "aliases": [
+    "forbidden transition",
+    "transition is forbidden",
+    "unitary reversal"
+  ],
+  "scope": {
+    "text": "For a fixed unitary with transition amplitude zero or magnitude at least ε, the optimal large-dimension boundary for forward F and inverse R calls has F + R + FR of order 1/ε².",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Inverse-Query-Tradeoff/blob/8c1b14f3291758d8b6816632b6e84f93bddce063/README.md#L5-L15"
+  },
   "map": [
     "map/reversible-access.json"
   ],

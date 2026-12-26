@@ -18,5 +18,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Covariant-Erasure-Yield/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/8e461009759ff478ee8a844199c857bb4a66d876/README.md",
-  "sisters": "sisters/exact-heralded-reference-free-erasure.json"
+  "aliases": [
+    "no shared reference frame"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Reference-Free-Erasure-Coding.json",
+      "evidence": "https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/8e461009759ff478ee8a844199c857bb4a66d876/README.md#L19-L19"
+    }
+  ],
+  "referenced_by": [
+    "projects/Reference-Free-Erasure-Coding.json"
+  ],
+  "sisters": "sisters/exact-heralded-reference-free-erasure.json",
+  "joint_result": {
+    "text": "Applies the exact accepted-channel criterion to an eight-qubit singlet example with a logical qutrit, distinct from the charged logical qubit.",
+    "evidence": "https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/8e461009759ff478ee8a844199c857bb4a66d876/README.md#L5-L19"
+  }
 }

@@ -1,8 +1,14 @@
 {
   "topic": "One Bell pair for prediction from two past qutrits",
+  "shared": "Alice has two past qutrits and Bob has the prediction specimen. They share one Bell pair, communicate one way and score every trial.",
+  "boundary": "The comparison with one past specimen sets a baseline. In the drift experiment the older specimen can be measured early or retained coherently until prediction.",
   "members": {
-    "projects/Entanglement-Assisted-Swap-Test.json": "Distributed SWAP statistics and overlap estimation with a finite shared pair",
-    "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair"
+    "projects/Entanglement-Assisted-Swap-Test.json": "Applies the one-Bell distributed SWAP comparison to the two-past-specimen prediction problem.",
+    "projects/Quantum-Learning-Under-Drift.json": "Optimizes prediction when the older specimen is measured and exhibits a strict advantage for retaining both coherently at fixed age two and under hidden refreshes."
+  },
+  "evidence": {
+    "projects/Entanglement-Assisted-Swap-Test.json": "https://github.com/GoGoKo699/Entanglement-Assisted-Swap-Test/blob/73835519e229350df0cc20b4fe5d591635878554/README.md#L32-L37",
+    "projects/Quantum-Learning-Under-Drift.json": "https://github.com/GoGoKo699/Quantum-Learning-Under-Drift/blob/2c0131e308fec54358bd5b646b69b444f4413905/README.md#L32-L36"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Entanglement-Assisted-Swap-Test/blob/73835519e229350df0cc20b4fe5d591635878554/README.md": [

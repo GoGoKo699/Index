@@ -22,5 +22,16 @@
     "statistical samples"
   ],
   "release": "https://github.com/GoGoKo699/Typical-Bell-Activation/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Typical-Bell-Activation/blob/03a6f707922a7c8998b0596bdd20b34efb964412/README.md"
+  "readme": "https://github.com/GoGoKo699/Typical-Bell-Activation/blob/03a6f707922a7c8998b0596bdd20b34efb964412/README.md",
+  "aliases": [
+    "measurement incompatibility"
+  ],
+  "scope": {
+    "text": "With a fixed finite incompatible family of unbiased binary measurements, Haar-typical pure states admit exponentially growing Bell violations using state-dependent inequalities.",
+    "evidence": "https://github.com/GoGoKo699/Typical-Bell-Activation/blob/03a6f707922a7c8998b0596bdd20b34efb964412/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "What is the optimal exponential rate of Bell violation for typical many-qubit states measured with a fixed incompatible family of unbiased binary qubit measurements?",
+    "evidence": "https://github.com/GoGoKo699/Typical-Bell-Activation/blob/03a6f707922a7c8998b0596bdd20b34efb964412/README.md#L42-L46"
+  }
 }

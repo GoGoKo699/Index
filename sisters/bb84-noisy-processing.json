@@ -1,8 +1,14 @@
 {
   "topic": "Finite storage deficit and noisy-memory processing",
+  "shared": "A device stores quantum challenges while their preparation bases are withheld and tries to recover the whole string after the reveal.",
+  "boundary": "The guessing bound allows unlimited classical records. Inferring internal gate counts also requires the specified noise and controller assumptions.",
   "members": {
-    "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory",
-    "projects/Measurement-Free-Memory-Cost.json": "Coherent error correction with noisy workspace"
+    "projects/Lattice-Memory-Certification.json": "Bounds exact delayed-basis recovery in terms of the retained quantum dimension, even with unlimited classical storage.",
+    "projects/Measurement-Free-Memory-Cost.json": "Applies delayed-basis guessing as an external test of the processing needed during noisy storage."
+  },
+  "evidence": {
+    "projects/Lattice-Memory-Certification.json": "https://github.com/GoGoKo699/Lattice-Memory-Certification/blob/3206ce9d7ae4d0573dfb53904b4fc62ed827ec9f/README.md#L3-L9",
+    "projects/Measurement-Free-Memory-Cost.json": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md#L89-L94"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Lattice-Memory-Certification/blob/3206ce9d7ae4d0573dfb53904b4fc62ed827ec9f/README.md": [

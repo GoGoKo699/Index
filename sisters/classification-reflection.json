@@ -1,9 +1,16 @@
 {
   "topic": "Contaminated classification and reflection programming",
+  "shared": "Flat-rank training specimens support recognition of a clean test or programming a reflection about the unknown support.",
+  "boundary": "The one-test excess risk and the channel error of a whole batch respond differently to rotations between compatible supports.",
   "members": {
-    "projects/Collective-Quantum-Programming.json": "Reflection programming from clean and contaminated specimens",
-    "projects/Quantum-Classification-Rank-Limits.json": "Classification from clean and contaminated flat-rank quantum training",
-    "projects/Quantum-Training-Contamination.json": "Prediction and reflection ambiguity from contaminated quantum training"
+    "projects/Collective-Quantum-Programming.json": "Transfers the classification converse via a known eigenstate and shows a stronger error floor for programming with contaminated specimens.",
+    "projects/Quantum-Classification-Rank-Limits.json": "Provides the all-rank classification converse behind the single-target reflection lower bound and specifies the limits of the batch transfer.",
+    "projects/Quantum-Training-Contamination.json": "Analyzes recognition from contaminated training and quantifies the quadratic response of balanced recognition cost to weak contamination."
+  },
+  "evidence": {
+    "projects/Collective-Quantum-Programming.json": "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/eb4df5561b532bfcfbdb70adc715b0b9130fe393/README.md#L41-L49",
+    "projects/Quantum-Classification-Rank-Limits.json": "https://github.com/GoGoKo699/Quantum-Classification-Rank-Limits/blob/38d4ac0643ce1c70dde6bf916aafa92c48dba6f0/README.md#L47-L51",
+    "projects/Quantum-Training-Contamination.json": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md#L80-L90"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/eb4df5561b532bfcfbdb70adc715b0b9130fe393/README.md": [

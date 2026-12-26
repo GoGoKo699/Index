@@ -21,5 +21,13 @@
     "transmitted energy"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Illumination-Memory-Calibration/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Illumination-Memory-Calibration/blob/dedcc93ef56ea8a6f92a6f11aa4edff6b9276f96/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Illumination-Memory-Calibration/blob/dedcc93ef56ea8a6f92a6f11aa4edff6b9276f96/README.md",
+  "aliases": [
+    "idler attenuation",
+    "target detection"
+  ],
+  "scope": {
+    "text": "With unknown idler attenuation and added noise, reuses correlation-to-displacement outputs as a noise reference to retain a detection advantage while charging calibration and storage.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Memory-Calibration/blob/dedcc93ef56ea8a6f92a6f11aa4edff6b9276f96/README.md#L3-L9"
+  }
 }

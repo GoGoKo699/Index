@@ -21,5 +21,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Noise-Limited-Work-Extraction/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Noise-Limited-Work-Extraction/blob/2730e70c3374680a0fc7c649fb12e7995c4f73b6/README.md",
-  "sisters": "sisters/work-from-noisy-parity.json"
+  "aliases": [
+    "work extraction"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Non-Clifford-Work-Extraction.json",
+      "evidence": "https://github.com/GoGoKo699/Noise-Limited-Work-Extraction/blob/2730e70c3374680a0fc7c649fb12e7995c4f73b6/README.md#L31-L31"
+    }
+  ],
+  "referenced_by": [
+    "projects/Non-Clifford-Work-Extraction.json"
+  ],
+  "sisters": "sisters/work-from-noisy-parity.json",
+  "joint_result": {
+    "text": "A linear-depth strategy attains exp(−c/2) of noiseless ergotropy in the limit, and coherent branching cannot improve this fraction.",
+    "evidence": "https://github.com/GoGoKo699/Noise-Limited-Work-Extraction/blob/2730e70c3374680a0fc7c649fb12e7995c4f73b6/README.md#L29-L31"
+  }
 }

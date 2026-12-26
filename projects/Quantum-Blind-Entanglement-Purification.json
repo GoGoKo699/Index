@@ -22,5 +22,13 @@
     "three raw pairs"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Blind-Entanglement-Purification/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Blind-Entanglement-Purification/blob/65357bd6f7b2c534670eed2ce370e523d6fe00c7/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Blind-Entanglement-Purification/blob/65357bd6f7b2c534670eed2ce370e523d6fe00c7/README.md",
+  "aliases": [
+    "Schur transform",
+    "unknown Bell state"
+  ],
+  "scope": {
+    "text": "A fixed local filter on three pairs raises a common fidelity floor while preserving the unknown maximally entangled target, even when noise strengths and axes differ.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Blind-Entanglement-Purification/blob/65357bd6f7b2c534670eed2ce370e523d6fe00c7/README.md#L3-L7"
+  }
 }

@@ -23,5 +23,23 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout/blob/960dc14e9963d6eda8665358ebe3648c584e96a6/README.md",
-  "sisters": "sisters/persistent-bath-channel-tomography.json"
+  "aliases": [
+    "bath qubit",
+    "repeated collisions"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Sensing-Without-Bath-Resets.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout/blob/960dc14e9963d6eda8665358ebe3648c584e96a6/README.md#L27-L27"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Sensing-Without-Bath-Resets.json"
+  ],
+  "sisters": "sisters/persistent-bath-channel-tomography.json",
+  "joint_result": {
+    "text": "Recovers the channel of a retained bath at fixed accuracy and confidence with order 1/p² blocks when each transfer probability is at least p.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout/blob/960dc14e9963d6eda8665358ebe3648c584e96a6/README.md#L23-L27"
+  }
 }

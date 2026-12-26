@@ -17,7 +17,24 @@
   ],
   "release": "https://github.com/GoGoKo699/GHZ-Communication-Cost/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/GHZ-Communication-Cost/blob/944f6d54bbf05036a3006982190067f9f96c6680/README.md",
+  "aliases": [
+    "heralded cat state"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Star-GHZ-Heralding.json",
+      "evidence": "https://github.com/GoGoKo699/GHZ-Communication-Cost/blob/944f6d54bbf05036a3006982190067f9f96c6680/README.md#L7-L7"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Star-GHZ-Heralding.json"
+  ],
   "sisters": "sisters/ghz-heralding-message-budget.json",
+  "joint_result": {
+    "text": "Bounds exact heralding probability at N leaves by the number of accepted complete transcripts divided by the local target dimension raised to N.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Communication-Cost/blob/944f6d54bbf05036a3006982190067f9f96c6680/README.md#L37-L41"
+  },
   "map": [
     "map/physical-realization.json"
   ]

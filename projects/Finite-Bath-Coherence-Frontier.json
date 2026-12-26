@@ -24,5 +24,13 @@
     "temperature"
   ],
   "release": "https://github.com/GoGoKo699/Finite-Bath-Coherence-Frontier/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Finite-Bath-Coherence-Frontier/blob/bb6a5fe9e9041042ee88fb3b55cc7179a2415536/README.md"
+  "readme": "https://github.com/GoGoKo699/Finite-Bath-Coherence-Frontier/blob/bb6a5fe9e9041042ee88fb3b55cc7179a2415536/README.md",
+  "aliases": [
+    "energy-conserving rotations",
+    "Gibbs ladder"
+  ],
+  "scope": {
+    "text": "An equally spaced thermal ladder maximizes retained qubit coherence at fixed relaxation probability under simultaneous bath dimension and spectral span caps.",
+    "evidence": "https://github.com/GoGoKo699/Finite-Bath-Coherence-Frontier/blob/bb6a5fe9e9041042ee88fb3b55cc7179a2415536/README.md#L3-L11"
+  }
 }

@@ -1,8 +1,14 @@
 {
   "topic": "Two-level memory for qutrit parity",
+  "shared": "Read out parity from qutrit specimens using one carried qubit and a conditional final test.",
+  "boundary": "Unknown Haar prototypes and independently fair exchange sectors define different sources. Accuracy and bias use different scales.",
   "members": {
-    "projects/Quantum-Label-Parity-Memory.json": "Quantum training memory for late label-parity prediction",
-    "projects/Werner-Parity-Readout.json": "Werner-sector parity decisions under an explicit coherent carry cap"
+    "projects/Quantum-Label-Parity-Memory.json": "A finite coordinate-plane instrument raises accuracy for clean qutrits from 2/3 to 161/240.",
+    "projects/Werner-Parity-Readout.json": "A two-plane instrument and its product-Weyl orbit attain bias 27/64 for fair qutrit sector labels, above the independent allocation value 3/8."
+  },
+  "evidence": {
+    "projects/Quantum-Label-Parity-Memory.json": "https://github.com/GoGoKo699/Quantum-Label-Parity-Memory/blob/ca490394d8680dd7ad8438d48970cabb5536a06d/README.md#L15-L17",
+    "projects/Werner-Parity-Readout.json": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/cc0b5029e17083624f1e515e874c05434c9ab6bb/README.md#L25-L27"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Label-Parity-Memory/blob/ca490394d8680dd7ad8438d48970cabb5536a06d/README.md": [

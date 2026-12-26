@@ -24,6 +24,14 @@
   ],
   "release": "https://github.com/GoGoKo699/Drifting-Quantum-Channel-Certification/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Drifting-Quantum-Channel-Certification/blob/55b98a67407eb5d3ab9ab19d549ec17c99de0c98/README.md",
+  "aliases": [
+    "gate fault",
+    "reflection oracle"
+  ],
+  "scope": {
+    "text": "One coherent qubit across announced blocks suffices for exact testing of identity against an unknown rank-r reflection fixed within each block.",
+    "evidence": "https://github.com/GoGoKo699/Drifting-Quantum-Channel-Certification/blob/55b98a67407eb5d3ab9ab19d549ec17c99de0c98/README.md#L3-L5"
+  },
   "map": [
     "map/reversible-access.json"
   ]

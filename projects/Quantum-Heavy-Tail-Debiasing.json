@@ -19,5 +19,17 @@
     "expected queries"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md",
+  "aliases": [
+    "stochastic optimization",
+    "unbiased mean"
+  ],
+  "scope": {
+    "text": "For finite-valued heavy-tailed vectors with coherent sampler and inverse access, gives an exactly unbiased mean estimator matching known query bounds up to logarithmic factors.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md#L3-L9"
+  },
+  "open_question": {
+    "text": "Is there a matching quantum query lower bound for convex stochastic optimization under the heavy-tail sampling assumptions?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md#L68-L70"
+  }
 }

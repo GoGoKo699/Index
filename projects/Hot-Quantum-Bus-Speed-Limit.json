@@ -19,6 +19,18 @@
   ],
   "release": "https://github.com/GoGoKo699/Hot-Quantum-Bus-Speed-Limit/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Hot-Quantum-Bus-Speed-Limit/blob/113149c02c274a5908f3b189f37458599719aad6/README.md",
+  "aliases": [
+    "hot oscillator",
+    "thermal gate"
+  ],
+  "scope": {
+    "text": "With bounded resonant Jaynes–Cummings couplings and joint oscillator return, optimal entangling gate time scales as the square root of thermal mean occupation at fixed accuracy.",
+    "evidence": "https://github.com/GoGoKo699/Hot-Quantum-Bus-Speed-Limit/blob/113149c02c274a5908f3b189f37458599719aad6/README.md#L3-L11"
+  },
+  "open_question": {
+    "text": "For a lossless bus with finite control switching slopes, what is the optimal gate duration?",
+    "evidence": "https://github.com/GoGoKo699/Hot-Quantum-Bus-Speed-Limit/blob/113149c02c274a5908f3b189f37458599719aad6/README.md#L29-L29"
+  },
   "map": [
     "map/physical-realization.json"
   ]

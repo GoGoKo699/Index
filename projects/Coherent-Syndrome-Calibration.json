@@ -24,7 +24,30 @@
   ],
   "release": "https://github.com/GoGoKo699/Coherent-Syndrome-Calibration/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Coherent-Syndrome-Calibration/blob/851fa857d6655d0f87fa5383bca511705d231ec6/README.md",
+  "aliases": [
+    "error correction"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Error-Transparent-Locality.json",
+      "evidence": "https://github.com/GoGoKo699/Coherent-Syndrome-Calibration/blob/851fa857d6655d0f87fa5383bca511705d231ec6/README.md#L17-L17"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Syndrome-Reversibility-Distance.json",
+      "evidence": "https://github.com/GoGoKo699/Coherent-Syndrome-Calibration/blob/851fa857d6655d0f87fa5383bca511705d231ec6/README.md#L18-L18"
+    }
+  ],
+  "referenced_by": [
+    "projects/Error-Transparent-Locality.json",
+    "projects/Syndrome-Reversibility-Distance.json"
+  ],
   "sisters": "sisters/protected-gates-readout.json",
+  "joint_result": {
+    "text": "Shows that d trusted signed Z pulse sites along a shortest logical string suffice and are necessary to resolve the missing sign on a distance-d patch.",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Syndrome-Calibration/blob/851fa857d6655d0f87fa5383bca511705d231ec6/README.md#L3-L5"
+  },
   "map": [
     "map/noise-diagnostics.json"
   ]

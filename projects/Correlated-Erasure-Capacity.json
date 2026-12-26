@@ -23,7 +23,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/80e01317d45c7bb7538228cab5504939a157ad84/README.md",
+  "aliases": [
+    "correlated loss"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Erasure-Recovery-Compiler.json",
+      "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/80e01317d45c7bb7538228cab5504939a157ad84/README.md#L72-L72"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Erasure-Recovery-Compiler.json"
+  ],
   "sisters": "sisters/projective-line-erasure-recovery.json",
+  "joint_result": {
+    "text": "Derives the capacity of the filtered uniform-line channel as a function of installed couplers and independent retention within the selected line.",
+    "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/80e01317d45c7bb7538228cab5504939a157ad84/README.md#L64-L72"
+  },
   "map": [
     "map/noise-diagnostics.json"
   ]

@@ -20,5 +20,12 @@
     "joint fidelity"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/blob/692f103557cacc02d3495a05fa25972e1585e3b0/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/blob/692f103557cacc02d3495a05fa25972e1585e3b0/README.md",
+  "aliases": [
+    "entanglement swapping"
+  ],
+  "scope": {
+    "text": "At joint fidelity of at least 90%, network-wide coordination adds at most one Bell pair over separate purification and swapping on a finite chain of independent phase-flip links.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/blob/692f103557cacc02d3495a05fa25972e1585e3b0/README.md#L3-L5"
+  }
 }

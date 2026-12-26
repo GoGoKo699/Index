@@ -1,8 +1,14 @@
 {
   "topic": "Exact GHZ heralding with charged correction messages",
+  "shared": "How often can a star herald an exact GHZ state on its leaves with limited classical messages from the hub?",
+  "boundary": "A bound on accepted transcripts allows general independent sources. Fixed Schmidt probabilities further constrain the best hub instrument.",
   "members": {
-    "projects/GHZ-Communication-Cost.json": "Classical coordination for multipartite entanglement",
-    "projects/Quantum-Star-GHZ-Heralding.json": "GHZ heralding with limited broadcast or correlated dephasing"
+    "projects/GHZ-Communication-Cost.json": "Bounds exact heralding probability at N leaves by the number of accepted complete transcripts divided by the local target dimension raised to N.",
+    "projects/Quantum-Star-GHZ-Heralding.json": "For three equal links with smaller Schmidt probability 0.4, proves four one-way broadcast bits necessary and sufficient to attain success 0.8."
+  },
+  "evidence": {
+    "projects/GHZ-Communication-Cost.json": "https://github.com/GoGoKo699/GHZ-Communication-Cost/blob/944f6d54bbf05036a3006982190067f9f96c6680/README.md#L37-L41",
+    "projects/Quantum-Star-GHZ-Heralding.json": "https://github.com/GoGoKo699/Quantum-Star-GHZ-Heralding/blob/83afdd578b6986ef43640eb4c2984908cca1669f/README.md#L3-L15"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/GHZ-Communication-Cost/blob/944f6d54bbf05036a3006982190067f9f96c6680/README.md": [

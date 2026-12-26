@@ -21,5 +21,13 @@
     "treewidth"
   ],
   "release": "https://github.com/GoGoKo699/QBM-Representation-Alignment/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/QBM-Representation-Alignment/blob/1fc02e89f283225b1d3503749b33c62c30d0a550/README.md"
+  "readme": "https://github.com/GoGoKo699/QBM-Representation-Alignment/blob/1fc02e89f283225b1d3503749b33c62c30d0a550/README.md",
+  "aliases": [
+    "Gibbs preparation",
+    "interaction graph"
+  ],
+  "scope": {
+    "text": "On 24 held-out sparse Ising targets, target-supported spanning trees trained better than generic chains at matched treewidth and parameter count in a commuting Boltzmann machine.",
+    "evidence": "https://github.com/GoGoKo699/QBM-Representation-Alignment/blob/1fc02e89f283225b1d3503749b33c62c30d0a550/README.md#L13-L19"
+  }
 }

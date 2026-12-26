@@ -22,5 +22,12 @@
     "shielding length"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Markov-Rank-Limits/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Markov-Rank-Limits/blob/aa805a4b650c8854de2bfe2ba2ea4cbb9634c96d/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Markov-Rank-Limits/blob/aa805a4b650c8854de2bfe2ba2ea4cbb9634c96d/README.md",
+  "aliases": [
+    "conditional mutual information"
+  ],
+  "scope": {
+    "text": "A gapped fermionic chain with full-rank finite reductions can acquire infinite Markov length under arbitrarily weak depth-two local noise.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Markov-Rank-Limits/blob/aa805a4b650c8854de2bfe2ba2ea4cbb9634c96d/README.md#L3-L5"
+  }
 }

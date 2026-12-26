@@ -21,5 +21,12 @@
     "protected workspace"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Oracle-Noise-Rank/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Oracle-Noise-Rank/blob/06d3607e87a48b4f9bb908c967005b945b0e2be3/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Oracle-Noise-Rank/blob/06d3607e87a48b4f9bb908c967005b945b0e2be3/README.md",
+  "aliases": [
+    "Kraus rank"
+  ],
+  "scope": {
+    "text": "A known memoryless address channel of Kraus rank r after each bit query permits simulation with O(r² log(4/δ)) calls at unhalved diamond error δ.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Oracle-Noise-Rank/blob/06d3607e87a48b4f9bb908c967005b945b0e2be3/README.md#L3-L5"
+  }
 }

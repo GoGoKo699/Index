@@ -22,5 +22,16 @@
     "signal copies"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md",
+  "aliases": [
+    "missing labels"
+  ],
+  "scope": {
+    "text": "Under matched unknown label phases, antisymmetric measurements find one missing label with linear copies from each source at fixed error.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md#L3-L7"
+  },
+  "open_question": {
+    "text": "For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md#L30-L42"
+  }
 }

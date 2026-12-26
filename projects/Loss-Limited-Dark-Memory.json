@@ -24,7 +24,25 @@
   ],
   "release": "https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/7b876d108f887db73223d3f3e346fb6fcce948d9/README.md",
+  "aliases": [
+    "collective decay",
+    "dark states"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Multimode-Dark-Memory.json",
+      "evidence": "https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/7b876d108f887db73223d3f3e346fb6fcce948d9/README.md#L21-L21"
+    }
+  ],
+  "referenced_by": [
+    "projects/Multimode-Dark-Memory.json"
+  ],
   "sisters": "sisters/dark-memory-loss-crossover.json",
+  "joint_result": {
+    "text": "Locates the crossover in worst-case capacity deficit as local loss vanishes and identifies the leading term using uniform groups.",
+    "evidence": "https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/7b876d108f887db73223d3f3e346fb6fcce948d9/README.md#L19-L21"
+  },
   "comparisons": [
     "comparisons/dark-memory-loss-crossover.json"
   ]

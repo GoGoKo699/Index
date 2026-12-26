@@ -1,8 +1,14 @@
 {
   "topic": "Weak parity Fisher information at a surviving endpoint",
+  "shared": "Fresh probes encode weak signed rotations whose sign product has unknown bias. A shallow nearest-neighbor circuit leaves one endpoint for measurement.",
+  "boundary": "Information is measured per attempted block at zero bias. The five-site endpoint restriction loses two powers of the angle against joint readout.",
   "members": {
-    "projects/Quantum-Parity-Under-Erasure.json": "Shallow parity readout with imperfect erasure records",
-    "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime"
+    "projects/Quantum-Parity-Under-Erasure.json": "For five sites and four layers the optimal endpoint Fisher information has order θ⁸, improving on the Clifford order θ¹⁰.",
+    "projects/Temporal-Parity-Memory.json": "The joint calculation for fresh probes gives three-site two-layer endpoint information sin⁴(θ)/4, matching the unrestricted angle exponent."
+  },
+  "evidence": {
+    "projects/Quantum-Parity-Under-Erasure.json": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/8e0a7f96c883147b5aee84cebc2e2d3f464e45a0/README.md#L34-L41",
+    "projects/Temporal-Parity-Memory.json": "https://github.com/GoGoKo699/Temporal-Parity-Memory/blob/225b1b037bbca486dae1867c5abf390e2a758389/README.md#L40-L42"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/8e0a7f96c883147b5aee84cebc2e2d3f464e45a0/README.md": [

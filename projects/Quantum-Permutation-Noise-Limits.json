@@ -18,5 +18,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Permutation-Noise-Limits/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Permutation-Noise-Limits/blob/1ae12780408c9b120a90a6dd55b1ea1fe74d62cd/README.md",
-  "sisters": "sisters/symmetry-erasure.json"
+  "aliases": [
+    "unknown group action"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Group-Memory-Laws.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Permutation-Noise-Limits/blob/1ae12780408c9b120a90a6dd55b1ea1fe74d62cd/README.md#L9-L9"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Group-Memory-Laws.json"
+  ],
+  "sisters": "sisters/symmetry-erasure.json",
+  "joint_result": {
+    "text": "The ordinary permutation case provides exact finite-block flagged-erasure capacities via a Schur and symmetric-loss reduction.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Permutation-Noise-Limits/blob/1ae12780408c9b120a90a6dd55b1ea1fe74d62cd/README.md#L5-L16"
+  }
 }

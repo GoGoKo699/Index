@@ -19,5 +19,17 @@
     "coherent block length"
   ],
   "release": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md"
+  "readme": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md",
+  "aliases": [
+    "channel estimation",
+    "parallel queries"
+  ],
+  "scope": {
+    "text": "For a repeatable channel measured in parallel blocks of up to the squared output dimension, worst-case query cost falls as the inverse square root of block size at small diamond error.",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md#L5-L14"
+  },
+  "open_question": {
+    "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md#L38-L40"
+  }
 }

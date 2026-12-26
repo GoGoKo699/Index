@@ -21,7 +21,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/releases/tag/v1.5.0",
   "readme": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md",
+  "aliases": [
+    "delayed basis information",
+    "noisy quantum storage"
+  ],
+  "open_question": {
+    "text": "With 40% loss per wait and a 50% alarm rate, what detector sensitivity suffices for arbitrarily accurate finite-duration storage using zero internal T gates?",
+    "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md#L55-L57"
+  },
+  "referenced_by": [
+    "projects/Lattice-Memory-Certification.json"
+  ],
   "sisters": "sisters/bb84-noisy-processing.json",
+  "joint_result": {
+    "text": "Applies delayed-basis guessing as an external test of the processing needed during noisy storage.",
+    "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md#L89-L94"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

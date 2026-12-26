@@ -22,5 +22,12 @@
     "unknown angle"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Trajectory-Reference-Threshold/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Trajectory-Reference-Threshold/blob/41e1fa4e9ed063b4b3e284f623846af99cd2a14c/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Trajectory-Reference-Threshold/blob/41e1fa4e9ed063b4b3e284f623846af99cd2a14c/README.md",
+  "aliases": [
+    "disturbance localization"
+  ],
+  "scope": {
+    "text": "With fewer than k idle reference qubits, a number-conserving receiver has zero guaranteed success in unambiguously locating k rotated sensors when at most half are affected.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trajectory-Reference-Threshold/blob/41e1fa4e9ed063b4b3e284f623846af99cd2a14c/README.md#L3-L9"
+  }
 }

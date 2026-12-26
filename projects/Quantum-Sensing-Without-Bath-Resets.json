@@ -23,5 +23,23 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Sensing-Without-Bath-Resets/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Sensing-Without-Bath-Resets/blob/163a77ea959ec73058440866ae05b9b6a7123ecb/README.md",
-  "sisters": "sisters/persistent-bath-channel-tomography.json"
+  "aliases": [
+    "bath qubit",
+    "repeated collisions"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Collision-Memory-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Sensing-Without-Bath-Resets/blob/163a77ea959ec73058440866ae05b9b6a7123ecb/README.md#L50-L50"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Collision-Memory-Readout.json"
+  ],
+  "sisters": "sisters/persistent-bath-channel-tomography.json",
+  "joint_result": {
+    "text": "For a conserved shift alias and fixed transfer floor p between zero and one, proves a logarithmic collision budget necessary and sufficient for uniform mean-squared error O(1/N).",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Sensing-Without-Bath-Resets/blob/163a77ea959ec73058440866ae05b9b6a7123ecb/README.md#L48-L50"
+  }
 }

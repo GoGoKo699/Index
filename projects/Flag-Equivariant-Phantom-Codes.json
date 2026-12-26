@@ -21,5 +21,13 @@
     "distance"
   ],
   "release": "https://github.com/GoGoKo699/Flag-Equivariant-Phantom-Codes/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Flag-Equivariant-Phantom-Codes/blob/c89222615ea0e9c09f498ae0233944fdeead766f/README.md"
+  "readme": "https://github.com/GoGoKo699/Flag-Equivariant-Phantom-Codes/blob/c89222615ea0e9c09f498ae0233944fdeead766f/README.md",
+  "aliases": [
+    "logical CNOT",
+    "quantum LDPC"
+  ],
+  "scope": {
+    "text": "A CSS code with check weight and incidence at most six realizes every logical linear reversible transformation by permuting physical qubits.",
+    "evidence": "https://github.com/GoGoKo699/Flag-Equivariant-Phantom-Codes/blob/c89222615ea0e9c09f498ae0233944fdeead766f/README.md#L3-L5"
+  }
 }

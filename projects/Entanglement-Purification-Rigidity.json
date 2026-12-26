@@ -19,5 +19,13 @@
     "postselection"
   ],
   "release": "https://github.com/GoGoKo699/Entanglement-Purification-Rigidity/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Entanglement-Purification-Rigidity/blob/e0b2346a7e673249582e563825ce466d989d80c0/README.md"
+  "readme": "https://github.com/GoGoKo699/Entanglement-Purification-Rigidity/blob/e0b2346a7e673249582e563825ce466d989d80c0/README.md",
+  "aliases": [
+    "Bell pair distillation",
+    "separable operations"
+  ],
+  "scope": {
+    "text": "No fixed unassisted separable protocol on finitely many pairs can always match the unknown best pair, even arbitrarily close to a known maximally entangled state.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Purification-Rigidity/blob/e0b2346a7e673249582e563825ce466d989d80c0/README.md#L3-L5"
+  }
 }

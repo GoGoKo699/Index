@@ -21,5 +21,26 @@
     "flagged probe loss"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/releases/tag/v1.7.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md",
+  "aliases": [
+    "gate retrieval"
+  ],
+  "scope": {
+    "text": "After flagged probe loss, intact blocks can herald the exact stored phase gate on a later data batch entangled with a reference.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md#L88-L90"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Parallel-Marked-Set.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md#L90-L90"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Parallel-Marked-Set.json"
+  ]
 }

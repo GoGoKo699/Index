@@ -23,6 +23,14 @@
   ],
   "release": "https://github.com/GoGoKo699/Fermionic-Interaction-Readout/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Fermionic-Interaction-Readout/blob/a5430557ed3ece7f85488b27b01f29fa8292f277/README.md",
+  "aliases": [
+    "four-point correlations",
+    "hidden mode frame"
+  ],
+  "scope": {
+    "text": "With a fresh hidden Gaussian frame per batch, two copies of the matched thermal states are indistinguishable while three shared-frame copies reveal their interaction.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Interaction-Readout/blob/a5430557ed3ece7f85488b27b01f29fa8292f277/README.md#L3-L9"
+  },
   "map": [
     "map/collective-processing.json"
   ]

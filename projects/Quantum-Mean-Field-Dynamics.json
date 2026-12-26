@@ -24,5 +24,12 @@
     "logical-gates"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Mean-Field-Dynamics/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Mean-Field-Dynamics/blob/6ba632df5a6d8f7034776c0ef810c3980d6fc3f6/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Mean-Field-Dynamics/blob/6ba632df5a6d8f7034776c0ef810c3980d6fc3f6/README.md",
+  "aliases": [
+    "nonlinear diffusion"
+  ],
+  "scope": {
+    "text": "With smooth bounded drift, finite moment feedback and the specified evaluation model, a quantum algorithm estimates a diffusion observable at nearly inverse-error logical gate cost.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mean-Field-Dynamics/blob/6ba632df5a6d8f7034776c0ef810c3980d6fc3f6/README.md#L5-L17"
+  }
 }

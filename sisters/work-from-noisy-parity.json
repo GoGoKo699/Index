@@ -1,8 +1,14 @@
 {
   "topic": "Gathering a global parity before work extraction",
+  "shared": "On a line of n = 2^m spins, each site undergoes replacement with probability c/(nm) after each layer, for at most floor(n√m) layers and fixed positive c.",
+  "boundary": "The noisy mean gate work excludes bath heat and allows arbitrary local gates. A separate native T-gate budget changes the task.",
   "members": {
-    "projects/Noise-Limited-Work-Extraction.json": "Work under local noise during extraction",
-    "projects/Non-Clifford-Work-Extraction.json": "Reversible majority and T cost of parity-to-work conversion"
+    "projects/Noise-Limited-Work-Extraction.json": "A linear-depth strategy attains exp(−c/2) of noiseless ergotropy in the limit, and coherent branching cannot improve this fraction.",
+    "projects/Non-Clifford-Work-Extraction.json": "The constructive analysis supplies the exact cost of gathering parity and a linear-depth inverse rank circuit."
+  },
+  "evidence": {
+    "projects/Noise-Limited-Work-Extraction.json": "https://github.com/GoGoKo699/Noise-Limited-Work-Extraction/blob/2730e70c3374680a0fc7c649fb12e7995c4f73b6/README.md#L29-L31",
+    "projects/Non-Clifford-Work-Extraction.json": "https://github.com/GoGoKo699/Non-Clifford-Work-Extraction/blob/be0985acd6bc35ee835a9261fe7513ce00b44fd3/README.md#L17-L21"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Noise-Limited-Work-Extraction/blob/2730e70c3374680a0fc7c649fb12e7995c4f73b6/README.md": [

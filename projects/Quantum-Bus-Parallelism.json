@@ -19,5 +19,13 @@
     "pair count"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Bus-Parallelism/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Bus-Parallelism/blob/3cf032c068fd34f8b40d7fd4d3720dee795364b3/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Bus-Parallelism/blob/3cf032c068fd34f8b40d7fd4d3720dee795364b3/README.md",
+  "aliases": [
+    "conditional force",
+    "oscillator occupation"
+  ],
+  "scope": {
+    "text": "For K parallel pair gates on a lossless mode at fixed force, a branchwise occupation limit requires time linear in K while an averaged limit permits square-root scaling.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bus-Parallelism/blob/3cf032c068fd34f8b40d7fd4d3720dee795364b3/README.md#L3-L5"
+  }
 }

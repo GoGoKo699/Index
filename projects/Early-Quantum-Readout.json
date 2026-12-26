@@ -23,7 +23,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Early-Quantum-Readout/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Early-Quantum-Readout/blob/00a9f1ebb7f49fe1dbd3202afb9652aa266b8d71/README.md",
+  "aliases": [
+    "early measurement"
+  ],
+  "open_question": {
+    "text": "For two copies with four addresses per bank and one leading bit disclosed, how many coherent levels are necessary and sufficient at joint total variation 0.06 for XOR and field-affine queries?",
+    "evidence": "https://github.com/GoGoKo699/Early-Quantum-Readout/blob/00a9f1ebb7f49fe1dbd3202afb9652aa266b8d71/README.md#L34-L38"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Context-Reuse.json",
+      "evidence": "https://github.com/GoGoKo699/Early-Quantum-Readout/blob/00a9f1ebb7f49fe1dbd3202afb9652aa266b8d71/README.md#L40-L40"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Context-Reuse.json"
+  ],
   "sisters": "sisters/two-copy-early-readout-parity-compression.json",
+  "joint_result": {
+    "text": "At joint total variation 0.06 at least four coherent levels are necessary, while ten suffice for XOR and thirteen for field-affine queries.",
+    "evidence": "https://github.com/GoGoKo699/Early-Quantum-Readout/blob/00a9f1ebb7f49fe1dbd3202afb9652aa266b8d71/README.md#L34-L40"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

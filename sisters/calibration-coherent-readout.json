@@ -1,8 +1,14 @@
 {
   "topic": "Paid calibration and coherent pair readout",
+  "shared": "A rank-two qutrit has one small occupied eigenvalue. Compare the worst fraction of quantum Fisher information retained over all local directions.",
+  "boundary": "Pilot records count. The strict advantage concerns continuous Haar pair measurements near the rank boundary, with no finite-sample risk ordering.",
   "members": {
-    "projects/Calibrated-Quantum-Readout.json": "Optimal calibrated single-copy Fisher-information fraction",
-    "projects/Quantum-Readout-Rank-Threshold.json": "Positive-fraction retention in all eight local qutrit Fisher directions"
+    "projects/Calibrated-Quantum-Readout.json": "Accounts for paid eigenbasis calibration and bounds every classically adaptive single-copy protocol by one quarter.",
+    "projects/Quantum-Readout-Rank-Threshold.json": "Shows that a parity measurement with continuous Haar readout on pairs strictly exceeds one quarter for sufficiently small positive second eigenvalue."
+  },
+  "evidence": {
+    "projects/Calibrated-Quantum-Readout.json": "https://github.com/GoGoKo699/Calibrated-Quantum-Readout/blob/d78e32a44cd99de01d00e38e8d65d0ddfc0e908b/README.md#L31-L41",
+    "projects/Quantum-Readout-Rank-Threshold.json": "https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/blob/6e620aadee453168c43dd0a1ad901f8753d01a4f/README.md#L37-L43"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Calibrated-Quantum-Readout/blob/d78e32a44cd99de01d00e38e8d65d0ddfc0e908b/README.md": [

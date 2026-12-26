@@ -19,6 +19,17 @@
   ],
   "release": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/5fd80f40b788df11bb75124614ee12faabf11fa0/README.md",
+  "aliases": [
+    "spin thermometer"
+  ],
+  "scope": {
+    "text": "With erased pairings and unknown exchange, one bit per preparation restores the labeled inverse-temperature risk order once preparations exceed a sufficient multiple of log tray size.",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/5fd80f40b788df11bb75124614ee12faabf11fa0/README.md#L9-L17"
+  },
+  "open_question": {
+    "text": "What are the exact exponential constants in inverse-temperature risk below the logarithmic preparation scale with one bit per tray of randomly permuted dimers?",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/5fd80f40b788df11bb75124614ee12faabf11fa0/README.md#L9-L23"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

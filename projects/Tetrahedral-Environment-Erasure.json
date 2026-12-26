@@ -23,7 +23,34 @@
   ],
   "release": "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure/blob/528d4b482a0122c20663f5d095c3f0150cddf0a6/README.md",
+  "aliases": [
+    "dephasing recovery"
+  ],
+  "open_question": {
+    "text": "Can finite-round local operations and classical communication recover the split tetrahedral phase exactly using one shared qubit pair with larger Schmidt probability 3/4?",
+    "evidence": "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure/blob/528d4b482a0122c20663f5d095c3f0150cddf0a6/README.md#L39-L48"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Qutrit-Environment-Memory.json",
+      "evidence": "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure/blob/528d4b482a0122c20663f5d095c3f0150cddf0a6/README.md#L35-L35"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Tetrahedral-Dephasing-Threshold.json",
+      "evidence": "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure/blob/528d4b482a0122c20663f5d095c3f0150cddf0a6/README.md#L39-L39"
+    }
+  ],
+  "referenced_by": [
+    "projects/Qutrit-Environment-Memory.json",
+    "projects/Tetrahedral-Dephasing-Threshold.json"
+  ],
   "sisters": "sisters/split-tetrahedral-phase-recovery.json",
+  "joint_result": {
+    "text": "For the split bath and a shared qubit pair with larger Schmidt probability about 0.746208, four messages suffice while both one-way orders fail.",
+    "evidence": "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure/blob/528d4b482a0122c20663f5d095c3f0150cddf0a6/README.md#L37-L41"
+  },
   "map": [
     "map/quantum-access.json"
   ]

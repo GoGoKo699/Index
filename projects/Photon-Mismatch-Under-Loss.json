@@ -20,5 +20,17 @@
     "transmission"
   ],
   "release": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/430266c4a0c33bd968ce1e3e441d0f8698b25c38/README.md"
+  "readme": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/430266c4a0c33bd968ce1e3e441d0f8698b25c38/README.md",
+  "aliases": [
+    "distinguishable photon",
+    "two photon interference"
+  ],
+  "scope": {
+    "text": "At transmission at most 2 − √2, balanced pairs maximize zero-false-alarm detection of a random orthogonal photon in an even batch among fixed passive networks with vacuum auxiliaries.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/430266c4a0c33bd968ce1e3e441d0f8698b25c38/README.md#L3-L9"
+  },
+  "open_question": {
+    "text": "For zero false alarms and any finite even photon batch, at what transmission probability do balanced pairs cease to be optimal among fixed passive networks?",
+    "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/430266c4a0c33bd968ce1e3e441d0f8698b25c38/README.md#L15-L22"
+  }
 }

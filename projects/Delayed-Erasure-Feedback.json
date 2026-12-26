@@ -22,5 +22,17 @@
     "forward slots"
   ],
   "release": "https://github.com/GoGoKo699/Delayed-Erasure-Feedback/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Delayed-Erasure-Feedback/blob/58d99cb9a8611e3e7b261f8dbc1aff4d4b4efa38/README.md"
+  "readme": "https://github.com/GoGoKo699/Delayed-Erasure-Feedback/blob/58d99cb9a8611e3e7b261f8dbc1aff4d4b4efa38/README.md",
+  "aliases": [
+    "delayed acknowledgement",
+    "flagged erasure"
+  ],
+  "scope": {
+    "text": "For two symbols over a q-dimensional erasure channel with prime-power q, one-bit acknowledgements match instantaneous feedback if block length or delay is at most q + 1.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Erasure-Feedback/blob/58d99cb9a8611e3e7b261f8dbc1aff4d4b4efa38/README.md#L3-L9"
+  },
+  "open_question": {
+    "text": "What is the best average decoding success over all quantum protocols with five qubit slots, feedback delay four and erasure probability one half?",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Erasure-Feedback/blob/58d99cb9a8611e3e7b261f8dbc1aff4d4b4efa38/README.md#L14-L22"
+  }
 }

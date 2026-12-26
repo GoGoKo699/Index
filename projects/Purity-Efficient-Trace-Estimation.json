@@ -19,5 +19,13 @@
     "unitary queries"
   ],
   "release": "https://github.com/GoGoKo699/Purity-Efficient-Trace-Estimation/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Purity-Efficient-Trace-Estimation/blob/424bcb383a7762378adca7026e7771514f7e2ad5/README.md"
+  "readme": "https://github.com/GoGoKo699/Purity-Efficient-Trace-Estimation/blob/424bcb383a7762378adca7026e7771514f7e2ad5/README.md",
+  "aliases": [
+    "clean qubits",
+    "mixed register"
+  ],
+  "scope": {
+    "text": "Estimates normalized unitary trace to additive error ε using order 1/ε controlled forward and inverse calls and logarithmically many clean qubits, without purifying the maximally mixed target.",
+    "evidence": "https://github.com/GoGoKo699/Purity-Efficient-Trace-Estimation/blob/424bcb383a7762378adca7026e7771514f7e2ad5/README.md#L3-L5"
+  }
 }

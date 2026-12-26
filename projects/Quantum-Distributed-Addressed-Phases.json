@@ -24,7 +24,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Distributed-Addressed-Phases/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Distributed-Addressed-Phases/blob/60a000f740ca1c8de40eac8c2a4a921bd39ad0b5/README.md",
+  "aliases": [
+    "collective phase gates"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Tree-Phase-Compilation.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Distributed-Addressed-Phases/blob/60a000f740ca1c8de40eac8c2a4a921bd39ad0b5/README.md#L9-L9"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Tree-Phase-Compilation.json"
+  ],
   "sisters": "sisters/fused-addressed-collective-phases.json",
+  "joint_result": {
+    "text": "Defines the coherent address XOR and selected parity operation, with exact lookup cost of 2k Bell pairs per tree edge for k-bit addresses.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Distributed-Addressed-Phases/blob/60a000f740ca1c8de40eac8c2a4a921bd39ad0b5/README.md#L5-L13"
+  },
   "map": [
     "map/composition-reuse.json"
   ]

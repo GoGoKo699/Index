@@ -19,5 +19,13 @@
     "query budget"
   ],
   "release": "https://github.com/GoGoKo699/Entropy-Controlled-Quantum-Simulation/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Entropy-Controlled-Quantum-Simulation/blob/51f7d4bc586796d9f2de52e2e98770874bec734a/README.md"
+  "readme": "https://github.com/GoGoKo699/Entropy-Controlled-Quantum-Simulation/blob/51f7d4bc586796d9f2de52e2e98770874bec734a/README.md",
+  "aliases": [
+    "entropy removal",
+    "noise simulation"
+  ],
+  "scope": {
+    "text": "For a controlled two-qubit evolution driven by one unknown Hermitian reflection, available entropy removal sets the crossover from square-root to linear query cost.",
+    "evidence": "https://github.com/GoGoKo699/Entropy-Controlled-Quantum-Simulation/blob/51f7d4bc586796d9f2de52e2e98770874bec734a/README.md#L3-L9"
+  }
 }

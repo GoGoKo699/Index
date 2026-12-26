@@ -23,6 +23,13 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Probe-Design/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Probe-Design/blob/0ac46dc1705c9cf02e8e6db890183cbd78d38802/README.md",
+  "aliases": [
+    "detector discrimination"
+  ],
+  "scope": {
+    "text": "In the 64-dimensional example with signal probability 1/16, four coherent calibration specimens suffice for 90% success with one detector use.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Probe-Design/blob/0ac46dc1705c9cf02e8e6db890183cbd78d38802/README.md#L9-L15"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

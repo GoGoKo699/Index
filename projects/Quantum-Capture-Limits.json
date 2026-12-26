@@ -21,5 +21,13 @@
     "receiver coupling"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Capture-Limits/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Capture-Limits/blob/0473a7d523648d2e29ddc12e8c9c1bbd18fc106c/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Capture-Limits/blob/0473a7d523648d2e29ddc12e8c9c1bbd18fc106c/README.md",
+  "aliases": [
+    "receiver coupling",
+    "temporal modes"
+  ],
+  "scope": {
+    "text": "For a bounded Markov-noisy two-level receiver with free temporal source encoding, maximum coupling preceded by a source channel reproduces every allowed receiving schedule.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Capture-Limits/blob/0473a7d523648d2e29ddc12e8c9c1bbd18fc106c/README.md#L3-L5"
+  }
 }

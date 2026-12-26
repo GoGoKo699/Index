@@ -19,5 +19,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Syndrome-Reversibility-Distance/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Syndrome-Reversibility-Distance/blob/84b234427728419c36ba466c2a72fd8858c630ef/README.md",
-  "sisters": "sisters/protected-gates-readout.json"
+  "aliases": [
+    "error correction"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Coherent-Syndrome-Calibration.json",
+      "evidence": "https://github.com/GoGoKo699/Syndrome-Reversibility-Distance/blob/84b234427728419c36ba466c2a72fd8858c630ef/README.md#L13-L13"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Error-Transparent-Locality.json",
+      "evidence": "https://github.com/GoGoKo699/Syndrome-Reversibility-Distance/blob/84b234427728419c36ba466c2a72fd8858c630ef/README.md#L11-L11"
+    }
+  ],
+  "referenced_by": [
+    "projects/Coherent-Syndrome-Calibration.json",
+    "projects/Error-Transparent-Locality.json"
+  ],
+  "sisters": "sisters/protected-gates-readout.json",
+  "joint_result": {
+    "text": "Shows every known product unitary on the odd rotated patch is exactly reversible after measurement of the original syndrome.",
+    "evidence": "https://github.com/GoGoKo699/Syndrome-Reversibility-Distance/blob/84b234427728419c36ba466c2a72fd8858c630ef/README.md#L15-L15"
+  }
 }

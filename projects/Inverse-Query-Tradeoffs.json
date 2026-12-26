@@ -19,6 +19,15 @@
   ],
   "release": "https://github.com/GoGoKo699/Inverse-Query-Tradeoffs/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Inverse-Query-Tradeoffs/blob/98e469c172d7104a1ec6ae6d437d928c272fcfc8/README.md",
+  "aliases": [
+    "known state discrimination",
+    "two known output states",
+    "unitary reversal"
+  ],
+  "scope": {
+    "text": "For known candidate outputs separated by amplitude ε in sufficiently large dimension, the constant-success boundary obeys F(K + 1) + K² = Θ(1/ε²) with F forward and K inverse calls.",
+    "evidence": "https://github.com/GoGoKo699/Inverse-Query-Tradeoffs/blob/98e469c172d7104a1ec6ae6d437d928c272fcfc8/README.md#L3-L13"
+  },
   "map": [
     "map/reversible-access.json"
   ],

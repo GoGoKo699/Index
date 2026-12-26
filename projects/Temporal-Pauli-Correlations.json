@@ -23,5 +23,16 @@
     "coherent width"
   ],
   "release": "https://github.com/GoGoKo699/Temporal-Pauli-Correlations/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Temporal-Pauli-Correlations/blob/bac72d6d6d9b2713f0b070dae8d9ec8eb4c96d30/README.md"
+  "readme": "https://github.com/GoGoKo699/Temporal-Pauli-Correlations/blob/bac72d6d6d9b2713f0b070dae8d9ec8eb4c96d30/README.md",
+  "aliases": [
+    "noise spectroscopy"
+  ],
+  "scope": {
+    "text": "For unknown full-order Pauli correlations at fixed contrast, a reusable reference qubit reduces the serial block count from exponential to linear in word length.",
+    "evidence": "https://github.com/GoGoKo699/Temporal-Pauli-Correlations/blob/bac72d6d6d9b2713f0b070dae8d9ec8eb4c96d30/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "How does allowing coherent retention of a noisy reference across independent blocks affect the sample cost for detecting an unknown full-order temporal Pauli correlation?",
+    "evidence": "https://github.com/GoGoKo699/Temporal-Pauli-Correlations/blob/bac72d6d6d9b2713f0b070dae8d9ec8eb4c96d30/README.md#L14-L20"
+  }
 }

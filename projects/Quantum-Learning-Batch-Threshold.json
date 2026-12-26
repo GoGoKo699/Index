@@ -16,5 +16,17 @@
     "classical-feedback"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md",
+  "aliases": [
+    "hidden Pauli string",
+    "marker readout"
+  ],
+  "scope": {
+    "text": "With three distinct finite classical marker laws and fixed accuracy, preplanned blocks need only polynomially many specimens exactly when the per-site omission error is at most of order log(n)/n.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md#L3-L11"
+  },
+  "open_question": {
+    "text": "What is the minimum storage required for preplanned block measurements of marked payloads encoding signed Pauli contrast?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md#L85-L85"
+  }
 }

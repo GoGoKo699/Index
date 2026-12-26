@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Star-GHZ-Heralding/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Star-GHZ-Heralding/blob/83afdd578b6986ef43640eb4c2984908cca1669f/README.md",
-  "sisters": "sisters/ghz-heralding-message-budget.json"
+  "aliases": [
+    "heralded cat state"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/GHZ-Communication-Cost.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Star-GHZ-Heralding/blob/83afdd578b6986ef43640eb4c2984908cca1669f/README.md#L35-L35"
+    }
+  ],
+  "referenced_by": [
+    "projects/GHZ-Communication-Cost.json"
+  ],
+  "sisters": "sisters/ghz-heralding-message-budget.json",
+  "joint_result": {
+    "text": "For three equal links with smaller Schmidt probability 0.4, proves four one-way broadcast bits necessary and sufficient to attain success 0.8.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Star-GHZ-Heralding/blob/83afdd578b6986ef43640eb4c2984908cca1669f/README.md#L3-L15"
+  }
 }

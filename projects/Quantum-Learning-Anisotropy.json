@@ -17,5 +17,13 @@
     "gradient access"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Learning-Anisotropy/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Anisotropy/blob/fd95fdb2d868171961eb21b12cf5e58c56269e62/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Anisotropy/blob/fd95fdb2d868171961eb21b12cf5e58c56269e62/README.md",
+  "aliases": [
+    "barren plateau",
+    "conserved density"
+  ],
+  "scope": {
+    "text": "At the stated diffusive depth in number-conserving random circuits, density labels retain inverse-polynomial gradient energy while relative-phase labels give exponentially small gradients despite identical unlabeled averages.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Anisotropy/blob/fd95fdb2d868171961eb21b12cf5e58c56269e62/README.md#L3-L20"
+  }
 }

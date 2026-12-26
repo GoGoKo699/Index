@@ -19,6 +19,18 @@
   ],
   "release": "https://github.com/GoGoKo699/Echo-Limited-Quantum-Transfer/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Echo-Limited-Quantum-Transfer/blob/8d3f865c6ec55a4b0a9b42c0f241138cb7b227fb/README.md",
+  "aliases": [
+    "flight time",
+    "photon reflections"
+  ],
+  "scope": {
+    "text": "On a lossless dispersionless link, perfect qubit transfer within five flights is possible exactly when the peak population decay rate times one flight duration reaches at least ln 2.",
+    "evidence": "https://github.com/GoGoKo699/Echo-Limited-Quantum-Transfer/blob/8d3f865c6ec55a4b0a9b42c0f241138cb7b227fb/README.md#L3-L8"
+  },
+  "open_question": {
+    "text": "What is the minimum perfect transfer time on a lossless dispersionless line when the peak population decay rate times the one-way flight time is below ln 2?",
+    "evidence": "https://github.com/GoGoKo699/Echo-Limited-Quantum-Transfer/blob/8d3f865c6ec55a4b0a9b42c0f241138cb7b227fb/README.md#L3-L14"
+  },
   "map": [
     "map/physical-realization.json"
   ]

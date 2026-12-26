@@ -19,7 +19,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Group-Memory-Laws/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Group-Memory-Laws/blob/0d585db681ebc66fe0f2c7acb75f0c636869beef/README.md",
+  "aliases": [
+    "unknown group action"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Permutation-Noise-Limits.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Group-Memory-Laws/blob/0d585db681ebc66fe0f2c7acb75f0c636869beef/README.md#L7-L7"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Permutation-Noise-Limits.json"
+  ],
   "sisters": "sisters/symmetry-erasure.json",
+  "joint_result": {
+    "text": "For each fixed finite deformation r above one and erasure probability strictly between zero and one, two-way capacity per block remains positive and uniformly bounded.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Group-Memory-Laws/blob/0d585db681ebc66fe0f2c7acb75f0c636869beef/README.md#L7-L27"
+  },
   "map": [
     "map/symmetry-information.json"
   ]

@@ -20,5 +20,12 @@
     "derivative access"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Precision-Limits/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Precision-Limits/blob/790f9106cde3f72c3c17f54e22d98fad63fcc763/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Precision-Limits/blob/790f9106cde3f72c3c17f54e22d98fad63fcc763/README.md",
+  "aliases": [
+    "Holevo bound"
+  ],
+  "scope": {
+    "text": "Coherent access to a preparation unitary permits Bures tomography and certified Holevo precision bounds in low-rank sensing models.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Precision-Limits/blob/790f9106cde3f72c3c17f54e22d98fad63fcc763/README.md#L3-L8"
+  }
 }

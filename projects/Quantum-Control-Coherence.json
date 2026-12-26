@@ -21,5 +21,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Control-Coherence/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Control-Coherence/blob/42f048e842a97d1e6203ae28bcff01274e732b3b/README.md",
-  "sisters": "sisters/exact-flag-with-approximate-fallback.json"
+  "aliases": [
+    "heralded gate implementation"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Heralded-Gate-Battery.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Control-Coherence/blob/42f048e842a97d1e6203ae28bcff01274e732b3b/README.md#L51-L51"
+    }
+  ],
+  "referenced_by": [
+    "projects/Heralded-Gate-Battery.json"
+  ],
+  "sisters": "sisters/exact-flag-with-approximate-fallback.json",
+  "joint_result": {
+    "text": "Relates heralding failure f and flag-discarded half-diamond error δ on an L-level resonant ladder by fδ ≥ 1/(4⌈L/2⌉²).",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Control-Coherence/blob/42f048e842a97d1e6203ae28bcff01274e732b3b/README.md#L49-L51"
+  }
 }

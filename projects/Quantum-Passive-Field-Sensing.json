@@ -23,5 +23,12 @@
     "phase or coordinate tolerance"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/blob/14255f66a9686c2f47b3535dd8db16c5e1e9a1f1/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/blob/14255f66a9686c2f47b3535dd8db16c5e1e9a1f1/README.md",
+  "aliases": [
+    "polynomial field"
+  ],
+  "scope": {
+    "text": "For one exposure at fixed aperture, binary stencils cancel lower moments and a Fourier receiver estimates the leading polynomial coefficient under bounded phase errors.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/blob/14255f66a9686c2f47b3535dd8db16c5e1e9a1f1/README.md#L3-L7"
+  }
 }

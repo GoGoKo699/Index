@@ -23,7 +23,29 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/README.md",
+  "aliases": [
+    "charge span",
+    "phase token"
+  ],
+  "open_question": {
+    "text": "When the batch and reference sizes both equal n, what is the limiting ratio of optimal failure probabilities with exact return versus disposable use of separately optimized tokens?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/README.md#L17-L25"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Finite-Phase-Reference-Tradeoff.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/README.md#L25-L25"
+    }
+  ],
+  "referenced_by": [
+    "projects/Finite-Phase-Reference-Tradeoff.json"
+  ],
   "sisters": "sisters/equal-span-phase-return.json",
+  "joint_result": {
+    "text": "Constructs a feasible distribution of charge transfers that returns the reference exactly at the same asymptotic order of failure.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/README.md#L17-L25"
+  },
   "map": [
     "map/returned-resources.json"
   ]

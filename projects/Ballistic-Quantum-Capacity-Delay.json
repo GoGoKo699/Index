@@ -22,5 +22,13 @@
     "mean photon number"
   ],
   "release": "https://github.com/GoGoKo699/Ballistic-Quantum-Capacity-Delay/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Ballistic-Quantum-Capacity-Delay/blob/43282446e829b4c7cae8e0b2ff16b000548474ab/README.md"
+  "readme": "https://github.com/GoGoKo699/Ballistic-Quantum-Capacity-Delay/blob/43282446e829b4c7cae8e0b2ff16b000548474ab/README.md",
+  "aliases": [
+    "group velocity",
+    "wavefront"
+  ],
+  "scope": {
+    "text": "In a passive bosonic lattice with vacuum outside the sender, the first positive unassisted quantum capacity between facing half-lines occurs after the fastest wavefront arrives.",
+    "evidence": "https://github.com/GoGoKo699/Ballistic-Quantum-Capacity-Delay/blob/43282446e829b4c7cae8e0b2ff16b000548474ab/README.md#L3-L11"
+  }
 }

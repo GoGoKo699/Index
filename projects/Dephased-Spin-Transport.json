@@ -19,7 +19,31 @@
   ],
   "release": "https://github.com/GoGoKo699/Dephased-Spin-Transport/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md",
+  "aliases": [
+    "absorbing boundary",
+    "long range transport",
+    "lossy end",
+    "power law"
+  ],
+  "open_question": {
+    "text": "What are the dynamical scaling limit and exact transport coefficient of the interacting spin system at fixed positive dephasing rate?",
+    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L51-L51"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Noise-Assisted-Fermionic-Reset.json",
+      "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L34-L34"
+    }
+  ],
+  "referenced_by": [
+    "projects/Noise-Assisted-Fermionic-Reset.json"
+  ],
   "sisters": "sisters/critical-interval-reset.json",
+  "joint_result": {
+    "text": "Derives the lowest rate and its weight in the mean density for the inverse-cube network with a free end opposite the sink.",
+    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L25-L34"
+  },
   "map": [
     "map/physical-realization.json"
   ]

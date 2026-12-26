@@ -8,5 +8,17 @@
   ],
   "focus": "Can high-quality heralded transmission through superposed cyclic orders imply unassisted capacity of the complete depolarizing device?",
   "release": "https://github.com/GoGoKo699/Cyclic-Order-Capacity-Limits/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Cyclic-Order-Capacity-Limits/blob/5d17461d61f219dbccfe15cbbb79ed9ede68e985/README.md"
+  "readme": "https://github.com/GoGoKo699/Cyclic-Order-Capacity-Limits/blob/5d17461d61f219dbccfe15cbbb79ed9ede68e985/README.md",
+  "aliases": [
+    "antidegradability",
+    "indefinite causal order"
+  ],
+  "scope": {
+    "text": "For independent completely depolarizing channels in a uniform cyclic superposition with ideal controller visibility, antidegradability holds exactly through (d² − 1)² orders in dimension d.",
+    "evidence": "https://github.com/GoGoKo699/Cyclic-Order-Capacity-Limits/blob/5d17461d61f219dbccfe15cbbb79ed9ede68e985/README.md#L9-L17"
+  },
+  "open_question": {
+    "text": "What is the unassisted quantum capacity of the complete uniform-controller channel above its antidegradability boundary?",
+    "evidence": "https://github.com/GoGoKo699/Cyclic-Order-Capacity-Limits/blob/5d17461d61f219dbccfe15cbbb79ed9ede68e985/README.md#L15-L21"
+  }
 }

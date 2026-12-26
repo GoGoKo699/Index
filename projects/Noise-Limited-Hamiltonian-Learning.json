@@ -22,5 +22,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Noise-Limited-Hamiltonian-Learning/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Noise-Limited-Hamiltonian-Learning/blob/3798ee6e89e78e743a9b3125d14994ae94da7576/README.md",
-  "sisters": "sisters/two-snapshot-fixed-patch-spam.json"
+  "aliases": [
+    "state preparation and measurement errors"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Two-Snapshot-Hamiltonian-Learning.json",
+      "evidence": "https://github.com/GoGoKo699/Noise-Limited-Hamiltonian-Learning/blob/3798ee6e89e78e743a9b3125d14994ae94da7576/README.md#L5-L5"
+    }
+  ],
+  "referenced_by": [
+    "projects/Two-Snapshot-Hamiltonian-Learning.json"
+  ],
+  "sisters": "sisters/two-snapshot-fixed-patch-spam.json",
+  "joint_result": {
+    "text": "The fixed-patch comparison exhibits the loss of identifiability under boundary leakage and the role of a mixing prefix for gain calibration.",
+    "evidence": "https://github.com/GoGoKo699/Noise-Limited-Hamiltonian-Learning/blob/3798ee6e89e78e743a9b3125d14994ae94da7576/README.md#L3-L5"
+  }
 }

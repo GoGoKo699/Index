@@ -18,5 +18,9 @@
     "secret reuse"
   ],
   "release": "https://github.com/GoGoKo699/DCP-challenge/releases/tag/v1.2.1",
-  "readme": "https://github.com/GoGoKo699/DCP-challenge/blob/38fe74d9fa8dc0a0d740fcf50b8b0a76ee304379/README.md"
+  "readme": "https://github.com/GoGoKo699/DCP-challenge/blob/38fe74d9fa8dc0a0d740fcf50b8b0a76ee304379/README.md",
+  "scope": {
+    "text": "Scientific status",
+    "evidence": "https://github.com/GoGoKo699/DCP-challenge/blob/38fe74d9fa8dc0a0d740fcf50b8b0a76ee304379/README.md#L8-L41"
+  }
 }

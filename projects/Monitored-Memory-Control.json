@@ -22,5 +22,13 @@
     "per-hold quantum rate"
   ],
   "release": "https://github.com/GoGoKo699/Monitored-Memory-Control/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Monitored-Memory-Control/blob/d0ae340186c8549ee15016703a7197583ccd08d2/README.md"
+  "readme": "https://github.com/GoGoKo699/Monitored-Memory-Control/blob/d0ae340186c8549ee15016703a7197583ccd08d2/README.md",
+  "aliases": [
+    "decay record",
+    "jump feedback"
+  ],
+  "scope": {
+    "text": "With perfectly resolved rank-one decay events, optimal capacity is attained by waiting or by swapping the two least-damped levels halfway through the hold.",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Memory-Control/blob/d0ae340186c8549ee15016703a7197583ccd08d2/README.md#L3-L11"
+  }
 }

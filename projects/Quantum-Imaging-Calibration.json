@@ -21,5 +21,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Imaging-Calibration/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Imaging-Calibration/blob/d9087c70d4b1a9f7e8dcca631ccac922d9879a3e/README.md",
-  "sisters": "sisters/timing-calibration.json"
+  "aliases": [
+    "timing uncertainty"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Imaging-Timing.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Imaging-Calibration/blob/d9087c70d4b1a9f7e8dcca631ccac922d9879a3e/README.md#L9-L9"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Imaging-Timing.json"
+  ],
+  "sisters": "sisters/timing-calibration.json",
+  "joint_result": {
+    "text": "The static jitter model charges the calibration source and distinguishes its four-outcome receiver from the general joint mode-resolving construction.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Imaging-Calibration/blob/d9087c70d4b1a9f7e8dcca631ccac922d9879a3e/README.md#L7-L11"
+  }
 }

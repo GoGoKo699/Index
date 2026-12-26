@@ -19,6 +19,14 @@
   ],
   "release": "https://github.com/GoGoKo699/Catalytic-Quantum-Routing/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Catalytic-Quantum-Routing/blob/20a9c612f62e3d87905e378eae5032c3337f6075/README.md",
+  "aliases": [
+    "borrowed registers",
+    "cyclic shift"
+  ],
+  "scope": {
+    "text": "With nearest-neighbor unitary gates on a ring and no initialized workspace, a one-site translation requires depth proportional to the ring size.",
+    "evidence": "https://github.com/GoGoKo699/Catalytic-Quantum-Routing/blob/20a9c612f62e3d87905e378eae5032c3337f6075/README.md#L5-L7"
+  },
   "map": [
     "map/returned-resources.json"
   ]

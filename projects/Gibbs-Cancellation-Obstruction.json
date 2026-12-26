@@ -25,5 +25,31 @@
   ],
   "release": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md",
-  "sisters": "sisters/gibbs-locality-accuracy.json"
+  "aliases": [
+    "Gibbs state preparation"
+  ],
+  "open_question": {
+    "text": "For the five-qubit witness with strictly local jumps and unrestricted global coherent control, which inverse temperatures between 1/100 and 12/5 permit genuine dissipative stationarity?",
+    "evidence": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md#L11-L15"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Dissipative-Locality-Accuracy.json",
+      "evidence": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md#L13-L13"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Gibbs-Locality-Obstruction.json",
+      "evidence": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md#L32-L32"
+    }
+  ],
+  "referenced_by": [
+    "projects/Dissipative-Locality-Accuracy.json"
+  ],
+  "sisters": "sisters/gibbs-locality-accuracy.json",
+  "joint_result": {
+    "text": "For the witness, certifies exact attractive preparation for inverse temperatures from 0 to 0.01 and excludes dissipative stationarity from 2.4 upward.",
+    "evidence": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md#L11-L15"
+  }
 }

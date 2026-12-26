@@ -10,5 +10,22 @@
   "focus": "What graph valence sustains extensive color-cut entanglement after complete independent node-number dephasing of single-excitation Bell links?",
   "release": "https://github.com/GoGoKo699/Entanglement-Valence-Threshold/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Entanglement-Valence-Threshold/blob/8f460c0879cafc69a815182e633bdb2f0fb77aca/README.md",
-  "sisters": "sisters/phase-reference-routing-and-entanglement-valence.json"
+  "aliases": [
+    "entanglement routing"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Phase-Reference-Routing.json",
+      "evidence": "https://github.com/GoGoKo699/Entanglement-Valence-Threshold/blob/8f460c0879cafc69a815182e633bdb2f0fb77aca/README.md#L9-L9"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Phase-Reference-Routing.json"
+  ],
+  "sisters": "sisters/phase-reference-routing-and-entanglement-valence.json",
+  "joint_result": {
+    "text": "Uses the cut entropy identity to connect linear surviving entanglement across color classes to weak end-to-end routing on a four-regular block chain.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Valence-Threshold/blob/8f460c0879cafc69a815182e633bdb2f0fb77aca/README.md#L5-L9"
+  }
 }

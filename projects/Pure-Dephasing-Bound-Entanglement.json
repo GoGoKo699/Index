@@ -23,5 +23,13 @@
     "quantum-correlated reservoir"
   ],
   "release": "https://github.com/GoGoKo699/Pure-Dephasing-Bound-Entanglement/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Pure-Dephasing-Bound-Entanglement/blob/3edd9eb167aa4de5a5a5cf4d0c6e21a6bfd879f5/README.md"
+  "readme": "https://github.com/GoGoKo699/Pure-Dephasing-Bound-Entanglement/blob/3edd9eb167aa4de5a5a5cf4d0c6e21a6bfd879f5/README.md",
+  "aliases": [
+    "correlated reservoir",
+    "PPT"
+  ],
+  "scope": {
+    "text": "Exhibits Markovian dephasing with zero system Hamiltonian that entangles a product input while preserving positive partial transpose across the same cut at all times.",
+    "evidence": "https://github.com/GoGoKo699/Pure-Dephasing-Bound-Entanglement/blob/3edd9eb167aa4de5a5a5cf4d0c6e21a6bfd879f5/README.md#L3-L5"
+  }
 }

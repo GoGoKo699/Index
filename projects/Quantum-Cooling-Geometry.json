@@ -20,5 +20,13 @@
     "reset-contact-geometry"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Cooling-Geometry/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Cooling-Geometry/blob/78f4367ec26cf0852865f6f2aa92e0f2b07fd889/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Cooling-Geometry/blob/78f4367ec26cf0852865f6f2aa92e0f2b07fd889/README.md",
+  "aliases": [
+    "cold contacts",
+    "register initialization"
+  ],
+  "scope": {
+    "text": "On a filled fixed-dimensional rectangular grid with independent depolarization p per site and round, optimal initialization error scales as p times the summed nearest-contact distances, capped at unit order.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Cooling-Geometry/blob/78f4367ec26cf0852865f6f2aa92e0f2b07fd889/README.md#L3-L14"
+  }
 }

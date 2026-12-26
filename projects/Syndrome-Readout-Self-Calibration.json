@@ -24,5 +24,35 @@
   ],
   "release": "https://github.com/GoGoKo699/Syndrome-Readout-Self-Calibration/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Syndrome-Readout-Self-Calibration/blob/c21b043b7ae90470a3388212e7b64d49693cf38e/README.md",
-  "sisters": "sisters/noisy-shor-comparisons.json"
+  "aliases": [
+    "detector calibration",
+    "directional detector errors",
+    "logical majority",
+    "noisy syndrome reports",
+    "revealed labels",
+    "Shor code",
+    "true labels"
+  ],
+  "result": {
+    "text": "Four-row calibration supplies fitted comparison channels for the logical majority analysis. A global sign still needs first-row fault labels.",
+    "evidence": "https://github.com/GoGoKo699/Syndrome-Readout-Self-Calibration/blob/c21b043b7ae90470a3388212e7b64d49693cf38e/science/four-row-calibration.md#L108-L120"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Logical-Error-Calibration-Threshold.json",
+      "evidence": "https://github.com/GoGoKo699/Syndrome-Readout-Self-Calibration/blob/c21b043b7ae90470a3388212e7b64d49693cf38e/README.md#L16-L16"
+    }
+  ],
+  "referenced_by": [
+    "projects/Logical-Error-Calibration-Threshold.json"
+  ],
+  "sisters": "sisters/noisy-shor-comparisons.json",
+  "joint_result": {
+    "text": "Uses four-row comparison cycles to identify detector contrasts for unbiased inputs and bounds input-weighted errors in the biased case.",
+    "evidence": "https://github.com/GoGoKo699/Syndrome-Readout-Self-Calibration/blob/c21b043b7ae90470a3388212e7b64d49693cf38e/README.md#L14-L24"
+  },
+  "comparisons": [
+    "comparisons/noisy-shor-comparisons.json"
+  ]
 }

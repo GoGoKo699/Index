@@ -19,6 +19,13 @@
   ],
   "release": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/07cc4c6811fa273d4d66571188976ed6041613d1/README.md",
+  "aliases": [
+    "symmetric extension"
+  ],
+  "scope": {
+    "text": "With two interchangeable receiver slots and a known pure qubit target, optimal asymptotic forward communication costs log₂ 3 bits per target.",
+    "evidence": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/07cc4c6811fa273d4d66571188976ed6041613d1/README.md#L3-L11"
+  },
   "map": [
     "map/quantum-access.json"
   ]

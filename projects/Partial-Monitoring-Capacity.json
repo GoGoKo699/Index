@@ -20,5 +20,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Partial-Monitoring-Capacity/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Partial-Monitoring-Capacity/blob/8d1970ffa3dd0b3e5b4cf661911e8b5c1ea5549e/README.md",
-  "sisters": "sisters/partial-monitoring.json"
+  "aliases": [
+    "environment monitoring"
+  ],
+  "open_question": {
+    "text": "What is the optimal communication rate for the qubit splitter when the helper can measure two collected outputs jointly?",
+    "evidence": "https://github.com/GoGoKo699/Partial-Monitoring-Capacity/blob/8d1970ffa3dd0b3e5b4cf661911e8b5c1ea5549e/README.md#L164-L169"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Optical-Detector-Capacity.json",
+      "evidence": "https://github.com/GoGoKo699/Partial-Monitoring-Capacity/blob/8d1970ffa3dd0b3e5b4cf661911e8b5c1ea5549e/README.md#L3-L3"
+    }
+  ],
+  "referenced_by": [
+    "projects/Optical-Detector-Capacity.json"
+  ],
+  "sisters": "sisters/partial-monitoring.json",
+  "joint_result": {
+    "text": "Gives the collective optical capacity and its high-energy ceiling of log₂(a/b) qubits per mode when receiver fraction a exceeds positive inaccessible fraction b.",
+    "evidence": "https://github.com/GoGoKo699/Partial-Monitoring-Capacity/blob/8d1970ffa3dd0b3e5b4cf661911e8b5c1ea5549e/README.md#L95-L113"
+  }
 }

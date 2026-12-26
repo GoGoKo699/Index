@@ -22,5 +22,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/6898521d143c52e3cd5bf159e87546a413f885ba/README.md",
-  "sisters": "sisters/detuning-compatible-erasure-frontier.json"
+  "aliases": [
+    "loss tolerant sensing"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Dual-Rail-Erasure-Control.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/6898521d143c52e3cd5bf159e87546a413f885ba/README.md#L32-L32"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Dual-Rail-Erasure-Control.json"
+  ],
+  "sisters": "sisters/detuning-compatible-erasure-frontier.json",
+  "joint_result": {
+    "text": "Derives the aligned-array sensing optimum with a protected charge register and gives a ten-sensor example where leaving the drive off improves sensitivity.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/6898521d143c52e3cd5bf159e87546a413f885ba/README.md#L32-L32"
+  }
 }

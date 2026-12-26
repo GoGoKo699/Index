@@ -23,5 +23,13 @@
     "short-time shot cost"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Field-Chirality-Sensing/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Field-Chirality-Sensing/blob/a57afaac6fab34687c18bbf01295269312c684f4/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Field-Chirality-Sensing/blob/a57afaac6fab34687c18bbf01295269312c684f4/README.md",
+  "aliases": [
+    "magnetic fields",
+    "scalar triple product"
+  ],
+  "scope": {
+    "text": "With one simultaneous exposure and no calibrated spin axis, three spins alone cannot resolve common field reversal, while a sheltered fourth spin and two singlets reveal handedness.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Field-Chirality-Sensing/blob/a57afaac6fab34687c18bbf01295269312c684f4/README.md#L3-L5"
+  }
 }

@@ -23,6 +23,18 @@
   ],
   "release": "https://github.com/GoGoKo699/Exact-Heralded-Loss-Capacity/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Exact-Heralded-Loss-Capacity/blob/bee26836bc7a65f27e90f8d6fe2cf91ed95e2543/README.md",
+  "aliases": [
+    "fixed excitation sector",
+    "photon loss"
+  ],
+  "scope": {
+    "text": "Qubit amplitude damping and bosonic vacuum loss admit exact recovery on acceptance with vanishing rejection at any rate below ordinary capacity, without observing loss locations.",
+    "evidence": "https://github.com/GoGoKo699/Exact-Heralded-Loss-Capacity/blob/bee26836bc7a65f27e90f8d6fe2cf91ed95e2543/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "Is the achievable Gaussian term optimal for exact heralded loss coding with independent channel uses and every trial counted?",
+    "evidence": "https://github.com/GoGoKo699/Exact-Heralded-Loss-Capacity/blob/bee26836bc7a65f27e90f8d6fe2cf91ed95e2543/README.md#L46-L48"
+  },
   "map": [
     "map/quantum-access.json"
   ]

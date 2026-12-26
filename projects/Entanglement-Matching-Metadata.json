@@ -21,5 +21,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/8a6a9f7236902dcf9b8150da342ef7ae09b62140/README.md",
-  "sisters": "sisters/delayed-matching-advice.json"
+  "aliases": [
+    "late matching information"
+  ],
+  "open_question": {
+    "text": "When a pairing persists across repeated deliveries, what distillation gain is possible with general interactive assistance under the same total message budget?",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/8a6a9f7236902dcf9b8150da342ef7ae09b62140/README.md#L34-L45"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Delayed-Entanglement-Routing.json",
+      "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/8a6a9f7236902dcf9b8150da342ef7ae09b62140/README.md#L49-L49"
+    }
+  ],
+  "referenced_by": [
+    "projects/Delayed-Entanglement-Routing.json"
+  ],
+  "sisters": "sisters/delayed-matching-advice.json",
+  "joint_result": {
+    "text": "Distinguishes early demand information from link metadata and bounds the unrestricted one-qubit routing fidelity by 0.730589305.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/8a6a9f7236902dcf9b8150da342ef7ae09b62140/README.md#L49-L49"
+  }
 }

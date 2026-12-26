@@ -21,5 +21,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Fidelity-Coherence/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Fidelity-Coherence/blob/48f5bd750329907616ece1d9194cac84f3d9ad02/README.md",
-  "sisters": "sisters/holonomy-fidelity.json"
+  "aliases": [
+    "geometric phase"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Holonomy-Sampling.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Fidelity-Coherence/blob/48f5bd750329907616ece1d9194cac84f3d9ad02/README.md#L9-L9"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Holonomy-Sampling.json"
+  ],
+  "sisters": "sisters/holonomy-fidelity.json",
+  "joint_result": {
+    "text": "Supplies the adaptive transcript comparison for fixed unknown pure sources used to bound coherence for the loop phase.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Fidelity-Coherence/blob/48f5bd750329907616ece1d9194cac84f3d9ad02/README.md#L7-L11"
+  }
 }

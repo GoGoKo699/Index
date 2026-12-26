@@ -19,5 +19,12 @@
     "workspace return"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Precision-Heat-Tradeoff/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Precision-Heat-Tradeoff/blob/e5abf69e000e75d90aef97428f414d4cdf265809/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Precision-Heat-Tradeoff/blob/e5abf69e000e75d90aef97428f414d4cdf265809/README.md",
+  "aliases": [
+    "heat dissipation"
+  ],
+  "scope": {
+    "text": "For two orthogonal input states with nearly orthogonal prescribed outputs, high per-input accuracy forces a finite mean heat cost when the workspace must return.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Precision-Heat-Tradeoff/blob/e5abf69e000e75d90aef97428f414d4cdf265809/README.md#L3-L5"
+  }
 }

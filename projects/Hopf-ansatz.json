@@ -19,7 +19,27 @@
   ],
   "release": "https://github.com/GoGoKo699/Hopf-ansatz/releases/tag/v2.0.0",
   "readme": "https://github.com/GoGoKo699/Hopf-ansatz/blob/e118a7cd7b4e7f84d3aa569259e261dfff2ecc14/README.md",
+  "aliases": [
+    "Hopf tree",
+    "tangent frame"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Hopf-QBP.json",
+      "evidence": "https://github.com/GoGoKo699/Hopf-ansatz/blob/e118a7cd7b4e7f84d3aa569259e261dfff2ecc14/README.md#L66-L66"
+    }
+  ],
+  "referenced_by": [
+    "projects/Hopf-Coherent-Updates.json",
+    "projects/Hopf-Frame-Compilation.json",
+    "projects/Hopf-QBP.json"
+  ],
   "sisters": "sisters/hopf-geometry-records-compilation.json",
+  "joint_result": {
+    "text": "Constructs real and complex charts with an amplitude-to-angle inverse, diagonal metric and preparable normalized tangents.",
+    "evidence": "https://github.com/GoGoKo699/Hopf-ansatz/blob/e118a7cd7b4e7f84d3aa569259e261dfff2ecc14/README.md#L3-L13"
+  },
   "map": [
     "map/quantum-access.json"
   ]

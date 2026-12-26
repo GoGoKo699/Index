@@ -1,8 +1,14 @@
 {
   "topic": "Cycle phase information from threshold clicks",
+  "shared": "Passive interferometers with ideal threshold detectors must spread photons over output modes to mitigate collisions.",
+  "boundary": "NOON sign discrimination optimizes total variation, while the weak-overlap cycle optimizes retained Fourier Fisher information.",
   "members": {
-    "projects/NOON-Threshold-Readout.json": "Passive threshold-detector NOON sign sensitivity and cycle-score comparison",
-    "projects/Photonic-Cycle-Phase-Cost.json": "Cycle-phase Fisher information at optimal static threshold-detector density"
+    "projects/NOON-Threshold-Readout.json": "At M scaling as αN², one-arm fanout attains limiting equal-prior sign success of (1 + exp(−1/(4α)))/2.",
+    "projects/Photonic-Cycle-Phase-Cost.json": "With M/n² tending to positive finite α at weak overlap, equal fanout retains the optimal fraction exp(−1/(2α)) of Fourier Fisher information."
+  },
+  "evidence": {
+    "projects/NOON-Threshold-Readout.json": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5ee924f601c351ea0581964b058cd17532f7a389/README.md#L3-L11",
+    "projects/Photonic-Cycle-Phase-Cost.json": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/README.md#L3-L9"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5ee924f601c351ea0581964b058cd17532f7a389/README.md": [

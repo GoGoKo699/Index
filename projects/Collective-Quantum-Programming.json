@@ -25,7 +25,30 @@
   ],
   "release": "https://github.com/GoGoKo699/Collective-Quantum-Programming/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/eb4df5561b532bfcfbdb70adc715b0b9130fe393/README.md",
+  "aliases": [
+    "quantum classifiers"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Classification-Rank-Limits.json",
+      "evidence": "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/eb4df5561b532bfcfbdb70adc715b0b9130fe393/README.md#L43-L43"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Training-Contamination.json",
+      "evidence": "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/eb4df5561b532bfcfbdb70adc715b0b9130fe393/README.md#L49-L49"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Classification-Rank-Limits.json",
+    "projects/Quantum-Training-Contamination.json"
+  ],
   "sisters": "sisters/classification-reflection.json",
+  "joint_result": {
+    "text": "Transfers the classification converse via a known eigenstate and shows a stronger error floor for programming with contaminated specimens.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/eb4df5561b532bfcfbdb70adc715b0b9130fe393/README.md#L41-L49"
+  },
   "map": [
     "map/operator-encodings.json"
   ]

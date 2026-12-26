@@ -1,0 +1,142 @@
+{
+  "projects/Autonomous-Entanglement-Noise-Floor.json": {
+    "text": "For two qubits with local dephasing and strict local-sum engineering, what is the globally optimal prefactor of the square-root stationary infidelity law?",
+    "evidence": "https://github.com/GoGoKo699/Autonomous-Entanglement-Noise-Floor/blob/0f529102e171b5cd013c4ab23b429e540385adc1/README.md#L49-L59"
+  },
+  "projects/Bosonic-Phase-Memory.json": {
+    "text": "For one oscillator subjected to an unobserved random phase, what is the optimal register fidelity for an arbitrary multimodal phase density?",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md#L113-L117"
+  },
+  "projects/Classical-Cost-of-Quantum-Clicks.json": {
+    "text": "At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?",
+    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/82deada890ddf65f4a7d2a98a2e98c72db6aeba6/README.md#L9-L22"
+  },
+  "projects/Collective-Input-Blind-Extraction.json": {
+    "text": "What is the exact regularized success base for the ternary example of collective input-blind extraction?",
+    "evidence": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction/blob/52c67f36620656e1874d0c88e9be3cbadbda59a9/README.md#L61-L63"
+  },
+  "projects/Cyclic-Order-Capacity-Limits.json": {
+    "text": "What is the unassisted quantum capacity of the complete uniform-controller channel above its antidegradability boundary?",
+    "evidence": "https://github.com/GoGoKo699/Cyclic-Order-Capacity-Limits/blob/5d17461d61f219dbccfe15cbbb79ed9ede68e985/README.md#L15-L21"
+  },
+  "projects/Dephased-Spin-Transport.json": {
+    "text": "What are the dynamical scaling limit and exact transport coefficient of the interacting spin system at fixed positive dephasing rate?",
+    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L51-L51"
+  },
+  "projects/Diffusive-Quantum-Storage.json": {
+    "text": "At fixed error, how many logical qubits can be stored optimally at intermediate times under unobserved adjacent random swaps on a path?",
+    "evidence": "https://github.com/GoGoKo699/Diffusive-Quantum-Storage/blob/f6feda65d8ffc4a6e5c3ebcbd73698a74102e6ce/README.md#L15-L24"
+  },
+  "projects/Dissipative-Gate-Return-Cost.json": {
+    "text": "For the Z gate with exact return of a mixed controller marginal, what is the sharp coefficient of the optimal action cost?",
+    "evidence": "https://github.com/GoGoKo699/Dissipative-Gate-Return-Cost/blob/d526de8588e4ebb9e3820b7245b86937eea7b4d3/README.md#L39-L43"
+  },
+  "projects/Dissipative-Locality-Accuracy.json": {
+    "text": "For the certified five-qubit Gibbs target with global coherent control, which inverse temperatures strictly between 0.01 and 2.4 permit genuine dissipative stationarity?",
+    "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/4930245a31b786b36f4c51ff92e637fa95e628bf/README.md#L45-L47"
+  },
+  "projects/Fermionic-Nonunitarity-Thresholds.json": {
+    "text": "At fixed filling and ballistic time, what is the success probability curve for an unknown pure Slater determinant through intermediate asymmetry in the Hatano–Nelson chain?",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md#L18-L28"
+  },
+  "projects/Fermionic-Reset-Complexity.json": {
+    "text": "For interacting reset with every mode retained and no pure auxiliary workspace, what is the exact action frontier for three or more modes?",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Reset-Complexity/blob/6fbc469231d083ecb2c17afd408a81f813f019ab/README.md#L55-L57"
+  },
+  "projects/GHZ-Ground-State-Gap.json": {
+    "text": "Can two-qubit interactions alone attain the optimal order of the near-GHZ ground-state gap fraction achieved with a multilevel auxiliary site?",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md#L21-L27"
+  },
+  "projects/GHZ-Stabilization-Speed-Limit.json": {
+    "text": "Can adjacent two-qubit terms alone attain the optimal mixing time of order n/√ε for near-GHZ stabilization on long even chains?",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/bb8057aaf31f7c5a1422777d88df507a94f631cc/README.md#L36-L36"
+  },
+  "projects/Gibbs-Cancellation-Obstruction.json": {
+    "text": "For the five-qubit witness with strictly local jumps and unrestricted global coherent control, which inverse temperatures between 1/100 and 12/5 permit genuine dissipative stationarity?",
+    "evidence": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md#L11-L15"
+  },
+  "projects/Hamiltonian-Quantum-Memory.json": {
+    "text": "For a general finite static bath under ideal local controls, what is the minimum persistent quantum memory needed to emulate the dynamics over a finite time horizon?",
+    "evidence": "https://github.com/GoGoKo699/Hamiltonian-Quantum-Memory/blob/07c4bab22fad1c8f0ad19c9794d943402c0417b3/README.md#L71-L75"
+  },
+  "projects/Imaginary-Time-Filter-Locality.json": {
+    "text": "How much of the approximate imaginary-time filtering success penalty persists when the support of a complete measured step grows with system size?",
+    "evidence": "https://github.com/GoGoKo699/Imaginary-Time-Filter-Locality/blob/1e15c89859f2771ef2d52d8e9b523261e71ef230/README.md#L60-L64"
+  },
+  "projects/Local-GHZ-Stabilization.json": {
+    "text": "What is the optimal mixing time for near-GHZ stabilization when the pair controls can be redesigned?",
+    "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md#L30-L30"
+  },
+  "projects/Mixed-State-Order-Entropy.json": {
+    "text": "At fixed imperfect pair fidelity, what is the leading coefficient of the logarithmic shared-seed budget for local preparation of strongly symmetric states?",
+    "evidence": "https://github.com/GoGoKo699/Mixed-State-Order-Entropy/blob/90bb72f1b9b63673b089ce54c6aee4a9dfbe82d0/README.md#L27-L43"
+  },
+  "projects/Noise-Assisted-Fermionic-Reset.json": {
+    "text": "Can dephasing substantially fewer than half the sites of the clean fermion path retain order N log N reset time at fixed global error?",
+    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L58-L68"
+  },
+  "projects/QAOA-Disorder-Relaxation.json": {
+    "text": "What is the optimal global first-moment mixing upper bound for random standard QAOA layers on the weighted star?",
+    "evidence": "https://github.com/GoGoKo699/QAOA-Disorder-Relaxation/blob/10ef1c77484cd30cbbcbf0ce4e3b59a77707f086/README.md#L35-L35"
+  },
+  "projects/Quantum-Dephasing-Threshold.json": {
+    "text": "What is the optimal joint dependence on simulation time and error tolerance of the worst-case serial reflection query count for binary dephasing processes?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Dephasing-Threshold/blob/ffb22dac2dd43df5160206134a6806a2ad58f20d/README.md#L79-L79"
+  },
+  "projects/Quantum-Detailed-Balance-Readout.json": {
+    "text": "Can detailed balance at the maximally mixed state be reconstructed efficiently in large dimension with ideal matched-basis experiments and no ancillary system or control during a shot?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/blob/b8bf357b9ead3f5699ee1654c2dc44cf3a33b9a4/README.md#L32-L32"
+  },
+  "projects/Quantum-Energy-Teleportation-Limits.json": {
+    "text": "At what separation does Hotta’s protocol first attain the exact one-site energy-transfer optimum in the critical Ising model?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits/blob/9aefb9de09f7147a367b108c14f7a7e990787ba3/README.md#L74-L76"
+  },
+  "projects/Quantum-Feedback-Budget-Metrology.json": {
+    "text": "With a hard budget on changes to the physical signal observables, what local frequency precision can general coherent controls attain under delayed or incomplete reports?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Budget-Metrology/blob/d624d1522eb742b364f7ce6e3ac2abffb918dd1e/README.md#L48-L48"
+  },
+  "projects/Quantum-Phase-Drift-Capacity.json": {
+    "text": "How large a block of carriers is needed to estimate phase-drift redundancy 1 − Q to prescribed relative accuracy for stationary independent increments?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md#L13-L19"
+  },
+  "projects/Quantum-Repeater-Memory-Limits.json": {
+    "text": "For depolarizing memory lifetime growing linearly with chain length, where is the transition out of exponential rate suppression across all allowed repeater scheduling policies?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/0e7746c48158524964bc94cf365f66293720ab66/README.md#L58-L71"
+  },
+  "projects/Quantum-Single-Sink-Reset.json": {
+    "text": "What are the exact order-N time offsets for fixed-error reset through one lossy endpoint when the coupling cap is at or below one quarter of the loss rate?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L11-L27"
+  },
+  "projects/Quantum-Thermometry-Locality.json": {
+    "text": "What are the exact minimax coefficients for estimating the initial temperature of a one-dimensional finite-bandwidth bath with fixed spatial access?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L78-L82"
+  },
+  "projects/Spin-Diffusion-Classicalization.json": {
+    "text": "For rank-two spin diffusion, is divergence of n^(2/3)t sufficient for the whole channel to approach the entanglement-breaking set?",
+    "evidence": "https://github.com/GoGoKo699/Spin-Diffusion-Classicalization/blob/0b981c2bf70d8da17e81ec7686d1133cc38de87f/README.md#L9-L11"
+  },
+  "projects/Spin-Gradient-Error-Correction.json": {
+    "text": "From eight spins onward, what is the largest logical dimension allowing exact first-order correction of independent local vector fields within the full singlet space?",
+    "evidence": "https://github.com/GoGoKo699/Spin-Gradient-Error-Correction/blob/b017fcf91f6a56e837ce763caa9ce51db5b847a7/README.md#L20-L22"
+  },
+  "projects/Temporal-Pauli-Correlations.json": {
+    "text": "How does allowing coherent retention of a noisy reference across independent blocks affect the sample cost for detecting an unknown full-order temporal Pauli correlation?",
+    "evidence": "https://github.com/GoGoKo699/Temporal-Pauli-Correlations/blob/bac72d6d6d9b2713f0b070dae8d9ec8eb4c96d30/README.md#L14-L20"
+  },
+  "projects/Tetrahedral-Dephasing-Threshold.json": {
+    "text": "Can finite-round local operations and classical communication recover the split tetrahedral phase exactly using one shared qubit pair with larger Schmidt probability 3/4?",
+    "evidence": "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold/blob/55e5500757b422eadeb78f8cc86375506bffc47d/README.md#L21-L23"
+  },
+  "projects/Tetrahedral-Environment-Erasure.json": {
+    "text": "Can finite-round local operations and classical communication recover the split tetrahedral phase exactly using one shared qubit pair with larger Schmidt probability 3/4?",
+    "evidence": "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure/blob/528d4b482a0122c20663f5d095c3f0150cddf0a6/README.md#L39-L48"
+  },
+  "projects/Thermal-Reservoir-Rate-Flatness.json": {
+    "text": "For rate variation η_R = exp(−αR) with α strictly between zero and κ, what is the optimal leading coefficient of the superexponential stationary covariance accuracy law?",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Reservoir-Rate-Flatness/blob/92aa8b751209276ee6e29531203ce1d14af8a6a0/README.md#L20-L20"
+  },
+  "projects/Typical-Bell-Activation.json": {
+    "text": "What is the optimal exponential rate of Bell violation for typical many-qubit states measured with a fixed incompatible family of unbiased binary qubit measurements?",
+    "evidence": "https://github.com/GoGoKo699/Typical-Bell-Activation/blob/03a6f707922a7c8998b0596bdd20b34efb964412/README.md#L42-L46"
+  }
+}

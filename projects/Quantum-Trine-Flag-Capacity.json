@@ -23,7 +23,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md",
+  "aliases": [
+    "trine states"
+  ],
+  "open_question": {
+    "text": "What is the capacity with arbitrary encoded inputs for trine error flags when the retained quantum memory lies strictly between zero and one flag qubit per use?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L14-L18"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Flag-Memory-Capacity.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L18-L18"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Flag-Memory-Capacity.json"
+  ],
   "sisters": "sisters/trine-flag-capacity-with-paid-memory.json",
+  "joint_result": {
+    "text": "For three equally likely Pauli errors with trine flags, raw error-string hashing reaches exactly q log₂(4/3) for q between zero and one.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L3-L18"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

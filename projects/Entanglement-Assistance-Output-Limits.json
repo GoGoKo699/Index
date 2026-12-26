@@ -21,6 +21,18 @@
   ],
   "release": "https://github.com/GoGoKo699/Entanglement-Assistance-Output-Limits/releases/tag/v1.5.0",
   "readme": "https://github.com/GoGoKo699/Entanglement-Assistance-Output-Limits/blob/4c545fa9aa3927d34b422a773ef57f2a2f7ca7bb/README.md",
+  "aliases": [
+    "classical capacity gain",
+    "qubit output"
+  ],
+  "scope": {
+    "text": "For memoryless channels with arbitrary finite input dimension and qubit output, the supremum of the assisted to ordinary positive classical capacity ratio is about 5.07975933.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Assistance-Output-Limits/blob/4c545fa9aa3927d34b422a773ef57f2a2f7ca7bb/README.md#L3-L7"
+  },
+  "open_question": {
+    "text": "For channels of arbitrary finite input dimension and effective output dimension at most three, is the supremum of the entanglement-assisted to ordinary classical capacity ratio exactly 14?",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Assistance-Output-Limits/blob/4c545fa9aa3927d34b422a773ef57f2a2f7ca7bb/README.md#L7-L24"
+  },
   "map": [
     "map/quantum-access.json"
   ]

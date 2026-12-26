@@ -18,6 +18,13 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Training-Robustness/releases/tag/v2.0.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Training-Robustness/blob/b5015e347fb916e38445939133d1801ff703d999/README.md",
+  "aliases": [
+    "gate certification"
+  ],
+  "scope": {
+    "text": "A common right-eigenoperator criterion separates linear and square-root robustness for probe menus that identify a quantum gate.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Training-Robustness/blob/b5015e347fb916e38445939133d1801ff703d999/README.md#L13-L17"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

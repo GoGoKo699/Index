@@ -19,5 +19,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Anytime-Quantum-Estimation/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Anytime-Quantum-Estimation/blob/f78a5a295ee8737ef24a9f774108a327a6d83f8f/README.md",
-  "sisters": "sisters/replay-anytime.json"
+  "aliases": [
+    "anytime confidence"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Mean-Replay.json",
+      "evidence": "https://github.com/GoGoKo699/Anytime-Quantum-Estimation/blob/f78a5a295ee8737ef24a9f774108a327a6d83f8f/README.md#L5-L5"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Mean-Replay.json"
+  ],
+  "sisters": "sisters/replay-anytime.json",
+  "joint_result": {
+    "text": "The confidence transfer interprets the sampler theorem as a guarantee for answers already emitted at successive resolutions.",
+    "evidence": "https://github.com/GoGoKo699/Anytime-Quantum-Estimation/blob/f78a5a295ee8737ef24a9f774108a327a6d83f8f/README.md#L3-L5"
+  }
 }

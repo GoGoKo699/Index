@@ -21,7 +21,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/184e459191aec8f6681ab29c8e096d302a3b3310/README.md",
+  "aliases": [
+    "error mitigation"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Particle-Number-Error-Cancellation.json",
+      "evidence": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/184e459191aec8f6681ab29c8e096d302a3b3310/README.md#L72-L72"
+    }
+  ],
+  "referenced_by": [
+    "projects/Particle-Number-Error-Cancellation.json"
+  ],
   "sisters": "sisters/sector-phase-cancellation.json",
+  "joint_result": {
+    "text": "For bounded Pauli weight under independent depolarization, a finite minimax polynomial gives the optimum, which stays bounded at fixed weight as the register grows.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/184e459191aec8f6681ab29c8e096d302a3b3310/README.md#L3-L9"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

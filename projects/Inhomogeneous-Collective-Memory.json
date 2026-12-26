@@ -23,5 +23,27 @@
   ],
   "release": "https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory/blob/fc6241f2c7e682fac486617b4ce02e75c2f43138/README.md",
-  "sisters": "sisters/memory-calibration-spectral-memory.json"
+  "aliases": [
+    "inhomogeneous broadening"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Memory-Calibration.json",
+      "evidence": "https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory/blob/fc6241f2c7e682fac486617b4ce02e75c2f43138/README.md#L13-L13"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Spectral-Memory.json",
+      "evidence": "https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory/blob/fc6241f2c7e682fac486617b4ce02e75c2f43138/README.md#L13-L13"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Spectral-Memory.json"
+  ],
+  "sisters": "sisters/memory-calibration-spectral-memory.json",
+  "joint_result": {
+    "text": "For two balanced six-spin assignments differing by a swap, shows how adding X noise forces the encoder to distinguish profiles to preserve two exact qubits.",
+    "evidence": "https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory/blob/fc6241f2c7e682fac486617b4ce02e75c2f43138/README.md#L11-L11"
+  }
 }

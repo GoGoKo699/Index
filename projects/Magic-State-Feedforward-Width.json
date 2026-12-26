@@ -19,5 +19,13 @@
     "urgent classical bits"
   ],
   "release": "https://github.com/GoGoKo699/Magic-State-Feedforward-Width/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Magic-State-Feedforward-Width/blob/499921884c86360f584c7e4defe8efd38b65eaf6/README.md"
+  "readme": "https://github.com/GoGoKo699/Magic-State-Feedforward-Width/blob/499921884c86360f584c7e4defe8efd38b65eaf6/README.md",
+  "aliases": [
+    "classical latency",
+    "phase correction"
+  ],
+  "scope": {
+    "text": "Exhibits a Clifford circuit where two correction bits need only their parity before two T gates, yet both bits are needed after one T gate is removed.",
+    "evidence": "https://github.com/GoGoKo699/Magic-State-Feedforward-Width/blob/499921884c86360f584c7e4defe8efd38b65eaf6/README.md#L5-L12"
+  }
 }

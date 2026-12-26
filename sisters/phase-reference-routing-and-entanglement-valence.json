@@ -1,8 +1,14 @@
 {
   "topic": "Phase reference routing and entanglement valence",
+  "shared": "Each edge supplies one shared excitation and all modes at a vertex acquire the same unknown phase.",
+  "boundary": "Joint processing within each color class permits extensive entanglement even when vertex-local processing routes a Bell pair between specified endpoints only rarely.",
   "members": {
-    "projects/Entanglement-Valence-Threshold.json": "What graph valence sustains extensive color-cut entanglement after complete independent node-number dephasing of single-excitation Bell links?",
-    "projects/Quantum-Phase-Reference-Routing.json": "Routing without a shared node phase"
+    "projects/Entanglement-Valence-Threshold.json": "Uses the cut entropy identity to connect linear surviving entanglement across color classes to weak end-to-end routing on a four-regular block chain.",
+    "projects/Quantum-Phase-Reference-Routing.json": "Studies two-terminal extraction by separate vertices and gives the four-regular block chain with exponentially weak routing."
+  },
+  "evidence": {
+    "projects/Entanglement-Valence-Threshold.json": "https://github.com/GoGoKo699/Entanglement-Valence-Threshold/blob/8f460c0879cafc69a815182e633bdb2f0fb77aca/README.md#L5-L9",
+    "projects/Quantum-Phase-Reference-Routing.json": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Routing/blob/e06a13a688ccee0faa5425c2a9f60dc62075fe84/README.md#L17-L21"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Entanglement-Valence-Threshold/blob/8f460c0879cafc69a815182e633bdb2f0fb77aca/README.md": [

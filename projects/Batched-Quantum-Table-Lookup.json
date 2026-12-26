@@ -20,5 +20,17 @@
     "table compilation"
   ],
   "release": "https://github.com/GoGoKo699/Batched-Quantum-Table-Lookup/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Batched-Quantum-Table-Lookup/blob/30aac650afcfc43785af8bc5b942c4adf16c59e6/README.md"
+  "readme": "https://github.com/GoGoKo699/Batched-Quantum-Table-Lookup/blob/30aac650afcfc43785af8bc5b942c4adf16c59e6/README.md",
+  "aliases": [
+    "coherent lookup",
+    "quantum ROM"
+  ],
+  "scope": {
+    "text": "For a batch of about √N coherent addresses, exact lookup in a known N-bit table uses at most order N^(3/4) T gates up to logarithmic factors.",
+    "evidence": "https://github.com/GoGoKo699/Batched-Quantum-Table-Lookup/blob/30aac650afcfc43785af8bc5b942c4adf16c59e6/README.md#L3-L9"
+  },
+  "open_question": {
+    "text": "What is the optimal simultaneous T count for K quantum addresses querying a dense N-bit table?",
+    "evidence": "https://github.com/GoGoKo699/Batched-Quantum-Table-Lookup/blob/30aac650afcfc43785af8bc5b942c4adf16c59e6/README.md#L24-L28"
+  }
 }

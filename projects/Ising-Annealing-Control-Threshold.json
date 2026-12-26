@@ -19,5 +19,13 @@
     "sweep time"
   ],
   "release": "https://github.com/GoGoKo699/Ising-Annealing-Control-Threshold/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Ising-Annealing-Control-Threshold/blob/6915f1b0f2d07ffcf11cafb3963bc146d3e15eda/README.md"
+  "readme": "https://github.com/GoGoKo699/Ising-Annealing-Control-Threshold/blob/6915f1b0f2d07ffcf11cafb3963bc146d3e15eda/README.md",
+  "aliases": [
+    "pinned spin",
+    "transverse field"
+  ],
+  "scope": {
+    "text": "For ferromagnetic chains with bonds between 1 and 2, a transverse-field contrast of two suffices for linear-time preparation, while smaller fixed contrasts can require exponential time.",
+    "evidence": "https://github.com/GoGoKo699/Ising-Annealing-Control-Threshold/blob/6915f1b0f2d07ffcf11cafb3963bc146d3e15eda/README.md#L3-L7"
+  }
 }

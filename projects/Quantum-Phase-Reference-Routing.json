@@ -24,7 +24,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Routing/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Routing/blob/e06a13a688ccee0faa5425c2a9f60dc62075fe84/README.md",
+  "aliases": [
+    "entanglement routing"
+  ],
+  "open_question": {
+    "text": "For two distinct same-color terminals on random simple four-regular bipartite graphs, does the optimal Bell extraction probability stay bounded away from zero?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Routing/blob/e06a13a688ccee0faa5425c2a9f60dc62075fe84/README.md#L17-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Entanglement-Valence-Threshold.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Routing/blob/e06a13a688ccee0faa5425c2a9f60dc62075fe84/README.md#L21-L21"
+    }
+  ],
+  "referenced_by": [
+    "projects/Entanglement-Valence-Threshold.json"
+  ],
   "sisters": "sisters/phase-reference-routing-and-entanglement-valence.json",
+  "joint_result": {
+    "text": "Studies two-terminal extraction by separate vertices and gives the four-regular block chain with exponentially weak routing.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Routing/blob/e06a13a688ccee0faa5425c2a9f60dc62075fe84/README.md#L17-L21"
+  },
   "map": [
     "map/symmetry-information.json"
   ]

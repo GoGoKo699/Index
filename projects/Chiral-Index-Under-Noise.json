@@ -22,5 +22,13 @@
     "singular gap"
   ],
   "release": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/58c439e7d83e92612cfbb4ece8150022f787a98b/README.md"
+  "readme": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/58c439e7d83e92612cfbb4ece8150022f787a98b/README.md",
+  "aliases": [
+    "GNVW index",
+    "quantum cellular automata"
+  ],
+  "scope": {
+    "text": "A local rank test recovers the one-dimensional quantum cellular automaton index with unknown invertible preparation and readout noise, even for an entanglement-breaking measured channel.",
+    "evidence": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/58c439e7d83e92612cfbb4ece8150022f787a98b/README.md#L3-L5"
+  }
 }

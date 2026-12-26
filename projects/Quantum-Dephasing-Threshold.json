@@ -22,5 +22,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Dephasing-Threshold/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Dephasing-Threshold/blob/ffb22dac2dd43df5160206134a6806a2ad58f20d/README.md",
-  "sisters": "sisters/reflection-field.json"
+  "aliases": [
+    "dephasing environment"
+  ],
+  "open_question": {
+    "text": "What is the optimal joint dependence on simulation time and error tolerance of the worst-case serial reflection query count for binary dephasing processes?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Dephasing-Threshold/blob/ffb22dac2dd43df5160206134a6806a2ad58f20d/README.md#L79-L79"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Environment-Fast-Forwarding.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Dephasing-Threshold/blob/ffb22dac2dd43df5160206134a6806a2ad58f20d/README.md#L32-L32"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Environment-Fast-Forwarding.json"
+  ],
+  "sisters": "sisters/reflection-field.json",
+  "joint_result": {
+    "text": "The reduced-system threshold supplies the reflection-word geometry and branching parity construction.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Dephasing-Threshold/blob/ffb22dac2dd43df5160206134a6806a2ad58f20d/README.md#L30-L34"
+  }
 }

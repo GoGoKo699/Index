@@ -23,6 +23,23 @@
   ],
   "release": "https://github.com/GoGoKo699/Qutrit-Environment-Memory/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Qutrit-Environment-Memory/blob/933b1de35cfb5e59a04d1d549a5eb2f3bd73e98e/README.md",
+  "aliases": [
+    "environment assisted recovery"
+  ],
+  "scope": {
+    "text": "With two antisymmetric qutrit Werner–Holevo channel uses, storing the first environment and measuring both together enables exact full-space recovery with optimal probability 3/4.",
+    "evidence": "https://github.com/GoGoKo699/Qutrit-Environment-Memory/blob/933b1de35cfb5e59a04d1d549a5eb2f3bd73e98e/README.md#L3-L5"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Tetrahedral-Environment-Erasure.json",
+      "evidence": "https://github.com/GoGoKo699/Qutrit-Environment-Memory/blob/933b1de35cfb5e59a04d1d549a5eb2f3bd73e98e/README.md#L22-L22"
+    }
+  ],
+  "referenced_by": [
+    "projects/Tetrahedral-Environment-Erasure.json"
+  ],
   "map": [
     "map/collective-processing.json"
   ]

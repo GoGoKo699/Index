@@ -24,6 +24,14 @@
   ],
   "release": "https://github.com/GoGoKo699/Collective-Homodyne-Metrology/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Collective-Homodyne-Metrology/blob/b4cb53f45f4e0598b43d52cd54cc3aec5521fba8/README.md",
+  "aliases": [
+    "continuous monitoring",
+    "frequency sensing"
+  ],
+  "scope": {
+    "text": "One balanced homodyne mode retains Heisenberg scaling under independent amplitude damping with ideal zero-delay feedback and fast recovery.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Homodyne-Metrology/blob/b4cb53f45f4e0598b43d52cd54cc3aec5521fba8/README.md#L3-L7"
+  },
   "map": [
     "map/noise-diagnostics.json"
   ]

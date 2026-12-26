@@ -20,5 +20,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md",
-  "sisters": "sisters/two-port-counting.json"
+  "aliases": [
+    "marked set size"
+  ],
+  "open_question": {
+    "text": "For one intact layer of simultaneous queries, what is the optimal coefficient of the √n excess over n/2 calls for exact Hamming weight at fixed success above one half?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L30-L41"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Parallel-Marked-Set.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L28-L28"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Parallel-Marked-Set.json"
+  ],
+  "sisters": "sisters/two-port-counting.json",
+  "joint_result": {
+    "text": "Optimal worst-case success tends to 0.771137464 for Hamming weight and 0.761566885 for the full string.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L28-L28"
+  }
 }

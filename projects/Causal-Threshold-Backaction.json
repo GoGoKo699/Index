@@ -17,5 +17,13 @@
     "measurement backaction"
   ],
   "release": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/6040a0afbaf3a36eab42dd5797c3876e024a9bac/README.md"
+  "readme": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/6040a0afbaf3a36eab42dd5797c3876e024a9bac/README.md",
+  "aliases": [
+    "collective charge",
+    "measurement disturbance"
+  ],
+  "scope": {
+    "text": "For a causal occupation threshold detector that preserves every definite-charge sector, the optimal entropy cost equals coarse-charge entropy up to universal additive constants.",
+    "evidence": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/6040a0afbaf3a36eab42dd5797c3876e024a9bac/README.md#L5-L20"
+  }
 }

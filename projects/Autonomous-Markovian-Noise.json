@@ -26,6 +26,21 @@
   ],
   "release": "https://github.com/GoGoKo699/Autonomous-Markovian-Noise/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Autonomous-Markovian-Noise/blob/3d743d7a740fff773b9b95a4bbc4f3a2afcc3785/README.md",
+  "aliases": [
+    "dephasing simulator",
+    "finite bath"
+  ],
+  "scope": {
+    "text": "An autonomous closed bath simulates qubit dephasing over one inverse-rate horizon with logarithmic memory as the allowed intervention count grows.",
+    "evidence": "https://github.com/GoGoKo699/Autonomous-Markovian-Noise/blob/3d743d7a740fff773b9b95a4bbc4f3a2afcc3785/README.md#L3-L17"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Markovian-Resolution-Limit.json",
+      "evidence": "https://github.com/GoGoKo699/Autonomous-Markovian-Noise/blob/3d743d7a740fff773b9b95a4bbc4f3a2afcc3785/README.md#L43-L43"
+    }
+  ],
   "map": [
     "map/composition-reuse.json"
   ]

@@ -1,9 +1,16 @@
 {
   "topic": "Hopf geometry, gradient records and frame compilation",
+  "shared": "A Hopf tree describes a pure state, its coordinate tangents and the frame used to read derivatives.",
+  "boundary": "Preparing one state, estimating all classical derivatives and coherently synthesizing every frame column have different error criteria and costs.",
   "members": {
-    "projects/Hopf-ansatz.json": "Geometric state-preparation ansatz",
-    "projects/Hopf-Frame-Compilation.json": "Compilation of prescribed differential frames",
-    "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records"
+    "projects/Hopf-ansatz.json": "Constructs real and complex charts with an amplitude-to-angle inverse, diagonal metric and preparable normalized tangents.",
+    "projects/Hopf-Frame-Compilation.json": "Compiles entire real or phase-dressed complex magnitude frames at operator error 1/64 with sublogarithmic T-depth and no measurements.",
+    "projects/Hopf-QBP.json": "Inverts the addressed tangent frame to reuse each global magnitude outcome across coordinates, with a separate leaf record for phase derivatives."
+  },
+  "evidence": {
+    "projects/Hopf-ansatz.json": "https://github.com/GoGoKo699/Hopf-ansatz/blob/e118a7cd7b4e7f84d3aa569259e261dfff2ecc14/README.md#L3-L13",
+    "projects/Hopf-Frame-Compilation.json": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/9fb3ae1c823209bbd30a1503298771cd3b260585/README.md#L7-L16",
+    "projects/Hopf-QBP.json": "https://github.com/GoGoKo699/Hopf-QBP/blob/bcc7333c94cd6bd5f1c4abeb559594b7777b6b0b/README.md#L3-L7"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Hopf-ansatz/blob/e118a7cd7b4e7f84d3aa569259e261dfff2ecc14/README.md": [

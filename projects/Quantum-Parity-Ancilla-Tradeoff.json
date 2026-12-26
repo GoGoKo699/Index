@@ -23,6 +23,23 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Parity-Ancilla-Tradeoff/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Parity-Ancilla-Tradeoff/blob/cc4d5ebe1994c5ecb2d14879fee096b13603ee6e/README.md",
+  "aliases": [
+    "nondestructive parity"
+  ],
+  "scope": {
+    "text": "On a nearest-neighbor line, depth scales as one plus the longest data-only run for parity measurement preserving the projected quantum state.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Ancilla-Tradeoff/blob/cc4d5ebe1994c5ecb2d14879fee096b13603ee6e/README.md#L3-L9"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Logical-Y-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Ancilla-Tradeoff/blob/cc4d5ebe1994c5ecb2d14879fee096b13603ee6e/README.md#L18-L18"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Logical-Y-Readout.json"
+  ],
   "map": [
     "map/physical-realization.json"
   ]

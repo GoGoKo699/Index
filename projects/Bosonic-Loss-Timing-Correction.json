@@ -22,5 +22,13 @@
     "photon number"
   ],
   "release": "https://github.com/GoGoKo699/Bosonic-Loss-Timing-Correction/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Bosonic-Loss-Timing-Correction/blob/a4abec5a7376b77a808293c7fb24b9fa6ea6301c/README.md"
+  "readme": "https://github.com/GoGoKo699/Bosonic-Loss-Timing-Correction/blob/a4abec5a7376b77a808293c7fb24b9fa6ea6301c/README.md",
+  "aliases": [
+    "jump time",
+    "photon loss"
+  ],
+  "scope": {
+    "text": "With equal loss and hidden jump time in a two-mode Kerr memory, quartic one-loss suppression requires eight photons with only the count and four with the lost mode identified.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Loss-Timing-Correction/blob/a4abec5a7376b77a808293c7fb24b9fa6ea6301c/README.md#L3-L7"
+  }
 }

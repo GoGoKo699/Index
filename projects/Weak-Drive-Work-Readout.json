@@ -22,5 +22,16 @@
     "specimen count"
   ],
   "release": "https://github.com/GoGoKo699/Weak-Drive-Work-Readout/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Weak-Drive-Work-Readout/blob/1da4633a969f2f9951cd6d9f3d451c955ba3ce15/README.md"
+  "readme": "https://github.com/GoGoKo699/Weak-Drive-Work-Readout/blob/1da4633a969f2f9951cd6d9f3d451c955ba3ce15/README.md",
+  "aliases": [
+    "two point measurement"
+  ],
+  "scope": {
+    "text": "A collective measurement on identical qubit preparations gives exact energy marginals for every input and the two-point law on energy-diagonal states.",
+    "evidence": "https://github.com/GoGoKo699/Weak-Drive-Work-Readout/blob/1da4633a969f2f9951cd6d9f3d451c955ba3ce15/README.md#L3-L7"
+  },
+  "open_question": {
+    "text": "What closed form gives the common limiting product of flip probability and minimum copy count for work and energy-pair readout under weak cyclic drives?",
+    "evidence": "https://github.com/GoGoKo699/Weak-Drive-Work-Readout/blob/1da4633a969f2f9951cd6d9f3d451c955ba3ce15/README.md#L7-L17"
+  }
 }

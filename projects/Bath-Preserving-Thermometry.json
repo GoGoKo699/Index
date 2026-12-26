@@ -21,5 +21,13 @@
     "relative entropy"
   ],
   "release": "https://github.com/GoGoKo699/Bath-Preserving-Thermometry/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Bath-Preserving-Thermometry/blob/a845fe2dd04abd00a2035f980a10de267c829f52/README.md"
+  "readme": "https://github.com/GoGoKo699/Bath-Preserving-Thermometry/blob/a845fe2dd04abd00a2035f980a10de267c829f52/README.md",
+  "aliases": [
+    "temperature estimation",
+    "weak contacts"
+  ],
+  "scope": {
+    "text": "At the calibrated temperature, sequential weak contacts retain a finite information fraction while returning the spin sample, whereas the fraction vanishes in one parallel round.",
+    "evidence": "https://github.com/GoGoKo699/Bath-Preserving-Thermometry/blob/a845fe2dd04abd00a2035f980a10de267c829f52/README.md#L3-L5"
+  }
 }

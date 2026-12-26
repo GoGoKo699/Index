@@ -1,8 +1,14 @@
 {
   "topic": "Noise control and temporal resolution",
+  "shared": "A collision sensor estimates frequency over a fixed identifiable band with a shared unknown transverse noise direction.",
+  "boundary": "Changing coupling at cell boundaries and controlling the probe inside cells are separate resources. Frequency aliases restrict the band.",
   "members": {
-    "projects/Markovian-Resolution-Limit.json": "Operational resolution of Markovian dynamics",
-    "projects/Noise-Rate-Activated-Sensing.json": "Noise-rate control for sensing"
+    "projects/Markovian-Resolution-Limit.json": "With fixed coupling, cell duration h and n cells, proves worst-case squared risk of order 1/(h²(n + m²)) with at most m interior contacts and at most n − 1 contacts overall.",
+    "projects/Noise-Rate-Activated-Sensing.json": "For boundary-only controls, shows that two suitable positive couplings improve optimal global risk from order 1/n at either fixed choice to order 1/n²."
+  },
+  "evidence": {
+    "projects/Markovian-Resolution-Limit.json": "https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/70752f3c606d7acc63ce8a83a3a3ad9a0099b8c4/README.md#L88-L88",
+    "projects/Noise-Rate-Activated-Sensing.json": "https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/a46faa43faff046217d587a5248c27419294433e/README.md#L15-L23"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/70752f3c606d7acc63ce8a83a3a3ad9a0099b8c4/README.md": [

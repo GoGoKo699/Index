@@ -21,5 +21,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Training-Contamination/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md",
-  "sisters": "sisters/classification-reflection.json"
+  "aliases": [
+    "quantum classifiers"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Collective-Quantum-Programming.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md#L82-L82"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Classification-Rank-Limits.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md#L82-L82"
+    }
+  ],
+  "referenced_by": [
+    "projects/Collective-Quantum-Programming.json",
+    "projects/Quantum-Classification-Rank-Limits.json"
+  ],
+  "sisters": "sisters/classification-reflection.json",
+  "joint_result": {
+    "text": "Analyzes recognition from contaminated training and quantifies the quadratic response of balanced recognition cost to weak contamination.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md#L80-L90"
+  }
 }

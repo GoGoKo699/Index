@@ -19,5 +19,13 @@
     "success probability"
   ],
   "release": "https://github.com/GoGoKo699/Entanglement-Swapping-Horizon/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Entanglement-Swapping-Horizon/blob/b8ee7ba65d0b7ece730dfb0c5c8bc5473bb04ee9/README.md"
+  "readme": "https://github.com/GoGoKo699/Entanglement-Swapping-Horizon/blob/b8ee7ba65d0b7ece730dfb0c5c8bc5473bb04ee9/README.md",
+  "aliases": [
+    "conditional concurrence",
+    "repeater chains"
+  ],
+  "scope": {
+    "text": "Two noisy links with equal spectrum and concurrence can differ sharply under repetition, with one admitting entangled branches at every finite length and the other failing after two links.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Swapping-Horizon/blob/b8ee7ba65d0b7ece730dfb0c5c8bc5473bb04ee9/README.md#L3-L12"
+  }
 }

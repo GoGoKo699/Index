@@ -18,5 +18,12 @@
     "orbital count"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Transport-Precision/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Transport-Precision/blob/df613145abba4986acd6a3e6e8ac7dcedd06a7d7/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Transport-Precision/blob/df613145abba4986acd6a3e6e8ac7dcedd06a7d7/README.md",
+  "aliases": [
+    "shot noise"
+  ],
+  "scope": {
+    "text": "For a noninteracting N-site chain between full and empty reservoirs with energy-independent contacts, the optimal long-time particle-count Fano factor scales as N⁻².",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transport-Precision/blob/df613145abba4986acd6a3e6e8ac7dcedd06a7d7/README.md#L3-L13"
+  }
 }

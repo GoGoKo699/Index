@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Predictive-Erasure-Memory/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Predictive-Erasure-Memory/blob/92c576bd6e8e53c7001a84e7042483070ec0e67d/README.md",
-  "sisters": "sisters/preview-reusable-erasure-memory.json"
+  "aliases": [
+    "loss of memory sites"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Memory-Record-Capacity.json",
+      "evidence": "https://github.com/GoGoKo699/Predictive-Erasure-Memory/blob/92c576bd6e8e53c7001a84e7042483070ec0e67d/README.md#L21-L21"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Memory-Record-Capacity.json"
+  ],
+  "sisters": "sisters/preview-reusable-erasure-memory.json",
+  "joint_result": {
+    "text": "Shows three labels suffice and are necessary on eight sites to preserve four logical qubits and replenish two zeros after any pair of losses.",
+    "evidence": "https://github.com/GoGoKo699/Predictive-Erasure-Memory/blob/92c576bd6e8e53c7001a84e7042483070ec0e67d/README.md#L19-L25"
+  }
 }

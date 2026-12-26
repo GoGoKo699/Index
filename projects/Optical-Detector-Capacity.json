@@ -20,7 +20,25 @@
   ],
   "release": "https://github.com/GoGoKo699/Optical-Detector-Capacity/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Optical-Detector-Capacity/blob/4184abe539bfaa6f8f73086d5fd5a5992efad2ae/README.md",
+  "aliases": [
+    "environment monitoring"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Partial-Monitoring-Capacity.json",
+      "evidence": "https://github.com/GoGoKo699/Optical-Detector-Capacity/blob/4184abe539bfaa6f8f73086d5fd5a5992efad2ae/README.md#L3-L3"
+    }
+  ],
+  "referenced_by": [
+    "projects/Monitored-Loss-Capacity-Plateau.json",
+    "projects/Partial-Monitoring-Capacity.json"
+  ],
   "sisters": "sisters/partial-monitoring.json",
+  "joint_result": {
+    "text": "Quantifies how detector block width and prepared reference photons jointly determine the number-conserving detector rate up to bounded additive error.",
+    "evidence": "https://github.com/GoGoKo699/Optical-Detector-Capacity/blob/4184abe539bfaa6f8f73086d5fd5a5992efad2ae/README.md#L57-L66"
+  },
   "map": [
     "map/collective-processing.json"
   ]

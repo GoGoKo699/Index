@@ -1,8 +1,14 @@
 {
   "topic": "Drive thresholds for reading two loop axes",
+  "shared": "Two triangles linked by one edge encode the relative axis of loop rotations with fixed individual spectra.",
+  "boundary": "A frame-stable photon window and a driven single-walker site measurement access the mixed trace under different resource constraints.",
   "members": {
-    "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks",
-    "projects/Quantum-Holonomy-Readout.json": "Photonic readout of non-Abelian loop relations"
+    "projects/Quantum-Flux-Observability.json": "A sitewise drive of rescaled peak π attains the clean inverse-eighth-power shot law for site-only readout.",
+    "projects/Quantum-Holonomy-Readout.json": "The photon model requires exactly eight photons in one stable window for the two linked triangles and supplies the mixed-loop observable."
+  },
+  "evidence": {
+    "projects/Quantum-Flux-Observability.json": "https://github.com/GoGoKo699/Quantum-Flux-Observability/blob/88bb1d0f954af38544eeea67be53e771c924f20e/README.md#L26-L28",
+    "projects/Quantum-Holonomy-Readout.json": "https://github.com/GoGoKo699/Quantum-Holonomy-Readout/blob/f7f0d9447ffc3bfa73019c588d8b916589523c86/README.md#L3-L18"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Flux-Observability/blob/88bb1d0f954af38544eeea67be53e771c924f20e/README.md": [

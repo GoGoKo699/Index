@@ -20,5 +20,13 @@
     "peak occupation"
   ],
   "release": "https://github.com/GoGoKo699/Leakage-Limited-Gate-Speed/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Leakage-Limited-Gate-Speed/blob/b2391e278d1a8df668b31e7df8efef64d562face/README.md"
+  "readme": "https://github.com/GoGoKo699/Leakage-Limited-Gate-Speed/blob/b2391e278d1a8df668b31e7df8efef64d562face/README.md",
+  "aliases": [
+    "auxiliary levels",
+    "CZ gate"
+  ],
+  "scope": {
+    "text": "Bounds the minimum duration of a controlled-Z gate with exact return and a cap on the total auxiliary population for every input throughout the gate.",
+    "evidence": "https://github.com/GoGoKo699/Leakage-Limited-Gate-Speed/blob/b2391e278d1a8df668b31e7df8efef64d562face/README.md#L3-L5"
+  }
 }

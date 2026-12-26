@@ -21,6 +21,14 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Detector-Memory/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Detector-Memory/blob/0b624ed09ce176618bc52d15f069eb54daea35c9/README.md",
+  "aliases": [
+    "Pauli calibration",
+    "retained ancilla"
+  ],
+  "scope": {
+    "text": "Bounds the coherent memory needed to calibrate a destructive detector that chooses a random Pauli setting on every use and reveals it only after consuming the probe.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detector-Memory/blob/0b624ed09ce176618bc52d15f069eb54daea35c9/README.md#L3-L5"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

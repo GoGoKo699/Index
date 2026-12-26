@@ -20,5 +20,14 @@
     "static-nuisance-phase"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Illumination-Feedback/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Illumination-Feedback/blob/2b47472b7930168b5aab53f040c6730a4bbb4cf9/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Illumination-Feedback/blob/2b47472b7930168b5aab53f040c6730a4bbb4cf9/README.md",
+  "aliases": [
+    "phase update",
+    "pilot calibration",
+    "target detection"
+  ],
+  "scope": {
+    "text": "For an unknown fixed return phase, a one-output optical parametric amplifier with one classical phase update beats the phase-informed classical error exponent in the specified regime even counting all pilots.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Feedback/blob/2b47472b7930168b5aab53f040c6730a4bbb4cf9/README.md#L3-L16"
+  }
 }

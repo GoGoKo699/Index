@@ -17,5 +17,12 @@
     "record correlations"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Records-Coherence/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Records-Coherence/blob/7d87b05b305467b18d0030b1c8f8e7ee8bc1ed3e/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Records-Coherence/blob/7d87b05b305467b18d0030b1c8f8e7ee8bc1ed3e/README.md",
+  "aliases": [
+    "fringe visibility"
+  ],
+  "scope": {
+    "text": "With fixed positive total correlation budget and fixed per-alternative decoding error below half, optimal unconditioned visibility decays as the inverse square root of the fragment count.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Records-Coherence/blob/7d87b05b305467b18d0030b1c8f8e7ee8bc1ed3e/README.md#L7-L14"
+  }
 }

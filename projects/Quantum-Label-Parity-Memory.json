@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Label-Parity-Memory/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Label-Parity-Memory/blob/ca490394d8680dd7ad8438d48970cabb5536a06d/README.md",
-  "sisters": "sisters/qutrit-parity-with-one-carried-qubit.json"
+  "aliases": [
+    "quantum parity readout"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Werner-Parity-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Label-Parity-Memory/blob/ca490394d8680dd7ad8438d48970cabb5536a06d/README.md#L17-L17"
+    }
+  ],
+  "referenced_by": [
+    "projects/Werner-Parity-Readout.json"
+  ],
+  "sisters": "sisters/qutrit-parity-with-one-carried-qubit.json",
+  "joint_result": {
+    "text": "A finite coordinate-plane instrument raises accuracy for clean qutrits from 2/3 to 161/240.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Label-Parity-Memory/blob/ca490394d8680dd7ad8438d48970cabb5536a06d/README.md#L15-L17"
+  }
 }

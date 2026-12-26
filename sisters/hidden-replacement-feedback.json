@@ -1,8 +1,14 @@
 {
   "topic": "Separable detectors under hidden report noise",
+  "shared": "A partial-SWAP collision leaves a four-symbol detector report subject to unflagged uniform replacement.",
+  "boundary": "The separable construction gives a lower bound. The exact optimum under separability and implementation by local operations with classical communication remain open.",
   "members": {
-    "projects/Mixed-Bath-Feedback-Recovery.json": "Recovery with partial access to a mixed bath",
-    "projects/Noisy-Environment-Feedback.json": "Coherent and classical reporting of environmental errors"
+    "projects/Mixed-Bath-Feedback-Recovery.json": "Constructs four separable effects on bath and purifier with all-trial entanglement fidelity about 0.501259, above the fixed local Z/X benchmark.",
+    "projects/Noisy-Environment-Feedback.json": "Gives the exact unrestricted four-symbol optimum (6 + √8)/16 for the same biased partial-SWAP example."
+  },
+  "evidence": {
+    "projects/Mixed-Bath-Feedback-Recovery.json": "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery/blob/f41281b0f8e25fe1c307d37701a36d2343113c2b/README.md#L88-L99",
+    "projects/Noisy-Environment-Feedback.json": "https://github.com/GoGoKo699/Noisy-Environment-Feedback/blob/9f34b9e82d42f27c8f71e9d3c198c0e561246477/README.md#L14-L14"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery/blob/f41281b0f8e25fe1c307d37701a36d2343113c2b/README.md": [

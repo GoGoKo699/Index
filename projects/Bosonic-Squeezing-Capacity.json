@@ -8,5 +8,13 @@
   ],
   "focus": "How much extra oscillator energy protects quantum communication against unobserved fixed-axis squeezing noise?",
   "release": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/blob/c22e49ccbdeb0e2b371c09f0a85854c28ae5007f/README.md"
+  "readme": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/blob/c22e49ccbdeb0e2b371c09f0a85854c28ae5007f/README.md",
+  "aliases": [
+    "photon budget",
+    "random squeezing"
+  ],
+  "scope": {
+    "text": "For independent unobserved Gaussian squeezing on a known axis at fixed positive noise width, unassisted capacity grows doubly logarithmically with input energy.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/blob/c22e49ccbdeb0e2b371c09f0a85854c28ae5007f/README.md#L3-L11"
+  }
 }

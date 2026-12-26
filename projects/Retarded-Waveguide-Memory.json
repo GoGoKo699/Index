@@ -23,5 +23,12 @@
     "holding time"
   ],
   "release": "https://github.com/GoGoKo699/Retarded-Waveguide-Memory/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Retarded-Waveguide-Memory/blob/3edd94a0e2cf5633d08d4520c5dfdb7ce0557685/README.md"
+  "readme": "https://github.com/GoGoKo699/Retarded-Waveguide-Memory/blob/3edd94a0e2cf5633d08d4520c5dfdb7ce0557685/README.md",
+  "aliases": [
+    "photonic bound state"
+  ],
+  "scope": {
+    "text": "For equally spaced emitters with finite propagation delay, atom-only loading and readout convert the stored field component into mode-dependent erasure.",
+    "evidence": "https://github.com/GoGoKo699/Retarded-Waveguide-Memory/blob/3edd94a0e2cf5633d08d4520c5dfdb7ce0557685/README.md#L3-L8"
+  }
 }

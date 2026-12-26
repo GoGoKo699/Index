@@ -22,6 +22,18 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/5eeca0be91334f73e80f2a2332ab905562d3ee3b/README.md",
+  "aliases": [
+    "shared preparation",
+    "wire identification"
+  ],
+  "scope": {
+    "text": "With known visibility θ and m labeled ports, joint measurements across ports and shots recover the full wiring with error at most δ using order log(m/δ)/θ² shots.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/5eeca0be91334f73e80f2a2332ab905562d3ee3b/README.md#L3-L10"
+  },
+  "open_question": {
+    "text": "How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/5eeca0be91334f73e80f2a2332ab905562d3ee3b/README.md#L12-L14"
+  },
   "map": [
     "map/collective-processing.json"
   ]

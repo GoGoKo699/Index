@@ -19,5 +19,13 @@
     "control time"
   ],
   "release": "https://github.com/GoGoKo699/Boundary-Memory-Erasure/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Boundary-Memory-Erasure/blob/f7f5728d481c95663b99642073afd9295ec904d7/README.md"
+  "readme": "https://github.com/GoGoKo699/Boundary-Memory-Erasure/blob/f7f5728d481c95663b99642073afd9295ec904d7/README.md",
+  "aliases": [
+    "boundary control",
+    "unital operations"
+  ],
+  "scope": {
+    "text": "For a coherent chain of particles that cannot pass each other, every sequence of unital endpoint operations needs exponential time to erase the memory.",
+    "evidence": "https://github.com/GoGoKo699/Boundary-Memory-Erasure/blob/f7f5728d481c95663b99642073afd9295ec904d7/README.md#L3-L9"
+  }
 }

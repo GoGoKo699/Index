@@ -16,5 +16,13 @@
     "iid-specimens"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Bandit-Certification/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Bandit-Certification/blob/1c28f479d33cf56c1efa41918292bb77f6be271b/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Bandit-Certification/blob/1c28f479d33cf56c1efa41918292bb77f6be271b/README.md",
+  "aliases": [
+    "exploration regret",
+    "reward estimation"
+  ],
+  "scope": {
+    "text": "For a known common reward observable on quantum arms, separate spectral measurements and classical KL-UCB attain the optimal leading logarithmic regret even against joint quantum policies.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bandit-Certification/blob/1c28f479d33cf56c1efa41918292bb77f6be271b/README.md#L3-L5"
+  }
 }

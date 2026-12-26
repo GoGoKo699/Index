@@ -1,8 +1,14 @@
 {
   "topic": "Critical capacity under cyclic phase noise and weak Gaussian displacement",
+  "shared": "At linear bosonic input energy, compare weak Gaussian displacement alone with displacement after a growing cyclic phase twirl.",
+  "boundary": "Two twirled channels may agree on photon-number transitions while the environment distinguishes different histories of the same net shift.",
   "members": {
-    "projects/Bosonic-Noise-Dimension.json": "How does fine-scale displacement-noise geometry determine an oscillator's unassisted quantum rate under a mean-photon budget?",
-    "projects/Discrete-Phase-Loss-Capacity.json": "Assisted and unassisted capacities under cyclic phase noise and loss"
+    "projects/Bosonic-Noise-Dimension.json": "Provides the logarithmically growing displacement-only baseline against the finite limit with cyclic phase noise.",
+    "projects/Discrete-Phase-Loss-Capacity.json": "Derives a limiting capacity with displacement variance of order 1/J that accounts for information retained within each net shift."
+  },
+  "evidence": {
+    "projects/Bosonic-Noise-Dimension.json": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md#L57-L59",
+    "projects/Discrete-Phase-Loss-Capacity.json": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md#L55-L59"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md": [

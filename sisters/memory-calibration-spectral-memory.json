@@ -1,9 +1,16 @@
 {
   "topic": "Calibration and spectral memory under commuting and noncommuting collective noise",
+  "shared": "A calibration message describes an unknown binary spin coupling profile before storage for a fixed positive time.",
+  "boundary": "A budget of b bits per spin gives the same vanishing-error rate min(b,1) for collective Z and X/Z noise. Exact finite codes can require different messages.",
   "members": {
-    "projects/Inhomogeneous-Collective-Memory.json": "Passive common-field storage with class-wise rotations and endpoint recovery",
-    "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
-    "projects/Quantum-Spectral-Memory.json": "Finite-time spectral occupancy, reversible encoders and matched commuting calibration"
+    "projects/Inhomogeneous-Collective-Memory.json": "For two balanced six-spin assignments differing by a swap, shows how adding X noise forces the encoder to distinguish profiles to preserve two exact qubits.",
+    "projects/Quantum-Memory-Calibration.json": "For one exact qubit over all six-spin profiles with couplings 1 and √2, gives minimum message counts of three for Z and eight for X/Z.",
+    "projects/Quantum-Spectral-Memory.json": "Uses a Schur comparison to bound the storage rate under a transcript describing the unknown binary profile."
+  },
+  "evidence": {
+    "projects/Inhomogeneous-Collective-Memory.json": "https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory/blob/fc6241f2c7e682fac486617b4ce02e75c2f43138/README.md#L11-L11",
+    "projects/Quantum-Memory-Calibration.json": "https://github.com/GoGoKo699/Quantum-Memory-Calibration/blob/5ac96ffd0d7a3d5ac96195d9b74f53f022b1a468/README.md#L54-L54",
+    "projects/Quantum-Spectral-Memory.json": "https://github.com/GoGoKo699/Quantum-Spectral-Memory/blob/39401e5fb03361525970b2e4c6ce5a2f863bbcf2/README.md#L88-L90"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory/blob/fc6241f2c7e682fac486617b4ce02e75c2f43138/README.md": [

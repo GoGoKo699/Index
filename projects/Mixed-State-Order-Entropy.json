@@ -21,5 +21,17 @@
     "retained entropy"
   ],
   "release": "https://github.com/GoGoKo699/Mixed-State-Order-Entropy/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Mixed-State-Order-Entropy/blob/90bb72f1b9b63673b089ce54c6aee4a9dfbe82d0/README.md"
+  "readme": "https://github.com/GoGoKo699/Mixed-State-Order-Entropy/blob/90bb72f1b9b63673b089ce54c6aee4a9dfbe82d0/README.md",
+  "aliases": [
+    "causal volume",
+    "shared randomness"
+  ],
+  "scope": {
+    "text": "Bounds the entropy retained by strongly symmetric spin states with global fidelity order under local preparation and quantifies how much independent apparatus randomness can be replaced by a common seed.",
+    "evidence": "https://github.com/GoGoKo699/Mixed-State-Order-Entropy/blob/90bb72f1b9b63673b089ce54c6aee4a9dfbe82d0/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "At fixed imperfect pair fidelity, what is the leading coefficient of the logarithmic shared-seed budget for local preparation of strongly symmetric states?",
+    "evidence": "https://github.com/GoGoKo699/Mixed-State-Order-Entropy/blob/90bb72f1b9b63673b089ce54c6aee4a9dfbe82d0/README.md#L27-L43"
+  }
 }

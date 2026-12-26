@@ -24,7 +24,32 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md",
+  "aliases": [
+    "Brownian drift",
+    "phase diffusion",
+    "phase resets",
+    "random phase drift"
+  ],
+  "open_question": {
+    "text": "How large a block of carriers is needed to estimate phase-drift redundancy 1 − Q to prescribed relative accuracy for stationary independent increments?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md#L13-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Timestamped-Entanglement.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md#L23-L23"
+    }
+  ],
+  "referenced_by": [
+    "projects/Laser-von-Neumann-Entropy.json",
+    "projects/Quantum-Timestamped-Entanglement.json"
+  ],
   "sisters": "sisters/phase-drift-timestamped-entanglement.json",
+  "joint_result": {
+    "text": "Constructs smooth phase laws identical on any 2r + 1 selected carriers whose first distinguishable harmonic appears with 2r + 2 carriers.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md#L7-L11"
+  },
   "map": [
     "map/noise-diagnostics.json"
   ]

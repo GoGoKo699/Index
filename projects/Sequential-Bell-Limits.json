@@ -19,5 +19,16 @@
     "source repetitions"
   ],
   "release": "https://github.com/GoGoKo699/Sequential-Bell-Limits/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Sequential-Bell-Limits/blob/bd0319d4c3e07393af8ff98577aa3e2365d6f0e8/README.md"
+  "readme": "https://github.com/GoGoKo699/Sequential-Bell-Limits/blob/bd0319d4c3e07393af8ff98577aa3e2365d6f0e8/README.md",
+  "aliases": [
+    "CHSH sharing"
+  ],
+  "scope": {
+    "text": "With fresh uniform settings and every trial retained, the weakest CHSH violation among successive observers decays exponentially with their number.",
+    "evidence": "https://github.com/GoGoKo699/Sequential-Bell-Limits/blob/bd0319d4c3e07393af8ff98577aa3e2365d6f0e8/README.md#L3-L7"
+  },
+  "open_question": {
+    "text": "What polynomial correction accompanies the exponential base 1/2 in the optimal common CHSH gap for sequential quantum observers?",
+    "evidence": "https://github.com/GoGoKo699/Sequential-Bell-Limits/blob/bd0319d4c3e07393af8ff98577aa3e2365d6f0e8/README.md#L19-L22"
+  }
 }

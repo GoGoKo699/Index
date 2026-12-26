@@ -20,5 +20,13 @@
     "thermal-baths"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Clock-Thermal-Reset/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Clock-Thermal-Reset/blob/46b39e2bc0eb0afc88e2593d5b1cba514bb289a4/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Clock-Thermal-Reset/blob/46b39e2bc0eb0afc88e2593d5b1cba514bb289a4/README.md",
+  "aliases": [
+    "thermal recycling",
+    "tick fluctuations"
+  ],
+  "scope": {
+    "text": "Adds two thermal recycling levels to a complete-reset clock and bounds its mean period and signed-count variance while retaining reverse transitions and finite waiting times.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Thermal-Reset/blob/46b39e2bc0eb0afc88e2593d5b1cba514bb289a4/README.md#L3-L5"
+  }
 }

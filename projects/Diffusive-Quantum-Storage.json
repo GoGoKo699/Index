@@ -9,5 +9,18 @@
   ],
   "focus": "How much quantum information survives finite-time unobserved local random swaps on a path without interventions?",
   "release": "https://github.com/GoGoKo699/Diffusive-Quantum-Storage/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Diffusive-Quantum-Storage/blob/f6feda65d8ffc4a6e5c3ebcbd73698a74102e6ce/README.md"
+  "readme": "https://github.com/GoGoKo699/Diffusive-Quantum-Storage/blob/f6feda65d8ffc4a6e5c3ebcbd73698a74102e6ce/README.md",
+  "aliases": [
+    "adjacent transpositions",
+    "local swaps",
+    "particle label loss"
+  ],
+  "scope": {
+    "text": "Under unrecorded adjacent random swaps with no intervention, an endpoint code stores at least order √N logical qubits on an N-site path when γt = N at fixed small error.",
+    "evidence": "https://github.com/GoGoKo699/Diffusive-Quantum-Storage/blob/f6feda65d8ffc4a6e5c3ebcbd73698a74102e6ce/README.md#L5-L20"
+  },
+  "open_question": {
+    "text": "At fixed error, how many logical qubits can be stored optimally at intermediate times under unobserved adjacent random swaps on a path?",
+    "evidence": "https://github.com/GoGoKo699/Diffusive-Quantum-Storage/blob/f6feda65d8ffc4a6e5c3ebcbd73698a74102e6ce/README.md#L15-L24"
+  }
 }

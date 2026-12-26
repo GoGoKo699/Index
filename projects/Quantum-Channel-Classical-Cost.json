@@ -20,5 +20,13 @@
     "worst-case classical alphabet"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Channel-Classical-Cost/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Channel-Classical-Cost/blob/5e3003993527277b8467fb84c1e6e3d8b6a8e565/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Channel-Classical-Cost/blob/5e3003993527277b8467fb84c1e6e3d8b6a8e565/README.md",
+  "aliases": [
+    "classical simulation",
+    "entanglement breaking"
+  ],
+  "scope": {
+    "text": "For joint readout with an unknown receiver-side system, exact generic classical simulation of a qubit channel has a finite message alphabet exactly when it has no pure output or breaks entanglement.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Classical-Cost/blob/5e3003993527277b8467fb84c1e6e3d8b6a8e565/README.md#L3-L5"
+  }
 }

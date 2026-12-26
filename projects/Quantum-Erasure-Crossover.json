@@ -19,6 +19,18 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/2c6e6c19f72173a89a70dd72072bbf06765293c0/README.md",
+  "aliases": [
+    "Bell test",
+    "flagged loss"
+  ],
+  "scope": {
+    "text": "With one logical qubit, independent erasures and only the receiver informed of surviving positions, the best asymptotic Bell fidelity is 75% when each carrier survives with probability one half.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/2c6e6c19f72173a89a70dd72072bbf06765293c0/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "For one logical qubit with independent survival probability 1/2 + c/√n and flagged survivor positions, what is the exact asymptotic Bell fidelity curve at fixed positive c?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/2c6e6c19f72173a89a70dd72072bbf06765293c0/README.md#L29-L29"
+  },
   "map": [
     "map/composition-reuse.json"
   ]

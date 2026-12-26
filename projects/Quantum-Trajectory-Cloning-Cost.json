@@ -20,5 +20,16 @@
     "unconditional trace error"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Trajectory-Cloning-Cost/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Trajectory-Cloning-Cost/blob/94798b20a91637dbbed6ddfb0b9d0dd92560040e/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Trajectory-Cloning-Cost/blob/94798b20a91637dbbed6ddfb0b9d0dd92560040e/README.md",
+  "aliases": [
+    "conditional outputs"
+  ],
+  "scope": {
+    "text": "For any full-support distribution on M labels, repeating a label reproduces the exact two-copy conditional output and trajectory probabilities with M + 1 expected source copies.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trajectory-Cloning-Cost/blob/94798b20a91637dbbed6ddfb0b9d0dd92560040e/README.md#L3-L9"
+  },
+  "open_question": {
+    "text": "Can a linear versus square-root copy separation be proved for reproducing two conditional trajectory outputs when the assignment of probabilities to labels is hidden versus known?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trajectory-Cloning-Cost/blob/94798b20a91637dbbed6ddfb0b9d0dd92560040e/README.md#L3-L9"
+  }
 }

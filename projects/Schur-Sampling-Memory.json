@@ -19,6 +19,17 @@
   ],
   "release": "https://github.com/GoGoKo699/Schur-Sampling-Memory/releases/tag/v1.0.0",
   "readme": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/361c1c1ffe32421538b000da76c01364b7491850/README.md",
+  "aliases": [
+    "total spin"
+  ],
+  "scope": {
+    "text": "For n qubits arriving in two balanced batches, total-spin tolerance w reduces required coherent levels to order n/(w+1)² with a floor of one.",
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/361c1c1ffe32421538b000da76c01364b7491850/README.md#L3-L7"
+  },
+  "open_question": {
+    "text": "How many coherent levels are necessary and sufficient for site-by-site Schur sampling at a growing intermediate tolerance?",
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/361c1c1ffe32421538b000da76c01364b7491850/README.md#L19-L26"
+  },
   "map": [
     "map/quantum-access.json"
   ]

@@ -1,8 +1,14 @@
 {
   "topic": "Coherent width and initial purity",
+  "shared": "The weight-one Pauli detection task allows worst-case error one third at retained coefficient 1/2.",
+  "boundary": "A fresh-probe protocol can use resets and classical records. In the closed processor, protected registers and records consume the original purity budget.",
   "members": {
-    "projects/Pauli-Learning-Memory-Thresholds.json": "Memory thresholds for Pauli-channel learning",
-    "projects/Quantum-Learning-Without-Resets.json": "Purity-limited channel detection"
+    "projects/Pauli-Learning-Memory-Thresholds.json": "Derives the correlation weight versus coherent memory frontier for fresh experiments and relates the purity obstruction to physical side width.",
+    "projects/Quantum-Learning-Without-Resets.json": "Proves that without resets any finite query count requires initial entropy deficit at least 4n/3 bits, hence at least n/3 side qubits when all records count."
+  },
+  "evidence": {
+    "projects/Pauli-Learning-Memory-Thresholds.json": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/blob/3fbe052a28e46e8779eeaba9ec94278650da5fd8/README.md#L3-L5",
+    "projects/Quantum-Learning-Without-Resets.json": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/blob/f814f1e2df0b8e4a83df3b97bc1b50a0e1cd89b1/README.md#L40-L46"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/blob/3fbe052a28e46e8779eeaba9ec94278650da5fd8/README.md": [

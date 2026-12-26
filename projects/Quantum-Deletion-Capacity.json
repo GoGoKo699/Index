@@ -19,5 +19,17 @@
     "preshared entanglement"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Deletion-Capacity/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Deletion-Capacity/blob/50a8a59c6805f578df25597ce08efc575890dbfa/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Deletion-Capacity/blob/50a8a59c6805f578df25597ce08efc575890dbfa/README.md",
+  "aliases": [
+    "entanglement assistance",
+    "synchronization loss"
+  ],
+  "scope": {
+    "text": "For independent qubit deletions with ordered survivors and only final length disclosed, about half a Bell pair per bit of deletion-pattern entropy halves the leading capacity penalty at small loss.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Deletion-Capacity/blob/50a8a59c6805f578df25597ce08efc575890dbfa/README.md#L3-L11"
+  },
+  "open_question": {
+    "text": "What is the exact transmission capacity at general positive deletion probability when output length is known but deleted positions and timing labels are unavailable?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Deletion-Capacity/blob/50a8a59c6805f578df25597ce08efc575890dbfa/README.md#L85-L87"
+  }
 }

@@ -20,5 +20,13 @@
     "oracle calls"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Current-without-Equilibration/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Current-without-Equilibration/blob/98f5365e36a8b0fc9862222b2242f867ba1232ad/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Current-without-Equilibration/blob/98f5365e36a8b0fc9862222b2242f867ba1232ad/README.md",
+  "aliases": [
+    "dark modes",
+    "steady transport"
+  ],
+  "scope": {
+    "text": "For noninteracting fermions with filled sources and empty drains, bounds mean residence time by orbital count divided by bare injection rate to estimate current despite arbitrarily slow modes.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Current-without-Equilibration/blob/98f5365e36a8b0fc9862222b2242f867ba1232ad/README.md#L3-L5"
+  }
 }

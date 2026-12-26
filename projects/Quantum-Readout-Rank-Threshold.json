@@ -23,7 +23,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/releases/tag/v1.5.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/blob/6e620aadee453168c43dd0a1ad901f8753d01a4f/README.md",
+  "aliases": [
+    "measurement calibration"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Calibrated-Quantum-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/blob/6e620aadee453168c43dd0a1ad901f8753d01a4f/README.md#L39-L39"
+    }
+  ],
+  "referenced_by": [
+    "projects/Calibrated-Quantum-Readout.json"
+  ],
   "sisters": "sisters/calibration-coherent-readout.json",
+  "joint_result": {
+    "text": "Shows that a parity measurement with continuous Haar readout on pairs strictly exceeds one quarter for sufficiently small positive second eigenvalue.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/blob/6e620aadee453168c43dd0a1ad901f8753d01a4f/README.md#L37-L43"
+  },
   "map": [
     "map/fixed-readouts.json"
   ]

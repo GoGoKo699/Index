@@ -15,5 +15,13 @@
     "qubit circuits"
   ],
   "release": "https://github.com/GoGoKo699/Boundary-Entangling-Susceptibility/releases/tag/0.1.0",
-  "readme": "https://github.com/GoGoKo699/Boundary-Entangling-Susceptibility/blob/99ac4c783ee6d320bfea5974cfb167a1e3b111d4/README.md"
+  "readme": "https://github.com/GoGoKo699/Boundary-Entangling-Susceptibility/blob/99ac4c783ee6d320bfea5974cfb167a1e3b111d4/README.md",
+  "aliases": [
+    "monitored circuits",
+    "Schmidt spectrum"
+  ],
+  "scope": {
+    "text": "For a fresh Haar or Clifford gate crossing a cut, the mean normalized linear-entropy response depends on neighboring purities beyond the central Schmidt spectrum.",
+    "evidence": "https://github.com/GoGoKo699/Boundary-Entangling-Susceptibility/blob/99ac4c783ee6d320bfea5974cfb167a1e3b111d4/README.md#L7-L9"
+  }
 }

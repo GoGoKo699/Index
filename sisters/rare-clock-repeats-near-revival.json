@@ -1,8 +1,14 @@
 {
   "topic": "Two-gap clock and plaquette detection",
+  "shared": "A stationary two-gap Markov clock approaches exact alternation with rare repeats of probability p.",
+  "boundary": "The return experiment counts capped probes on a triangle. First detection requires an elapsed-time guarantee for an unknown initial state on a torus.",
   "members": {
-    "projects/Quantum-First-Detection-Cadence.json": "Detector footprint and time-resolved first detection on an anisotropic torus",
-    "projects/Quantum-Recurrence-Clock-Correlations.json": "Clock-order and dark-mode leakage in monitored quantum recurrence"
+    "projects/Quantum-First-Detection-Cadence.json": "Near resonance on the four-by-four torus, detuning ε and repeats give a fixed-confidence deadline of order q/(p + ε²), versus order q for independent waits with the same marginals.",
+    "projects/Quantum-Recurrence-Clock-Correlations.json": "For the three-site ring with jitter amplitude ε, the mean first-return crossover occurs at a probe cap of order 1/(p ε²)."
+  },
+  "evidence": {
+    "projects/Quantum-First-Detection-Cadence.json": "https://github.com/GoGoKo699/Quantum-First-Detection-Cadence/blob/eb6571c7d9d23aceec3bbcd0931f648e38697a76/README.md#L17-L17",
+    "projects/Quantum-Recurrence-Clock-Correlations.json": "https://github.com/GoGoKo699/Quantum-Recurrence-Clock-Correlations/blob/a57411f7b8843a0de096ce9268237bb706c6ba3e/README.md#L7-L18"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-First-Detection-Cadence/blob/eb6571c7d9d23aceec3bbcd0931f648e38697a76/README.md": [

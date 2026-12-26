@@ -20,5 +20,13 @@
     "truncated mean"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Bernoulli-Stopping-Cost/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Bernoulli-Stopping-Cost/blob/827616d84e8292ba1b4dd79b5543dd152bab695f/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Bernoulli-Stopping-Cost/blob/827616d84e8292ba1b4dd79b5543dd152bab695f/README.md",
+  "aliases": [
+    "Bernoulli factory",
+    "fractional power"
+  ],
+  "scope": {
+    "text": "At exponent one and zero input angle, the optimal truncated mean stopping cost for exact sampling grows logarithmically with the horizon for executable rotations and as its square root for fresh specimens.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bernoulli-Stopping-Cost/blob/827616d84e8292ba1b4dd79b5543dd152bab695f/README.md#L14-L23"
+  }
 }

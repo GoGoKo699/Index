@@ -23,5 +23,13 @@
     "transmissivity"
   ],
   "release": "https://github.com/GoGoKo699/Directional-Quantum-Relay-Limits/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Directional-Quantum-Relay-Limits/blob/2740eeb0537537bf7cb9d1504e23e972f8a21393/README.md"
+  "readme": "https://github.com/GoGoKo699/Directional-Quantum-Relay-Limits/blob/2740eeb0537537bf7cb9d1504e23e972f8a21393/README.md",
+  "aliases": [
+    "pulse mismatch",
+    "unidirectional transport"
+  ],
+  "scope": {
+    "text": "Static passive one-way oscillator chains can sustain nonzero transmission over arbitrarily many ideal relays with bounded local couplings and vacuum outside the sender.",
+    "evidence": "https://github.com/GoGoKo699/Directional-Quantum-Relay-Limits/blob/2740eeb0537537bf7cb9d1504e23e972f8a21393/README.md#L3-L9"
+  }
 }

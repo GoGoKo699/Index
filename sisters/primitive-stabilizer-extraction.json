@@ -1,8 +1,14 @@
 {
   "topic": "Primitive labels from one packet of stabilizer states",
+  "shared": "How many copies must be jointly measured to identify Weyl stabilizers on qudits?",
+  "boundary": "Learning a subgroup from repeated packets under a gap promise differs from extracting one unambiguous primitive label from a single fresh packet.",
   "members": {
-    "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
-    "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction"
+    "projects/Qudit-Stabilizer-Learning-Cost.json": "Gives an optimal copy bound for learning all unsigned Weyl symmetries of a gapped pure-state input while measuring at most five copies together.",
+    "projects/Stabilizer-Generator-Copy-Threshold.json": "At local dimension eight with a free maximal isotropic module and at least five qudits, proves that five copies are necessary and sufficient for positive-probability primitive extraction."
+  },
+  "evidence": {
+    "projects/Qudit-Stabilizer-Learning-Cost.json": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/README.md#L3-L11",
+    "projects/Stabilizer-Generator-Copy-Threshold.json": "https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold/blob/3938c5c482630a409e55c0846d99c3eeecf8d028/README.md#L24-L35"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/README.md": [

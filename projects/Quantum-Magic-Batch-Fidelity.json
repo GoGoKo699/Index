@@ -25,7 +25,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/e63eaaf3626feee00f261dcb3b95f50f2d0f2205/README.md",
+  "aliases": [
+    "joint fidelity"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Fermionic-Correlation-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/e63eaaf3626feee00f261dcb3b95f50f2d0f2205/README.md#L5-L5"
+    }
+  ],
+  "referenced_by": [
+    "projects/Fermionic-Correlation-Readout.json"
+  ],
   "sisters": "sisters/fermionic-magic-terminal-fidelity.json",
+  "joint_result": {
+    "text": "Uses the Bell-path construction to estimate global magic-product fidelity with one layer of neighboring CNOTs and terminal measurements.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/e63eaaf3626feee00f261dcb3b95f50f2d0f2205/README.md#L3-L16"
+  },
   "map": [
     "map/collective-processing.json"
   ]

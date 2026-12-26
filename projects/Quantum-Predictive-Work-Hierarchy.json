@@ -20,5 +20,16 @@
     "mean free energy"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md",
+  "aliases": [
+    "predictive memory"
+  ],
+  "scope": {
+    "text": "For noncommuting signals emitted by a randomly switching, temporally correlated bit, each additional memory qubit strictly improves optimal long-run mean work.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L3-L7"
+  },
+  "open_question": {
+    "text": "For noncommuting signals with a randomly switching, temporally correlated source bit, how large is the gain in optimal mean work from doubling coherent memory dimension?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L5-L21"
+  }
 }

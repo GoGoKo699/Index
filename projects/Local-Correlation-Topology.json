@@ -24,5 +24,14 @@
     "phase-sensitive covariance accuracy"
   ],
   "release": "https://github.com/GoGoKo699/Local-Correlation-Topology/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Local-Correlation-Topology/blob/35634da27d23b37561ecfcb6b22fdf76555b0583/README.md"
+  "readme": "https://github.com/GoGoKo699/Local-Correlation-Topology/blob/35634da27d23b37561ecfcb6b22fdf76555b0583/README.md",
+  "aliases": [
+    "band topology",
+    "Chern number",
+    "winding number"
+  ],
+  "scope": {
+    "text": "For gapped translation-invariant free fermions, two-point correlations through the interaction range suffice to certify a two-dimensional Chern number or a scalar chiral chain’s winding number.",
+    "evidence": "https://github.com/GoGoKo699/Local-Correlation-Topology/blob/35634da27d23b37561ecfcb6b22fdf76555b0583/README.md#L3-L9"
+  }
 }

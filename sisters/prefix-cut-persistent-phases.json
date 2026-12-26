@@ -1,8 +1,14 @@
 {
   "topic": "Complement sampling after prefix measurement",
+  "shared": "A source supplies copies of a superposition over a balanced support with persistent hidden phases, and each specimen has a measured prefix.",
+  "boundary": "Collective processing of the retained suffixes and immediate individual measurements have different copy costs. A worst-case support guarantee can add a further cost.",
   "members": {
-    "projects/Local-Quantum-Complement-Sampling.json": "Complement sampling with retained quantum input",
-    "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?"
+    "projects/Local-Quantum-Complement-Sampling.json": "For two retained qubits, one frozen sign table and random balanced supports, finds order √N copies collectively versus √(N log N) with immediate measurements.",
+    "projects/Quantum-Complement-Phase-Persistence.json": "Extends phase recovery to the measured-prefix interface and identifies the N/2^m term in the worst-case copy bound for m retained qubits."
+  },
+  "evidence": {
+    "projects/Local-Quantum-Complement-Sampling.json": "https://github.com/GoGoKo699/Local-Quantum-Complement-Sampling/blob/e0707a35448c7b67043e6dec65f346e0c5027b44/README.md#L45-L47",
+    "projects/Quantum-Complement-Phase-Persistence.json": "https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/blob/db19e27a79954200c66ea59fba1e2727fe0c6cac/README.md#L46-L48"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Local-Quantum-Complement-Sampling/blob/e0707a35448c7b67043e6dec65f346e0c5027b44/README.md": [

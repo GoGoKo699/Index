@@ -23,5 +23,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Spectral-Handedness/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Spectral-Handedness/blob/db230e2bc3693095f89f041cb7d3ef5e0813bdf5/README.md",
-  "sisters": "sisters/real-frame-inverse-gate-adaptivity.json"
+  "aliases": [
+    "orthogonal transformations"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Orientation-Test.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Handedness/blob/db230e2bc3693095f89f041cb7d3ef5e0813bdf5/README.md#L29-L29"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Orientation-Test.json"
+  ],
+  "sisters": "sisters/real-frame-inverse-gate-adaptivity.json",
+  "joint_result": {
+    "text": "For a particular four-level inversion test with an unknown orthogonal basis, the optimal two-call worst-case success rises from about 0.7653 in parallel to 0.8548 with adaptive processing.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Handedness/blob/db230e2bc3693095f89f041cb7d3ef5e0813bdf5/README.md#L27-L29"
+  }
 }

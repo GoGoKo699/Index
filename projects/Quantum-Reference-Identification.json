@@ -19,5 +19,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Reference-Identification/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Reference-Identification/blob/0cde9148ccd366266ba876c07ab3b6dabe40e7c6/README.md",
-  "sisters": "sisters/weighted-quantum-reference-learning.json"
+  "aliases": [
+    "unequal class probabilities"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Learning-Class-Imbalance.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Identification/blob/0cde9148ccd366266ba876c07ab3b6dabe40e7c6/README.md#L33-L33"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Learning-Class-Imbalance.json"
+  ],
+  "sisters": "sisters/weighted-quantum-reference-learning.json",
+  "joint_result": {
+    "text": "With m reference copies, classical training helps exactly when the largest prior is less than the second largest times the binomial coefficient for choosing m from m + t.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Identification/blob/0cde9148ccd366266ba876c07ab3b6dabe40e7c6/README.md#L31-L33"
+  }
 }

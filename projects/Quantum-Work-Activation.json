@@ -22,7 +22,24 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Work-Activation/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Work-Activation/blob/64bcd8d61fea7ead061a137c65261c75e7ac7c6c/README.md",
+  "aliases": [
+    "work activation"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Collective-Work-Thresholds.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Work-Activation/blob/64bcd8d61fea7ead061a137c65261c75e7ac7c6c/README.md#L47-L47"
+    }
+  ],
+  "referenced_by": [
+    "projects/Collective-Work-Thresholds.json"
+  ],
   "sisters": "sisters/work-threshold-detuning.json",
+  "joint_result": {
+    "text": "Two copies give positive work but recover a vanishing fraction on this path, whereas a different harmonic-gap detuning can already yield one tenth.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Work-Activation/blob/64bcd8d61fea7ead061a137c65261c75e7ac7c6c/README.md#L49-L54"
+  },
   "map": [
     "map/collective-processing.json"
   ]

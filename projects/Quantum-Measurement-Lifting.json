@@ -22,6 +22,17 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Measurement-Lifting/releases/tag/v1.4.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Measurement-Lifting/blob/c833b66019e530904a7e047c8e1dc32ebe2a32b4/README.md",
+  "aliases": [
+    "projective measurement"
+  ],
+  "scope": {
+    "text": "An unknown destructive projective measurement in dimension d requires exactly d calls for universal heralded Lüders recovery at any fixed nontrivial rank partition.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Lifting/blob/c833b66019e530904a7e047c8e1dc32ebe2a32b4/README.md#L3-L13"
+  },
+  "open_question": {
+    "text": "With d destructive calls in dimension d and known degenerate projector ranks, what is the optimal adaptive success probability for exact heralded Lüders recovery?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Lifting/blob/c833b66019e530904a7e047c8e1dc32ebe2a32b4/README.md#L25-L27"
+  },
   "map": [
     "map/quantum-access.json"
   ]

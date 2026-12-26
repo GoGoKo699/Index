@@ -17,5 +17,13 @@
     "stiffness budget"
   ],
   "release": "https://github.com/GoGoKo699/Driven-Mechanical-Response-Limits/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Driven-Mechanical-Response-Limits/blob/6ee97febc9f077113991cb32f3b0ce1e02f08eea/README.md"
+  "readme": "https://github.com/GoGoKo699/Driven-Mechanical-Response-Limits/blob/6ee97febc9f077113991cb32f3b0ce1e02f08eea/README.md",
+  "aliases": [
+    "nonreciprocity",
+    "stiffness modulation"
+  ],
+  "scope": {
+    "text": "In a periodically driven reciprocal spring network with bounded stiffness, a four-coordinate construction attains sharp nonreciprocal response limits.",
+    "evidence": "https://github.com/GoGoKo699/Driven-Mechanical-Response-Limits/blob/6ee97febc9f077113991cb32f3b0ce1e02f08eea/README.md#L3-L9"
+  }
 }

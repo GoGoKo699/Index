@@ -22,5 +22,13 @@
     "residual occupation"
   ],
   "release": "https://github.com/GoGoKo699/Dispersive-Readout-Reset-Frontier/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Dispersive-Readout-Reset-Frontier/blob/cb7a850611b618359ab78347cbdeda2fae592953/README.md"
+  "readme": "https://github.com/GoGoKo699/Dispersive-Readout-Reset-Frontier/blob/cb7a850611b618359ab78347cbdeda2fae592953/README.md",
+  "aliases": [
+    "pulse shaping",
+    "resonator depletion"
+  ],
+  "scope": {
+    "text": "For a vacuum-start linear resonator at fixed photon budget, an intermediate residual cap yields 16 times the leading short-time contrast of exact reset.",
+    "evidence": "https://github.com/GoGoKo699/Dispersive-Readout-Reset-Frontier/blob/cb7a850611b618359ab78347cbdeda2fae592953/README.md#L3-L5"
+  }
 }

@@ -22,5 +22,12 @@
     "phase calibration"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Temporal-Feedback-Eraser/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Temporal-Feedback-Eraser/blob/8841d050e8983ae01e27197dc78f03d30856c392/README.md"
+  "readme": "https://github.com/GoGoKo699/Quantum-Temporal-Feedback-Eraser/blob/8841d050e8983ae01e27197dc78f03d30856c392/README.md",
+  "aliases": [
+    "temporal interference"
+  ],
+  "scope": {
+    "text": "Across one full relative-phase winding, exact qubit recovery with K disjoint contiguous coherent windows requires exactly K phase correction labels for K at least two.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Temporal-Feedback-Eraser/blob/8841d050e8983ae01e27197dc78f03d30856c392/README.md#L3-L7"
+  }
 }

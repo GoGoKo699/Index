@@ -25,7 +25,30 @@
   ],
   "release": "https://github.com/GoGoKo699/Canonical-Purification-Cost/releases/tag/v1.4.0",
   "readme": "https://github.com/GoGoKo699/Canonical-Purification-Cost/blob/fd3a10b4616f1f904618ec3c0cecf487c3d0ba5e/README.md",
+  "aliases": [
+    "quantum program states"
+  ],
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Multicopy-Teleportation.json",
+      "evidence": "https://github.com/GoGoKo699/Canonical-Purification-Cost/blob/fd3a10b4616f1f904618ec3c0cecf487c3d0ba5e/README.md#L53-L53"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Program-Composition.json",
+      "evidence": "https://github.com/GoGoKo699/Canonical-Purification-Cost/blob/fd3a10b4616f1f904618ec3c0cecf487c3d0ba5e/README.md#L53-L53"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Multicopy-Teleportation.json",
+    "projects/Quantum-Program-Composition.json"
+  ],
   "sisters": "sisters/canonical-program-contractions.json",
+  "joint_result": {
+    "text": "Obtains the distinct exact-return success probability 2/(1 + λ) from an extra extraction branch, with λ = (d + M − 1)/M.",
+    "evidence": "https://github.com/GoGoKo699/Canonical-Purification-Cost/blob/fd3a10b4616f1f904618ec3c0cecf487c3d0ba5e/README.md#L51-L53"
+  },
   "map": [
     "map/operator-encodings.json"
   ]

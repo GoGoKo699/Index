@@ -1,8 +1,14 @@
 {
   "topic": "Critical branching in a spin bath",
+  "shared": "The critical spin-one star channel can draw on a tailored thermal spectrum or independent unit-gap Gibbs spins.",
+  "boundary": "Fixing the bath architecture changes the asymptotic dimension cost. Changing the conservation law on the fixed bath produces a finite separation but leaves the leading coefficient unchanged.",
   "members": {
-    "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
-    "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling"
+    "projects/Noncommuting-Charge-Cooling.json": "Shows that longitudinal and full spin conservation share the leading error for independent bath spins and separates the two at four spins.",
+    "projects/Thermal-Bath-Branching-Cost.json": "Compares optimized thermal log dimension of order 1/ε with the order 1/ε² required by independent spins."
+  },
+  "evidence": {
+    "projects/Noncommuting-Charge-Cooling.json": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md#L45-L58",
+    "projects/Thermal-Bath-Branching-Cost.json": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md#L44-L53"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md": [

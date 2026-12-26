@@ -9,5 +9,12 @@
   ],
   "focus": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
   "release": "https://github.com/GoGoKo699/Symmetry-Audit-Limits/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Symmetry-Audit-Limits/blob/b45f7d9dbbcc083d73976301cfb54be6afd04f25/README.md"
+  "readme": "https://github.com/GoGoKo699/Symmetry-Audit-Limits/blob/b45f7d9dbbcc083d73976301cfb54be6afd04f25/README.md",
+  "aliases": [
+    "parity witness"
+  ],
+  "scope": {
+    "text": "For bounded-strength repeatable three-qubit evolution, a temporal leakage bound quantifies how parity tests can distinguish symmetry breaking from genuine three-body interactions.",
+    "evidence": "https://github.com/GoGoKo699/Symmetry-Audit-Limits/blob/b45f7d9dbbcc083d73976301cfb54be6afd04f25/README.md#L3-L7"
+  }
 }

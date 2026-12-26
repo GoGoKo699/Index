@@ -22,5 +22,12 @@
     "temperature"
   ],
   "release": "https://github.com/GoGoKo699/Thermal-Syndrome-Decoding/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Thermal-Syndrome-Decoding/blob/ce8c6507373d6454d1825ec824a430829e3e6a7a/README.md"
+  "readme": "https://github.com/GoGoKo699/Thermal-Syndrome-Decoding/blob/ce8c6507373d6454d1825ec824a430829e3e6a7a/README.md",
+  "aliases": [
+    "Gibbs bath"
+  ],
+  "scope": {
+    "text": "For four levels at inverse temperature times spacing equal to ln 3, energy-conserving decoding with finite Gibbs baths has Choi fidelity supremum 25/48.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Syndrome-Decoding/blob/ce8c6507373d6454d1825ec824a430829e3e6a7a/README.md#L3-L11"
+  }
 }

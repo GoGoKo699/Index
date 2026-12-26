@@ -1,9 +1,16 @@
 {
   "topic": "Energy gaps and preparation of the same GHZ wall state",
+  "shared": "An even qubit chain has a near-GHZ target with uniform positive amplitudes at the intermediate domain walls.",
+  "boundary": "The Hamiltonian gap alone does not determine mixing time. Attaining the optimized speed with adjacent pairs alone remains open.",
   "members": {
-    "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
-    "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
-    "projects/Local-GHZ-Stabilization.json": "Autonomous local GHZ preparation"
+    "projects/GHZ-Ground-State-Gap.json": "For the prescribed wall state, derives an optimal two-site gap fraction of order ε/n³ and a chain with absolute gap of order ε/n².",
+    "projects/GHZ-Stabilization-Speed-Limit.json": "With redesigned dynamics of fixed range at least four and unit per-site strength, attains optimal worst-input mixing time of order n/√ε on long chains.",
+    "projects/Local-GHZ-Stabilization.json": "For the fixed positive path Hamiltonian and bounded adjacent dark jumps, proves optimal mixing time of order n³/ε at fixed tolerance."
+  },
+  "evidence": {
+    "projects/GHZ-Ground-State-Gap.json": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md#L29-L33",
+    "projects/GHZ-Stabilization-Speed-Limit.json": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/bb8057aaf31f7c5a1422777d88df507a94f631cc/README.md#L5-L36",
+    "projects/Local-GHZ-Stabilization.json": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md#L9-L16"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md": [

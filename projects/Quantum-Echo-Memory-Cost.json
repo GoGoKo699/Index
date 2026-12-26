@@ -21,7 +21,28 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md",
+  "aliases": [
+    "unitary recurrence"
+  ],
+  "open_question": {
+    "text": "What is the exact finite-dimensional sequential memory frontier for inverse-versus-independent echo detection when classical Bell flags are allowed?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L70-L70"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Recurrence-Query-Depth.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L74-L74"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Recurrence-Query-Depth.json"
+  ],
   "sisters": "sisters/forward-recurrence-memory.json",
+  "joint_result": {
+    "text": "Supplies the charged memory cut and block compression method transferred from echo detection to forward recurrence.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L72-L80"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

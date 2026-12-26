@@ -23,6 +23,27 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/6eef96442e80a417e9190179c7d2303d6c28d9e4/README.md",
+  "aliases": [
+    "surface code"
+  ],
+  "scope": {
+    "text": "On an odd rotated surface-code patch, even disjoint nearest-neighbor Clifford gates leave a one-fault ambiguity if one fault can affect both gate outputs.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/6eef96442e80a417e9190179c7d2303d6c28d9e4/README.md#L3-L5"
+  },
+  "open_question": {
+    "text": "What is the minimum one-layer two-qubit gate count for logical Y readout at terminal bit distance r when the decoder need not use disjoint logical parity reports?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/6eef96442e80a417e9190179c7d2303d6c28d9e4/README.md#L12-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Parity-Ancilla-Tradeoff.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/6eef96442e80a417e9190179c7d2303d6c28d9e4/README.md#L25-L25"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Parity-Ancilla-Tradeoff.json"
+  ],
   "map": [
     "map/observations-guarantees.json"
   ]
