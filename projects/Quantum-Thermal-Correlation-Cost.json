@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Thermal-Correlation-Cost",
+  "title": "Quantum Thermal Correlation Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Thermal-Correlation-Cost",
+  "subjects": [
+    "communication",
+    "thermodynamics"
+  ],
+  "focus": "Thermal reservoir correlation cost for quantum communication",
+  "methods": [
+    "coherent information",
+    "modular bosonic encoding",
+    "relative-entropy converse"
+  ],
+  "platforms": [
+    "bosonic attenuator",
+    "correlated thermal reservoirs"
+  ],
+  "resources": [
+    "bath mutual information",
+    "quantum rate",
+    "signal energy"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Thermal-Correlation-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Thermal-Correlation-Cost/blob/4c95d9ee7ab552479eceb2d2782653823feaf1e0/README.md"
+}

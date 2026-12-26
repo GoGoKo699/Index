@@ -1,0 +1,15 @@
+{
+  "topic": "Returning the phase reference as both registers grow",
+  "members": {
+    "projects/Finite-Phase-Reference-Tradeoff.json": "Binary phase reading with disposable and exactly returned finite references",
+    "projects/Quantum-Heralded-Phase-Reference.json": "Unambiguous phase decisions with exact reference return"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/8e7e968afd0d9c60cc23e41010fa63e69525e360/README.md": [
+      "projects/Quantum-Heralded-Phase-Reference.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/3a7d97c1428b28e1420b6f79d61d3b712fb67bf6/README.md": [
+      "projects/Finite-Phase-Reference-Tradeoff.json"
+    ]
+  }
+}

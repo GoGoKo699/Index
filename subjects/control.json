@@ -1,0 +1,40 @@
+{
+  "name": "Control, circuits and architecture",
+  "pages": [
+    {
+      "first": "Ancilla-Free-Damping-Localization",
+      "last": "Dissipative-Locality-Accuracy",
+      "file": "subjects/control-01.json"
+    },
+    {
+      "first": "Driven-Mechanical-Response-Limits",
+      "last": "Interaction-Free-Discrimination-Rates",
+      "file": "subjects/control-02.json"
+    },
+    {
+      "first": "Intervention-Reuse-Limits",
+      "last": "Quantum-Backpropagation-Frames",
+      "file": "subjects/control-03.json"
+    },
+    {
+      "first": "Quantum-Battery-Recoverability",
+      "last": "Quantum-Gauge-Reconstruction",
+      "file": "subjects/control-04.json"
+    },
+    {
+      "first": "Quantum-Hadamard-Powers",
+      "last": "Quantum-Seed-Efficient-Decoupling",
+      "file": "subjects/control-05.json"
+    },
+    {
+      "first": "Quantum-Sensing-Without-Bath-Resets",
+      "last": "Thermal-Bath-Branching-Cost",
+      "file": "subjects/control-06.json"
+    },
+    {
+      "first": "Thermal-Graph-State-Scheduling",
+      "last": "Weak-Light-Loss-Readout",
+      "file": "subjects/control-07.json"
+    }
+  ]
+}

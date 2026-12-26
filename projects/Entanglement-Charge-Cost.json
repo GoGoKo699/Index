@@ -1,0 +1,21 @@
+{
+  "id": "Entanglement-Charge-Cost",
+  "title": "Entanglement Charge Cost",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Charge-Cost",
+  "subjects": [
+    "communication"
+  ],
+  "focus": "Charge-constrained entanglement borrowing",
+  "methods": [
+    "entanglement catalysis",
+    "finite convex optimization"
+  ],
+  "platforms": [
+    "fixed-charge quantum states"
+  ],
+  "resources": [
+    "charge exchange"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Charge-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Charge-Cost/blob/2853849790b7179f9b0c8138d68b59e851eb9e75/README.md"
+}

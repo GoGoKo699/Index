@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Orientation-Test",
+  "title": "Quantum Orientation Test",
+  "repository": "https://github.com/GoGoKo699/Quantum-Orientation-Test",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "mathematics"
+  ],
+  "focus": "Known-real determinant testing and a matched unknown-frame inverse-gate case",
+  "methods": [
+    "exterior powers",
+    "Hodge duality",
+    "quantum query minimax"
+  ],
+  "platforms": [
+    "real orthogonal gate in a known basis"
+  ],
+  "resources": [
+    "known rotations",
+    "no controlled oracle",
+    "ordinary forward calls"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Orientation-Test/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/3606fa8f45d02a8800339a2ed3e214a0f3ae680a/README.md",
+  "sisters": "sisters/real-frame-inverse-gate-adaptivity.json"
+}

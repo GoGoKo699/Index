@@ -1,0 +1,11 @@
+{
+  "id": "Falcon-Fixed-Target",
+  "title": "Falcon Fixed Target",
+  "repository": "https://github.com/GoGoKo699/Falcon-Fixed-Target",
+  "subjects": [
+    "cryptography"
+  ],
+  "focus": "Falcon Fixed Target",
+  "release": "https://github.com/GoGoKo699/Falcon-Fixed-Target/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Falcon-Fixed-Target/blob/c105f54e9e540ed0ff76eada9be833f2e487aeeb/README.md"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "Quantum-Probe-Design",
+  "title": "Quantum Probe Design",
+  "repository": "https://github.com/GoGoKo699/Quantum-Probe-Design",
+  "subjects": [
+    "learning",
+    "control",
+    "sensing"
+  ],
+  "focus": "Coherent specimen-to-probe conversion for one detector use",
+  "methods": [
+    "covariant probe design",
+    "parity-sector coupling",
+    "reference filtering"
+  ],
+  "platforms": [
+    "coherent calibration registers and one binary detector"
+  ],
+  "resources": [
+    "calibration specimens",
+    "detector interrogations",
+    "retained dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Probe-Design/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Probe-Design/blob/0ac46dc1705c9cf02e8e6db890183cbd78d38802/README.md",
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Order-Entanglement",
+  "title": "Quantum Order Entanglement",
+  "repository": "https://github.com/GoGoKo699/Quantum-Order-Entanglement",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Entanglement from coherent channel order",
+  "methods": [
+    "permutation groups"
+  ],
+  "platforms": [
+    "quantum switches"
+  ],
+  "resources": [
+    "channel order",
+    "controller coherence"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Order-Entanglement/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Order-Entanglement/blob/c00e4394e916c0936b18e6300f9db78cc03f0631/README.md",
+  "sisters": "sisters/coherent-order.json"
+}

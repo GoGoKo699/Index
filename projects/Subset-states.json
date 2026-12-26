@@ -1,0 +1,21 @@
+{
+  "id": "Subset-states",
+  "title": "Subset states: support size and entanglement",
+  "repository": "https://github.com/GoGoKo699/Subset-states",
+  "subjects": [
+    "communication",
+    "mathematics"
+  ],
+  "focus": "Entanglement of sparse superpositions",
+  "methods": [
+    "combinatorial moments"
+  ],
+  "platforms": [
+    "subset-state superpositions"
+  ],
+  "resources": [
+    "support cardinality"
+  ],
+  "release": "https://github.com/GoGoKo699/Subset-states/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Subset-states/blob/d3729b4d4c5e6f4441da469d626c2d998500cfb8/README.md"
+}

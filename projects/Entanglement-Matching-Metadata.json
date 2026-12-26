@@ -1,0 +1,25 @@
+{
+  "id": "Entanglement-Matching-Metadata",
+  "title": "Entanglement Matching Metadata",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata",
+  "subjects": [
+    "communication",
+    "mathematics",
+    "storage"
+  ],
+  "focus": "Distillation with persistent unknown matching and paid feedback",
+  "methods": [
+    "partial transpose",
+    "permutation cycle moments"
+  ],
+  "platforms": [
+    "anonymously matched Bell pairs"
+  ],
+  "resources": [
+    "classical metadata",
+    "distillable entanglement"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/8a6a9f7236902dcf9b8150da342ef7ae09b62140/README.md",
+  "sisters": "sisters/delayed-matching-advice.json"
+}

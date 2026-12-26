@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Illumination-Memory-Calibration",
+  "title": "Quantum Illumination Memory Calibration",
+  "repository": "https://github.com/GoGoKo699/Quantum-Illumination-Memory-Calibration",
+  "subjects": [
+    "sensing",
+    "control"
+  ],
+  "focus": "Internal Gaussian illumination calibration",
+  "methods": [
+    "conditional null",
+    "correlation-to-displacement conversion",
+    "photon counting"
+  ],
+  "platforms": [
+    "Gaussian optical illumination"
+  ],
+  "resources": [
+    "bright and dark modes",
+    "idler memory",
+    "transmitted energy"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Illumination-Memory-Calibration/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Illumination-Memory-Calibration/blob/dedcc93ef56ea8a6f92a6f11aa4edff6b9276f96/README.md"
+}

@@ -1,0 +1,15 @@
+{
+  "topic": "Finite-band KMS phase prediction",
+  "members": {
+    "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
+    "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution/blob/1c09505ff829480a642a1b613429b8d97855a44a/README.md": [
+      "projects/Thermal-Markovian-Resolution.json"
+    ],
+    "https://github.com/GoGoKo699/Thermal-Markovian-Resolution/blob/4d99fd5f80931b287d87cfd604d3d89f049d4b08/README.md": [
+      "projects/Thermal-Fisher-Time-Resolution.json"
+    ]
+  }
+}

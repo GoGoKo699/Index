@@ -1,0 +1,22 @@
+{
+  "id": "Upstream-Electron-Preparation",
+  "title": "Upstream Electron Preparation",
+  "repository": "https://github.com/GoGoKo699/Upstream-Electron-Preparation",
+  "subjects": [
+    "control",
+    "thermodynamics"
+  ],
+  "focus": "Energy-efficient electronic state preparation",
+  "methods": [
+    "regularized inversion"
+  ],
+  "platforms": [
+    "two-channel electron systems"
+  ],
+  "resources": [
+    "source energy",
+    "state fidelity"
+  ],
+  "release": "https://github.com/GoGoKo699/Upstream-Electron-Preparation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Upstream-Electron-Preparation/blob/994c845fca95f065625be0e1852b9096c6f138e2/README.md"
+}

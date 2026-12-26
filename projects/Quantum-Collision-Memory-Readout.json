@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Collision-Memory-Readout",
+  "title": "Quantum Collision Memory Readout",
+  "repository": "https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout",
+  "subjects": [
+    "dynamics",
+    "control",
+    "sensing"
+  ],
+  "focus": "Calibrated hidden-channel readout in a collision process",
+  "methods": [
+    "bath process tomography",
+    "partial SWAP",
+    "selective causal breaks"
+  ],
+  "platforms": [
+    "two-collision qubit system"
+  ],
+  "resources": [
+    "middle outcome quality",
+    "no direct environment access",
+    "paid reset and rejected trials"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout/blob/960dc14e9963d6eda8665358ebe3648c584e96a6/README.md",
+  "sisters": "sisters/persistent-bath-channel-tomography.json"
+}

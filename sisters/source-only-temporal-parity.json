@@ -1,0 +1,15 @@
+{
+  "topic": "Source-only calibration through temporal parity",
+  "members": {
+    "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout",
+    "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/6d7bd9f439fe85684842804c8b3d58107158acdd/README.md": [
+      "projects/Quantum-Temporal-Readout.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Temporal-Readout/blob/6cade57da12831aaf9ad42c71fe95d7e990cdc0e/README.md": [
+      "projects/Quantum-Reference-Free-Readout.json"
+    ]
+  }
+}

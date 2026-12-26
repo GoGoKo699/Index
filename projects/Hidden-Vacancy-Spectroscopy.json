@@ -1,0 +1,23 @@
+{
+  "id": "Hidden-Vacancy-Spectroscopy",
+  "title": "Hidden Vacancy Spectroscopy",
+  "repository": "https://github.com/GoGoKo699/Hidden-Vacancy-Spectroscopy",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Inference from hidden vacancies",
+  "methods": [
+    "likelihood ratios",
+    "Ramsey interferometry"
+  ],
+  "platforms": [
+    "four-site atom arrays"
+  ],
+  "resources": [
+    "filling probability",
+    "images"
+  ],
+  "release": "https://github.com/GoGoKo699/Hidden-Vacancy-Spectroscopy/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Hidden-Vacancy-Spectroscopy/blob/817296b6f0bc6b095dcbffc1021e5fb7ed31740f/README.md"
+}

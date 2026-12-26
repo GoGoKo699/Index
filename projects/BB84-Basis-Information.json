@@ -1,0 +1,12 @@
+{
+  "id": "BB84-Basis-Information",
+  "title": "BB84 Basis Information",
+  "repository": "https://github.com/GoGoKo699/BB84-Basis-Information",
+  "subjects": [
+    "cryptography",
+    "communication"
+  ],
+  "focus": "BB84 Basis Information",
+  "release": "https://github.com/GoGoKo699/BB84-Basis-Information/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/BB84-Basis-Information/blob/5ef6cc9fc14112d2465ddf16c82be465de5d700e/README.md"
+}

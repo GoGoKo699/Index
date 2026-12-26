@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Coherence-Reuse",
+  "title": "Quantum Coherence Reuse",
+  "repository": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse",
+  "subjects": [
+    "thermodynamics",
+    "control"
+  ],
+  "focus": "What initial mean energy must a reusable phase reference contain for globally accurate preparation of many independent coherent qubits?",
+  "methods": [
+    "covariant-channels",
+    "resource-theory-of-asymmetry"
+  ],
+  "platforms": [
+    "phase-references"
+  ],
+  "resources": [
+    "joint-product-return",
+    "mean-energy"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/blob/be82b4eff9176ebd94f12721189d629b9aa9bfec/README.md"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Syndrome-Memory",
+  "title": "Quantum Syndrome Memory",
+  "repository": "https://github.com/GoGoKo699/Quantum-Syndrome-Memory",
+  "subjects": [
+    "learning",
+    "storage"
+  ],
+  "focus": "Retained information under early syndrome advice",
+  "methods": [
+    "information inequalities",
+    "source compression"
+  ],
+  "platforms": [
+    "pure nonorthogonal records"
+  ],
+  "resources": [
+    "classical syndrome advice",
+    "coherent memory"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Syndrome-Memory/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Syndrome-Memory/blob/84530d40345838801443b2ce7f2fb06a84a820f0/README.md"
+}

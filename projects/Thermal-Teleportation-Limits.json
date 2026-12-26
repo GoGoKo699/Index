@@ -1,0 +1,12 @@
+{
+  "id": "Thermal-Teleportation-Limits",
+  "title": "Thermal Teleportation Limits",
+  "repository": "https://github.com/GoGoKo699/Thermal-Teleportation-Limits",
+  "subjects": [
+    "communication",
+    "thermodynamics"
+  ],
+  "focus": "When collective thermal entanglement yields fixed one-copy teleportation advantage under different helper access.",
+  "release": "https://github.com/GoGoKo699/Thermal-Teleportation-Limits/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Teleportation-Limits/blob/0820fd0a13b7dd305e214c1f972c467da8c5994c/README.md"
+}

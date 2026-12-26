@@ -1,0 +1,31 @@
+{
+  "id": "Quantum-Phase-Drift-Capacity",
+  "title": "Quantum Phase Drift Capacity",
+  "repository": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity",
+  "subjects": [
+    "communication",
+    "dynamics",
+    "sensing"
+  ],
+  "focus": "Selected-channel diagnostics and capacity limits for matched phase laws",
+  "methods": [
+    "Brownian bridge converse",
+    "charge twirl",
+    "renewal entropy"
+  ],
+  "platforms": [
+    "clean timestamped heralds",
+    "qubit trains"
+  ],
+  "resources": [
+    "entanglement depth",
+    "phase-noise memory",
+    "selected carrier slots"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md",
+  "sisters": "sisters/phase-drift-timestamped-entanglement.json",
+  "map": [
+    "map/noise-diagnostics.json"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Calibration-Free-Entanglement-Wire",
+  "title": "Calibration-Free Entanglement Wire",
+  "repository": "https://github.com/GoGoKo699/Calibration-Free-Entanglement-Wire",
+  "subjects": [
+    "communication",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Bell localization through a wire with uncalibrated bond angles",
+  "methods": [
+    "balanced sector",
+    "Bell measurement",
+    "endpoint feedforward"
+  ],
+  "platforms": [
+    "Ising qubit chain"
+  ],
+  "resources": [
+    "heralded yield",
+    "one adjacent two-qubit coupling",
+    "one supplied chain"
+  ],
+  "release": "https://github.com/GoGoKo699/Calibration-Free-Entanglement-Wire/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Calibration-Free-Entanglement-Wire/blob/7266f5609486178101801bc521d2b44d60993d5b/README.md"
+}

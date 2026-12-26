@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Common-Mode-Magic-Distillation",
+  "title": "Quantum Common-Mode Magic Distillation",
+  "repository": "https://github.com/GoGoKo699/Quantum-Common-Mode-Magic-Distillation",
+  "subjects": [
+    "storage",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Exact magic-state recovery from correlated phase sources",
+  "methods": [
+    "number-field conjugation",
+    "stabilizer decoding",
+    "weighted charge sectors"
+  ],
+  "platforms": [
+    "delivered equatorial source qubits"
+  ],
+  "resources": [
+    "correlated phase sensitivities",
+    "heralding",
+    "raw magic carriers"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Common-Mode-Magic-Distillation/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Common-Mode-Magic-Distillation/blob/db8ba623fdd3d57ae39a7ce8da66d4e39522b334/README.md",
+  "sisters": "sisters/coherent-magic-burst-ties.json"
+}

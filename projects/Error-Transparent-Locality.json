@@ -1,0 +1,24 @@
+{
+  "id": "Error-Transparent-Locality",
+  "title": "Error-Transparent Locality",
+  "repository": "https://github.com/GoGoKo699/Error-Transparent-Locality",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "Error-transparent protected logical gates",
+  "methods": [
+    "Pauli moment bounds",
+    "stabilizer codes"
+  ],
+  "platforms": [
+    "qubit codes"
+  ],
+  "resources": [
+    "coupling budget",
+    "interaction order"
+  ],
+  "release": "https://github.com/GoGoKo699/Error-Transparent-Locality/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Error-Transparent-Locality/blob/24d3cb3d72d37340608c6f73772f0f61707386d8/README.md",
+  "sisters": "sisters/protected-gates-readout.json"
+}

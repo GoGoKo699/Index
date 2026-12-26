@@ -1,0 +1,23 @@
+{
+  "id": "Spectator-Leakage-Phase-Threshold",
+  "title": "Spectator Leakage–Phase Threshold",
+  "repository": "https://github.com/GoGoKo699/Spectator-Leakage-Phase-Threshold",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Coherent spectator leakage and phase",
+  "methods": [
+    "clamped oscillators",
+    "Fourier closure"
+  ],
+  "platforms": [
+    "three-level cyclic gates"
+  ],
+  "resources": [
+    "duration",
+    "peak drive"
+  ],
+  "release": "https://github.com/GoGoKo699/Spectator-Leakage-Phase-Threshold/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Spectator-Leakage-Phase-Threshold/blob/539a7296bbd37fdff4de0401c490591a2f0f145b/README.md"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "Quantum-Pump-State-Crossover",
+  "title": "Quantum Pump State Crossover",
+  "repository": "https://github.com/GoGoKo699/Quantum-Pump-State-Crossover",
+  "subjects": [
+    "dynamics"
+  ],
+  "focus": "Validity of classical pump descriptions",
+  "methods": [
+    "asymptotic dynamics"
+  ],
+  "platforms": [
+    "coherent optical pumps"
+  ],
+  "resources": [
+    "gain",
+    "pump fluctuations"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Pump-State-Crossover/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Pump-State-Crossover/blob/44dd75079452ba28a9e1a78ab5b518f2a13604ff/README.md"
+}

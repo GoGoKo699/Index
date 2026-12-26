@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Postselection-Reflection",
+  "title": "Quantum Postselection Reflection",
+  "repository": "https://github.com/GoGoKo699/Quantum-Postselection-Reflection",
+  "subjects": [
+    "algorithms",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Exact controlled reflection about the range of a postselected source",
+  "methods": [
+    "alternating program",
+    "fixed-point filtering",
+    "state-restoring retries"
+  ],
+  "platforms": [
+    "gate model"
+  ],
+  "resources": [
+    "expected run time",
+    "forward and inverse queries",
+    "program copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Postselection-Reflection/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Postselection-Reflection/blob/590af2486a83cdd8e775d4b7d11e5e4f29f62b0d/README.md"
+}

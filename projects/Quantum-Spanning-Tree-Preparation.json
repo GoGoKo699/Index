@@ -1,0 +1,12 @@
+{
+  "id": "Quantum-Spanning-Tree-Preparation",
+  "title": "Quantum Spanning Tree Preparation",
+  "repository": "https://github.com/GoGoKo699/Quantum-Spanning-Tree-Preparation",
+  "subjects": [
+    "algorithms",
+    "control"
+  ],
+  "focus": "Clean positive coherent preparation of a graph's uniform spanning-tree state from implicit local graph access.",
+  "release": "https://github.com/GoGoKo699/Quantum-Spanning-Tree-Preparation/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Spanning-Tree-Preparation/blob/5b87340fcfc501129c42b12f34ab7563b4ca9490/README.md"
+}

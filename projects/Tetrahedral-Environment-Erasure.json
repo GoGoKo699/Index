@@ -1,0 +1,30 @@
+{
+  "id": "Tetrahedral-Environment-Erasure",
+  "title": "Tetrahedral Environment Erasure",
+  "repository": "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure",
+  "subjects": [
+    "storage",
+    "dynamics"
+  ],
+  "focus": "Environment-assisted recovery from tetrahedral product records",
+  "methods": [
+    "Bell readout",
+    "conditional Pauli correction",
+    "simultaneous zero diagonal"
+  ],
+  "platforms": [
+    "four-level dephasing system",
+    "two environment qubits"
+  ],
+  "resources": [
+    "heralding",
+    "joint versus local environment access",
+    "logical-reference fidelity"
+  ],
+  "release": "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure/blob/528d4b482a0122c20663f5d095c3f0150cddf0a6/README.md",
+  "sisters": "sisters/split-tetrahedral-phase-recovery.json",
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Learning-Class-Imbalance",
+  "title": "Quantum Learning Class Imbalance",
+  "repository": "https://github.com/GoGoKo699/Quantum-Learning-Class-Imbalance",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "When does deployment class imbalance make retaining native quantum training examples strictly better than any classical training record?",
+  "methods": [
+    "bayesian-quantum-estimation",
+    "programmable-discrimination"
+  ],
+  "platforms": [
+    "pure-qubit-training"
+  ],
+  "resources": [
+    "deployment-prior-imbalance",
+    "quantum-training-memory"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Learning-Class-Imbalance/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Class-Imbalance/blob/3349110fa9ac16fc8c57b9f7e369a10351766db7/README.md",
+  "sisters": "sisters/weighted-quantum-reference-learning.json"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "Quantum-Holonomy-Sampling",
+  "title": "Quantum Holonomy Sampling",
+  "repository": "https://github.com/GoGoKo699/Quantum-Holonomy-Sampling",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Geometric-phase estimation from state copies and the single-copy dimension regime",
+  "methods": [
+    "canonical transports",
+    "controlled cycle tests"
+  ],
+  "platforms": [
+    "unknown pure-state loops"
+  ],
+  "resources": [
+    "overlap amplitude",
+    "phase precision",
+    "state copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Holonomy-Sampling/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Holonomy-Sampling/blob/dce62110af50c8c8f714a4864e1d987dae3db057/README.md",
+  "sisters": "sisters/holonomy-fidelity.json",
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

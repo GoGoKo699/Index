@@ -1,0 +1,26 @@
+{
+  "id": "Thermal-Graph-State-Scheduling",
+  "title": "Thermal Graph-State Scheduling",
+  "repository": "https://github.com/GoGoKo699/Thermal-Graph-State-Scheduling",
+  "subjects": [
+    "control",
+    "algorithms"
+  ],
+  "focus": "Scheduling thermal graph-state preparation",
+  "methods": [
+    "Schmidt-number tests",
+    "thermal component sampling"
+  ],
+  "platforms": [
+    "sequential qubit emitters"
+  ],
+  "resources": [
+    "coherent memory",
+    "order entropy"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Graph-State-Scheduling/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Graph-State-Scheduling/blob/7f5b2ac5dc98a50b089081043dcf8b00f2a1d2c4/README.md",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

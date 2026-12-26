@@ -1,0 +1,26 @@
+{
+  "id": "Exchange-Echo-Orthogonality",
+  "title": "Exchange Echo Orthogonality",
+  "repository": "https://github.com/GoGoKo699/Exchange-Echo-Orthogonality",
+  "subjects": [
+    "control",
+    "algorithms",
+    "mathematics"
+  ],
+  "focus": "Optimal frame-word reversal of native Heisenberg exchange",
+  "methods": [
+    "average-Hamiltonian control",
+    "quaternion tight frames",
+    "symmetric product formula"
+  ],
+  "platforms": [
+    "Heisenberg exchange graph"
+  ],
+  "resources": [
+    "finite angular speed",
+    "local rotation class",
+    "native dwell"
+  ],
+  "release": "https://github.com/GoGoKo699/Exchange-Echo-Orthogonality/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Exchange-Echo-Orthogonality/blob/8cac6f27c05b9eff2e8c99935a5b9e327fd4f481/README.md"
+}

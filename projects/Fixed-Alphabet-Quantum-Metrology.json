@@ -1,0 +1,26 @@
+{
+  "id": "Fixed-Alphabet-Quantum-Metrology",
+  "title": "Fixed-Alphabet Quantum Metrology",
+  "repository": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Global phase risk at fixed detector rank across repetition budgets",
+  "methods": [
+    "likelihood packing",
+    "multiscale phase estimation"
+  ],
+  "platforms": [
+    "noiseless phase shots"
+  ],
+  "resources": [
+    "output alphabet",
+    "queries per shot"
+  ],
+  "release": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/blob/db947182222340acfba9bae743fa2645a7f60a4f/README.md",
+  "map": [
+    "map/fixed-readouts.json"
+  ]
+}

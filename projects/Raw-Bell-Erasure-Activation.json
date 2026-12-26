@@ -1,0 +1,26 @@
+{
+  "id": "Raw-Bell-Erasure-Activation",
+  "title": "Raw Bell Erasure Activation",
+  "repository": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation",
+  "subjects": [
+    "communication",
+    "learning"
+  ],
+  "focus": "Encoder-free CHSH activation under flagged erasure",
+  "methods": [
+    "joint binary observables",
+    "Jordan block bound",
+    "symmetric extension"
+  ],
+  "platforms": [
+    "flagged qubit erasure",
+    "raw Bell pairs"
+  ],
+  "resources": [
+    "all-trial statistical cost",
+    "pair count",
+    "survival"
+  ],
+  "release": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation/blob/b820c3dba6e43169172167782232010a94dec4ca/README.md"
+}

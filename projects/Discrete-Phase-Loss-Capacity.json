@@ -1,0 +1,32 @@
+{
+  "id": "Discrete-Phase-Loss-Capacity",
+  "title": "Discrete Phase Noise and Photon Loss",
+  "repository": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity",
+  "subjects": [
+    "communication",
+    "cryptography"
+  ],
+  "focus": "Assisted and unassisted capacities under cyclic phase noise and loss",
+  "methods": [
+    "bright-displacement",
+    "conditional-entropy-converse",
+    "heralded-recovery",
+    "reverse-hashing"
+  ],
+  "platforms": [
+    "bosonic-channel",
+    "cyclic-phase-noise",
+    "photon-loss"
+  ],
+  "resources": [
+    "mean-photon-energy",
+    "phase-alphabet-size",
+    "two-way-capacity"
+  ],
+  "release": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md",
+  "sisters": "sisters/critical-bosonic-displacement-capacity.json",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

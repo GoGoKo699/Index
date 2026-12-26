@@ -1,0 +1,18 @@
+{
+  "name": "Uniform guarantees from fixed readouts",
+  "question": "What must be known, jointly measured, or retained for one fixed readout to work uniformly?",
+  "check": "Check when the choice of observable is revealed, the number of copies and whether the readout is collective. Compare pointwise and uniform guarantees separately.",
+  "themes": [
+    "map/collective-processing.json",
+    "map/observations-guarantees.json"
+  ],
+  "projects": {
+    "projects/Calibrated-Quantum-Readout.json": "Optimal calibrated single-copy Fisher-information fraction",
+    "projects/Fixed-Alphabet-Quantum-Metrology.json": "Global phase risk at fixed detector rank across repetition budgets",
+    "projects/Quantum-Dark-Direction-Receiver.json": "Minimax missing-ray estimation and the finite-copy measurement hierarchy",
+    "projects/Quantum-Learning-Readout.json": "Precision loss from measuring supplied unknown-unitary demonstrations within registers/pairs instead of retaining cross-example coherence.",
+    "projects/Quantum-Readout-Rank-Threshold.json": "Positive-fraction retention in all eight local qutrit Fisher directions",
+    "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
+    "projects/Universal-Entanglement-Readout.json": "Universal entanglement certification"
+  }
+}

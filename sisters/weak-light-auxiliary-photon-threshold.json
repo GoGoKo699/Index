@@ -1,0 +1,12 @@
+{
+  "topic": "Sharp auxiliary-photon threshold for weak-light readout",
+  "members": {
+    "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference",
+    "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Weak-Light-Loss-Readout/blob/ea67afb614cf2557527b6f8ad52ebeeb291e98f0/README.md": [
+      "projects/Loss-Limited-Quantum-Phase-Reference.json"
+    ]
+  }
+}

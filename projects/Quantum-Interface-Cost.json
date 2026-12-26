@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Interface-Cost",
+  "title": "Quantum Interface Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Interface-Cost",
+  "subjects": [
+    "learning",
+    "storage"
+  ],
+  "focus": "Compressed memory for delayed measurements",
+  "methods": [
+    "collective encoding",
+    "measurement-compatibility bounds"
+  ],
+  "platforms": [
+    "unknown qubit registers"
+  ],
+  "resources": [
+    "branchwise quantum memory",
+    "classical records",
+    "measurement accuracy"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Interface-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Interface-Cost/blob/a6b183cc31bbc4b94c271ff3d25766440576aba4/README.md"
+}

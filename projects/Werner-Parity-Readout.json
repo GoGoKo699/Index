@@ -1,0 +1,27 @@
+{
+  "id": "Werner-Parity-Readout",
+  "title": "Werner Parity Readout",
+  "repository": "https://github.com/GoGoKo699/Werner-Parity-Readout",
+  "subjects": [
+    "learning",
+    "communication",
+    "storage"
+  ],
+  "focus": "Werner-sector parity decisions under an explicit coherent carry cap",
+  "methods": [
+    "conditional Helstrom",
+    "product-Weyl orbit",
+    "Werner twirl"
+  ],
+  "platforms": [
+    "staged Werner pairs"
+  ],
+  "resources": [
+    "all-trial bias",
+    "carry dimension",
+    "classical record"
+  ],
+  "release": "https://github.com/GoGoKo699/Werner-Parity-Readout/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/cc0b5029e17083624f1e515e874c05434c9ab6bb/README.md",
+  "sisters": "sisters/qutrit-parity-with-one-carried-qubit.json"
+}

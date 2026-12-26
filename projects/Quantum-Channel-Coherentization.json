@@ -1,0 +1,21 @@
+{
+  "id": "Quantum-Channel-Coherentization",
+  "title": "Quantum Channel Coherentization",
+  "repository": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization",
+  "subjects": [
+    "algorithms",
+    "communication",
+    "control"
+  ],
+  "focus": "Coherent Liouville access from ordinary forward calls to an unknown channel",
+  "methods": [
+    "block-encoding",
+    "collision-models"
+  ],
+  "resources": [
+    "forward-channel-access",
+    "unital-channels"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization/blob/3d31c13979eb52055afa052f1f8c0f70c9077e71/README.md"
+}

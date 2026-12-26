@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Weak-Swap-Purification",
+  "title": "Quantum Weak-Swap Purification",
+  "repository": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification",
+  "subjects": [
+    "control",
+    "storage"
+  ],
+  "focus": "One-register streaming purity amplification",
+  "methods": [
+    "renewal analysis",
+    "universal purity amplification",
+    "weak coherent SWAP"
+  ],
+  "platforms": [
+    "streamed qudits"
+  ],
+  "resources": [
+    "disposable control qubit",
+    "one persistent data register",
+    "restart accounting"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/168aea5db6b964568afa762ffc7290dc34d405fe/README.md"
+}

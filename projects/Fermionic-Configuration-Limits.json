@@ -1,0 +1,21 @@
+{
+  "id": "Fermionic-Configuration-Limits",
+  "title": "Fermionic Configuration Limits",
+  "repository": "https://github.com/GoGoKo699/Fermionic-Configuration-Limits",
+  "subjects": [
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Representation complexity of fermionic states",
+  "methods": [
+    "Gaussian rank bounds"
+  ],
+  "platforms": [
+    "fermionic modes"
+  ],
+  "resources": [
+    "configuration expansion length"
+  ],
+  "release": "https://github.com/GoGoKo699/Fermionic-Configuration-Limits/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Fermionic-Configuration-Limits/blob/c152fae7a895c555e529f4f08eebe78af200d515/README.md"
+}

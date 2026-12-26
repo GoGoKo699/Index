@@ -1,0 +1,24 @@
+{
+  "id": "Imaginary-Time-Filter-Locality",
+  "title": "Imaginary-Time-Filter-Locality",
+  "repository": "https://github.com/GoGoKo699/Imaginary-Time-Filter-Locality",
+  "subjects": [
+    "algorithms",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Success and conditional accuracy of local imaginary-time filters",
+  "methods": [
+    "controlled rotations",
+    "marginal relaxation"
+  ],
+  "platforms": [
+    "diagonal quantum instruments"
+  ],
+  "resources": [
+    "heralding probability",
+    "support size"
+  ],
+  "release": "https://github.com/GoGoKo699/Imaginary-Time-Filter-Locality/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Imaginary-Time-Filter-Locality/blob/1e15c89859f2771ef2d52d8e9b523261e71ef230/README.md"
+}

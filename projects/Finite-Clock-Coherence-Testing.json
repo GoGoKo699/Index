@@ -1,0 +1,27 @@
+{
+  "id": "Finite-Clock-Coherence-Testing",
+  "title": "Finite Clock Coherence Testing",
+  "repository": "https://github.com/GoGoKo699/Finite-Clock-Coherence-Testing",
+  "subjects": [
+    "learning",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Clock alignment, span and mean energy in coherence testing",
+  "methods": [
+    "Bellman recursion",
+    "charge-sector discrimination",
+    "quantum Chernoff exponent"
+  ],
+  "platforms": [
+    "biased qubit batches",
+    "quantum clock"
+  ],
+  "resources": [
+    "charge-conserving rotations",
+    "clock charge span",
+    "disposable phase reference"
+  ],
+  "release": "https://github.com/GoGoKo699/Finite-Clock-Coherence-Testing/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Finite-Clock-Coherence-Testing/blob/7b0b496e2e43a3df2d0fe993967cf3ab4596761a/README.md"
+}

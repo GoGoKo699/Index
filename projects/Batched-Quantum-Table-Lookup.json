@@ -1,0 +1,24 @@
+{
+  "id": "Batched-Quantum-Table-Lookup",
+  "title": "Batched quantum table lookup",
+  "repository": "https://github.com/GoGoKo699/Batched-Quantum-Table-Lookup",
+  "subjects": [
+    "control",
+    "algorithms"
+  ],
+  "focus": "Batched Boolean lookup",
+  "methods": [
+    "multipoint evaluation",
+    "reversible polynomial division"
+  ],
+  "platforms": [
+    "Clifford+T circuits"
+  ],
+  "resources": [
+    "clean qubits",
+    "T count",
+    "table compilation"
+  ],
+  "release": "https://github.com/GoGoKo699/Batched-Quantum-Table-Lookup/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Batched-Quantum-Table-Lookup/blob/30aac650afcfc43785af8bc5b942c4adf16c59e6/README.md"
+}

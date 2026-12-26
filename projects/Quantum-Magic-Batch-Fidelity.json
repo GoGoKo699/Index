@@ -1,0 +1,32 @@
+{
+  "id": "Quantum-Magic-Batch-Fidelity",
+  "title": "Quantum Magic Batch Fidelity",
+  "repository": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity",
+  "subjects": [
+    "learning",
+    "control",
+    "storage"
+  ],
+  "focus": "Global verification of supplied magic-state batches",
+  "methods": [
+    "line routing",
+    "paired Clifford measurement",
+    "randomized parity estimation"
+  ],
+  "platforms": [
+    "magic-state factories",
+    "native qubit batches"
+  ],
+  "resources": [
+    "accuracy and confidence",
+    "CNOT and SWAP count",
+    "consumed batches",
+    "Pauli reports"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/e63eaaf3626feee00f261dcb3b95f50f2d0f2205/README.md",
+  "sisters": "sisters/fermionic-magic-terminal-fidelity.json",
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

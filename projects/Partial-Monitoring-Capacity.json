@@ -1,0 +1,24 @@
+{
+  "id": "Partial-Monitoring-Capacity",
+  "title": "Partial Monitoring Capacity",
+  "repository": "https://github.com/GoGoKo699/Partial-Monitoring-Capacity",
+  "subjects": [
+    "communication"
+  ],
+  "focus": "Capacity with partial environment monitoring",
+  "methods": [
+    "degradability",
+    "helper-measurement optimization"
+  ],
+  "platforms": [
+    "optical loss channels",
+    "qubit splitters"
+  ],
+  "resources": [
+    "classical helper record",
+    "environment collection"
+  ],
+  "release": "https://github.com/GoGoKo699/Partial-Monitoring-Capacity/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Partial-Monitoring-Capacity/blob/8d1970ffa3dd0b3e5b4cf661911e8b5c1ea5549e/README.md",
+  "sisters": "sisters/partial-monitoring.json"
+}

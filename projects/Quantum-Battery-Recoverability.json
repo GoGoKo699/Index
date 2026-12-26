@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Battery-Recoverability",
+  "title": "Quantum Battery Recoverability",
+  "repository": "https://github.com/GoGoKo699/Quantum-Battery-Recoverability",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "Recoverability of battery-driven protected gates",
+  "methods": [
+    "environment-distinguishability bounds",
+    "terminal recovery"
+  ],
+  "platforms": [
+    "dressed Fock batteries"
+  ],
+  "resources": [
+    "battery size",
+    "loss rate",
+    "native exchange strength"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Battery-Recoverability/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Battery-Recoverability/blob/dda67a41ffa79568ae38fe9f610cc1fc5a593be0/README.md"
+}

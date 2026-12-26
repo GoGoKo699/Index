@@ -1,0 +1,28 @@
+{
+  "id": "Random-Matching-Bilocality",
+  "title": "Random Matching Bilocality",
+  "repository": "https://github.com/GoGoKo699/Random-Matching-Bilocality",
+  "subjects": [
+    "learning",
+    "communication",
+    "control"
+  ],
+  "focus": "Finite-sample swapping certification without preloaded-source independence",
+  "methods": [
+    "expander switching",
+    "finite-sample martingale",
+    "network nonlocality",
+    "random matching"
+  ],
+  "platforms": [
+    "entanglement-swapping network"
+  ],
+  "resources": [
+    "Bell measurements",
+    "buffer qubits",
+    "isolated records",
+    "private pairing"
+  ],
+  "release": "https://github.com/GoGoKo699/Random-Matching-Bilocality/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Random-Matching-Bilocality/blob/09ef2bcd0227799369180f8c641e93cad0419c04/README.md"
+}

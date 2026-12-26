@@ -1,0 +1,28 @@
+{
+  "id": "Quantum-Mean-Field-Dynamics",
+  "title": "Quantum Mean-Field Dynamics",
+  "repository": "https://github.com/GoGoKo699/Quantum-Mean-Field-Dynamics",
+  "subjects": [
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "What complete precision cost reconstructs unknown finite-moment feedback and a terminal expectation of an additive-noise diffusion?",
+  "methods": [
+    "picard-iteration",
+    "quantum-multilevel-monte-carlo",
+    "random-time-generator",
+    "reversible-recomputation"
+  ],
+  "platforms": [
+    "fault-tolerant-quantum-computing",
+    "mean-field-diffusion"
+  ],
+  "resources": [
+    "accuracy",
+    "classical-curve-storage",
+    "coherent-workspace",
+    "logical-gates"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Mean-Field-Dynamics/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Mean-Field-Dynamics/blob/6ba632df5a6d8f7034776c0ef810c3980d6fc3f6/README.md"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Sublattice-Disorder-Quantum-Walks",
+  "title": "Sublattice Disorder Quantum Walks",
+  "repository": "https://github.com/GoGoKo699/Sublattice-Disorder-Quantum-Walks",
+  "subjects": [
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Whether prescribed hidden-graph quantum traversal survives microscopic symmetry-breaking onsite disorder.",
+  "release": "https://github.com/GoGoKo699/Sublattice-Disorder-Quantum-Walks/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Sublattice-Disorder-Quantum-Walks/blob/69bb3caf9eed8c0a94b1265645f84eadf8dc1d0b/README.md"
+}

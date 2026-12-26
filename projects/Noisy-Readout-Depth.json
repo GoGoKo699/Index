@@ -1,0 +1,23 @@
+{
+  "id": "Noisy-Readout-Depth",
+  "title": "Noisy Readout Depth",
+  "repository": "https://github.com/GoGoKo699/Noisy-Readout-Depth",
+  "subjects": [
+    "sensing",
+    "control"
+  ],
+  "focus": "Metrological readout with noise after each layer",
+  "methods": [
+    "Fisher-information bounds"
+  ],
+  "platforms": [
+    "bounded-fan-in circuits",
+    "qubit grids"
+  ],
+  "resources": [
+    "detector noise",
+    "readout depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Noisy-Readout-Depth/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Noisy-Readout-Depth/blob/3de17f2f6900ab5cefe9c4ed8475d2415781e1d8/README.md"
+}

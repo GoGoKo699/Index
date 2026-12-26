@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Training-Contamination",
+  "title": "Quantum Training Contamination",
+  "repository": "https://github.com/GoGoKo699/Quantum-Training-Contamination",
+  "subjects": [
+    "learning"
+  ],
+  "focus": "Prediction and reflection ambiguity from contaminated quantum training",
+  "methods": [
+    "coherent/classical record comparison",
+    "compatible-support geometry",
+    "minimax hypothesis testing"
+  ],
+  "platforms": [
+    "pure and flat-rank mixed quantum training states"
+  ],
+  "resources": [
+    "contamination fraction",
+    "training memory",
+    "training specimens"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Training-Contamination/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md",
+  "sisters": "sisters/classification-reflection.json"
+}

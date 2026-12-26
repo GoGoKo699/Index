@@ -1,0 +1,27 @@
+{
+  "id": "Predictive-Erasure-Memory",
+  "title": "Predictive Erasure Memory",
+  "repository": "https://github.com/GoGoKo699/Predictive-Erasure-Memory",
+  "subjects": [
+    "storage",
+    "communication",
+    "control"
+  ],
+  "focus": "Exact predictive-memory law for sequential erasure protection",
+  "methods": [
+    "concurrence monogamy",
+    "single-excitation encoding",
+    "streaming residue compression"
+  ],
+  "platforms": [
+    "flagged one-survivor quantum interface"
+  ],
+  "resources": [
+    "fresh ancillas",
+    "one surviving quantum wire",
+    "predictive classical bits"
+  ],
+  "release": "https://github.com/GoGoKo699/Predictive-Erasure-Memory/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Predictive-Erasure-Memory/blob/92c576bd6e8e53c7001a84e7042483070ec0e67d/README.md",
+  "sisters": "sisters/preview-reusable-erasure-memory.json"
+}

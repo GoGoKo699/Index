@@ -1,0 +1,15 @@
+{
+  "topic": "Exact reversal with split tetrahedral records",
+  "members": {
+    "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing",
+    "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold/blob/55e5500757b422eadeb78f8cc86375506bffc47d/README.md": [
+      "projects/Tetrahedral-Environment-Erasure.json"
+    ],
+    "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure/blob/528d4b482a0122c20663f5d095c3f0150cddf0a6/README.md": [
+      "projects/Tetrahedral-Dephasing-Threshold.json"
+    ]
+  }
+}

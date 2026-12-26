@@ -1,0 +1,28 @@
+{
+  "id": "Tetrahedral-Dephasing-Threshold",
+  "title": "Tetrahedral Dephasing Threshold",
+  "repository": "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold",
+  "subjects": [
+    "dynamics",
+    "learning",
+    "mathematics"
+  ],
+  "focus": "The classical phase simulation threshold for four-path dephasing",
+  "methods": [
+    "directed readout",
+    "face-normal randomization",
+    "Schur phase geometry"
+  ],
+  "platforms": [
+    "hidden bath qubit",
+    "two path qubits"
+  ],
+  "resources": [
+    "diamond gap",
+    "fresh-bath shots",
+    "pulse calibration"
+  ],
+  "release": "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold/blob/55e5500757b422eadeb78f8cc86375506bffc47d/README.md",
+  "sisters": "sisters/split-tetrahedral-phase-recovery.json"
+}

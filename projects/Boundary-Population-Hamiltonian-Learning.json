@@ -1,0 +1,26 @@
+{
+  "id": "Boundary-Population-Hamiltonian-Learning",
+  "title": "Boundary Population Hamiltonian Learning",
+  "repository": "https://github.com/GoGoKo699/Boundary-Population-Hamiltonian-Learning",
+  "subjects": [
+    "learning",
+    "dynamics",
+    "sensing"
+  ],
+  "focus": "Endpoint-only reconstruction of a chain Hamiltonian",
+  "methods": [
+    "Jacobi reconstruction",
+    "phase retrieval",
+    "spectral moments"
+  ],
+  "platforms": [
+    "open spin chain"
+  ],
+  "resources": [
+    "endpoint detuning",
+    "short observation window",
+    "shots"
+  ],
+  "release": "https://github.com/GoGoKo699/Boundary-Population-Hamiltonian-Learning/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Boundary-Population-Hamiltonian-Learning/blob/05cd73490c52bc2cb8ec508387b2152c7a90cefd/README.md"
+}

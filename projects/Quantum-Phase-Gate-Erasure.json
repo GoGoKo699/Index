@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Phase-Gate-Erasure",
+  "title": "Quantum Phase Gate Erasure",
+  "repository": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure",
+  "subjects": [
+    "storage",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Delayed phase gates under visible and hidden preparation layouts",
+  "methods": [
+    "charge-window matching",
+    "coherent filtering",
+    "minimax erasure"
+  ],
+  "platforms": [
+    "phase-query qubits"
+  ],
+  "resources": [
+    "delayed quantum data",
+    "flagged probe loss"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/releases/tag/v1.7.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md"
+}

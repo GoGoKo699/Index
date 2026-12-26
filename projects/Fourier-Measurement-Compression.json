@@ -1,0 +1,25 @@
+{
+  "id": "Fourier-Measurement-Compression",
+  "title": "Fourier measurement compression",
+  "repository": "https://github.com/GoGoKo699/Fourier-Measurement-Compression",
+  "subjects": [
+    "mathematics",
+    "sensing"
+  ],
+  "focus": "Preserving measurement incompatibility",
+  "methods": [
+    "coset reporting"
+  ],
+  "platforms": [
+    "finite Fourier pairs"
+  ],
+  "resources": [
+    "alphabet",
+    "noise"
+  ],
+  "release": "https://github.com/GoGoKo699/Fourier-Measurement-Compression/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Fourier-Measurement-Compression/blob/b7d9f2646744c838da9a9d3715bd6c18d8952889/README.md",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Delayed-Syndrome-Decoder",
+  "title": "Quantum Delayed Syndrome Decoder",
+  "repository": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder",
+  "subjects": [
+    "storage",
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Streaming quantum flags across delayed syndrome",
+  "methods": [
+    "character fusion",
+    "delayed side-information discrimination",
+    "Gram preservation"
+  ],
+  "platforms": [
+    "repetition and linear-syndrome codes"
+  ],
+  "resources": [
+    "classical outcome record",
+    "one streaming accumulator",
+    "quantum flag memory"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md",
+  "sisters": "sisters/delayed-syndrome-ray-register.json"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Reversal and replay as inference resources",
+  "question": "Which form, lifetime and cost of reversal is actually needed to turn weak forward information into coherent inference?",
+  "check": "Write down which calls run backward, who supplies them, their cost and how long the same underlying operation is available.",
+  "themes": [
+    "map/composition-reuse.json",
+    "map/quantum-access.json"
+  ],
+  "projects": {
+    "projects/Coherent-Replay-Hamiltonian-Learning.json": "Learning time-dependent local Hamiltonians",
+    "projects/Drifting-Quantum-Channel-Certification.json": "Coherent certification of block-drifting reflection faults",
+    "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
+    "projects/Inverse-Query-Tradeoffs.json": "Forward and inverse oracle query tradeoffs",
+    "projects/Phase-Uncertain-Search-Tradeoff.json": "Directional query costs of phase-uncertain search",
+    "projects/Quantum-Inverse-Query-Tradeoff.json": "Forward/inverse query complexity",
+    "projects/Quantum-Mean-Replay.json": "Mean estimation with bounded replay",
+    "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout",
+    "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration"
+  }
+}

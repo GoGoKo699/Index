@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Predictive-Work-Hierarchy",
+  "title": "Every extra qubit improves predictive work",
+  "repository": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy",
+  "subjects": [
+    "thermodynamics",
+    "learning",
+    "storage"
+  ],
+  "focus": "Predictive work extraction",
+  "methods": [
+    "Predictive work extraction",
+    "quantum sufficiency"
+  ],
+  "platforms": [
+    "hidden Markov qubit source"
+  ],
+  "resources": [
+    "coherent memory",
+    "mean free energy"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md"
+}

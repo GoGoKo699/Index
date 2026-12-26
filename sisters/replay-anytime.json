@@ -1,0 +1,15 @@
+{
+  "topic": "Replay resources and anytime confidence",
+  "members": {
+    "projects/Anytime-Quantum-Estimation.json": "Anytime coherent phase and amplitude estimation",
+    "projects/Quantum-Mean-Replay.json": "Mean estimation with bounded replay"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Anytime-Quantum-Estimation/blob/f78a5a295ee8737ef24a9f774108a327a6d83f8f/README.md": [
+      "projects/Quantum-Mean-Replay.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Mean-Replay/blob/4d4687ee917da7dc239ad279c33a8ef7b2d6643c/README.md": [
+      "projects/Anytime-Quantum-Estimation.json"
+    ]
+  }
+}

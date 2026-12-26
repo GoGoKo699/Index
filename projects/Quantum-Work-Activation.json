@@ -1,0 +1,29 @@
+{
+  "id": "Quantum-Work-Activation",
+  "title": "Quantum Work Activation",
+  "repository": "https://github.com/GoGoKo699/Quantum-Work-Activation",
+  "subjects": [
+    "thermodynamics",
+    "mathematics"
+  ],
+  "focus": "Arithmetic and calibration in collective work extraction",
+  "methods": [
+    "Diophantine approximation",
+    "passive approximation",
+    "type swaps"
+  ],
+  "platforms": [
+    "near-Gibbs qutrits"
+  ],
+  "resources": [
+    "joint block size",
+    "mean-work fraction",
+    "spectral calibration"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Work-Activation/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Work-Activation/blob/64bcd8d61fea7ead061a137c65261c75e7ac7c6c/README.md",
+  "sisters": "sisters/work-threshold-detuning.json",
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

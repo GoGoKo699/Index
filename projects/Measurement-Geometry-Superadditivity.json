@@ -1,0 +1,21 @@
+{
+  "id": "Measurement-Geometry-Superadditivity",
+  "title": "Measurement Geometry and Coherent-Information Superadditivity",
+  "repository": "https://github.com/GoGoKo699/Measurement-Geometry-Superadditivity",
+  "subjects": [
+    "communication"
+  ],
+  "focus": "Measurement geometry and quantum-capacity superadditivity",
+  "methods": [
+    "repetition coding"
+  ],
+  "platforms": [
+    "qubit channels"
+  ],
+  "resources": [
+    "measurement-axis geometry",
+    "reporting error"
+  ],
+  "release": "https://github.com/GoGoKo699/Measurement-Geometry-Superadditivity/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Measurement-Geometry-Superadditivity/blob/df7f253c1fea439712ff64ebedade3f797bf6d0a/README.md"
+}

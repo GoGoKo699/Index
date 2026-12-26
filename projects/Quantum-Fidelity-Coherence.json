@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Fidelity-Coherence",
+  "title": "Quantum Fidelity Coherence",
+  "repository": "https://github.com/GoGoKo699/Quantum-Fidelity-Coherence",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Fidelity estimation with bounded coherent runs",
+  "methods": [
+    "adaptive minimax bounds",
+    "collective estimation"
+  ],
+  "platforms": [
+    "unknown pure states"
+  ],
+  "resources": [
+    "consumed copies per run",
+    "precision",
+    "state dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Fidelity-Coherence/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Fidelity-Coherence/blob/48f5bd750329907616ece1d9194cac84f3d9ad02/README.md",
+  "sisters": "sisters/holonomy-fidelity.json"
+}

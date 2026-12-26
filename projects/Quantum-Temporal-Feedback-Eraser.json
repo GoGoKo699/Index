@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Temporal-Feedback-Eraser",
+  "title": "Quantum Temporal Feedback Eraser",
+  "repository": "https://github.com/GoGoKo699/Quantum-Temporal-Feedback-Eraser",
+  "subjects": [
+    "control",
+    "communication",
+    "dynamics"
+  ],
+  "focus": "Environment-assisted qubit recovery with window-limited optical feedback",
+  "methods": [
+    "environment-assisted correction",
+    "feedback alphabet",
+    "two-mode optical interference"
+  ],
+  "platforms": [
+    "single-rail temporal photonics"
+  ],
+  "resources": [
+    "coherent windows",
+    "one classical message",
+    "phase calibration"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Temporal-Feedback-Eraser/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Temporal-Feedback-Eraser/blob/8841d050e8983ae01e27197dc78f03d30856c392/README.md"
+}

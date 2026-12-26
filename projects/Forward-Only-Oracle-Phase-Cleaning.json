@@ -1,0 +1,28 @@
+{
+  "id": "Forward-Only-Oracle-Phase-Cleaning",
+  "title": "Forward-Only Oracle Phase Cleaning",
+  "repository": "https://github.com/GoGoKo699/Forward-Only-Oracle-Phase-Cleaning",
+  "subjects": [
+    "algorithms",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Forward-only removal of address phases",
+  "methods": [
+    "orthogonal arrays",
+    "phase moments"
+  ],
+  "platforms": [
+    "phase-contaminated Boolean oracles"
+  ],
+  "resources": [
+    "forward queries",
+    "known translation gates"
+  ],
+  "release": "https://github.com/GoGoKo699/Forward-Only-Oracle-Phase-Cleaning/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Forward-Only-Oracle-Phase-Cleaning/blob/9030e4dc7fa76d5396b276a37e4dc6d67a0f998f/README.md",
+  "sisters": "sisters/quadratic-phase-search.json",
+  "map": [
+    "map/reversible-access.json"
+  ]
+}

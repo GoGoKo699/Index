@@ -1,0 +1,13 @@
+{
+  "id": "Diffusive-Quantum-Storage",
+  "title": "Diffusive Quantum Storage",
+  "repository": "https://github.com/GoGoKo699/Diffusive-Quantum-Storage",
+  "subjects": [
+    "storage",
+    "communication",
+    "dynamics"
+  ],
+  "focus": "How much quantum information survives finite-time unobserved local random swaps on a path without interventions?",
+  "release": "https://github.com/GoGoKo699/Diffusive-Quantum-Storage/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Diffusive-Quantum-Storage/blob/f6feda65d8ffc4a6e5c3ebcbd73698a74102e6ce/README.md"
+}

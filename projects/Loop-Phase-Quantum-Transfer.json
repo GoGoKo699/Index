@@ -1,0 +1,25 @@
+{
+  "id": "Loop-Phase-Quantum-Transfer",
+  "title": "Loop Phase Quantum Transfer",
+  "repository": "https://github.com/GoGoKo699/Loop-Phase-Quantum-Transfer",
+  "subjects": [
+    "dynamics",
+    "communication",
+    "control"
+  ],
+  "focus": "Chiral transfer",
+  "methods": [
+    "Chiral transfer",
+    "optimal control"
+  ],
+  "platforms": [
+    "lossy triangle chains"
+  ],
+  "resources": [
+    "arrival probability",
+    "loss",
+    "pulse time"
+  ],
+  "release": "https://github.com/GoGoKo699/Loop-Phase-Quantum-Transfer/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Loop-Phase-Quantum-Transfer/blob/6de2156361007008e6424e0f0eda8372ea13e815/README.md"
+}

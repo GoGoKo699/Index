@@ -1,0 +1,23 @@
+{
+  "id": "Kerr-Phase-Query-Thresholds",
+  "title": "Kerr Phase Query Thresholds",
+  "repository": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds",
+  "subjects": [
+    "sensing",
+    "algorithms"
+  ],
+  "focus": "Globally consistent nonlinear optical phase estimation",
+  "methods": [
+    "Bayesian phase estimation"
+  ],
+  "platforms": [
+    "nonlinear optics"
+  ],
+  "resources": [
+    "forward gate calls",
+    "photon number"
+  ],
+  "release": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md",
+  "sisters": "sisters/affine-drift-kerr-query-threshold.json"
+}

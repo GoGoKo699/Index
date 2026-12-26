@@ -1,0 +1,32 @@
+{
+  "id": "Thermal-Markovian-Resolution",
+  "title": "Thermal Markovian Resolution",
+  "repository": "https://github.com/GoGoKo699/Thermal-Markovian-Resolution",
+  "subjects": [
+    "dynamics",
+    "learning",
+    "thermodynamics"
+  ],
+  "focus": "Thermal memory resolution under scheduled interventions",
+  "methods": [
+    "Gaussian influence functional",
+    "operational process distance",
+    "spectral calibration"
+  ],
+  "platforms": [
+    "bosonic thermal bath",
+    "longitudinally coupled qubit"
+  ],
+  "resources": [
+    "mode-frequency cutoff",
+    "probe contacts",
+    "protected memory",
+    "temperature"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Markovian-Resolution/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Markovian-Resolution/blob/4d99fd5f80931b287d87cfd604d3d89f049d4b08/README.md",
+  "sisters": "sisters/finite-ramsey-calibration-for-thermal-response.json",
+  "map": [
+    "map/noise-diagnostics.json"
+  ]
+}

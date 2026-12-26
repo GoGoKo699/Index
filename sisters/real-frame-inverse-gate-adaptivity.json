@@ -1,0 +1,15 @@
+{
+  "topic": "Inverse gates in a fixed unknown real frame",
+  "members": {
+    "projects/Quantum-Orientation-Test.json": "Known-real determinant testing and a matched unknown-frame inverse-gate case",
+    "projects/Quantum-Spectral-Handedness.json": "Inverse unitary query invariants and exact causal gain in an unknown real frame"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/3606fa8f45d02a8800339a2ed3e214a0f3ae680a/README.md": [
+      "projects/Quantum-Spectral-Handedness.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Spectral-Handedness/blob/db230e2bc3693095f89f041cb7d3ef5e0813bdf5/README.md": [
+      "projects/Quantum-Orientation-Test.json"
+    ]
+  }
+}

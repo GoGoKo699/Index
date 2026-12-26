@@ -1,0 +1,15 @@
+{
+  "topic": "Clean qubits for distillation after shuffling",
+  "members": {
+    "projects/Anonymous-Bell-Distillation.json": "Anonymous noisy Bell pairs",
+    "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/5edafc4700a29580f87958a2e389642909b26087/README.md": [
+      "projects/Shuffled-Qubit-Purity-Threshold.json"
+    ],
+    "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/018ec675298e26dccbbb1adc54b077cedcf9bcf0/README.md": [
+      "projects/Anonymous-Bell-Distillation.json"
+    ]
+  }
+}

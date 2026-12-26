@@ -1,0 +1,15 @@
+{
+  "topic": "Critical branching in a spin bath",
+  "members": {
+    "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
+    "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md": [
+      "projects/Thermal-Bath-Branching-Cost.json"
+    ],
+    "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md": [
+      "projects/Noncommuting-Charge-Cooling.json"
+    ]
+  }
+}

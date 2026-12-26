@@ -1,0 +1,24 @@
+{
+  "id": "Low-Rank-Quantum-Symmetry",
+  "title": "Low-Rank Quantum Symmetry",
+  "repository": "https://github.com/GoGoKo699/Low-Rank-Quantum-Symmetry",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Learning state symmetries",
+  "methods": [
+    "exterior-power encoding",
+    "spectral rounding"
+  ],
+  "platforms": [
+    "mixed quantum states"
+  ],
+  "resources": [
+    "controlled action calls",
+    "state copies",
+    "state rank"
+  ],
+  "release": "https://github.com/GoGoKo699/Low-Rank-Quantum-Symmetry/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Low-Rank-Quantum-Symmetry/blob/9b3e644fce290fbf4ba88eb619887e8f09c0ce84/README.md"
+}

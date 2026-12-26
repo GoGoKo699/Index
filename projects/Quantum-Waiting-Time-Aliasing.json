@@ -1,0 +1,31 @@
+{
+  "id": "Quantum-Waiting-Time-Aliasing",
+  "title": "Quantum Waiting-Time Aliasing",
+  "repository": "https://github.com/GoGoKo699/Quantum-Waiting-Time-Aliasing",
+  "subjects": [
+    "dynamics",
+    "algorithms",
+    "mathematics"
+  ],
+  "focus": "Classical state costs for rounded gaps and clock counts",
+  "methods": [
+    "alias-frequency matching",
+    "finite-bin witness",
+    "Markov generator sector"
+  ],
+  "platforms": [
+    "autonomous stochastic simulator",
+    "precessing reset qubit"
+  ],
+  "resources": [
+    "dephasing rate",
+    "elapsed-time bin width",
+    "hidden state count"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Waiting-Time-Aliasing/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Waiting-Time-Aliasing/blob/e26c00b483f778496be1815f2011505a9f0875f8/README.md",
+  "sisters": "sisters/full-period-fluorescence-gap-aliasing.json",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

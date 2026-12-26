@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Thermometry-Feedback",
+  "title": "Quantum Thermometry Feedback",
+  "repository": "https://github.com/GoGoKo699/Quantum-Thermometry-Feedback",
+  "subjects": [
+    "sensing",
+    "control",
+    "thermodynamics"
+  ],
+  "focus": "Adaptive global thermometry",
+  "methods": [
+    "Fisher information",
+    "minimax estimation"
+  ],
+  "platforms": [
+    "Gibbs-state probes"
+  ],
+  "resources": [
+    "feedback batches",
+    "probe preparation budget"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Thermometry-Feedback/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Thermometry-Feedback/blob/6e1753171c1a235449fc7e7a60650cf5011849fb/README.md"
+}

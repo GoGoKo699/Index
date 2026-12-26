@@ -1,0 +1,26 @@
+{
+  "id": "Compositional-Quantum-Readout",
+  "title": "Compositional Quantum Readout",
+  "repository": "https://github.com/GoGoKo699/Compositional-Quantum-Readout",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "storage"
+  ],
+  "focus": "Learning the signed Pauli action of composed gates from separate specimens",
+  "methods": [
+    "Bell sampling",
+    "binary Gaussian elimination",
+    "Clifford tableaus"
+  ],
+  "platforms": [
+    "native Pauli eigenspace specimens"
+  ],
+  "resources": [
+    "coherent training qubits",
+    "paired specimens",
+    "signed calibrations"
+  ],
+  "release": "https://github.com/GoGoKo699/Compositional-Quantum-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Compositional-Quantum-Readout/blob/5258833e405a2afe4aba2ac7693ae154ca86bef3/README.md"
+}

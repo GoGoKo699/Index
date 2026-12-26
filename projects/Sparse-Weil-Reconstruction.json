@@ -1,0 +1,20 @@
+{
+  "id": "Sparse-Weil-Reconstruction",
+  "title": "Sparse Weil Reconstruction",
+  "repository": "https://github.com/GoGoKo699/Sparse-Weil-Reconstruction",
+  "subjects": [
+    "mathematics",
+    "algorithms"
+  ],
+  "focus": "Reconstruction of Weil polynomials",
+  "methods": [
+    "exact rounding",
+    "Mobius inversion"
+  ],
+  "resources": [
+    "bit complexity",
+    "cardinality samples"
+  ],
+  "release": "https://github.com/GoGoKo699/Sparse-Weil-Reconstruction/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Sparse-Weil-Reconstruction/blob/6af1409cfda98c0da015b987c976403801f1c7ac/README.md"
+}

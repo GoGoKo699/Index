@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Mixing-Depth",
+  "title": "Quantum Mixing Depth",
+  "repository": "https://github.com/GoGoKo699/Quantum-Mixing-Depth",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Controlled noisy mixing",
+  "methods": [
+    "causal bounds",
+    "Clifford constructions"
+  ],
+  "platforms": [
+    "noisy qubit circuits"
+  ],
+  "resources": [
+    "gate depth",
+    "geometric locality"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/blob/754b965b3d5f340884c4449e73aa4439b787aa8d/README.md"
+}

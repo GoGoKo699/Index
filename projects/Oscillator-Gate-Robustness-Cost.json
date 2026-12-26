@@ -1,0 +1,22 @@
+{
+  "id": "Oscillator-Gate-Robustness-Cost",
+  "title": "Oscillator Gate Robustness Cost",
+  "repository": "https://github.com/GoGoKo699/Oscillator-Gate-Robustness-Cost",
+  "subjects": [
+    "control"
+  ],
+  "focus": "Robust oscillator-mediated entangling gates",
+  "methods": [
+    "moment constraints",
+    "quadratic control optimization"
+  ],
+  "platforms": [
+    "harmonic oscillator buses"
+  ],
+  "resources": [
+    "detuning sensitivity",
+    "effective-force norm"
+  ],
+  "release": "https://github.com/GoGoKo699/Oscillator-Gate-Robustness-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Oscillator-Gate-Robustness-Cost/blob/da1f876b186ddb8f5045e61a6cba8a3c1b496e87/README.md"
+}

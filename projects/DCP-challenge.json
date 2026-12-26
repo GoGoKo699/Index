@@ -1,0 +1,22 @@
+{
+  "id": "DCP-challenge",
+  "title": "DCP Challenge: Author Correction and Follow-Up Analysis",
+  "repository": "https://github.com/GoGoKo699/DCP-challenge",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Collective-measurement capability certification",
+  "methods": [
+    "capability witnesses"
+  ],
+  "platforms": [
+    "dihedral coset states"
+  ],
+  "resources": [
+    "measurement memory",
+    "secret reuse"
+  ],
+  "release": "https://github.com/GoGoKo699/DCP-challenge/releases/tag/v1.2.1",
+  "readme": "https://github.com/GoGoKo699/DCP-challenge/blob/38fe74d9fa8dc0a0d740fcf50b8b0a76ee304379/README.md"
+}

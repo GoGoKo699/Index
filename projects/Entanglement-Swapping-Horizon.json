@@ -1,0 +1,23 @@
+{
+  "id": "Entanglement-Swapping-Horizon",
+  "title": "Entanglement swapping horizon",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Swapping-Horizon",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Entanglement across chains of mixed links",
+  "methods": [
+    "Bell normalization",
+    "singular-value bounds"
+  ],
+  "platforms": [
+    "two-qubit repeater links"
+  ],
+  "resources": [
+    "conditional concurrence",
+    "success probability"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Swapping-Horizon/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Swapping-Horizon/blob/b8ee7ba65d0b7ece730dfb0c5c8bc5473bb04ee9/README.md"
+}

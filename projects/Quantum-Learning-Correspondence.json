@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Learning-Correspondence",
+  "title": "Quantum Learning Correspondence",
+  "repository": "https://github.com/GoGoKo699/Quantum-Learning-Correspondence",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "Does erasing input-output correspondence destroy learnability of native quantum demonstrations even with unlimited joint readout?",
+  "methods": [
+    "gaussian-experiment-equivalence",
+    "operator-collision-kernels",
+    "statistical-sufficiency"
+  ],
+  "resources": [
+    "input-output-correspondence",
+    "separate-list-readout"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Learning-Correspondence/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Correspondence/blob/7eb52dd15b7209635d8f7ba579b1e7f51699b2bb/README.md",
+  "sisters": "sisters/anonymous-batch-sufficient-readout.json",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

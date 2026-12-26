@@ -1,0 +1,30 @@
+{
+  "id": "Quantum-Multicopy-Teleportation",
+  "title": "Quantum Multicopy Teleportation",
+  "repository": "https://github.com/GoGoKo699/Quantum-Multicopy-Teleportation",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Correction-free teleportation with exact Bell-port return",
+  "methods": [
+    "Bell contractions",
+    "covariant heralding",
+    "symmetric tensor space"
+  ],
+  "platforms": [
+    "finite-dimensional Bell ports"
+  ],
+  "resources": [
+    "Bell ports",
+    "return fidelity",
+    "success probability",
+    "unknown pure input copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Multicopy-Teleportation/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Multicopy-Teleportation/blob/873718a2d4d01aba1af6f952b7d9110b142bd686/README.md",
+  "sisters": "sisters/canonical-program-contractions.json",
+  "map": [
+    "map/returned-resources.json"
+  ]
+}

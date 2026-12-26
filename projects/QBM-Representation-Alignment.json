@@ -1,0 +1,25 @@
+{
+  "id": "QBM-Representation-Alignment",
+  "title": "Representation Alignment in Commuting Quantum Boltzmann Machines",
+  "repository": "https://github.com/GoGoKo699/QBM-Representation-Alignment",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Representation alignment in Boltzmann models",
+  "methods": [
+    "graph selection",
+    "variational training"
+  ],
+  "platforms": [
+    "commuting Boltzmann models",
+    "sparse Ising models"
+  ],
+  "resources": [
+    "initialization",
+    "parameters",
+    "treewidth"
+  ],
+  "release": "https://github.com/GoGoKo699/QBM-Representation-Alignment/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/QBM-Representation-Alignment/blob/1fc02e89f283225b1d3503749b33c62c30d0a550/README.md"
+}

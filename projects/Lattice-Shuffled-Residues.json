@@ -1,0 +1,11 @@
+{
+  "id": "Lattice-Shuffled-Residues",
+  "title": "Lattice Shuffled Residues",
+  "repository": "https://github.com/GoGoKo699/Lattice-Shuffled-Residues",
+  "subjects": [
+    "cryptography"
+  ],
+  "focus": "Lattice Shuffled Residues",
+  "release": "https://github.com/GoGoKo699/Lattice-Shuffled-Residues/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Lattice-Shuffled-Residues/blob/a43f8c52c4d036104e29d56fd91d8a7e50636630/README.md"
+}

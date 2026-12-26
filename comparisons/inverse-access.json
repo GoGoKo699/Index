@@ -1,0 +1,19 @@
+{
+  "question": "Does the same tradeoff between forward calls and inverse calls apply to both of these unitary tests?",
+  "common_model": "An unknown unitary is accessed using separately budgeted forward and inverse calls. Each result has its own dimension requirement.",
+  "cases": [
+    {
+      "project": "projects/Inverse-Query-Tradeoffs.json",
+      "setting": "Distinguish which of two known states the unitary prepares",
+      "finding": "The state preparation promise specifies the two possible outputs. Start with this result for discrimination between two supplied candidates.",
+      "evidence": "https://github.com/GoGoKo699/Inverse-Query-Tradeoffs/blob/98e469c172d7104a1ec6ae6d437d928c272fcfc8/README.md#L3-L15"
+    },
+    {
+      "project": "projects/Quantum-Inverse-Query-Tradeoff.json",
+      "setting": "Test whether a transition amplitude is zero or at least a specified magnitude",
+      "finding": "The promise concerns an amplitude between two known states. Use the transition test for this decision problem.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Inverse-Query-Tradeoff/blob/8c1b14f3291758d8b6816632b6e84f93bddce063/README.md#L3-L16"
+    }
+  ],
+  "boundary": "The promises give different information about the unknown unitary. Match the decision task before applying either resource bound."
+}

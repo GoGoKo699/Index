@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Polarization-Loss-Coding",
+  "title": "Quantum Polarization Loss Coding",
+  "repository": "https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding",
+  "subjects": [
+    "communication",
+    "algorithms",
+    "storage"
+  ],
+  "focus": "Orientation-independent coding under polarization-selective loss",
+  "methods": [
+    "coherent information",
+    "Schur transform",
+    "spin-zero encoding"
+  ],
+  "platforms": [
+    "photonic polarization link"
+  ],
+  "resources": [
+    "coherence block",
+    "labeled survival mask",
+    "spin tag"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding/blob/70fdb73be3b69d40a67b36748ba27d2b0a7c7d3e/README.md",
+  "sisters": "sisters/chirality-through-polarization-loss.json"
+}

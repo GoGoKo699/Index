@@ -1,0 +1,16 @@
+{
+  "topic": "One-way visibility across hidden arrival bins",
+  "members": {
+    "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
+    "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/48c54f86ade354f82f3665ed82e86994c41625c9/README.md": [
+      "projects/Stellar-Visibility-Entanglement-Cost.json"
+    ],
+    "https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/7dd10d7efd4b5ca509f6512657f790d693da19fd/README.md": [
+      "projects/Quantum-Telescope-Entanglement-Cost.json"
+    ]
+  },
+  "comparison": "comparisons/hidden-bin-visibility.json"
+}

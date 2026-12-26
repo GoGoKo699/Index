@@ -1,0 +1,11 @@
+{
+  "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation",
+  "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
+  "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy",
+  "projects/Thermalization-Deadline-Limits.json": "How does a common deterministic deadline change the time needed to thermalize an unknown qubit Hamiltonian across a continuous energy interval?",
+  "projects/Twist-Averaged-Quantum-Dynamics.json": "Use a small ring with a tunable seam and fixed periodic input to estimate one-site infinite-chain dynamics with controlled finite-size and circuit-step errors.",
+  "projects/Upstream-Electron-Preparation.json": "Energy-efficient electronic state preparation",
+  "projects/Vacancy-Chirality-Readout.json": "Readout of many-body spin chirality",
+  "projects/Weak-Drive-Work-Readout.json": "Common leading copy cost for work and paired energy readout",
+  "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot"
+}

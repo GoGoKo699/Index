@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Fluid-Flux-Readout",
+  "title": "How many cells must stay coherent to read a fluid's energy flux?",
+  "repository": "https://github.com/GoGoKo699/Quantum-Fluid-Flux-Readout",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Coherent groups in flux estimation",
+  "methods": [
+    "marked-cell interference"
+  ],
+  "platforms": [
+    "amplitude states"
+  ],
+  "resources": [
+    "copies",
+    "reference strength"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Fluid-Flux-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Fluid-Flux-Readout/blob/6fbca1b70a7c820d4fc409ffcb1eeb24caab1f5a/README.md",
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

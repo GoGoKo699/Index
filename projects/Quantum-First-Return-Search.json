@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-First-Return-Search",
+  "title": "Quantum First Return Search",
+  "repository": "https://github.com/GoGoKo699/Quantum-First-Return-Search",
+  "subjects": [
+    "algorithms",
+    "control"
+  ],
+  "focus": "Clean bounded first-return oracle",
+  "methods": [
+    "complementary-time uncomputation",
+    "in-place permutation queries",
+    "query adversary"
+  ],
+  "platforms": [
+    "reversible checkpoint oracle"
+  ],
+  "resources": [
+    "basis calibration",
+    "clean ancilla",
+    "forward calls",
+    "known membership"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-First-Return-Search/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-First-Return-Search/blob/75639821fdc744bec68052167139d40e2f9426c8/README.md"
+}

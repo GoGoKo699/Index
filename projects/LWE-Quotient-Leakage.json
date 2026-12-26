@@ -1,0 +1,11 @@
+{
+  "id": "LWE-Quotient-Leakage",
+  "title": "Quotient Leakage in Module-LWE",
+  "repository": "https://github.com/GoGoKo699/LWE-Quotient-Leakage",
+  "subjects": [
+    "cryptography"
+  ],
+  "focus": "Quotient Leakage in Module-LWE",
+  "release": "https://github.com/GoGoKo699/LWE-Quotient-Leakage/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/LWE-Quotient-Leakage/blob/b93c045763c2aa0a16c968f2bcfae0d86d13c077/README.md"
+}

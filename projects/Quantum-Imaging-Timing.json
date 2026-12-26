@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Imaging-Timing",
+  "title": "Quantum Imaging Timing",
+  "repository": "https://github.com/GoGoKo699/Quantum-Imaging-Timing",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Temporal scheduling for imaging resolution",
+  "methods": [
+    "collective testing",
+    "spatial-SWAP measurements"
+  ],
+  "platforms": [
+    "incoherent optical imaging"
+  ],
+  "resources": [
+    "arrival schedule",
+    "calibration budget",
+    "diffusion",
+    "photon count"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Imaging-Timing/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/README.md",
+  "sisters": "sisters/timing-calibration.json"
+}

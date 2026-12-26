@@ -1,0 +1,32 @@
+{
+  "id": "Collective-Quantum-Programming",
+  "title": "Collective Quantum Programming",
+  "repository": "https://github.com/GoGoKo699/Collective-Quantum-Programming",
+  "subjects": [
+    "algorithms",
+    "control"
+  ],
+  "focus": "Reflection programming from clean and contaminated specimens",
+  "methods": [
+    "collective partial-swap collisions",
+    "compatible support geometry",
+    "variance bounds"
+  ],
+  "platforms": [
+    "contaminated mixed specimens",
+    "flat-rank quantum program states"
+  ],
+  "resources": [
+    "batch size",
+    "contamination fraction",
+    "diamond error",
+    "gate synthesis",
+    "program specimens"
+  ],
+  "release": "https://github.com/GoGoKo699/Collective-Quantum-Programming/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/eb4df5561b532bfcfbdb70adc715b0b9130fe393/README.md",
+  "sisters": "sisters/classification-reflection.json",
+  "map": [
+    "map/operator-encodings.json"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Bosonic-Loss-Timing-Correction",
+  "title": "Bosonic Loss Timing Correction",
+  "repository": "https://github.com/GoGoKo699/Bosonic-Loss-Timing-Correction",
+  "subjects": [
+    "storage",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Error correction for unobserved loss times in a Kerr memory",
+  "methods": [
+    "binomial code",
+    "loss-rail syndrome",
+    "moment matching"
+  ],
+  "platforms": [
+    "two-mode bosonic Kerr memory"
+  ],
+  "resources": [
+    "conditional entanglement infidelity",
+    "lost-mode record",
+    "photon number"
+  ],
+  "release": "https://github.com/GoGoKo699/Bosonic-Loss-Timing-Correction/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Bosonic-Loss-Timing-Correction/blob/a4abec5a7376b77a808293c7fb24b9fa6ea6301c/README.md"
+}

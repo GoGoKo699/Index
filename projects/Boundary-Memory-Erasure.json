@@ -1,0 +1,23 @@
+{
+  "id": "Boundary-Memory-Erasure",
+  "title": "Boundary Memory Erasure",
+  "repository": "https://github.com/GoGoKo699/Boundary-Memory-Erasure",
+  "subjects": [
+    "control",
+    "dynamics",
+    "storage"
+  ],
+  "focus": "Reservoir control of protected-memory erasure",
+  "methods": [
+    "reservoir control"
+  ],
+  "platforms": [
+    "qutrit chains"
+  ],
+  "resources": [
+    "boundary access",
+    "control time"
+  ],
+  "release": "https://github.com/GoGoKo699/Boundary-Memory-Erasure/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Boundary-Memory-Erasure/blob/f7f5728d481c95663b99642073afd9295ec904d7/README.md"
+}

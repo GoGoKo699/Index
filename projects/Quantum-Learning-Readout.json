@@ -1,0 +1,16 @@
+{
+  "id": "Quantum-Learning-Readout",
+  "title": "Quantum Learning Readout",
+  "repository": "https://github.com/GoGoKo699/Quantum-Learning-Readout",
+  "subjects": [
+    "learning",
+    "sensing"
+  ],
+  "focus": "Precision loss from measuring supplied unknown-unitary demonstrations within registers/pairs instead of retaining cross-example coherence.",
+  "release": "https://github.com/GoGoKo699/Quantum-Learning-Readout/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Readout/blob/14a62feb46bf72fe17cc814190a6bf08c94ea2a4/README.md",
+  "sisters": "sisters/anonymous-batch-sufficient-readout.json",
+  "map": [
+    "map/fixed-readouts.json"
+  ]
+}

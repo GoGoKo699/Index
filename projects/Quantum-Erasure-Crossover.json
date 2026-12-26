@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Erasure-Crossover",
+  "title": "Quantum Erasure Crossover",
+  "repository": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Erasure at the cloning boundary",
+  "methods": [
+    "coherent routing"
+  ],
+  "platforms": [
+    "flagged qubit links"
+  ],
+  "resources": [
+    "block length",
+    "fidelity"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/2c6e6c19f72173a89a70dd72072bbf06765293c0/README.md",
+  "map": [
+    "map/composition-reuse.json"
+  ]
+}

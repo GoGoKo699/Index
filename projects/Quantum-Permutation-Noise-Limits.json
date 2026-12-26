@@ -1,0 +1,22 @@
+{
+  "id": "Quantum-Permutation-Noise-Limits",
+  "title": "Quantum Permutation Noise Limits",
+  "repository": "https://github.com/GoGoKo699/Quantum-Permutation-Noise-Limits",
+  "subjects": [
+    "communication"
+  ],
+  "focus": "Communication without positional labels",
+  "methods": [
+    "Schur-Weyl reduction"
+  ],
+  "platforms": [
+    "qubit blocks"
+  ],
+  "resources": [
+    "local erasure",
+    "missing positional labels"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Permutation-Noise-Limits/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Permutation-Noise-Limits/blob/1ae12780408c9b120a90a6dd55b1ea1fe74d62cd/README.md",
+  "sisters": "sisters/symmetry-erasure.json"
+}

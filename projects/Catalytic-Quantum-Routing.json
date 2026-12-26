@@ -1,0 +1,25 @@
+{
+  "id": "Catalytic-Quantum-Routing",
+  "title": "Catalytic Quantum Routing",
+  "repository": "https://github.com/GoGoKo699/Catalytic-Quantum-Routing",
+  "subjects": [
+    "control",
+    "communication"
+  ],
+  "focus": "Local quantum-data routing with returned helpers",
+  "methods": [
+    "local circuit constructions"
+  ],
+  "platforms": [
+    "qubit rings"
+  ],
+  "resources": [
+    "circuit depth",
+    "helper workspace"
+  ],
+  "release": "https://github.com/GoGoKo699/Catalytic-Quantum-Routing/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Catalytic-Quantum-Routing/blob/20a9c612f62e3d87905e378eae5032c3337f6075/README.md",
+  "map": [
+    "map/returned-resources.json"
+  ]
+}

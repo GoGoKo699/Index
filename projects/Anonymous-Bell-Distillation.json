@@ -1,0 +1,26 @@
+{
+  "id": "Anonymous-Bell-Distillation",
+  "title": "Anonymous Bell Distillation",
+  "repository": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Anonymous noisy Bell pairs",
+  "methods": [
+    "spin filtering"
+  ],
+  "platforms": [
+    "qubit pairs"
+  ],
+  "resources": [
+    "distillation",
+    "purity"
+  ],
+  "release": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/5edafc4700a29580f87958a2e389642909b26087/README.md",
+  "sisters": "sisters/shuffled-spin-purity.json",
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

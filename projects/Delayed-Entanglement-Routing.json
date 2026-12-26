@@ -1,0 +1,28 @@
+{
+  "id": "Delayed-Entanglement-Routing",
+  "title": "Delayed Entanglement Routing",
+  "repository": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing",
+  "subjects": [
+    "communication",
+    "control",
+    "storage"
+  ],
+  "focus": "Routing Bell links after a delayed demand",
+  "methods": [
+    "entanglement swapping",
+    "stabilizer compression"
+  ],
+  "platforms": [
+    "star networks with supplied Bell links"
+  ],
+  "resources": [
+    "classical signs",
+    "persistent hub qubits"
+  ],
+  "release": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/41a0070954c6261619165f65bd70801c59afe155/README.md",
+  "sisters": "sisters/delayed-matching-advice.json",
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

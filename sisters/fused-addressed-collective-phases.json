@@ -1,0 +1,15 @@
+{
+  "topic": "Fused addressed and collective tree phases",
+  "members": {
+    "projects/Quantum-Distributed-Addressed-Phases.json": "Coherent tree compilation sharing addressed and collective table phases",
+    "projects/Quantum-Tree-Phase-Compilation.json": "Native modular-tree synthesis of collective and addressed phases"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Distributed-Addressed-Phases/blob/60a000f740ca1c8de40eac8c2a4a921bd39ad0b5/README.md": [
+      "projects/Quantum-Tree-Phase-Compilation.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Tree-Phase-Compilation/blob/f9eef554ca745d706126c68263c9e7a761baf9b0/README.md": [
+      "projects/Quantum-Distributed-Addressed-Phases.json"
+    ]
+  }
+}

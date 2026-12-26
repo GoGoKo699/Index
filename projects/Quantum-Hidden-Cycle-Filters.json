@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Hidden-Cycle-Filters",
+  "title": "Quantum Hidden Cycle Filters",
+  "repository": "https://github.com/GoGoKo699/Quantum-Hidden-Cycle-Filters",
+  "subjects": [
+    "algorithms",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Query complexity and coherent synthesis of hidden-cycle walk filters",
+  "methods": [
+    "binomial tail",
+    "Laurent approximation",
+    "signed LCU"
+  ],
+  "platforms": [
+    "hidden permutation cycle"
+  ],
+  "resources": [
+    "ancilla width",
+    "controlled successor calls",
+    "operator norm"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Hidden-Cycle-Filters/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Hidden-Cycle-Filters/blob/cd9237e7f9c37372171dfa3f23f57ad679b0f7ba/README.md"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Backpropagation-Frames",
+  "title": "Quantum Backpropagation Frames",
+  "repository": "https://github.com/GoGoKo699/Quantum-Backpropagation-Frames",
+  "subjects": [
+    "algorithms",
+    "control",
+    "learning"
+  ],
+  "focus": "Quantum gradient-estimation primitives",
+  "methods": [
+    "POVM optimization",
+    "tangent-Gram analysis"
+  ],
+  "platforms": [
+    "variational quantum circuits"
+  ],
+  "resources": [
+    "measurement variance",
+    "reference copies",
+    "tangent access"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Backpropagation-Frames/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Backpropagation-Frames/blob/33dfa7099b111c76b13244c061e570cc3c8ef774/README.md"
+}

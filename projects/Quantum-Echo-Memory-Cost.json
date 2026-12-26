@@ -1,0 +1,28 @@
+{
+  "id": "Quantum-Echo-Memory-Cost",
+  "title": "Quantum Echo Memory Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "storage"
+  ],
+  "focus": "Memory and confidence for detecting intermittent inverse pairs",
+  "methods": [
+    "block compression",
+    "channel discrimination"
+  ],
+  "platforms": [
+    "fresh Haar or unitary design pairs"
+  ],
+  "resources": [
+    "coherent gap dimension",
+    "pair count"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md",
+  "sisters": "sisters/forward-recurrence-memory.json",
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

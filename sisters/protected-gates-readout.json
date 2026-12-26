@@ -1,0 +1,22 @@
+{
+  "topic": "Protected gates, syndrome readout and calibration",
+  "members": {
+    "projects/Coherent-Syndrome-Calibration.json": "Coherent-error calibration through a code's native syndrome",
+    "projects/Error-Transparent-Locality.json": "Error-transparent protected logical gates",
+    "projects/Syndrome-Reversibility-Distance.json": "Logical disclosure from syndrome readout"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Coherent-Syndrome-Calibration/blob/851fa857d6655d0f87fa5383bca511705d231ec6/README.md": [
+      "projects/Error-Transparent-Locality.json",
+      "projects/Syndrome-Reversibility-Distance.json"
+    ],
+    "https://github.com/GoGoKo699/Error-Transparent-Locality/blob/24d3cb3d72d37340608c6f73772f0f61707386d8/README.md": [
+      "projects/Coherent-Syndrome-Calibration.json",
+      "projects/Syndrome-Reversibility-Distance.json"
+    ],
+    "https://github.com/GoGoKo699/Syndrome-Reversibility-Distance/blob/84b234427728419c36ba466c2a72fd8858c630ef/README.md": [
+      "projects/Coherent-Syndrome-Calibration.json",
+      "projects/Error-Transparent-Locality.json"
+    ]
+  }
+}

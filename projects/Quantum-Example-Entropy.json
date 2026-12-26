@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Example-Entropy",
+  "title": "When Label Entropy Removes the Advantage of Quantum Examples",
+  "repository": "https://github.com/GoGoKo699/Quantum-Example-Entropy",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Coherent learning examples with noisy labels",
+  "methods": [
+    "positive-operator simulation bounds"
+  ],
+  "platforms": [
+    "coherent quantum examples"
+  ],
+  "resources": [
+    "address collisions",
+    "classical examples",
+    "label collision probability"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Example-Entropy/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Example-Entropy/blob/d1077fac179d33972a63f57d60d54b822721b328/README.md"
+}

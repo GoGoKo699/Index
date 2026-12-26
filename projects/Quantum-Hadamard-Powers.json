@@ -1,0 +1,31 @@
+{
+  "id": "Quantum-Hadamard-Powers",
+  "title": "Quantum Hadamard Powers",
+  "repository": "https://github.com/GoGoKo699/Quantum-Hadamard-Powers",
+  "subjects": [
+    "algorithms",
+    "control"
+  ],
+  "focus": "Coherent nonlinear state transformations",
+  "methods": [
+    "coherent collisions",
+    "copy simulation",
+    "phase estimation",
+    "spectral state preparation"
+  ],
+  "platforms": [
+    "state-preparation oracles"
+  ],
+  "resources": [
+    "controlled reflections",
+    "forward queries",
+    "inverse queries",
+    "stored copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Hadamard-Powers/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Hadamard-Powers/blob/601cbc3d30992bae22b44d176e129b51fdd5388e/README.md",
+  "sisters": "sisters/coherent-powers-copy-reflection-access.json",
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

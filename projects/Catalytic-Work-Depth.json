@@ -1,0 +1,26 @@
+{
+  "id": "Catalytic-Work-Depth",
+  "title": "Catalytic Work Depth",
+  "repository": "https://github.com/GoGoKo699/Catalytic-Work-Depth",
+  "subjects": [
+    "thermodynamics",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Exact depth and returned-memory tradeoff in catalytic work extraction",
+  "methods": [
+    "exact catalytic pipelining",
+    "light-cone rank bound",
+    "local unitary discharge"
+  ],
+  "platforms": [
+    "ring of qubit batteries"
+  ],
+  "resources": [
+    "bond bandwidth",
+    "intersite gate depth",
+    "returned degenerate workspace"
+  ],
+  "release": "https://github.com/GoGoKo699/Catalytic-Work-Depth/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Catalytic-Work-Depth/blob/7a1852e6045e02063c6fc183716ea70be0a84cfd/README.md"
+}

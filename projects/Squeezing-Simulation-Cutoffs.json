@@ -1,0 +1,23 @@
+{
+  "id": "Squeezing-Simulation-Cutoffs",
+  "title": "How many Fock levels preserve squeezing?",
+  "repository": "https://github.com/GoGoKo699/Squeezing-Simulation-Cutoffs",
+  "subjects": [
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Finite Fock cutoffs for squeezing",
+  "methods": [
+    "boundary reflection",
+    "cubic tapering"
+  ],
+  "platforms": [
+    "bosonic oscillators"
+  ],
+  "resources": [
+    "ladder dimension",
+    "relative variance error"
+  ],
+  "release": "https://github.com/GoGoKo699/Squeezing-Simulation-Cutoffs/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Squeezing-Simulation-Cutoffs/blob/749ce3a351292aa9d3a8194e111ea5f0986e4178/README.md"
+}

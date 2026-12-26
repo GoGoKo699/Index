@@ -1,0 +1,15 @@
+{
+  "topic": "One-auxiliary qutrit swapping",
+  "members": {
+    "projects/Photonic-Swapping-Fidelity.json": "Resource-resolved hidden-mode-blind swapping and qutrit relay restriction",
+    "projects/Quantum-Repeater-Cut-Law.json": "Heralded entanglement and conditional fidelity with a helper"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Photonic-Swapping-Fidelity/blob/00301839711a66e2706bb481cc0851f1a6752331/README.md": [
+      "projects/Quantum-Repeater-Cut-Law.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/32e751bbb5bb778011d2c3019b1c6d4316f8db9b/README.md": [
+      "projects/Photonic-Swapping-Fidelity.json"
+    ]
+  }
+}

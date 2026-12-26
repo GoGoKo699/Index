@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Training-Robustness",
+  "title": "Probe Geometry and the Cost of Quantum Gate Certification",
+  "repository": "https://github.com/GoGoKo699/Quantum-Training-Robustness",
+  "subjects": [
+    "learning"
+  ],
+  "focus": "Channel certification from training probes",
+  "methods": [
+    "operator-space classification"
+  ],
+  "platforms": [
+    "quantum channels"
+  ],
+  "resources": [
+    "certification error",
+    "training probes"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Training-Robustness/releases/tag/v2.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Training-Robustness/blob/b5015e347fb916e38445939133d1801ff703d999/README.md",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

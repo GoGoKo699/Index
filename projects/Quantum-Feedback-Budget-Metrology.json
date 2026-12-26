@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Feedback-Budget-Metrology",
+  "title": "Quantum Feedback Budget Metrology",
+  "repository": "https://github.com/GoGoKo699/Quantum-Feedback-Budget-Metrology",
+  "subjects": [
+    "sensing",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Monitored metrology under a hard feedback budget",
+  "methods": [
+    "coherent refresh",
+    "compensated jump bound",
+    "GHZ parity estimator"
+  ],
+  "platforms": [
+    "qubit sensors with monitored Poisson flips"
+  ],
+  "resources": [
+    "hard observable-action cap",
+    "noiseless ancillary storage",
+    "time marks and delay"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Feedback-Budget-Metrology/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Feedback-Budget-Metrology/blob/d624d1522eb742b364f7ce6e3ac2abffb918dd1e/README.md"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "Loss-Aware-Optical-Reading",
+  "title": "Loss-Aware Optical Reading",
+  "repository": "https://github.com/GoGoKo699/Loss-Aware-Optical-Reading",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Loss-aware optical reading",
+  "methods": [
+    "input-state optimization"
+  ],
+  "platforms": [
+    "linear optics",
+    "single-photon path encoding"
+  ],
+  "resources": [
+    "error penalty",
+    "incident photons",
+    "loss"
+  ],
+  "release": "https://github.com/GoGoKo699/Loss-Aware-Optical-Reading/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Loss-Aware-Optical-Reading/blob/20cabd06edd36564192dec9f1413ad7fd84d15d9/README.md"
+}

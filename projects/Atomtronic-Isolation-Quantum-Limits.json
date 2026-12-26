@@ -1,0 +1,21 @@
+{
+  "id": "Atomtronic-Isolation-Quantum-Limits",
+  "title": "Atomtronic Isolation Quantum Limits",
+  "repository": "https://github.com/GoGoKo699/Atomtronic-Isolation-Quantum-Limits",
+  "subjects": [
+    "communication",
+    "dynamics"
+  ],
+  "focus": "Entanglement capacity of directional interfaces",
+  "methods": [
+    "Gaussian channel analysis"
+  ],
+  "platforms": [
+    "atomtronic interfaces"
+  ],
+  "resources": [
+    "output collection"
+  ],
+  "release": "https://github.com/GoGoKo699/Atomtronic-Isolation-Quantum-Limits/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Atomtronic-Isolation-Quantum-Limits/blob/a06f3c5f5f8d87b52654b3b692fc72291ecc3362/README.md"
+}

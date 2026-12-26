@@ -1,0 +1,30 @@
+{
+  "id": "Loss-Limited-Quantum-Phase-Reference",
+  "title": "Loss-Limited Quantum Phase Reference",
+  "repository": "https://github.com/GoGoKo699/Loss-Limited-Quantum-Phase-Reference",
+  "subjects": [
+    "sensing",
+    "communication",
+    "mathematics"
+  ],
+  "focus": "Sharp phase-information loss for a distributed optical reference",
+  "methods": [
+    "binomial loss comparison",
+    "local charge sectors",
+    "parity measurement"
+  ],
+  "platforms": [
+    "two-station optical interferometer"
+  ],
+  "resources": [
+    "launch reference photons",
+    "link transmissivity",
+    "local photon totals"
+  ],
+  "release": "https://github.com/GoGoKo699/Loss-Limited-Quantum-Phase-Reference/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Loss-Limited-Quantum-Phase-Reference/blob/1d2399330ec4dca869ae69a156c12fbdb0ca5cba/README.md",
+  "sisters": "sisters/weak-light-auxiliary-photon-threshold.json",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

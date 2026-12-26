@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Dual-Rail-Erasure-Control",
+  "title": "Quantum Dual-Rail Erasure Control",
+  "repository": "https://github.com/GoGoKo699/Quantum-Dual-Rail-Erasure-Control",
+  "subjects": [
+    "control",
+    "dynamics",
+    "storage"
+  ],
+  "focus": "Bounded-drive equalization of dual-rail loss",
+  "methods": [
+    "hyperbolic comparison",
+    "non-Hermitian dynamics",
+    "resonant control"
+  ],
+  "platforms": [
+    "dual-rail oscillator encoding"
+  ],
+  "resources": [
+    "drive cap",
+    "terminal filter",
+    "unequal loss"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Dual-Rail-Erasure-Control/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Dual-Rail-Erasure-Control/blob/078ff88a6e0d7bcf7eab875ffc9e18ae0d9aa640/README.md",
+  "sisters": "sisters/detuning-compatible-erasure-frontier.json"
+}

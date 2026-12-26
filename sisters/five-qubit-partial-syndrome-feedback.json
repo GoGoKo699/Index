@@ -1,0 +1,15 @@
+{
+  "topic": "Feedback from partial repetition-code syndromes",
+  "members": {
+    "projects/Quantum-Syndrome-Covering-Radius.json": "Sharp logical error from the geometry of partial syndrome measurements",
+    "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius/blob/9df990f1b8fdd4f656a88d0a989570203637466b/README.md": [
+      "projects/Quantum-Syndrome-Feedback.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/98a8b51bf8812204855bdc196740adb29e149c74/README.md": [
+      "projects/Quantum-Syndrome-Covering-Radius.json"
+    ]
+  }
+}

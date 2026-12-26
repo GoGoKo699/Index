@@ -1,0 +1,24 @@
+{
+  "id": "Gibbs-Locality-Obstruction",
+  "title": "Gibbs Locality Obstruction",
+  "repository": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction",
+  "subjects": [
+    "dynamics",
+    "thermodynamics"
+  ],
+  "focus": "Sharp cubic Gibbs disturbance at a weighted spin-chain endpoint",
+  "methods": [
+    "commutant rigidity"
+  ],
+  "platforms": [
+    "finite qubit systems"
+  ],
+  "resources": [
+    "locality"
+  ],
+  "release": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/bc62cfb575f7c6e37e7970843ceece593f110800/README.md",
+  "map": [
+    "map/local-targets.json"
+  ]
+}

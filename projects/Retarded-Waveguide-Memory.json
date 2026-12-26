@@ -1,0 +1,27 @@
+{
+  "id": "Retarded-Waveguide-Memory",
+  "title": "Retarded Waveguide Memory",
+  "repository": "https://github.com/GoGoKo699/Retarded-Waveguide-Memory",
+  "subjects": [
+    "storage",
+    "communication",
+    "dynamics"
+  ],
+  "focus": "Spectral-window encoding for atom-only storage with retarded propagation",
+  "methods": [
+    "erasure coding",
+    "path-mode selection",
+    "survival equalization"
+  ],
+  "platforms": [
+    "vacuum bidirectional waveguide and emitters"
+  ],
+  "resources": [
+    "accessible modes",
+    "array uses",
+    "delay",
+    "holding time"
+  ],
+  "release": "https://github.com/GoGoKo699/Retarded-Waveguide-Memory/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Retarded-Waveguide-Memory/blob/3edd94a0e2cf5633d08d4520c5dfdb7ce0557685/README.md"
+}

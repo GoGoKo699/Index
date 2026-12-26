@@ -1,0 +1,27 @@
+{
+  "id": "Ballistic-Density-Monitoring",
+  "title": "Ballistic Density Monitoring",
+  "repository": "https://github.com/GoGoKo699/Ballistic-Density-Monitoring",
+  "subjects": [
+    "dynamics",
+    "control",
+    "sensing"
+  ],
+  "focus": "Local density monitoring with a sharp ballistic covariance threshold",
+  "methods": [
+    "median of means",
+    "parabolic profiles",
+    "relative-coordinate walks"
+  ],
+  "platforms": [
+    "continuous homodyne detection",
+    "free-fermion ring"
+  ],
+  "resources": [
+    "detector span",
+    "observation duration",
+    "physical channels"
+  ],
+  "release": "https://github.com/GoGoKo699/Ballistic-Density-Monitoring/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Ballistic-Density-Monitoring/blob/7a95ddd34d2b62a719ac58799930b44a5a24aed1/README.md"
+}

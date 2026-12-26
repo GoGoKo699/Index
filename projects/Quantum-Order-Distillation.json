@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Order-Distillation",
+  "title": "Quantum Order Distillation",
+  "repository": "https://github.com/GoGoKo699/Quantum-Order-Distillation",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Channel recovery through coherent order",
+  "methods": [
+    "central polynomials"
+  ],
+  "platforms": [
+    "quantum switches"
+  ],
+  "resources": [
+    "channel calls",
+    "heralding probability"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Order-Distillation/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Order-Distillation/blob/2f00d79bafb4d8bc0481678bf503b19605a7ecc1/README.md",
+  "sisters": "sisters/coherent-order.json"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Classification-Rank-Limits",
+  "title": "Quantum Classification Rank Limits",
+  "repository": "https://github.com/GoGoKo699/Quantum-Classification-Rank-Limits",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Classification from clean and contaminated flat-rank quantum training",
+  "methods": [
+    "minimax copy bounds"
+  ],
+  "platforms": [
+    "flat-rank subspace states"
+  ],
+  "resources": [
+    "contamination fraction",
+    "precision",
+    "retained quantum or classical training record",
+    "state rank",
+    "training copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Classification-Rank-Limits/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Classification-Rank-Limits/blob/38d4ac0643ce1c70dde6bf916aafa92c48dba6f0/README.md",
+  "sisters": "sisters/classification-reflection.json"
+}

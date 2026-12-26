@@ -1,0 +1,23 @@
+{
+  "id": "Entanglement-Purification-Rigidity",
+  "title": "Entanglement Purification Rigidity",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Purification-Rigidity",
+  "subjects": [
+    "communication",
+    "mathematics"
+  ],
+  "focus": "Rigidity of universal entanglement purification",
+  "methods": [
+    "positivity",
+    "product-Kraus rigidity"
+  ],
+  "platforms": [
+    "isotropic qudit pairs"
+  ],
+  "resources": [
+    "finite input pairs",
+    "postselection"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Purification-Rigidity/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Purification-Rigidity/blob/e0b2346a7e673249582e563825ce466d989d80c0/README.md"
+}

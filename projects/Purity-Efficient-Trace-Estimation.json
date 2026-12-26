@@ -1,0 +1,23 @@
+{
+  "id": "Purity-Efficient-Trace-Estimation",
+  "title": "Purity-Efficient Trace Estimation",
+  "repository": "https://github.com/GoGoKo699/Purity-Efficient-Trace-Estimation",
+  "subjects": [
+    "algorithms"
+  ],
+  "focus": "Few-clean-qubit trace estimation",
+  "methods": [
+    "Pauli averaging",
+    "qubitized phase estimation"
+  ],
+  "platforms": [
+    "few-clean-qubit computation"
+  ],
+  "resources": [
+    "initially clean qubits",
+    "precision",
+    "unitary queries"
+  ],
+  "release": "https://github.com/GoGoKo699/Purity-Efficient-Trace-Estimation/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Purity-Efficient-Trace-Estimation/blob/424bcb383a7762378adca7026e7771514f7e2ad5/README.md"
+}

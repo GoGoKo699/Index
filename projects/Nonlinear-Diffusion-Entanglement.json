@@ -1,0 +1,25 @@
+{
+  "id": "Nonlinear-Diffusion-Entanglement",
+  "title": "Nonlinear Diffusion and Entanglement",
+  "repository": "https://github.com/GoGoKo699/Nonlinear-Diffusion-Entanglement",
+  "subjects": [
+    "dynamics",
+    "communication"
+  ],
+  "focus": "Entanglement loss under nonlinear diffusion",
+  "methods": [
+    "conditional covariance",
+    "NPT witnesses"
+  ],
+  "platforms": [
+    "continuous-variable systems",
+    "spin diffusion"
+  ],
+  "resources": [
+    "diffusion rates",
+    "evolution time"
+  ],
+  "release": "https://github.com/GoGoKo699/Nonlinear-Diffusion-Entanglement/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Nonlinear-Diffusion-Entanglement/blob/1c8959d56294ec4ecaefaa9a8ce33f2a10d7f4f4/README.md",
+  "sisters": "sisters/spin-nonlinear.json"
+}

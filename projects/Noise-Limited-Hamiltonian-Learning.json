@@ -1,0 +1,26 @@
+{
+  "id": "Noise-Limited-Hamiltonian-Learning",
+  "title": "Noise-Limited Hamiltonian Learning",
+  "repository": "https://github.com/GoGoKo699/Noise-Limited-Hamiltonian-Learning",
+  "subjects": [
+    "learning",
+    "dynamics",
+    "sensing"
+  ],
+  "focus": "Hamiltonian learning with unknown SPAM",
+  "methods": [
+    "indistinguishable-model bounds",
+    "simultaneous estimation"
+  ],
+  "platforms": [
+    "local Lindbladians"
+  ],
+  "resources": [
+    "evolution time",
+    "source repetitions",
+    "SPAM visibility"
+  ],
+  "release": "https://github.com/GoGoKo699/Noise-Limited-Hamiltonian-Learning/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Noise-Limited-Hamiltonian-Learning/blob/3798ee6e89e78e743a9b3125d14994ae94da7576/README.md",
+  "sisters": "sisters/two-snapshot-fixed-patch-spam.json"
+}

@@ -1,0 +1,15 @@
+{
+  "topic": "Terminal line readout for Majorana and magic fidelity",
+  "members": {
+    "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
+    "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md": [
+      "projects/Quantum-Magic-Batch-Fidelity.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/e63eaaf3626feee00f261dcb3b95f50f2d0f2205/README.md": [
+      "projects/Fermionic-Correlation-Readout.json"
+    ]
+  }
+}

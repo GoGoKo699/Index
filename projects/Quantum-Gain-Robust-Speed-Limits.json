@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Gain-Robust-Speed-Limits",
+  "title": "Quantum Gain-Robust Speed Limits",
+  "repository": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits",
+  "subjects": [
+    "control",
+    "mathematics"
+  ],
+  "focus": "Time-optimal correction of common gain",
+  "methods": [
+    "gain derivatives",
+    "geometric control"
+  ],
+  "platforms": [
+    "drift-free qubit"
+  ],
+  "resources": [
+    "Hamiltonian norm",
+    "time"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/blob/dfe153781c6c72a25dd61d81b478a5da2f3c4b1b/README.md",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

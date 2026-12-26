@@ -1,0 +1,20 @@
+{
+  "id": "Quantum-Clustering-Early-Readout",
+  "title": "Quantum Clustering Early Readout",
+  "repository": "https://github.com/GoGoKo699/Quantum-Clustering-Early-Readout",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "What classical partition information can be released before all native quantum data arrive without reducing optimal final clustering?",
+  "methods": [
+    "blackwell-comparison",
+    "covariant-measurements"
+  ],
+  "resources": [
+    "early-readout",
+    "exact-score-preservation"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Clustering-Early-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Clustering-Early-Readout/blob/d174cf51f450ef2fb074f8668ff40ac10f4da688/README.md"
+}

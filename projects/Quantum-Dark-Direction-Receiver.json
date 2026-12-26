@@ -1,0 +1,29 @@
+{
+  "id": "Quantum-Dark-Direction-Receiver",
+  "title": "Quantum Dark Direction Receiver",
+  "repository": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Minimax missing-ray estimation and the finite-copy measurement hierarchy",
+  "methods": [
+    "covariant readout",
+    "Schur-sector score",
+    "separability-cone comparison"
+  ],
+  "platforms": [
+    "equal-population complementary-subspace states",
+    "qutrits"
+  ],
+  "resources": [
+    "calibration specimens",
+    "joint measurement access",
+    "supplied specimens"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/de69bb7eb6f3c2da8e1e1bb8e9a15764b93c96b8/README.md",
+  "map": [
+    "map/fixed-readouts.json"
+  ]
+}

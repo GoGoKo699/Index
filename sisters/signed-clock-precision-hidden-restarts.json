@@ -1,0 +1,15 @@
+{
+  "topic": "Signed clock precision under hidden restarts",
+  "members": {
+    "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults",
+    "projects/Quantum-Clock-Restart-Limits.json": "Precision and calibrated timing in autonomous clocks under hidden restart faults"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits/blob/09bda3c1e999cde0f9785e5f76230bfecaa8a005/README.md": [
+      "projects/Quantum-Clock-Restart-Limits.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md": [
+      "projects/Quantum-Clock-Entropy-Limits.json"
+    ]
+  }
+}

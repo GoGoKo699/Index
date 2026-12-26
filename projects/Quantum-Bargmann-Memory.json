@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Bargmann-Memory",
+  "title": "Quantum Bargmann Memory",
+  "repository": "https://github.com/GoGoKo699/Quantum-Bargmann-Memory",
+  "subjects": [
+    "algorithms",
+    "learning",
+    "storage"
+  ],
+  "focus": "Signed three-state overlap estimation under unequal coherent memory caps",
+  "methods": [
+    "Clifford randomization",
+    "cycle measurement",
+    "orientation comparator"
+  ],
+  "platforms": [
+    "gate model"
+  ],
+  "resources": [
+    "Clifford+T gates",
+    "native state triples",
+    "two temporal quantum memory caps"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Bargmann-Memory/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Bargmann-Memory/blob/967a0486668fa5a986cd8de27d85463630f92cce/README.md"
+}

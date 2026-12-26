@@ -1,0 +1,13 @@
+{
+  "id": "Symmetry-Audit-Limits",
+  "title": "Symmetry Audit Limits",
+  "repository": "https://github.com/GoGoKo699/Symmetry-Audit-Limits",
+  "subjects": [
+    "learning",
+    "control",
+    "dynamics"
+  ],
+  "focus": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
+  "release": "https://github.com/GoGoKo699/Symmetry-Audit-Limits/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Symmetry-Audit-Limits/blob/b45f7d9dbbcc083d73976301cfb54be6afd04f25/README.md"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "Multirail-Quantum-Transfer",
+  "title": "Multirail Quantum Transfer",
+  "repository": "https://github.com/GoGoKo699/Multirail-Quantum-Transfer",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Cyclic lossy-bus transfer of an unknown multirail code",
+  "methods": [
+    "cyclic equalization",
+    "inverse pulse design",
+    "Schatten norm converse"
+  ],
+  "platforms": [
+    "lossy bus modes",
+    "single-excitation rails"
+  ],
+  "resources": [
+    "endpoint and bus losses",
+    "exchange-control cap"
+  ],
+  "release": "https://github.com/GoGoKo699/Multirail-Quantum-Transfer/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Multirail-Quantum-Transfer/blob/d0013bf07a7b2c1f4177331973494ec166bc1850/README.md"
+}

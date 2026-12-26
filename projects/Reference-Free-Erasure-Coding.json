@@ -1,0 +1,29 @@
+{
+  "id": "Reference-Free-Erasure-Coding",
+  "title": "Reference-Free Erasure Coding",
+  "repository": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Frame-independent quantum communication through flagged erasures",
+  "methods": [
+    "flag-conditioned polar recovery",
+    "inverse Schur transform",
+    "Schur-block Gram filter",
+    "singlet-sector encoding"
+  ],
+  "platforms": [
+    "collective SU(d) rotation",
+    "labelled qudits"
+  ],
+  "resources": [
+    "code rate and dispersion",
+    "entanglement infidelity",
+    "erasure flags",
+    "heralded rejection"
+  ],
+  "release": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md",
+  "sisters": "sisters/exact-heralded-reference-free-erasure.json"
+}

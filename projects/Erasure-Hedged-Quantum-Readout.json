@@ -1,0 +1,28 @@
+{
+  "id": "Erasure-Hedged-Quantum-Readout",
+  "title": "Erasure-Hedged Quantum Readout",
+  "repository": "https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout",
+  "subjects": [
+    "learning",
+    "communication",
+    "storage"
+  ],
+  "focus": "Haar-state comparison with visible or hidden memory resets",
+  "methods": [
+    "cyclic Kraus instrument",
+    "flag-dependent Helstrom measurement",
+    "spectral optimization"
+  ],
+  "platforms": [
+    "flagged quantum memory",
+    "sequential qudits"
+  ],
+  "resources": [
+    "classical record bits",
+    "memory survival",
+    "retained dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/blob/5e5c69f1c25074ec69b98138385aa3e0c1858665/README.md",
+  "sisters": "sisters/telescope-erasure-readout.json"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "Autonomous-Entanglement-Noise-Floor",
+  "title": "Autonomous Entanglement Noise Floor",
+  "repository": "https://github.com/GoGoKo699/Autonomous-Entanglement-Noise-Floor",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Autonomous stabilization under a jump-locality budget",
+  "methods": [
+    "Lindblad dynamics",
+    "stationary population balance"
+  ],
+  "platforms": [
+    "qubits"
+  ],
+  "resources": [
+    "full jump-norm budget",
+    "nonlocal jump allowance",
+    "stationary infidelity"
+  ],
+  "release": "https://github.com/GoGoKo699/Autonomous-Entanglement-Noise-Floor/releases/tag/v1.1.1",
+  "readme": "https://github.com/GoGoKo699/Autonomous-Entanglement-Noise-Floor/blob/0f529102e171b5cd013c4ab23b429e540385adc1/README.md",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

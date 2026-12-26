@@ -1,0 +1,23 @@
+{
+  "id": "Fermi-Sea-Reservoir-Locality",
+  "title": "Fermi-Sea Reservoir Locality",
+  "repository": "https://github.com/GoGoKo699/Fermi-Sea-Reservoir-Locality",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Jump-only range for stationary Fermi-sea preparation",
+  "methods": [
+    "finite precision",
+    "geometric-root filters",
+    "rational-degree lower bound"
+  ],
+  "resources": [
+    "coefficient bits",
+    "global stationary fidelity",
+    "jump radius"
+  ],
+  "release": "https://github.com/GoGoKo699/Fermi-Sea-Reservoir-Locality/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Fermi-Sea-Reservoir-Locality/blob/b7629bcce83565d154d814e59bbe1545b0960fd5/README.md",
+  "sisters": "sisters/fermi-sea-jump-range-and-time.json"
+}

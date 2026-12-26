@@ -1,0 +1,15 @@
+{
+  "topic": "Noise control and temporal resolution",
+  "members": {
+    "projects/Markovian-Resolution-Limit.json": "Operational resolution of Markovian dynamics",
+    "projects/Noise-Rate-Activated-Sensing.json": "Noise-rate control for sensing"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/70752f3c606d7acc63ce8a83a3a3ad9a0099b8c4/README.md": [
+      "projects/Noise-Rate-Activated-Sensing.json"
+    ],
+    "https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/a46faa43faff046217d587a5248c27419294433e/README.md": [
+      "projects/Markovian-Resolution-Limit.json"
+    ]
+  }
+}

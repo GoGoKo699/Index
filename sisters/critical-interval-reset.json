@@ -1,0 +1,15 @@
+{
+  "topic": "From long-range transport to a vacuum reset cutoff",
+  "members": {
+    "projects/Dephased-Spin-Transport.json": "Transport under dephasing",
+    "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md": [
+      "projects/Noise-Assisted-Fermionic-Reset.json"
+    ],
+    "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md": [
+      "projects/Dephased-Spin-Transport.json"
+    ]
+  }
+}

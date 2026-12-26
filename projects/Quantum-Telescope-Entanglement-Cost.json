@@ -1,0 +1,32 @@
+{
+  "id": "Quantum-Telescope-Entanglement-Cost",
+  "title": "Quantum Telescope Entanglement Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost",
+  "subjects": [
+    "communication",
+    "control",
+    "sensing"
+  ],
+  "focus": "Coherent distributed timestamp recovery",
+  "methods": [
+    "Coherent distributed timestamp recovery",
+    "direction-hidden teleportation"
+  ],
+  "platforms": [
+    "buffered time-bin registers"
+  ],
+  "resources": [
+    "classical messages",
+    "interaction",
+    "Schmidt rank"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/48c54f86ade354f82f3665ed82e86994c41625c9/README.md",
+  "sisters": "sisters/hidden-bin-visibility.json",
+  "map": [
+    "map/quantum-access.json"
+  ],
+  "comparisons": [
+    "comparisons/hidden-bin-visibility.json"
+  ]
+}

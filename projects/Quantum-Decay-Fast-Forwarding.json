@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Decay-Fast-Forwarding",
+  "title": "Quantum Decay Fast Forwarding",
+  "repository": "https://github.com/GoGoKo699/Quantum-Decay-Fast-Forwarding",
+  "subjects": [
+    "algorithms",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
+  "methods": [
+    "block-encoding",
+    "global-waiting-time-compilation"
+  ],
+  "platforms": [
+    "graded-decay-processes"
+  ],
+  "resources": [
+    "bounded-event-count",
+    "coherent-jump-access"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Decay-Fast-Forwarding/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Decay-Fast-Forwarding/blob/2087d9c1fa58a2c7b34a8f819dfb97b916b9d0dd/README.md"
+}

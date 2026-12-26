@@ -1,0 +1,28 @@
+{
+  "id": "Finite-Bath-Coherence-Frontier",
+  "title": "Finite-Bath Coherence Frontier",
+  "repository": "https://github.com/GoGoKo699/Finite-Bath-Coherence-Frontier",
+  "subjects": [
+    "thermodynamics",
+    "control"
+  ],
+  "focus": "Exact coherence–relaxation frontier under finite bath resources",
+  "methods": [
+    "chain optimization",
+    "cosine–sine decomposition",
+    "energy-conserving rotations"
+  ],
+  "platforms": [
+    "finite Gibbs ladder",
+    "qubit"
+  ],
+  "resources": [
+    "bath dimension",
+    "bath energy span",
+    "relaxation",
+    "retained coherence",
+    "temperature"
+  ],
+  "release": "https://github.com/GoGoKo699/Finite-Bath-Coherence-Frontier/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Finite-Bath-Coherence-Frontier/blob/bb6a5fe9e9041042ee88fb3b55cc7179a2415536/README.md"
+}

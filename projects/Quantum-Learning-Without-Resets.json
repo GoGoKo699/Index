@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Learning-Without-Resets",
+  "title": "Quantum Learning Without Resets",
+  "repository": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Purity-limited channel detection",
+  "methods": [
+    "information inequalities"
+  ],
+  "platforms": [
+    "Pauli channels"
+  ],
+  "resources": [
+    "channel queries",
+    "coherent workspace",
+    "initial purity"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/blob/f814f1e2df0b8e4a83df3b97bc1b50a0e1cd89b1/README.md",
+  "sisters": "sisters/memory-width-purity.json"
+}

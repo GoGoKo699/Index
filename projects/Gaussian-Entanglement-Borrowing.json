@@ -1,0 +1,29 @@
+{
+  "id": "Gaussian-Entanglement-Borrowing",
+  "title": "Gaussian Entanglement Borrowing",
+  "repository": "https://github.com/GoGoKo699/Gaussian-Entanglement-Borrowing",
+  "subjects": [
+    "communication"
+  ],
+  "focus": "Gaussian joint return at finite mode and photon budgets",
+  "methods": [
+    "asymptotic variational frontier",
+    "Gaussian LOCC monotonicity",
+    "symplectic geometry"
+  ],
+  "platforms": [
+    "bosonic Gaussian modes",
+    "two-mode squeezed states"
+  ],
+  "resources": [
+    "borrowed entanglement",
+    "catalyst modes",
+    "initial photons",
+    "joint return error"
+  ],
+  "release": "https://github.com/GoGoKo699/Gaussian-Entanglement-Borrowing/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Gaussian-Entanglement-Borrowing/blob/55193e4aed5d940515cf4e77098e4a17aed7f432/README.md",
+  "map": [
+    "map/returned-resources.json"
+  ]
+}

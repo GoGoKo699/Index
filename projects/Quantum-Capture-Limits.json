@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Capture-Limits",
+  "title": "Quantum Capture Limits",
+  "repository": "https://github.com/GoGoKo699/Quantum-Capture-Limits",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Quantum capture interfaces",
+  "methods": [
+    "capacity ordering",
+    "channel factorization"
+  ],
+  "platforms": [
+    "single-photon continuum",
+    "two-level optical receivers"
+  ],
+  "resources": [
+    "dephasing",
+    "loss",
+    "receiver coupling"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Capture-Limits/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Capture-Limits/blob/0473a7d523648d2e29ddc12e8c9c1bbd18fc106c/README.md"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Gyroscope-Backaction",
+  "title": "Quantum Gyroscope Backaction",
+  "repository": "https://github.com/GoGoKo699/Quantum-Gyroscope-Backaction",
+  "subjects": [
+    "sensing",
+    "dynamics",
+    "learning"
+  ],
+  "focus": "Conserving directional readout with quartic reference backaction",
+  "methods": [
+    "coherent multiplicity control",
+    "invariant instruments",
+    "spin-sector decomposition"
+  ],
+  "platforms": [
+    "spin-half probes",
+    "spin-j gyroscope"
+  ],
+  "resources": [
+    "directional reference disturbance",
+    "quantum carry"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Gyroscope-Backaction/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Gyroscope-Backaction/blob/6a56e40ec27e87a9aa5e1da59795c86ec5635d04/README.md"
+}

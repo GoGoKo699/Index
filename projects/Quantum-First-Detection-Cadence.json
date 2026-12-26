@@ -1,0 +1,28 @@
+{
+  "id": "Quantum-First-Detection-Cadence",
+  "title": "Quantum First-Detection Cadence",
+  "repository": "https://github.com/GoGoKo699/Quantum-First-Detection-Cadence",
+  "subjects": [
+    "dynamics",
+    "control",
+    "sensing"
+  ],
+  "focus": "Detector footprint and time-resolved first detection on an anisotropic torus",
+  "methods": [
+    "Fourier restricted-rank test",
+    "no-click propagation",
+    "nonaliasing schedule"
+  ],
+  "platforms": [
+    "anisotropic square torus",
+    "four-site plaquette"
+  ],
+  "resources": [
+    "confidence",
+    "elapsed time",
+    "installed detector sites"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-First-Detection-Cadence/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-First-Detection-Cadence/blob/eb6571c7d9d23aceec3bbcd0931f648e38697a76/README.md",
+  "sisters": "sisters/rare-clock-repeats-near-revival.json"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Non-Clifford-Work-Extraction",
+  "title": "Non-Clifford Work Extraction",
+  "repository": "https://github.com/GoGoKo699/Non-Clifford-Work-Extraction",
+  "subjects": [
+    "thermodynamics",
+    "algorithms",
+    "control"
+  ],
+  "focus": "Reversible majority and T cost of parity-to-work conversion",
+  "methods": [
+    "Clifford+T",
+    "Pauli-support bounds",
+    "reversible majority"
+  ],
+  "platforms": [
+    "qubit battery"
+  ],
+  "resources": [
+    "returned clean workspace",
+    "T count"
+  ],
+  "release": "https://github.com/GoGoKo699/Non-Clifford-Work-Extraction/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Non-Clifford-Work-Extraction/blob/be0985acd6bc35ee835a9261fe7513ce00b44fd3/README.md",
+  "sisters": "sisters/work-from-noisy-parity.json"
+}

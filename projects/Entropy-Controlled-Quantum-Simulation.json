@@ -1,0 +1,23 @@
+{
+  "id": "Entropy-Controlled-Quantum-Simulation",
+  "title": "Entropy-Controlled Quantum Simulation",
+  "repository": "https://github.com/GoGoKo699/Entropy-Controlled-Quantum-Simulation",
+  "subjects": [
+    "algorithms",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Entropy resources for noisy-oracle simulation",
+  "methods": [
+    "channel stability bounds"
+  ],
+  "platforms": [
+    "noisy quantum oracles"
+  ],
+  "resources": [
+    "entropy removal",
+    "query budget"
+  ],
+  "release": "https://github.com/GoGoKo699/Entropy-Controlled-Quantum-Simulation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Entropy-Controlled-Quantum-Simulation/blob/51f7d4bc586796d9f2de52e2e98770874bec734a/README.md"
+}

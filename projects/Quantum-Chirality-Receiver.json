@@ -1,0 +1,28 @@
+{
+  "id": "Quantum-Chirality-Receiver",
+  "title": "Quantum Chirality Receiver",
+  "repository": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver",
+  "subjects": [
+    "sensing",
+    "learning",
+    "storage"
+  ],
+  "focus": "Staged chirality discrimination with only first-gap quantum memory",
+  "methods": [
+    "Bell readout",
+    "instrument optimization",
+    "SU(2) twirling"
+  ],
+  "platforms": [
+    "flagged optical memory",
+    "serial qubits"
+  ],
+  "resources": [
+    "classical record",
+    "first-gap memory",
+    "independent specimens"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/b0523de1c73541fcea567529b5f06b1da5678bb1/README.md",
+  "sisters": "sisters/chirality-through-polarization-loss.json"
+}

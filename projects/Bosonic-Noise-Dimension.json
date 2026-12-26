@@ -1,0 +1,13 @@
+{
+  "id": "Bosonic-Noise-Dimension",
+  "title": "Bosonic Noise Dimension",
+  "repository": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension",
+  "subjects": [
+    "communication",
+    "mathematics"
+  ],
+  "focus": "How does fine-scale displacement-noise geometry determine an oscillator's unassisted quantum rate under a mean-photon budget?",
+  "release": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md",
+  "sisters": "sisters/critical-bosonic-displacement-capacity.json"
+}

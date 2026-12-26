@@ -1,0 +1,21 @@
+{
+  "id": "Resonant-Dimer-Transport",
+  "title": "Resonant Dimer Transport",
+  "repository": "https://github.com/GoGoKo699/Resonant-Dimer-Transport",
+  "subjects": [
+    "dynamics"
+  ],
+  "focus": "Bound-pair transport on fractional lattices",
+  "methods": [
+    "spectral dynamics"
+  ],
+  "platforms": [
+    "one-dimensional fractional lattices"
+  ],
+  "resources": [
+    "binding strength",
+    "observation time"
+  ],
+  "release": "https://github.com/GoGoKo699/Resonant-Dimer-Transport/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/f7467bb5328069f0c978813b90d593102de76c49/README.md"
+}

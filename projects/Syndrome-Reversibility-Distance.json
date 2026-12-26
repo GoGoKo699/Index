@@ -1,0 +1,23 @@
+{
+  "id": "Syndrome-Reversibility-Distance",
+  "title": "Syndrome Reversibility Distance",
+  "repository": "https://github.com/GoGoKo699/Syndrome-Reversibility-Distance",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "Logical disclosure from syndrome readout",
+  "methods": [
+    "stabilizer support classification"
+  ],
+  "platforms": [
+    "stabilizer codes"
+  ],
+  "resources": [
+    "interaction order",
+    "syndrome readout"
+  ],
+  "release": "https://github.com/GoGoKo699/Syndrome-Reversibility-Distance/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Syndrome-Reversibility-Distance/blob/84b234427728419c36ba466c2a72fd8858c630ef/README.md",
+  "sisters": "sisters/protected-gates-readout.json"
+}

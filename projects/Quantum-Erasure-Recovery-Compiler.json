@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Erasure-Recovery-Compiler",
+  "title": "Quantum Erasure Recovery Compiler",
+  "repository": "https://github.com/GoGoKo699/Quantum-Erasure-Recovery-Compiler",
+  "subjects": [
+    "control",
+    "mathematics",
+    "storage"
+  ],
+  "focus": "Optimal stabilizer recovery compilation after flagged erasure",
+  "methods": [
+    "CNOT minimization",
+    "stabilizer compilation",
+    "T-join"
+  ],
+  "platforms": [
+    "graph-constrained qubit hardware"
+  ],
+  "resources": [
+    "flagged erasure",
+    "single logical qubit",
+    "weighted couplers"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Erasure-Recovery-Compiler/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Erasure-Recovery-Compiler/blob/f3085ffc6ace676b8bdbec51e4cacfa81ced061d/README.md",
+  "sisters": "sisters/projective-line-erasure-recovery.json"
+}

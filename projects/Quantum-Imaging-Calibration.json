@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Imaging-Calibration",
+  "title": "Quantum Imaging Calibration",
+  "repository": "https://github.com/GoGoKo699/Quantum-Imaging-Calibration",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Imaging with nuisance calibration",
+  "methods": [
+    "Hermite-Gaussian receivers",
+    "minimax testing"
+  ],
+  "platforms": [
+    "incoherent optical imaging"
+  ],
+  "resources": [
+    "calibration photons",
+    "jitter variance",
+    "signal photons"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Imaging-Calibration/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Imaging-Calibration/blob/d9087c70d4b1a9f7e8dcca631ccac922d9879a3e/README.md",
+  "sisters": "sisters/timing-calibration.json"
+}

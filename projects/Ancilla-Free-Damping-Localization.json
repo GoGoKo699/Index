@@ -1,0 +1,26 @@
+{
+  "id": "Ancilla-Free-Damping-Localization",
+  "title": "Ancilla-Free Damping Localization",
+  "repository": "https://github.com/GoGoKo699/Ancilla-Free-Damping-Localization",
+  "subjects": [
+    "learning",
+    "control",
+    "sensing"
+  ],
+  "focus": "Locating a damping fault with fractional protected memory",
+  "methods": [
+    "Fourier two-hole encoding",
+    "parity split",
+    "square-root receiver"
+  ],
+  "platforms": [
+    "qubit amplitude-damping array"
+  ],
+  "resources": [
+    "exposed slots",
+    "ideal two-qubit gates",
+    "protected dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Ancilla-Free-Damping-Localization/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Ancilla-Free-Damping-Localization/blob/2a1f851ca4baffb888bd95923277f9dcceade369/README.md"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Collective-Homodyne-Metrology",
+  "title": "Collective Homodyne Metrology",
+  "repository": "https://github.com/GoGoKo699/Collective-Homodyne-Metrology",
+  "subjects": [
+    "sensing",
+    "control",
+    "storage"
+  ],
+  "focus": "Frequency sensing with one collective homodyne current",
+  "methods": [
+    "balanced collective homodyne",
+    "feedback correction",
+    "quantum error correction"
+  ],
+  "platforms": [
+    "monitored radiation field",
+    "relaxing qubit array"
+  ],
+  "resources": [
+    "detector efficiency",
+    "recovery cadence",
+    "total exposure"
+  ],
+  "release": "https://github.com/GoGoKo699/Collective-Homodyne-Metrology/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Collective-Homodyne-Metrology/blob/b4cb53f45f4e0598b43d52cd54cc3aec5521fba8/README.md",
+  "map": [
+    "map/noise-diagnostics.json"
+  ]
+}

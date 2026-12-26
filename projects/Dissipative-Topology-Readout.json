@@ -1,0 +1,26 @@
+{
+  "id": "Dissipative-Topology-Readout",
+  "title": "Dissipative Topology Readout",
+  "repository": "https://github.com/GoGoKo699/Dissipative-Topology-Readout",
+  "subjects": [
+    "learning",
+    "dynamics",
+    "sensing"
+  ],
+  "focus": "Inferring a winding transition from first-loss records",
+  "methods": [
+    "binary hypothesis testing",
+    "first-passage sampling",
+    "late time-window binning"
+  ],
+  "platforms": [
+    "lossy SSH chain"
+  ],
+  "resources": [
+    "detector aperture",
+    "observation time",
+    "walk preparations"
+  ],
+  "release": "https://github.com/GoGoKo699/Dissipative-Topology-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Dissipative-Topology-Readout/blob/54c7ca1c9b57f9d3692abfe478dfebcc9450400f/README.md"
+}

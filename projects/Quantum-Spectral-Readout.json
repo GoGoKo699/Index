@@ -1,0 +1,22 @@
+{
+  "id": "Quantum-Spectral-Readout",
+  "title": "Quantum Spectral Readout",
+  "repository": "https://github.com/GoGoKo699/Quantum-Spectral-Readout",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Copy-only spectral approximation",
+  "methods": [
+    "multilevel estimation"
+  ],
+  "platforms": [
+    "Hamiltonian oracles"
+  ],
+  "resources": [
+    "controlled evolution time",
+    "source copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Spectral-Readout/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Spectral-Readout/blob/5931d66c3281bdbe0ed34267e93dfffdc883201e/README.md"
+}

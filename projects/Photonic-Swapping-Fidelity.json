@@ -1,0 +1,30 @@
+{
+  "id": "Photonic-Swapping-Fidelity",
+  "title": "Photonic Swapping Fidelity",
+  "repository": "https://github.com/GoGoKo699/Photonic-Swapping-Fidelity",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Resource-resolved hidden-mode-blind swapping and qutrit relay restriction",
+  "methods": [
+    "adaptive optical converse",
+    "bosonic count amplitudes",
+    "G-concurrence",
+    "Vidal filters"
+  ],
+  "platforms": [
+    "passive linear optics",
+    "qutrit optical relay",
+    "remote entanglement memories"
+  ],
+  "resources": [
+    "detector counts",
+    "matched Fock-state ancillae",
+    "signal links",
+    "terminal filter success"
+  ],
+  "release": "https://github.com/GoGoKo699/Photonic-Swapping-Fidelity/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Photonic-Swapping-Fidelity/blob/00301839711a66e2706bb481cc0851f1a6752331/README.md",
+  "sisters": "sisters/one-auxiliary-qutrit-optics.json"
+}

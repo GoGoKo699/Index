@@ -1,0 +1,25 @@
+{
+  "id": "Rydberg-GHZ-Loss-Limit",
+  "title": "How many atoms can share one Rydberg excitation?",
+  "repository": "https://github.com/GoGoKo699/Rydberg-GHZ-Loss-Limit",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Excitation price of GHZ preparation",
+  "methods": [
+    "bright-state pulses"
+  ],
+  "platforms": [
+    "Rydberg arrays"
+  ],
+  "resources": [
+    "exposure",
+    "interaction cap"
+  ],
+  "release": "https://github.com/GoGoKo699/Rydberg-GHZ-Loss-Limit/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Rydberg-GHZ-Loss-Limit/blob/022b8f8ba29ace39a61077a9faa1e52e0c5ff2f9/README.md",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

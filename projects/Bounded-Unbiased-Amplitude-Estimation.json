@@ -1,0 +1,24 @@
+{
+  "id": "Bounded-Unbiased-Amplitude-Estimation",
+  "title": "Bounded Unbiased Amplitude Estimation",
+  "repository": "https://github.com/GoGoKo699/Bounded-Unbiased-Amplitude-Estimation",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Bounded unbiased amplitude estimation",
+  "methods": [
+    "discrete sine transform",
+    "sine-clock estimation"
+  ],
+  "platforms": [
+    "quantum oracles"
+  ],
+  "resources": [
+    "inverse access",
+    "sampler queries"
+  ],
+  "release": "https://github.com/GoGoKo699/Bounded-Unbiased-Amplitude-Estimation/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Bounded-Unbiased-Amplitude-Estimation/blob/231feac78ac96e59fd95b4bb678fecea9652e6ab/README.md",
+  "sisters": "sisters/bounded-unbiased-simplex.json"
+}

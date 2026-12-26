@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Borrowed-Ancilla-Cost",
+  "title": "Quantum Borrowed Ancilla Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Borrowed-Ancilla-Cost",
+  "subjects": [
+    "control"
+  ],
+  "focus": "Conserving gates with borrowed ancillas",
+  "methods": [
+    "reference-assisted channel witnesses"
+  ],
+  "platforms": [
+    "excitation-conserving qubit circuits"
+  ],
+  "resources": [
+    "borrowed qubits",
+    "joint return error"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Borrowed-Ancilla-Cost/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Borrowed-Ancilla-Cost/blob/8702e6b06b3e0907aa5ede71aea34ed77f43de6d/README.md",
+  "map": [
+    "map/returned-resources.json"
+  ]
+}

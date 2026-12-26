@@ -1,0 +1,31 @@
+{
+  "id": "Two-Snapshot-Hamiltonian-Learning",
+  "title": "Two-Snapshot Hamiltonian Learning",
+  "repository": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning",
+  "subjects": [
+    "learning",
+    "dynamics",
+    "sensing"
+  ],
+  "focus": "Hamiltonian inference under shared evolution and imperfect calibration",
+  "methods": [
+    "fixed-patch Gram calibration",
+    "Pauli overlaps",
+    "two-snapshot inference"
+  ],
+  "platforms": [
+    "local qubit systems"
+  ],
+  "resources": [
+    "calibrated delay",
+    "product-Pauli shots",
+    "readout gains",
+    "two forward settings"
+  ],
+  "release": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/51d81d11e6b2ab4201369543d9d68c6c430d45ea/README.md",
+  "sisters": "sisters/two-snapshot-fixed-patch-spam.json",
+  "map": [
+    "map/reversible-access.json"
+  ]
+}

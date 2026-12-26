@@ -1,0 +1,24 @@
+{
+  "id": "Syndrome-Only-Loss-Localization",
+  "title": "Syndrome-Only Loss Localization",
+  "repository": "https://github.com/GoGoKo699/Syndrome-Only-Loss-Localization",
+  "subjects": [
+    "storage",
+    "learning"
+  ],
+  "focus": "Unflagged loss localization from CSS checks",
+  "methods": [
+    "ordered stabilizer probes",
+    "parity graph decoding"
+  ],
+  "platforms": [
+    "CSS memories",
+    "toric codes"
+  ],
+  "resources": [
+    "check depth",
+    "classical report errors"
+  ],
+  "release": "https://github.com/GoGoKo699/Syndrome-Only-Loss-Localization/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Syndrome-Only-Loss-Localization/blob/d069019e89f3f09b1685ca394e7ab29667a7b264/README.md"
+}

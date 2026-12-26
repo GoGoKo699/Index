@@ -1,0 +1,26 @@
+{
+  "id": "Entanglement-Breaking-Query-Threshold",
+  "title": "Entanglement-Breaking Query Threshold",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "communication"
+  ],
+  "focus": "Unknown-frame entanglement-breaking channel testing threshold",
+  "methods": [
+    "adaptive query lower bound",
+    "Choi-invariant matching",
+    "cyclic moment"
+  ],
+  "platforms": [
+    "memoryless unital channels"
+  ],
+  "resources": [
+    "channel queries",
+    "distinguishing bias",
+    "retained Choi halves"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md"
+}

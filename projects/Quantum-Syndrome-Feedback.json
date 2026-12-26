@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Syndrome-Feedback",
+  "title": "Quantum Syndrome Feedback",
+  "repository": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback",
+  "subjects": [
+    "storage",
+    "control",
+    "learning"
+  ],
+  "focus": "Finite-precision syndrome feedback against a static coherent rotation",
+  "methods": [
+    "causal Pauli frame",
+    "minimum-weight recovery",
+    "syndrome likelihood tracking"
+  ],
+  "platforms": [
+    "repetition-code qubits"
+  ],
+  "resources": [
+    "boundary Pauli pulses",
+    "controller bits",
+    "corrected rounds"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/98a8b51bf8812204855bdc196740adb29e149c74/README.md",
+  "sisters": "sisters/five-qubit-partial-syndrome-feedback.json"
+}

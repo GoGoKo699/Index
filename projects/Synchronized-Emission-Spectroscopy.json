@@ -1,0 +1,25 @@
+{
+  "id": "Synchronized-Emission-Spectroscopy",
+  "title": "Synchronized Emission Spectroscopy",
+  "repository": "https://github.com/GoGoKo699/Synchronized-Emission-Spectroscopy",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Reference-free spectroscopy from common-onset photon contrasts",
+  "methods": [
+    "collective/relative factorization",
+    "Fisher information",
+    "total-frequency and gap statistics"
+  ],
+  "platforms": [
+    "synchronized exponential photons"
+  ],
+  "resources": [
+    "detector loss and resolution",
+    "joint readout",
+    "timestamp access"
+  ],
+  "release": "https://github.com/GoGoKo699/Synchronized-Emission-Spectroscopy/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Synchronized-Emission-Spectroscopy/blob/218bcfbf8a2e6940f8959e77853a23970fe987ad/README.md"
+}

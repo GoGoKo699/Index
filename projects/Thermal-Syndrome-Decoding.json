@@ -1,0 +1,26 @@
+{
+  "id": "Thermal-Syndrome-Decoding",
+  "title": "Thermal Syndrome Decoding",
+  "repository": "https://github.com/GoGoKo699/Thermal-Syndrome-Decoding",
+  "subjects": [
+    "storage",
+    "thermodynamics"
+  ],
+  "focus": "Quantum syndrome recovery with a finite Gibbs bath",
+  "methods": [
+    "energy-conserving recovery",
+    "reference-state fidelity optimization",
+    "resonant ladder rotations"
+  ],
+  "platforms": [
+    "finite Gibbs ladder",
+    "four-level syndrome system"
+  ],
+  "resources": [
+    "bath dimension",
+    "retained coherence",
+    "temperature"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Syndrome-Decoding/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Syndrome-Decoding/blob/ce8c6507373d6454d1825ec824a430829e3e6a7a/README.md"
+}

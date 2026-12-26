@@ -1,0 +1,14 @@
+{
+  "id": "Collective-Fluctuation-Work",
+  "title": "Collective Fluctuation Work",
+  "repository": "https://github.com/GoGoKo699/Collective-Fluctuation-Work",
+  "subjects": [
+    "thermodynamics",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Symmetric work near population ties and the uniform state",
+  "release": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/83ac82848122e3b1235b78524c7c02f269292287/README.md",
+  "sisters": "sisters/one-bit-tied-qutrit-work.json"
+}

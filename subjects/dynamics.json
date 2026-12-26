@@ -1,0 +1,30 @@
+{
+  "name": "Dynamics and many-body physics",
+  "pages": [
+    {
+      "first": "Atomtronic-Isolation-Quantum-Limits",
+      "last": "Directional-Quantum-Relay-Limits",
+      "file": "subjects/dynamics-01.json"
+    },
+    {
+      "first": "Dissipative-Gate-Return-Cost",
+      "last": "Loop-Phase-Quantum-Transfer",
+      "file": "subjects/dynamics-02.json"
+    },
+    {
+      "first": "Loss-Limited-Dark-Memory",
+      "last": "Quantum-Fluorescence-Markov-Cost",
+      "file": "subjects/dynamics-03.json"
+    },
+    {
+      "first": "Quantum-Flux-Observability",
+      "last": "Quantum-Transport-Precision",
+      "file": "subjects/dynamics-04.json"
+    },
+    {
+      "first": "Quantum-Unraveling-Cost",
+      "last": "Vacancy-Chirality-Readout",
+      "file": "subjects/dynamics-05.json"
+    }
+  ]
+}

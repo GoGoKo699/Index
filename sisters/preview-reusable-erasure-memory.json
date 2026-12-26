@@ -1,0 +1,15 @@
+{
+  "topic": "Advance warning for a reusable quantum memory",
+  "members": {
+    "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
+    "projects/Quantum-Memory-Record-Capacity.json": "Quantum storage with delayed records and previews"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Predictive-Erasure-Memory/blob/92c576bd6e8e53c7001a84e7042483070ec0e67d/README.md": [
+      "projects/Quantum-Memory-Record-Capacity.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/b324e6da1cb1197d104349e6067efadd7809a614/README.md": [
+      "projects/Predictive-Erasure-Memory.json"
+    ]
+  }
+}

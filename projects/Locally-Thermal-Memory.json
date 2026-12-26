@@ -1,0 +1,26 @@
+{
+  "id": "Locally-Thermal-Memory",
+  "title": "Locally Thermal Memory",
+  "repository": "https://github.com/GoGoKo699/Locally-Thermal-Memory",
+  "subjects": [
+    "storage",
+    "thermodynamics"
+  ],
+  "focus": "Information hidden from local tests",
+  "methods": [
+    "balanced arrays"
+  ],
+  "platforms": [
+    "noisy spins"
+  ],
+  "resources": [
+    "correlation",
+    "storage time"
+  ],
+  "release": "https://github.com/GoGoKo699/Locally-Thermal-Memory/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/bc2c6a536529711b467744f70be5c5f23fd45c6a/README.md",
+  "sisters": "sisters/stored-thermal-reset.json",
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

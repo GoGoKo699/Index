@@ -1,0 +1,27 @@
+{
+  "id": "Universal-Quantum-Work",
+  "title": "Universal Quantum Work",
+  "repository": "https://github.com/GoGoKo699/Universal-Quantum-Work",
+  "subjects": [
+    "thermodynamics",
+    "learning"
+  ],
+  "focus": "Universal work extraction from unknown unbounded quantum sources",
+  "methods": [
+    "position decoding",
+    "relative entropy",
+    "spectral testing",
+    "thermal operations"
+  ],
+  "platforms": [
+    "infinite-dimensional source",
+    "oscillator battery"
+  ],
+  "resources": [
+    "battery entropy",
+    "Gibbs ancillas",
+    "source copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Universal-Quantum-Work/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Universal-Quantum-Work/blob/3fb8e9dca2eaec4c1ab449323820c2f97251c15b/README.md"
+}

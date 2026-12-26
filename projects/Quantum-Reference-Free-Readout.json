@@ -1,0 +1,29 @@
+{
+  "id": "Quantum-Reference-Free-Readout",
+  "title": "Quantum Reference-Free Readout",
+  "repository": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout",
+  "subjects": [
+    "learning",
+    "control",
+    "sensing"
+  ],
+  "focus": "Source-only uncalibrated quantum readout",
+  "methods": [
+    "adaptive testing lower bound",
+    "masked paired moments",
+    "sine-block compressor"
+  ],
+  "platforms": [
+    "binary quantum readout detector",
+    "qubit copies"
+  ],
+  "resources": [
+    "detector contrast",
+    "physical detector reports",
+    "source copies and coherent width",
+    "trusted control"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/6d7bd9f439fe85684842804c8b3d58107158acdd/README.md",
+  "sisters": "sisters/source-only-temporal-parity.json"
+}

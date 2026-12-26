@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Paired-Ramsey-Calibration",
+  "title": "Quantum Paired Ramsey Calibration",
+  "repository": "https://github.com/GoGoKo699/Quantum-Paired-Ramsey-Calibration",
+  "subjects": [
+    "sensing",
+    "control",
+    "learning"
+  ],
+  "focus": "Native rotation calibration from two shared-fringe Ramsey shots",
+  "methods": [
+    "multiscale branch selection",
+    "paired quadratic moments",
+    "privately randomized Ramsey timing"
+  ],
+  "platforms": [
+    "single qubit",
+    "uncalibrated binary preparation and readout"
+  ],
+  "resources": [
+    "hard native rotation and shot budget",
+    "maximum coherent depth",
+    "visibility"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Paired-Ramsey-Calibration/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Paired-Ramsey-Calibration/blob/1cdf05bacaacc90f0f9b834e521cbb2035032618/README.md"
+}

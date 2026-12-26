@@ -1,0 +1,27 @@
+{
+  "id": "Single-Time-Ising-Calibration",
+  "title": "Single-Time Ising Calibration",
+  "repository": "https://github.com/GoGoKo699/Single-Time-Ising-Calibration",
+  "subjects": [
+    "sensing",
+    "control",
+    "learning"
+  ],
+  "focus": "Single-time signed reconstruction of an unknown dense Ising graph",
+  "methods": [
+    "global echo",
+    "random local Pauli readout",
+    "signed Ramsey quotient"
+  ],
+  "platforms": [
+    "dense Ising processor"
+  ],
+  "resources": [
+    "fixed-time output copies",
+    "readout settings",
+    "row-norm bound"
+  ],
+  "release": "https://github.com/GoGoKo699/Single-Time-Ising-Calibration/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Single-Time-Ising-Calibration/blob/ae32d33c36e145359bf1c54990e2ab7e7355f0e5/README.md",
+  "sisters": "sisters/calibrated-weighted-ising-layers.json"
+}

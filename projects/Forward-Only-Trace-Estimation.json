@@ -1,0 +1,23 @@
+{
+  "id": "Forward-Only-Trace-Estimation",
+  "title": "Forward-Only Trace Estimation",
+  "repository": "https://github.com/GoGoKo699/Forward-Only-Trace-Estimation",
+  "subjects": [
+    "algorithms",
+    "control"
+  ],
+  "focus": "Estimating trace magnitude with forward access",
+  "methods": [
+    "exterior powers",
+    "relative phase estimation"
+  ],
+  "platforms": [
+    "unitary channels"
+  ],
+  "resources": [
+    "clean ancillas",
+    "forward queries"
+  ],
+  "release": "https://github.com/GoGoKo699/Forward-Only-Trace-Estimation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Forward-Only-Trace-Estimation/blob/21c0bd1643bba662f6200ead80e7a5245707fcb1/README.md"
+}

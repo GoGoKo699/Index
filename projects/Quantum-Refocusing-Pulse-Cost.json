@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Refocusing-Pulse-Cost",
+  "title": "Quantum Refocusing Pulse Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Refocusing-Pulse-Cost",
+  "subjects": [
+    "control",
+    "algorithms",
+    "sensing"
+  ],
+  "focus": "Calibrated parallel ZZ compilation at fixed native times",
+  "methods": [
+    "composite pulses",
+    "weighted Walsh refocusing"
+  ],
+  "platforms": [
+    "dense Ising array"
+  ],
+  "resources": [
+    "addressed pulses",
+    "calibration copies",
+    "native evolution time"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Refocusing-Pulse-Cost/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Refocusing-Pulse-Cost/blob/4303f848b2d07b17f9ca91e9f6bcbd825ebd9521/README.md",
+  "sisters": "sisters/calibrated-weighted-ising-layers.json"
+}

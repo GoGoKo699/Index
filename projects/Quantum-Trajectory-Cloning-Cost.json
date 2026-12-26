@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Trajectory-Cloning-Cost",
+  "title": "Quantum Trajectory Cloning Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Trajectory-Cloning-Cost",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Labeled trajectory replication and copy complexity",
+  "methods": [
+    "channel comparison",
+    "repeat-label sampling"
+  ],
+  "platforms": [
+    "labeled pure-state sources"
+  ],
+  "resources": [
+    "probability assignment knowledge",
+    "source copies",
+    "unconditional trace error"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Trajectory-Cloning-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Trajectory-Cloning-Cost/blob/94798b20a91637dbbed6ddfb0b9d0dd92560040e/README.md"
+}

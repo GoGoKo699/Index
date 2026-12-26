@@ -1,0 +1,24 @@
+{
+  "id": "Lossy-SWAP-Entanglement-Certification",
+  "title": "Lossy SWAP entanglement certification",
+  "repository": "https://github.com/GoGoKo699/Lossy-SWAP-Entanglement-Certification",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "Entanglement certification",
+  "methods": [
+    "cut statistics",
+    "Entanglement certification"
+  ],
+  "platforms": [
+    "local two-copy measurements"
+  ],
+  "resources": [
+    "purity promise",
+    "shots",
+    "sign retention"
+  ],
+  "release": "https://github.com/GoGoKo699/Lossy-SWAP-Entanglement-Certification/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Lossy-SWAP-Entanglement-Certification/blob/93430b0e61ccc5b507572e1b4d666862e1e15eb0/README.md"
+}

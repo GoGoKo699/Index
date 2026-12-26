@@ -1,0 +1,15 @@
+{
+  "projects/BB84-Basis-Information.json": "BB84 Basis Information",
+  "projects/Bosonic-Encryption-Energy.json": "Bosonic Encryption Energy",
+  "projects/Discrete-Phase-Loss-Capacity.json": "Assisted and unassisted capacities under cyclic phase noise and loss",
+  "projects/Falcon-Fixed-Target.json": "Falcon Fixed Target",
+  "projects/Lattice-Hidden-Metrology.json": "Lattice Hidden Metrology",
+  "projects/Lattice-Logical-Decoding.json": "Lattice Logical Decoding",
+  "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory",
+  "projects/Lattice-Shuffled-Residues.json": "Lattice Shuffled Residues",
+  "projects/LWE-Noise-Geometry.json": "Learning under correlated quantum noise",
+  "projects/LWE-Quotient-Leakage.json": "Quotient Leakage in Module-LWE",
+  "projects/Quantum-Learning-Privacy.json": "Whether locally private quantum training reports preserve a learning advantage over arbitrary private classical reports from the same native examples.",
+  "projects/Shamir-Network-Leakage.json": "Shamir Network Leakage",
+  "projects/Tensor-FE-Covariance.json": "Tensor FE Covariance"
+}

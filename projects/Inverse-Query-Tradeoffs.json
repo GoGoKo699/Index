@@ -1,0 +1,28 @@
+{
+  "id": "Inverse-Query-Tradeoffs",
+  "title": "Inverse Query Tradeoffs",
+  "repository": "https://github.com/GoGoKo699/Inverse-Query-Tradeoffs",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Forward and inverse oracle query tradeoffs",
+  "methods": [
+    "query lower bounds"
+  ],
+  "platforms": [
+    "quantum oracles"
+  ],
+  "resources": [
+    "forward queries",
+    "inverse queries"
+  ],
+  "release": "https://github.com/GoGoKo699/Inverse-Query-Tradeoffs/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Inverse-Query-Tradeoffs/blob/98e469c172d7104a1ec6ae6d437d928c272fcfc8/README.md",
+  "map": [
+    "map/reversible-access.json"
+  ],
+  "comparisons": [
+    "comparisons/inverse-access.json"
+  ]
+}

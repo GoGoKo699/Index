@@ -1,0 +1,26 @@
+{
+  "id": "Weak-Drive-Work-Readout",
+  "title": "Weak-Drive Work Readout",
+  "repository": "https://github.com/GoGoKo699/Weak-Drive-Work-Readout",
+  "subjects": [
+    "thermodynamics",
+    "control",
+    "learning"
+  ],
+  "focus": "Common leading copy cost for work and paired energy readout",
+  "methods": [
+    "adjacent-layer interference",
+    "collective-spin sectors",
+    "diagonal correction"
+  ],
+  "platforms": [
+    "IID qubits with known cyclic drive"
+  ],
+  "resources": [
+    "flip probability",
+    "nonzero work reports",
+    "specimen count"
+  ],
+  "release": "https://github.com/GoGoKo699/Weak-Drive-Work-Readout/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Weak-Drive-Work-Readout/blob/1da4633a969f2f9951cd6d9f3d451c955ba3ce15/README.md"
+}

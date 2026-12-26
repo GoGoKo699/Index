@@ -1,0 +1,22 @@
+{
+  "id": "Quantum-Complement-Phase-Persistence",
+  "title": "Quantum Complement Phase Persistence",
+  "repository": "https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence",
+  "subjects": [
+    "algorithms",
+    "communication",
+    "learning"
+  ],
+  "focus": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
+  "methods": [
+    "coherent-collisions",
+    "phase-twirling"
+  ],
+  "resources": [
+    "copy-access",
+    "phase-persistence"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/blob/db19e27a79954200c66ea59fba1e2727fe0c6cac/README.md",
+  "sisters": "sisters/prefix-cut-persistent-phases.json"
+}

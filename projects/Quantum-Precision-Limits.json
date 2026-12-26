@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Precision-Limits",
+  "title": "Quantum Precision Limits",
+  "repository": "https://github.com/GoGoKo699/Quantum-Precision-Limits",
+  "subjects": [
+    "sensing",
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Computable multiparameter precision certificates",
+  "methods": [
+    "Bures tomography",
+    "Holevo bounds"
+  ],
+  "platforms": [
+    "low-rank quantum models"
+  ],
+  "resources": [
+    "coherent preparation",
+    "derivative access"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Precision-Limits/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Precision-Limits/blob/790f9106cde3f72c3c17f54e22d98fad63fcc763/README.md"
+}

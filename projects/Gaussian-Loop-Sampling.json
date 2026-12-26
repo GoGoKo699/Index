@@ -1,0 +1,21 @@
+{
+  "id": "Gaussian-Loop-Sampling",
+  "title": "Gaussian Loop Sampling",
+  "repository": "https://github.com/GoGoKo699/Gaussian-Loop-Sampling",
+  "subjects": [
+    "algorithms"
+  ],
+  "focus": "Classical simulation of Gaussian photon counts",
+  "methods": [
+    "loop-soup sampling"
+  ],
+  "platforms": [
+    "Gaussian photonic states"
+  ],
+  "resources": [
+    "output-sensitive sampling",
+    "preprocessing cost"
+  ],
+  "release": "https://github.com/GoGoKo699/Gaussian-Loop-Sampling/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Gaussian-Loop-Sampling/blob/7bac95b8e05520ed7652c1f8345f9ee9aba168e2/README.md"
+}

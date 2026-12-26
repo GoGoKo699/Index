@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Repeater-Purification",
+  "title": "Quantum repeater purification",
+  "repository": "https://github.com/GoGoKo699/Quantum-Repeater-Purification",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Finite-chain purification with phase errors",
+  "methods": [
+    "adaptive parity trees",
+    "Bell swapping"
+  ],
+  "platforms": [
+    "quantum repeater chains"
+  ],
+  "resources": [
+    "Bell pairs",
+    "classical messages",
+    "joint fidelity"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/blob/692f103557cacc02d3495a05fa25972e1585e3b0/README.md"
+}

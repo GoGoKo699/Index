@@ -1,0 +1,15 @@
+{
+  "topic": "One Bell pair for prediction from two past qutrits",
+  "members": {
+    "projects/Entanglement-Assisted-Swap-Test.json": "Distributed SWAP statistics and overlap estimation with a finite shared pair",
+    "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Entanglement-Assisted-Swap-Test/blob/73835519e229350df0cc20b4fe5d591635878554/README.md": [
+      "projects/Quantum-Learning-Under-Drift.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Learning-Under-Drift/blob/2c0131e308fec54358bd5b646b69b444f4413905/README.md": [
+      "projects/Entanglement-Assisted-Swap-Test.json"
+    ]
+  }
+}

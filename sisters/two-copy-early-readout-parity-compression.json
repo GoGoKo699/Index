@@ -1,0 +1,15 @@
+{
+  "topic": "Two-copy early readout with parity compression",
+  "members": {
+    "projects/Early-Quantum-Readout.json": "Coherent storage for a matching query after public prefix disclosure",
+    "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Early-Quantum-Readout/blob/00a9f1ebb7f49fe1dbd3202afb9652aa266b8d71/README.md": [
+      "projects/Quantum-Context-Reuse.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/ee530c461b70e0aad6cda84280b1d151f9809a7d/README.md": [
+      "projects/Early-Quantum-Readout.json"
+    ]
+  }
+}

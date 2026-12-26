@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Frame-Blind-Differential-Sensing",
+  "title": "Quantum Frame-Blind Differential Sensing",
+  "repository": "https://github.com/GoGoKo699/Quantum-Frame-Blind-Differential-Sensing",
+  "subjects": [
+    "sensing",
+    "control"
+  ],
+  "focus": "Differential sensing under a shared unknown receiver rotation",
+  "methods": [
+    "cyclic spectral measurement",
+    "geometric median",
+    "paired SWAP parity"
+  ],
+  "platforms": [
+    "spin sensor array",
+    "unknown shared reference frame"
+  ],
+  "resources": [
+    "local Fisher information",
+    "one forward use per spin",
+    "sensor geometry"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Frame-Blind-Differential-Sensing/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Frame-Blind-Differential-Sensing/blob/d2b0e9bd10804c6b2abe898fab9d783c0af7a279/README.md"
+}

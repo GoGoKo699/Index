@@ -1,0 +1,25 @@
+{
+  "id": "Flag-Equivariant-Phantom-Codes",
+  "title": "Flag-Equivariant Phantom Codes",
+  "repository": "https://github.com/GoGoKo699/Flag-Equivariant-Phantom-Codes",
+  "subjects": [
+    "storage",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Growing-distance CSS codes with logical permutations",
+  "methods": [
+    "binary flags",
+    "hypergraph products"
+  ],
+  "platforms": [
+    "CSS stabilizer codes"
+  ],
+  "resources": [
+    "block length",
+    "check weight",
+    "distance"
+  ],
+  "release": "https://github.com/GoGoKo699/Flag-Equivariant-Phantom-Codes/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Flag-Equivariant-Phantom-Codes/blob/c89222615ea0e9c09f498ae0233944fdeead766f/README.md"
+}

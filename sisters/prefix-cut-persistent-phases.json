@@ -1,0 +1,15 @@
+{
+  "topic": "Complement sampling after prefix measurement",
+  "members": {
+    "projects/Local-Quantum-Complement-Sampling.json": "Complement sampling with retained quantum input",
+    "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Local-Quantum-Complement-Sampling/blob/e0707a35448c7b67043e6dec65f346e0c5027b44/README.md": [
+      "projects/Quantum-Complement-Phase-Persistence.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/blob/db19e27a79954200c66ea59fba1e2727fe0c6cac/README.md": [
+      "projects/Local-Quantum-Complement-Sampling.json"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "Entanglement-Assistance-Output-Limits",
+  "title": "Sharp Dimension Bounds on the Power of Entanglement Assistance",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Assistance-Output-Limits",
+  "subjects": [
+    "communication"
+  ],
+  "focus": "Entanglement-assisted capacity at bounded output dimension",
+  "methods": [
+    "BKM geometry",
+    "complete amplification",
+    "output-image domination"
+  ],
+  "platforms": [
+    "finite-dimensional memoryless quantum channels"
+  ],
+  "resources": [
+    "entanglement-assisted classical capacity",
+    "ordinary classical capacity",
+    "output dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Assistance-Output-Limits/releases/tag/v1.5.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Assistance-Output-Limits/blob/4c545fa9aa3927d34b422a773ef57f2a2f7ca7bb/README.md",
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

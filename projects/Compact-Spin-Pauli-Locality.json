@@ -1,0 +1,25 @@
+{
+  "id": "Compact-Spin-Pauli-Locality",
+  "title": "Compact spin Pauli locality",
+  "repository": "https://github.com/GoGoKo699/Compact-Spin-Pauli-Locality",
+  "subjects": [
+    "algorithms",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Compact representations of spin operators",
+  "methods": [
+    "Chebyshev approximation",
+    "Gray codes",
+    "signed sampling"
+  ],
+  "platforms": [
+    "full binary-width spin irreps"
+  ],
+  "resources": [
+    "Pauli weight",
+    "sparsity"
+  ],
+  "release": "https://github.com/GoGoKo699/Compact-Spin-Pauli-Locality/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Compact-Spin-Pauli-Locality/blob/4b023c44c217eedbd1d7aad667b0c49fe5a55ee9/README.md"
+}

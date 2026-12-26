@@ -1,0 +1,21 @@
+{
+  "id": "Quantum-Majority-Recovery",
+  "title": "Quantum Majority Recovery",
+  "repository": "https://github.com/GoGoKo699/Quantum-Majority-Recovery",
+  "subjects": [
+    "storage"
+  ],
+  "focus": "Recovery from correlated orthogonal faults",
+  "methods": [
+    "representation theory"
+  ],
+  "platforms": [
+    "quantum registers"
+  ],
+  "resources": [
+    "collective storage",
+    "fault count"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Majority-Recovery/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Majority-Recovery/blob/412690a286713e8682f8febf71865c9300fef0c2/README.md"
+}

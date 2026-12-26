@@ -1,0 +1,23 @@
+{
+  "id": "Ising-Annealing-Control-Threshold",
+  "title": "Ising annealing control threshold",
+  "repository": "https://github.com/GoGoKo699/Ising-Annealing-Control-Threshold",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Inhomogeneous annealing",
+  "methods": [
+    "Inhomogeneous annealing",
+    "localized modes"
+  ],
+  "platforms": [
+    "pinned Ising chain"
+  ],
+  "resources": [
+    "field contrast",
+    "sweep time"
+  ],
+  "release": "https://github.com/GoGoKo699/Ising-Annealing-Control-Threshold/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Ising-Annealing-Control-Threshold/blob/6915f1b0f2d07ffcf11cafb3963bc146d3e15eda/README.md"
+}

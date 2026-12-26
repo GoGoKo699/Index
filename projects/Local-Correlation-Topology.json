@@ -1,0 +1,28 @@
+{
+  "id": "Local-Correlation-Topology",
+  "title": "Local Correlation Topology",
+  "repository": "https://github.com/GoGoKo699/Local-Correlation-Topology",
+  "subjects": [
+    "learning",
+    "dynamics",
+    "mathematics"
+  ],
+  "focus": "Topology identification from parent-range ground-state correlations",
+  "methods": [
+    "convex interpolation",
+    "Fourier moment bounds",
+    "integer rounding",
+    "variational energy witness"
+  ],
+  "platforms": [
+    "gapped free-fermion bands",
+    "scalar chiral ring"
+  ],
+  "resources": [
+    "gap-to-budget ratio",
+    "local region diameter",
+    "phase-sensitive covariance accuracy"
+  ],
+  "release": "https://github.com/GoGoKo699/Local-Correlation-Topology/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Local-Correlation-Topology/blob/35634da27d23b37561ecfcb6b22fdf76555b0583/README.md"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "Calibrated-Quantum-Readout",
+  "title": "Calibrated Quantum Readout",
+  "repository": "https://github.com/GoGoKo699/Calibrated-Quantum-Readout",
+  "subjects": [
+    "sensing"
+  ],
+  "focus": "Optimal calibrated single-copy Fisher-information fraction",
+  "methods": [
+    "finite POVM construction",
+    "Fisher-information geometry",
+    "support-rotation trace budget"
+  ],
+  "platforms": [
+    "rank-deficient finite-dimensional states"
+  ],
+  "resources": [
+    "eigenbasis calibration",
+    "outcome count",
+    "single-copy measurement"
+  ],
+  "release": "https://github.com/GoGoKo699/Calibrated-Quantum-Readout/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Calibrated-Quantum-Readout/blob/d78e32a44cd99de01d00e38e8d65d0ddfc0e908b/README.md",
+  "sisters": "sisters/calibration-coherent-readout.json",
+  "map": [
+    "map/fixed-readouts.json"
+  ]
+}

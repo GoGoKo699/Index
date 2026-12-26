@@ -1,0 +1,28 @@
+{
+  "id": "Spontaneous-Emission-Record-Cost",
+  "title": "Spontaneous emission and the cost of the detector record",
+  "repository": "https://github.com/GoGoKo699/Spontaneous-Emission-Record-Cost",
+  "subjects": [
+    "storage",
+    "communication",
+    "control"
+  ],
+  "focus": "Coherent affine two-hole decoding and the cost of a detector message",
+  "methods": [
+    "affine matching isometry",
+    "feedback compression",
+    "incidence polar decoder"
+  ],
+  "platforms": [
+    "occupation qubits and monitored emitter arrays"
+  ],
+  "resources": [
+    "entanglement fidelity",
+    "feedback bits",
+    "logical dimension",
+    "site scan"
+  ],
+  "release": "https://github.com/GoGoKo699/Spontaneous-Emission-Record-Cost/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Spontaneous-Emission-Record-Cost/blob/d01e561fd1844a2b1c85055959bc0e2775e56afe/README.md",
+  "sisters": "sisters/first-emission-exact-feedback.json"
+}

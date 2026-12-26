@@ -1,0 +1,27 @@
+{
+  "id": "Borrowed-Qubit-State-Preparation",
+  "title": "The Cost of Initialization in Quantum State Preparation",
+  "repository": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation",
+  "subjects": [
+    "control",
+    "algorithms"
+  ],
+  "focus": "State preparation under initialization and gate constraints",
+  "methods": [
+    "amplitude synthesis",
+    "reversible lookup"
+  ],
+  "platforms": [
+    "Clifford+T circuits"
+  ],
+  "resources": [
+    "borrowed qubits",
+    "elementary gates",
+    "T depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/e76f15c684e5a3b701d0f9f6b40d5b9a9dae87ae/README.md",
+  "map": [
+    "map/returned-resources.json"
+  ]
+}

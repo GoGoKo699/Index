@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Illumination-Feedback",
+  "title": "Quantum Illumination Feedback",
+  "repository": "https://github.com/GoGoKo699/Quantum-Illumination-Feedback",
+  "subjects": [
+    "sensing",
+    "communication"
+  ],
+  "focus": "Can one classical phase update yield quantum illumination advantage after all calibration signals count?",
+  "methods": [
+    "adaptive-detection",
+    "large-deviation-analysis"
+  ],
+  "platforms": [
+    "optical-parametric-amplification",
+    "quantum-illumination"
+  ],
+  "resources": [
+    "paid-phase-calibration",
+    "static-nuisance-phase"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Illumination-Feedback/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Illumination-Feedback/blob/2b47472b7930168b5aab53f040c6730a4bbb4cf9/README.md"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Quantum-Timestamped-Entanglement",
+  "title": "Quantum Timestamped Entanglement",
+  "repository": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement",
+  "subjects": [
+    "communication",
+    "dynamics",
+    "storage"
+  ],
+  "focus": "Distillation rates from timestamped heralds under matched phase laws",
+  "methods": [
+    "Brownian phase",
+    "excitation-count projection",
+    "jump parity",
+    "LOCC distillation",
+    "Poisson entropy rates"
+  ],
+  "platforms": [
+    "distributed qubit memories",
+    "single-photon heralded links"
+  ],
+  "resources": [
+    "elapsed time",
+    "ideal storage in the clean theorem",
+    "raw links",
+    "timestamps"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/cd01e2bf7208c2591c3d3970ed057fa2afa771d4/README.md",
+  "sisters": "sisters/phase-drift-timestamped-entanglement.json"
+}

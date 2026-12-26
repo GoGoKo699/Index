@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Dirty-Bus-Phase-Compilation",
+  "title": "Quantum Dirty Bus Phase Compilation",
+  "repository": "https://github.com/GoGoKo699/Quantum-Dirty-Bus-Phase-Compilation",
+  "subjects": [
+    "control",
+    "algorithms",
+    "mathematics"
+  ],
+  "focus": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return",
+  "methods": [
+    "Fourier shifts",
+    "paired Weyl commutators",
+    "Smith normal form"
+  ],
+  "platforms": [
+    "gate model"
+  ],
+  "resources": [
+    "borrowed bus width",
+    "passes",
+    "two-qubit gates"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Dirty-Bus-Phase-Compilation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Dirty-Bus-Phase-Compilation/blob/4639a5fd916b39a4d9327d6bcc7b9b14a764ff3e/README.md"
+}

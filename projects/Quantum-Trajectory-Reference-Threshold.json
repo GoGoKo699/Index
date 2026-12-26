@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Trajectory-Reference-Threshold",
+  "title": "Quantum Trajectory Reference Threshold",
+  "repository": "https://github.com/GoGoKo699/Quantum-Trajectory-Reference-Threshold",
+  "subjects": [
+    "sensing",
+    "algorithms",
+    "control"
+  ],
+  "focus": "Unambiguous unknown-angle location sensing with paid bypass reference",
+  "methods": [
+    "charge-conserving circuit",
+    "moment Gram matrix",
+    "unambiguous discrimination"
+  ],
+  "platforms": [
+    "one-pulse qubit sensor array"
+  ],
+  "resources": [
+    "abstention",
+    "idle reference width",
+    "unknown angle"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Trajectory-Reference-Threshold/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Trajectory-Reference-Threshold/blob/41e1fa4e9ed063b4b3e284f623846af99cd2a14c/README.md"
+}

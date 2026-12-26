@@ -1,0 +1,28 @@
+{
+  "id": "Qudit-Stabilizer-Learning-Cost",
+  "title": "Qudit Stabilizer Learning Cost",
+  "repository": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "mathematics"
+  ],
+  "focus": "Learning exact Weyl symmetries",
+  "methods": [
+    "character measurements",
+    "modular normal forms"
+  ],
+  "platforms": [
+    "pure qudit copies"
+  ],
+  "resources": [
+    "coherent block size",
+    "copy count"
+  ],
+  "release": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/README.md",
+  "sisters": "sisters/primitive-stabilizer-extraction.json",
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

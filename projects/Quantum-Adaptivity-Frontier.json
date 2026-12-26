@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Adaptivity-Frontier",
+  "title": "Quantum Adaptivity Frontier",
+  "repository": "https://github.com/GoGoKo699/Quantum-Adaptivity-Frontier",
+  "subjects": [
+    "communication",
+    "algorithms"
+  ],
+  "focus": "How do receiver dimension and simulation precision jointly bound the communication saved by message-adaptive quantum measurement?",
+  "methods": [
+    "classical simulation",
+    "exclusion games",
+    "Haar submatrices"
+  ],
+  "platforms": [
+    "entanglement-assisted communication"
+  ],
+  "resources": [
+    "message alphabet",
+    "receiver dimension",
+    "total-variation accuracy"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Adaptivity-Frontier/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Adaptivity-Frontier/blob/82c518baeb090f8e46aece150c9af8e97ea94299/README.md"
+}

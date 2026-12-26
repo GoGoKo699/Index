@@ -1,0 +1,23 @@
+{
+  "id": "Spectral-Kurtosis-Hamiltonian-Certification",
+  "title": "Spectral-Kurtosis Hamiltonian Certification",
+  "repository": "https://github.com/GoGoKo699/Spectral-Kurtosis-Hamiltonian-Certification",
+  "subjects": [
+    "learning",
+    "sensing"
+  ],
+  "focus": "Hamiltonian testing under a spectral moment promise",
+  "methods": [
+    "random product readout",
+    "spectral rejection"
+  ],
+  "platforms": [
+    "forward Hamiltonian evolution"
+  ],
+  "resources": [
+    "residual kurtosis",
+    "total exposure time"
+  ],
+  "release": "https://github.com/GoGoKo699/Spectral-Kurtosis-Hamiltonian-Certification/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Spectral-Kurtosis-Hamiltonian-Certification/blob/f95ba14a589c0f810d3e5078c1eabc50aa1aa45d/README.md"
+}

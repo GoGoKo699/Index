@@ -1,0 +1,16 @@
+{
+  "topic": "One recovery for two independently dephasing oscillators",
+  "members": {
+    "projects/Bosonic-Phase-Memory.json": "Oscillator memory at finite block length and under singular phase noise",
+    "projects/Bosonic-Phase-Noise-Capacity.json": "Finite-energy capacity from angular noise entropy"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md": [
+      "projects/Bosonic-Phase-Noise-Capacity.json"
+    ],
+    "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/646988a752a165261443b94c44f4dfcd4b5e9321/README.md": [
+      "projects/Bosonic-Phase-Memory.json"
+    ]
+  },
+  "comparison": "comparisons/two-oscillator-dephasing.json"
+}

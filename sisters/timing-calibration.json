@@ -1,0 +1,15 @@
+{
+  "topic": "Imaging timing and finite calibration",
+  "members": {
+    "projects/Quantum-Imaging-Calibration.json": "Imaging with nuisance calibration",
+    "projects/Quantum-Imaging-Timing.json": "Temporal scheduling for imaging resolution"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Imaging-Calibration/blob/d9087c70d4b1a9f7e8dcca631ccac922d9879a3e/README.md": [
+      "projects/Quantum-Imaging-Timing.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/README.md": [
+      "projects/Quantum-Imaging-Calibration.json"
+    ]
+  }
+}

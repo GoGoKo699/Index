@@ -1,0 +1,27 @@
+{
+  "id": "Optical-Detector-Capacity",
+  "title": "Optical Detector Capacity",
+  "repository": "https://github.com/GoGoKo699/Optical-Detector-Capacity",
+  "subjects": [
+    "communication"
+  ],
+  "focus": "Environment-assisted optical capacity",
+  "methods": [
+    "capacity bounds",
+    "helper measurements"
+  ],
+  "platforms": [
+    "optical loss channels"
+  ],
+  "resources": [
+    "collection fraction",
+    "phase-reference stock",
+    "signal energy"
+  ],
+  "release": "https://github.com/GoGoKo699/Optical-Detector-Capacity/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Optical-Detector-Capacity/blob/4184abe539bfaa6f8f73086d5fd5a5992efad2ae/README.md",
+  "sisters": "sisters/partial-monitoring.json",
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

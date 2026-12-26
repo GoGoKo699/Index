@@ -1,0 +1,28 @@
+{
+  "id": "Quantum-Hidden-Source-Pairing",
+  "title": "Quantum Hidden Source Pairing",
+  "repository": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "Latent network topology learning with joint access or cut-limited classical communication",
+  "methods": [
+    "PPT bounds",
+    "threshold exchange readout",
+    "Werner second moments"
+  ],
+  "platforms": [
+    "separable matched quantum network emissions"
+  ],
+  "resources": [
+    "global specimen buffer",
+    "local classical communication",
+    "port-local temporal memory"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/5eeca0be91334f73e80f2a2332ab905562d3ee3b/README.md",
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

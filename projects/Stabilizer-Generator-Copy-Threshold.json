@@ -1,0 +1,28 @@
+{
+  "id": "Stabilizer-Generator-Copy-Threshold",
+  "title": "Stabilizer Generator Copy Threshold",
+  "repository": "https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "mathematics"
+  ],
+  "focus": "Unambiguous stabilizer direction extraction",
+  "methods": [
+    "Clifford sampling",
+    "ensemble domination"
+  ],
+  "platforms": [
+    "pure stabilizer copies"
+  ],
+  "resources": [
+    "conclusive probability",
+    "fresh packet size"
+  ],
+  "release": "https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold/blob/3938c5c482630a409e55c0846d99c3eeecf8d028/README.md",
+  "sisters": "sisters/primitive-stabilizer-extraction.json",
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

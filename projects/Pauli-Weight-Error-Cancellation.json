@@ -1,0 +1,28 @@
+{
+  "id": "Pauli-Weight-Error-Cancellation",
+  "title": "Pauli-Weight Error Cancellation",
+  "repository": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation",
+  "subjects": [
+    "storage",
+    "algorithms",
+    "control"
+  ],
+  "focus": "Universal low-weight observable correction",
+  "methods": [
+    "discrete minimax approximation",
+    "Pauli twirling"
+  ],
+  "platforms": [
+    "depolarizing noise"
+  ],
+  "resources": [
+    "Pauli weight",
+    "signed norm"
+  ],
+  "release": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/184e459191aec8f6681ab29c8e096d302a3b3310/README.md",
+  "sisters": "sisters/sector-phase-cancellation.json",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

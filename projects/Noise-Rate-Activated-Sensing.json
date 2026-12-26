@@ -1,0 +1,25 @@
+{
+  "id": "Noise-Rate-Activated-Sensing",
+  "title": "Noise-Rate-Activated Sensing",
+  "repository": "https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing",
+  "subjects": [
+    "sensing",
+    "dynamics"
+  ],
+  "focus": "Noise-rate control for sensing",
+  "methods": [
+    "global minimax estimation"
+  ],
+  "platforms": [
+    "collision models",
+    "Markovian sensors"
+  ],
+  "resources": [
+    "control access",
+    "interrogation count",
+    "noise-rate menu"
+  ],
+  "release": "https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/a46faa43faff046217d587a5248c27419294433e/README.md",
+  "sisters": "sisters/noise-control.json"
+}

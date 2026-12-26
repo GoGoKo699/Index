@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Spectral-Memory",
+  "title": "Quantum Spectral Memory",
+  "repository": "https://github.com/GoGoKo699/Quantum-Spectral-Memory",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "Finite-time spectral occupancy, reversible encoders and matched commuting calibration",
+  "methods": [
+    "Gaussian channel comparison",
+    "integer dynamic programming"
+  ],
+  "platforms": [
+    "finite quantum registers"
+  ],
+  "resources": [
+    "calibration precision",
+    "storage exposure",
+    "stored dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Spectral-Memory/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Spectral-Memory/blob/39401e5fb03361525970b2e4c6ce5a2f863bbcf2/README.md",
+  "sisters": "sisters/memory-calibration-spectral-memory.json"
+}

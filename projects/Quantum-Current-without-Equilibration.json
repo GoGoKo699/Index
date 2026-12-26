@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Current-without-Equilibration",
+  "title": "Quantum Current without Equilibration",
+  "repository": "https://github.com/GoGoKo699/Quantum-Current-without-Equilibration",
+  "subjects": [
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Steady-current estimation without equilibration",
+  "methods": [
+    "absorption processes",
+    "variable-time estimation"
+  ],
+  "platforms": [
+    "noninteracting fermions"
+  ],
+  "resources": [
+    "coherent input access",
+    "native evolution",
+    "oracle calls"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Current-without-Equilibration/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Current-without-Equilibration/blob/98f5365e36a8b0fc9862222b2242f867ba1232ad/README.md"
+}

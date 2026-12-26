@@ -1,0 +1,21 @@
+{
+  "id": "Quantum-Learning-Anisotropy",
+  "title": "Quantum Learning Anisotropy",
+  "repository": "https://github.com/GoGoKo699/Quantum-Learning-Anisotropy",
+  "subjects": [
+    "learning",
+    "dynamics"
+  ],
+  "focus": "Quantum classifier trainability",
+  "methods": [
+    "random circuits"
+  ],
+  "platforms": [
+    "charge-conserving circuits"
+  ],
+  "resources": [
+    "gradient access"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Learning-Anisotropy/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Anisotropy/blob/fd95fdb2d868171961eb21b12cf5e58c56269e62/README.md"
+}

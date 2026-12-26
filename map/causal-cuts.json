@@ -1,0 +1,25 @@
+{
+  "name": "Coherence across causal cuts",
+  "question": "What operational capability or cost changes when only a specified quantum system, rather than unrestricted coherence, may connect past operations to future ones across a physical release, storage or intervention cut?",
+  "check": "Identify the last operation before storage and the first one after it. Which systems, classical records and unmeasured references survive?",
+  "themes": [
+    "map/composition-reuse.json",
+    "map/quantum-access.json"
+  ],
+  "projects": {
+    "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
+    "projects/Early-Quantum-Readout.json": "Coherent storage for a matching query after public prefix disclosure",
+    "projects/Hopf-Coherent-Updates.json": "Objective calls, initialization and storage for one Hopf update",
+    "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory",
+    "projects/Measurement-Free-Memory-Cost.json": "Coherent error correction with noisy workspace",
+    "projects/Pauli-Learning-Memory-Thresholds.json": "Memory thresholds for Pauli-channel learning",
+    "projects/Quantum-Detector-Memory.json": "Simultaneous detector calibration with delayed settings and bounded memory",
+    "projects/Quantum-Echo-Memory-Cost.json": "Memory and confidence for detecting intermittent inverse pairs",
+    "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
+    "projects/Quantum-Parallel-Marked-Set.json": "Exact parallel search under flagged port losses",
+    "projects/Quantum-Probe-Design.json": "Coherent specimen-to-probe conversion for one detector use",
+    "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
+    "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags",
+    "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime"
+  }
+}

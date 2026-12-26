@@ -1,0 +1,31 @@
+{
+  "id": "Weak-Light-Loss-Readout",
+  "title": "Weak-Light Loss Readout",
+  "repository": "https://github.com/GoGoKo699/Weak-Light-Loss-Readout",
+  "subjects": [
+    "sensing",
+    "communication",
+    "control"
+  ],
+  "focus": "Phase readout with a charged herald in a lossy weak-light slot",
+  "methods": [
+    "all-trial Fisher information",
+    "correlated tags",
+    "local number-sector control"
+  ],
+  "platforms": [
+    "distributed weak-light interferometer"
+  ],
+  "resources": [
+    "auxiliary reference photons",
+    "classical communication",
+    "loss masks",
+    "optical rails"
+  ],
+  "release": "https://github.com/GoGoKo699/Weak-Light-Loss-Readout/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Weak-Light-Loss-Readout/blob/ea67afb614cf2557527b6f8ad52ebeeb291e98f0/README.md",
+  "sisters": "sisters/weak-light-auxiliary-photon-threshold.json",
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

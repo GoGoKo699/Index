@@ -1,0 +1,24 @@
+{
+  "id": "Quantum-Impurity-Feedback",
+  "title": "Quantum Impurity Feedback",
+  "repository": "https://github.com/GoGoKo699/Quantum-Impurity-Feedback",
+  "subjects": [
+    "algorithms",
+    "dynamics",
+    "learning"
+  ],
+  "focus": "Can a scalar self-consistent impurity response retain conditional quantum computational advantage after all costs and classical shortcuts are counted?",
+  "methods": [
+    "amplitude-estimation",
+    "spectral-selfconsistency"
+  ],
+  "platforms": [
+    "fermionic-impurity-models"
+  ],
+  "resources": [
+    "explicit-control-cost",
+    "prefix-replay"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Impurity-Feedback/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Impurity-Feedback/blob/e4922023dd4e4b63c63a952f2a1b054fe80e9f25/README.md"
+}

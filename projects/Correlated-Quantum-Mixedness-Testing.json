@@ -1,0 +1,25 @@
+{
+  "id": "Correlated-Quantum-Mixedness-Testing",
+  "title": "Correlated quantum mixedness testing",
+  "repository": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Mixedness with grouped dependence",
+  "methods": [
+    "swap walk"
+  ],
+  "platforms": [
+    "qudit registers"
+  ],
+  "resources": [
+    "copies",
+    "group labels"
+  ],
+  "release": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/blob/01a449ce9980dc717346f3aa6763f7eff7d4358f/README.md",
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

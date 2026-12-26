@@ -1,0 +1,26 @@
+{
+  "id": "Stabilizer-Bell-Copy-Cost",
+  "title": "Stabilizer Bell Copy Cost",
+  "repository": "https://github.com/GoGoKo699/Stabilizer-Bell-Copy-Cost",
+  "subjects": [
+    "communication",
+    "algorithms",
+    "control"
+  ],
+  "focus": "Exact distributed stabilizer Bell localization and copy compiler",
+  "methods": [
+    "alternating rank",
+    "stabilizer LOCC",
+    "symplectic elimination"
+  ],
+  "platforms": [
+    "distributed stabilizer registers"
+  ],
+  "resources": [
+    "classical messages",
+    "station-local Cliffords",
+    "supplied mixed-state copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Stabilizer-Bell-Copy-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Stabilizer-Bell-Copy-Cost/blob/0b127733b38b53f03de4746bca06ba8383be4cc7/README.md"
+}

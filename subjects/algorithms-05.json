@@ -1,0 +1,21 @@
+{
+  "projects/Quantum-Stream-Flattening.json": "Compile a coherent Boolean oracle from uneven IID classical stream without learning address frequencies.",
+  "projects/Quantum-Trajectory-Cloning-Cost.json": "Labeled trajectory replication and copy complexity",
+  "projects/Quantum-Trajectory-Reference-Threshold.json": "Unambiguous unknown-angle location sensing with paid bypass reference",
+  "projects/Quantum-Tree-Phase-Compilation.json": "Native modular-tree synthesis of collective and addressed phases",
+  "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags",
+  "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
+  "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
+  "projects/Schur-Sampling-Memory.json": "Memory for approximate Schur labels",
+  "projects/Sparse-Weil-Reconstruction.json": "Reconstruction of Weil polynomials",
+  "projects/Squeezing-Simulation-Cutoffs.json": "Finite Fock cutoffs for squeezing",
+  "projects/Stabilizer-Bell-Copy-Cost.json": "Exact distributed stabilizer Bell localization and copy compiler",
+  "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
+  "projects/Sublattice-Disorder-Quantum-Walks.json": "Whether prescribed hidden-graph quantum traversal survives microscopic symmetry-breaking onsite disorder.",
+  "projects/SWAP-Measurement-Feedback.json": "Feedback in distributed SWAP tests",
+  "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime",
+  "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
+  "projects/Tensor-FE-Covariance.json": "Tensor FE Covariance",
+  "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation",
+  "projects/Twist-Averaged-Quantum-Dynamics.json": "Use a small ring with a tunable seam and fixed periodic input to estimate one-site infinite-chain dynamics with controlled finite-size and circuit-step errors."
+}

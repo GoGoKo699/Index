@@ -1,0 +1,22 @@
+{
+  "id": "Catalytic-Magic-Memory",
+  "title": "Catalytic Magic Memory",
+  "repository": "https://github.com/GoGoKo699/Catalytic-Magic-Memory",
+  "subjects": [
+    "storage"
+  ],
+  "focus": "Persistent resources in catalytic magic factories",
+  "methods": [
+    "catalysis",
+    "resource theory"
+  ],
+  "platforms": [
+    "quantum circuits"
+  ],
+  "resources": [
+    "catalyst memory",
+    "stored magic"
+  ],
+  "release": "https://github.com/GoGoKo699/Catalytic-Magic-Memory/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Catalytic-Magic-Memory/blob/6706209e5b56dcb5e48b4feb1ef335b4887acf62/README.md"
+}

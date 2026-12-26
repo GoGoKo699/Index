@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Control-Coherence",
+  "title": "Quantum Control Coherence",
+  "repository": "https://github.com/GoGoKo699/Quantum-Control-Coherence",
+  "subjects": [
+    "control",
+    "thermodynamics"
+  ],
+  "focus": "Coherence resources for conserving gates",
+  "methods": [
+    "finite-lattice constructions",
+    "transition-rank bounds"
+  ],
+  "platforms": [
+    "finite quantum controllers"
+  ],
+  "resources": [
+    "controller dimension",
+    "gate error",
+    "initial coherence"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Control-Coherence/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Control-Coherence/blob/42f048e842a97d1e6203ae28bcff01274e732b3b/README.md",
+  "sisters": "sisters/exact-flag-with-approximate-fallback.json"
+}

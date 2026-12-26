@@ -1,0 +1,20 @@
+{
+  "id": "Gate-Entanglement-Covariance",
+  "title": "Gate Entanglement Covariance",
+  "repository": "https://github.com/GoGoKo699/Gate-Entanglement-Covariance",
+  "subjects": [
+    "dynamics",
+    "learning",
+    "mathematics"
+  ],
+  "focus": "Entanglement fluctuations under boundary gates",
+  "methods": [
+    "operator-Schmidt analysis",
+    "random matrix theory"
+  ],
+  "platforms": [
+    "Haar-state circuits"
+  ],
+  "release": "https://github.com/GoGoKo699/Gate-Entanglement-Covariance/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Gate-Entanglement-Covariance/blob/2238b1a1bd0b598f801bb5ba5f5f22bde8f5d5dc/README.md"
+}

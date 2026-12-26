@@ -1,0 +1,31 @@
+{
+  "id": "Coherent-Syndrome-Calibration",
+  "title": "Coherent Syndrome Calibration",
+  "repository": "https://github.com/GoGoKo699/Coherent-Syndrome-Calibration",
+  "subjects": [
+    "storage",
+    "control",
+    "learning"
+  ],
+  "focus": "Coherent-error calibration through a code's native syndrome",
+  "methods": [
+    "randomized Pauli toggles",
+    "signed phase biases",
+    "syndrome moments"
+  ],
+  "platforms": [
+    "CSS codes",
+    "odd rotated surface-code patches"
+  ],
+  "resources": [
+    "addressable sites",
+    "fresh encoded blocks",
+    "original syndrome"
+  ],
+  "release": "https://github.com/GoGoKo699/Coherent-Syndrome-Calibration/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Coherent-Syndrome-Calibration/blob/851fa857d6655d0f87fa5383bca511705d231ec6/README.md",
+  "sisters": "sisters/protected-gates-readout.json",
+  "map": [
+    "map/noise-diagnostics.json"
+  ]
+}

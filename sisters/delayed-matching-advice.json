@@ -1,0 +1,15 @@
+{
+  "topic": "One early bit for delayed entanglement routing",
+  "members": {
+    "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
+    "projects/Entanglement-Matching-Metadata.json": "Distillation with persistent unknown matching and paid feedback"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/41a0070954c6261619165f65bd70801c59afe155/README.md": [
+      "projects/Entanglement-Matching-Metadata.json"
+    ],
+    "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/8a6a9f7236902dcf9b8150da342ef7ae09b62140/README.md": [
+      "projects/Delayed-Entanglement-Routing.json"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "Quantum-Deletion-Capacity",
+  "title": "Quantum Deletion Capacity",
+  "repository": "https://github.com/GoGoKo699/Quantum-Deletion-Capacity",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Quantum communication through deletions with limited shared entanglement",
+  "methods": [
+    "Choi spectral comparison",
+    "support packing"
+  ],
+  "platforms": [
+    "ordered qudit strings"
+  ],
+  "resources": [
+    "input carriers",
+    "preshared entanglement"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Deletion-Capacity/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Deletion-Capacity/blob/50a8a59c6805f578df25597ce08efc575890dbfa/README.md"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Quantum-Temporal-Readout",
+  "title": "Quantum Temporal Readout",
+  "repository": "https://github.com/GoGoKo699/Quantum-Temporal-Readout",
+  "subjects": [
+    "learning",
+    "control",
+    "sensing"
+  ],
+  "focus": "Causal temporal-parity inference of a source expectation",
+  "methods": [
+    "martingale calibration",
+    "parity encoding",
+    "Pauli twirling"
+  ],
+  "platforms": [
+    "destructive qubit readout"
+  ],
+  "resources": [
+    "copy budget",
+    "detector memory",
+    "two scheduled detector calls"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Temporal-Readout/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Temporal-Readout/blob/6cade57da12831aaf9ad42c71fe95d7e990cdc0e/README.md",
+  "sisters": "sisters/source-only-temporal-parity.json",
+  "map": [
+    "map/fixed-readouts.json"
+  ]
+}

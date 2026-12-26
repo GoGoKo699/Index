@@ -1,0 +1,27 @@
+{
+  "id": "Entanglement-Assisted-Swap-Test",
+  "title": "Entanglement-Assisted SWAP Test",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Assisted-Swap-Test",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "communication"
+  ],
+  "focus": "Distributed SWAP statistics and overlap estimation with a finite shared pair",
+  "methods": [
+    "coherent rank-k compression",
+    "SWAP-sector scoring",
+    "teleportation"
+  ],
+  "platforms": [
+    "distributed gate-model registers"
+  ],
+  "resources": [
+    "classical messages",
+    "native input pairs",
+    "shared Schmidt rank"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Assisted-Swap-Test/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Assisted-Swap-Test/blob/73835519e229350df0cc20b4fe5d591635878554/README.md",
+  "sisters": "sisters/distributed-two-specimen-drift-learning.json"
+}

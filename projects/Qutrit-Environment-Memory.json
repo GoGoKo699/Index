@@ -1,0 +1,29 @@
+{
+  "id": "Qutrit-Environment-Memory",
+  "title": "Qutrit Environment Memory",
+  "repository": "https://github.com/GoGoKo699/Qutrit-Environment-Memory",
+  "subjects": [
+    "storage",
+    "communication"
+  ],
+  "focus": "Exact recovery using sequential qutrit environment memory",
+  "methods": [
+    "inverse Kraus filter",
+    "qutrit Bell monitoring",
+    "sequential pair recovery"
+  ],
+  "platforms": [
+    "antisymmetric qutrit Werner–Holevo channel",
+    "native qutrit registers"
+  ],
+  "resources": [
+    "heralded success",
+    "nine Bell outcomes per pair",
+    "one persistent qutrit"
+  ],
+  "release": "https://github.com/GoGoKo699/Qutrit-Environment-Memory/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Qutrit-Environment-Memory/blob/933b1de35cfb5e59a04d1d549a5eb2f3bd73e98e/README.md",
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

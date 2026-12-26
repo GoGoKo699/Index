@@ -1,0 +1,23 @@
+{
+  "id": "Clifford-Gradient-Alignment",
+  "title": "Clifford Gradient Alignment",
+  "repository": "https://github.com/GoGoKo699/Clifford-Gradient-Alignment",
+  "subjects": [
+    "algorithms",
+    "control"
+  ],
+  "focus": "Choosing a Clifford preconditioner",
+  "methods": [
+    "capacitated matching",
+    "linear forests"
+  ],
+  "platforms": [
+    "Pauli path ansatz"
+  ],
+  "resources": [
+    "classical runtime",
+    "gradient reward"
+  ],
+  "release": "https://github.com/GoGoKo699/Clifford-Gradient-Alignment/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Clifford-Gradient-Alignment/blob/d2dd3f6b319d806e6925caff6a4d50595e73f58e/README.md"
+}

@@ -1,0 +1,22 @@
+{
+  "topic": "Exact return in quantum program contractions",
+  "members": {
+    "projects/Canonical-Purification-Cost.json": "Canonical purification and joint return of unused specimens",
+    "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return",
+    "projects/Quantum-Program-Composition.json": "Computational composition of unknown Choi programs with heralded exact return"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Canonical-Purification-Cost/blob/fd3a10b4616f1f904618ec3c0cecf487c3d0ba5e/README.md": [
+      "projects/Quantum-Multicopy-Teleportation.json",
+      "projects/Quantum-Program-Composition.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Multicopy-Teleportation/blob/873718a2d4d01aba1af6f952b7d9110b142bd686/README.md": [
+      "projects/Canonical-Purification-Cost.json",
+      "projects/Quantum-Program-Composition.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Program-Composition/blob/8ba036e281e4f021675367f5ec3563608a44613c/README.md": [
+      "projects/Canonical-Purification-Cost.json",
+      "projects/Quantum-Multicopy-Teleportation.json"
+    ]
+  }
+}

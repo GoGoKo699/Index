@@ -1,0 +1,25 @@
+{
+  "id": "Schur-Sampling-Memory",
+  "title": "Schur sampling memory",
+  "repository": "https://github.com/GoGoKo699/Schur-Sampling-Memory",
+  "subjects": [
+    "algorithms",
+    "storage"
+  ],
+  "focus": "Memory for approximate Schur labels",
+  "methods": [
+    "frame filtering"
+  ],
+  "platforms": [
+    "two qudit batches"
+  ],
+  "resources": [
+    "coherent dimension",
+    "tolerance"
+  ],
+  "release": "https://github.com/GoGoKo699/Schur-Sampling-Memory/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/361c1c1ffe32421538b000da76c01364b7491850/README.md",
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

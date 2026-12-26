@@ -1,0 +1,28 @@
+{
+  "id": "GHZ-Ground-State-Gap",
+  "title": "GHZ ground-state gap",
+  "repository": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap",
+  "subjects": [
+    "dynamics",
+    "control"
+  ],
+  "focus": "Ground-state protection near GHZ order",
+  "methods": [
+    "multilevel Hamiltonian switches",
+    "polynomial gap bounds"
+  ],
+  "platforms": [
+    "spin Hamiltonians"
+  ],
+  "resources": [
+    "infidelity",
+    "interaction order",
+    "spectral width"
+  ],
+  "release": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md",
+  "sisters": "sisters/ghz-gap-boundary-relaxation.json",
+  "map": [
+    "map/local-targets.json"
+  ]
+}

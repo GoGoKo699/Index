@@ -1,0 +1,28 @@
+{
+  "id": "Quantum-Repeater-Cut-Law",
+  "title": "Quantum Repeater Cut Law",
+  "repository": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law",
+  "subjects": [
+    "communication",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Heralded entanglement and conditional fidelity with a helper",
+  "methods": [
+    "capacitated flow",
+    "Fourier helper instrument",
+    "rectangle cuts"
+  ],
+  "platforms": [
+    "pure qutrit links",
+    "quantum repeaters"
+  ],
+  "resources": [
+    "conditional fidelity",
+    "herald rate",
+    "known purification"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/32e751bbb5bb778011d2c3019b1c6d4316f8db9b/README.md",
+  "sisters": "sisters/one-auxiliary-qutrit-optics.json"
+}

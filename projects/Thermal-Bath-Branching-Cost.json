@@ -1,0 +1,28 @@
+{
+  "id": "Thermal-Bath-Branching-Cost",
+  "title": "Thermal Bath Branching Cost",
+  "repository": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost",
+  "subjects": [
+    "thermodynamics",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Reservoir dimension for multilevel cooling",
+  "methods": [
+    "energy-shell rank bounds",
+    "prefix trees"
+  ],
+  "platforms": [
+    "Gibbs reservoirs"
+  ],
+  "resources": [
+    "bath dimension",
+    "spectral multiplicities"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md",
+  "sisters": "sisters/critical-spin-one-branching.json",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

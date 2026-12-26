@@ -1,0 +1,22 @@
+{
+  "topic": "Energy gaps and preparation of the same GHZ wall state",
+  "members": {
+    "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
+    "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
+    "projects/Local-GHZ-Stabilization.json": "Autonomous local GHZ preparation"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md": [
+      "projects/GHZ-Stabilization-Speed-Limit.json",
+      "projects/Local-GHZ-Stabilization.json"
+    ],
+    "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/bb8057aaf31f7c5a1422777d88df507a94f631cc/README.md": [
+      "projects/GHZ-Ground-State-Gap.json",
+      "projects/Local-GHZ-Stabilization.json"
+    ],
+    "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/22271b5523f6876bc85967f1d718dfbb3644e05e/README.md": [
+      "projects/GHZ-Ground-State-Gap.json",
+      "projects/GHZ-Stabilization-Speed-Limit.json"
+    ]
+  }
+}

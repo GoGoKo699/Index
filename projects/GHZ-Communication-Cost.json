@@ -1,0 +1,24 @@
+{
+  "id": "GHZ-Communication-Cost",
+  "title": "GHZ Communication Cost",
+  "repository": "https://github.com/GoGoKo699/GHZ-Communication-Cost",
+  "subjects": [
+    "communication"
+  ],
+  "focus": "Classical coordination for multipartite entanglement",
+  "methods": [
+    "communication converses"
+  ],
+  "platforms": [
+    "quantum networks"
+  ],
+  "resources": [
+    "classical communication"
+  ],
+  "release": "https://github.com/GoGoKo699/GHZ-Communication-Cost/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/GHZ-Communication-Cost/blob/944f6d54bbf05036a3006982190067f9f96c6680/README.md",
+  "sisters": "sisters/ghz-heralding-message-budget.json",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "Hamiltonian-Compression-Locality",
+  "title": "Hamiltonian Compression Locality",
+  "repository": "https://github.com/GoGoKo699/Hamiltonian-Compression-Locality",
+  "subjects": [
+    "control",
+    "algorithms",
+    "storage"
+  ],
+  "focus": "Local fields on compressed registers with spare qubits",
+  "methods": [
+    "light cones",
+    "Pauli influence"
+  ],
+  "platforms": [
+    "binary codeword manifolds"
+  ],
+  "resources": [
+    "compressed width",
+    "two-qubit depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Hamiltonian-Compression-Locality/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Hamiltonian-Compression-Locality/blob/2053ad0723ff46f00a52e7731d5659262f2a0cd1/README.md",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

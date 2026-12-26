@@ -1,0 +1,28 @@
+{
+  "id": "Hidden-Entropy-Production",
+  "title": "Hidden Entropy Production",
+  "repository": "https://github.com/GoGoKo699/Hidden-Entropy-Production",
+  "subjects": [
+    "thermodynamics",
+    "learning",
+    "sensing"
+  ],
+  "focus": "Inferring compatible physical reservoir dissipation from device observations",
+  "methods": [
+    "Gaussian transport",
+    "positive-matrix moment constraints",
+    "semidefinite certificates"
+  ],
+  "platforms": [
+    "reciprocal harmonic network",
+    "thermal reservoirs"
+  ],
+  "resources": [
+    "calibration error",
+    "candidate temperatures",
+    "full spectral response",
+    "position noise"
+  ],
+  "release": "https://github.com/GoGoKo699/Hidden-Entropy-Production/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Hidden-Entropy-Production/blob/c0cbdf77d75a39c45df47de2c24fb5b63657d8e8/README.md"
+}

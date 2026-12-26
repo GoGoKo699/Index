@@ -1,0 +1,22 @@
+{
+  "id": "Current-Induced-Bound-Entanglement",
+  "title": "Current-Induced Bound Entanglement",
+  "repository": "https://github.com/GoGoKo699/Current-Induced-Bound-Entanglement",
+  "subjects": [
+    "dynamics",
+    "communication"
+  ],
+  "focus": "Currents and bound-entanglement decay",
+  "methods": [
+    "Lindblad dynamics",
+    "PPT and realignment criteria"
+  ],
+  "platforms": [
+    "qutrits"
+  ],
+  "resources": [
+    "dissipative currents"
+  ],
+  "release": "https://github.com/GoGoKo699/Current-Induced-Bound-Entanglement/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Current-Induced-Bound-Entanglement/blob/7859be5a543878ee31191ff80dc4b344b0405dac/README.md"
+}

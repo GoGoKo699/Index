@@ -1,0 +1,26 @@
+{
+  "id": "Bath-Interference-Bound-Entanglement",
+  "title": "Bath Interference Bound Entanglement",
+  "repository": "https://github.com/GoGoKo699/Bath-Interference-Bound-Entanglement",
+  "subjects": [
+    "communication",
+    "dynamics",
+    "thermodynamics"
+  ],
+  "focus": "Equilibrium pathway interference and bound-entanglement lifetime",
+  "methods": [
+    "Breuer–Hall witness",
+    "constructive EB mixture",
+    "Davies generator",
+    "PPT spectrum"
+  ],
+  "platforms": [
+    "four-level thermal system"
+  ],
+  "resources": [
+    "bath interference",
+    "noise duration"
+  ],
+  "release": "https://github.com/GoGoKo699/Bath-Interference-Bound-Entanglement/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Bath-Interference-Bound-Entanglement/blob/ca040c878de82dcbc8b9101f2bc30cdaaaca067b/README.md"
+}

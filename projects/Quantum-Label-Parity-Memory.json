@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Label-Parity-Memory",
+  "title": "Quantum Label Parity Memory",
+  "repository": "https://github.com/GoGoKo699/Quantum-Label-Parity-Memory",
+  "subjects": [
+    "learning",
+    "storage"
+  ],
+  "focus": "Quantum training memory for late label-parity prediction",
+  "methods": [
+    "Helstrom discrimination",
+    "overlapping coordinate planes",
+    "symmetric-sector compression"
+  ],
+  "platforms": [
+    "Haar qudit specimens",
+    "qubit or qutrit memory"
+  ],
+  "resources": [
+    "persistent dimension",
+    "specimen consumption",
+    "training depolarization"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Label-Parity-Memory/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Label-Parity-Memory/blob/ca490394d8680dd7ad8438d48970cabb5536a06d/README.md",
+  "sisters": "sisters/qutrit-parity-with-one-carried-qubit.json"
+}

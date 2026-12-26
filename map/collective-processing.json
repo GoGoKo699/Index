@@ -1,0 +1,24 @@
+{
+  "name": "Collective processing and its limits",
+  "question": "When does processing systems jointly change attainable performance, and what limits remain?",
+  "check": "Compare protocols under the same total budget and communication directions. Keep finite-block performance separate from asymptotic rates.",
+  "questions": [
+    "map/fixed-readouts.json"
+  ],
+  "projects": {
+    "projects/Collective-Work-Thresholds.json": "Two sharp collective-work thresholds on energy lattices",
+    "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
+    "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
+    "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
+    "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
+    "projects/Optical-Detector-Capacity.json": "Environment-assisted optical capacity",
+    "projects/Quantum-Hidden-Source-Pairing.json": "Latent network topology learning with joint access or cut-limited classical communication",
+    "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime",
+    "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
+    "projects/Quantum-Purity-Noise-Budget.json": "Noisy quantum property testing",
+    "projects/Quantum-Work-Activation.json": "Arithmetic and calibration in collective work extraction",
+    "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
+    "projects/Qutrit-Environment-Memory.json": "Exact recovery using sequential qutrit environment memory",
+    "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction"
+  }
+}

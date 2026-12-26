@@ -1,0 +1,29 @@
+{
+  "id": "Quantum-Parity-Ancilla-Tradeoff",
+  "title": "Quantum Parity Ancilla Tradeoff",
+  "repository": "https://github.com/GoGoKo699/Quantum-Parity-Ancilla-Tradeoff",
+  "subjects": [
+    "control",
+    "algorithms",
+    "storage"
+  ],
+  "focus": "Depth-optimal nondestructive parity measurement of live data",
+  "methods": [
+    "causal cones",
+    "Lüders instrument",
+    "routed Clifford sweeps"
+  ],
+  "platforms": [
+    "nearest-neighbor qubit line"
+  ],
+  "resources": [
+    "classical feedforward",
+    "initialized sites",
+    "two-qubit layers"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Parity-Ancilla-Tradeoff/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Parity-Ancilla-Tradeoff/blob/cc4d5ebe1994c5ecb2d14879fee096b13603ee6e/README.md",
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

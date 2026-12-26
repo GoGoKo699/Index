@@ -1,0 +1,29 @@
+{
+  "id": "Finite-Cadence-Quantum-Metrology",
+  "title": "Finite-Cadence Quantum Metrology",
+  "repository": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology",
+  "subjects": [
+    "sensing",
+    "control",
+    "storage"
+  ],
+  "focus": "When can exact noisy sensing retain global Heisenberg mean-square precision with one positive correction interval independent of the sensing horizon?",
+  "methods": [
+    "adaptive-estimation",
+    "channel-information-bounds",
+    "noise-algebra",
+    "quantum-error-correction"
+  ],
+  "platforms": [
+    "finite-dimensional-sensor",
+    "transverse-qubit"
+  ],
+  "resources": [
+    "compensation-resolution",
+    "correction-cadence",
+    "noiseless-ancilla",
+    "sensing-time"
+  ],
+  "release": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/3e41d4d8079d779e7841c8a629ade37aaafdc3eb/README.md"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "Histogram-Bell-Nonlocality",
+  "title": "Histogram Bell Nonlocality",
+  "repository": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality",
+  "subjects": [
+    "dynamics",
+    "communication"
+  ],
+  "focus": "Bell nonlocality of exact counts",
+  "methods": [
+    "modular lifting"
+  ],
+  "platforms": [
+    "repeated Bell experiments"
+  ],
+  "resources": [
+    "histograms",
+    "loss"
+  ],
+  "release": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/blob/1ac6b9d042626170875ba58749df997a0e0001fc/README.md",
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

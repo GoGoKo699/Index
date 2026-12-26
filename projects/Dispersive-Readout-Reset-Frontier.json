@@ -1,0 +1,26 @@
+{
+  "id": "Dispersive-Readout-Reset-Frontier",
+  "title": "Dispersive Readout Reset Frontier",
+  "repository": "https://github.com/GoGoKo699/Dispersive-Readout-Reset-Frontier",
+  "subjects": [
+    "sensing",
+    "control"
+  ],
+  "focus": "Optimal dispersive readout pulse under a terminal reset cap",
+  "methods": [
+    "matched output mode",
+    "pulse shaping",
+    "scalar spectral optimization"
+  ],
+  "platforms": [
+    "circuit QED",
+    "dispersive resonator"
+  ],
+  "resources": [
+    "cycle duration",
+    "incident photon budget",
+    "residual occupation"
+  ],
+  "release": "https://github.com/GoGoKo699/Dispersive-Readout-Reset-Frontier/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Dispersive-Readout-Reset-Frontier/blob/cb7a850611b618359ab78347cbdeda2fae592953/README.md"
+}

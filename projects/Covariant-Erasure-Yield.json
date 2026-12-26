@@ -1,0 +1,22 @@
+{
+  "id": "Covariant-Erasure-Yield",
+  "title": "Covariant Erasure Yield",
+  "repository": "https://github.com/GoGoKo699/Covariant-Erasure-Yield",
+  "subjects": [
+    "storage"
+  ],
+  "focus": "Covariant recovery after extensive erasure",
+  "methods": [
+    "covariant coding"
+  ],
+  "platforms": [
+    "qubits"
+  ],
+  "resources": [
+    "charge symmetry",
+    "erasure fraction"
+  ],
+  "release": "https://github.com/GoGoKo699/Covariant-Erasure-Yield/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/8e461009759ff478ee8a844199c857bb4a66d876/README.md",
+  "sisters": "sisters/exact-heralded-reference-free-erasure.json"
+}

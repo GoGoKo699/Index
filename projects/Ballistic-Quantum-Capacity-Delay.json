@@ -1,0 +1,26 @@
+{
+  "id": "Ballistic-Quantum-Capacity-Delay",
+  "title": "Ballistic Quantum Capacity Delay",
+  "repository": "https://github.com/GoGoKo699/Ballistic-Quantum-Capacity-Delay",
+  "subjects": [
+    "communication",
+    "dynamics",
+    "mathematics"
+  ],
+  "focus": "Capacity onset at ballistic bosonic wavefronts",
+  "methods": [
+    "Airy kernel",
+    "singular-mode reduction",
+    "wavefront asymptotics"
+  ],
+  "platforms": [
+    "passive bosonic lattice"
+  ],
+  "resources": [
+    "elapsed time",
+    "endpoint apertures",
+    "mean photon number"
+  ],
+  "release": "https://github.com/GoGoKo699/Ballistic-Quantum-Capacity-Delay/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Ballistic-Quantum-Capacity-Delay/blob/43282446e829b4c7cae8e0b2ff16b000548474ab/README.md"
+}

@@ -1,0 +1,15 @@
+{
+  "topic": "Symmetry memory and physical erasure",
+  "members": {
+    "projects/Quantum-Group-Memory-Laws.json": "Symmetry memory and physical-erasure capacity",
+    "projects/Quantum-Permutation-Noise-Limits.json": "Communication without positional labels"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Group-Memory-Laws/blob/0d585db681ebc66fe0f2c7acb75f0c636869beef/README.md": [
+      "projects/Quantum-Permutation-Noise-Limits.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Permutation-Noise-Limits/blob/1ae12780408c9b120a90a6dd55b1ea1fe74d62cd/README.md": [
+      "projects/Quantum-Group-Memory-Laws.json"
+    ]
+  }
+}

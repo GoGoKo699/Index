@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Markov-Rank-Limits",
+  "title": "Quantum Markov Rank Limits",
+  "repository": "https://github.com/GoGoKo699/Quantum-Markov-Rank-Limits",
+  "subjects": [
+    "dynamics",
+    "mathematics"
+  ],
+  "focus": "Quantum Markov-length instability with faithful marginals",
+  "methods": [
+    "compatible dressing",
+    "conditional mutual information",
+    "Gaussian covariance"
+  ],
+  "platforms": [
+    "ordinary-spin auxiliary lift",
+    "SSH fermion chain"
+  ],
+  "resources": [
+    "local marginal rank",
+    "local noise strength",
+    "shielding length"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Markov-Rank-Limits/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Markov-Rank-Limits/blob/aa805a4b650c8854de2bfe2ba2ea4cbb9634c96d/README.md"
+}

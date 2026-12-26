@@ -1,0 +1,27 @@
+{
+  "id": "Quantum-Phase-Reference-Lifetime",
+  "title": "Quantum Phase Reference Lifetime",
+  "repository": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Lifetime of a phase reference",
+  "methods": [
+    "coherent modular counters",
+    "covariant instruments"
+  ],
+  "platforms": [
+    "charge ladders"
+  ],
+  "resources": [
+    "charge span",
+    "neutral memory",
+    "per-sign error"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/1670a49127a02e03c9bc02a68f5271772afff57c/README.md",
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

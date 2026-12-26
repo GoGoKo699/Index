@@ -1,0 +1,28 @@
+{
+  "id": "Measurement-Free-Memory-Cost",
+  "title": "Measurement-Free Memory Cost",
+  "repository": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "Coherent error correction with noisy workspace",
+  "methods": [
+    "coherent recovery",
+    "Pauli-span bounds"
+  ],
+  "platforms": [
+    "Clifford and T circuits"
+  ],
+  "resources": [
+    "noisy memory",
+    "payload size",
+    "T gates"
+  ],
+  "release": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/releases/tag/v1.5.0",
+  "readme": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md",
+  "sisters": "sisters/bb84-noisy-processing.json",
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

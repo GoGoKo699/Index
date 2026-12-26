@@ -1,0 +1,26 @@
+{
+  "id": "Monitored-Memory-Control",
+  "title": "Monitored Memory Control",
+  "repository": "https://github.com/GoGoKo699/Monitored-Memory-Control",
+  "subjects": [
+    "storage",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Capacity-optimal control of a rank-one monitored memory",
+  "methods": [
+    "finite receiver records",
+    "idle or midpoint swap decision",
+    "no-click spectrum"
+  ],
+  "platforms": [
+    "monitored multilevel carrier"
+  ],
+  "resources": [
+    "detector record",
+    "integrated level losses",
+    "per-hold quantum rate"
+  ],
+  "release": "https://github.com/GoGoKo699/Monitored-Memory-Control/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Monitored-Memory-Control/blob/d0ae340186c8549ee15016703a7197583ccd08d2/README.md"
+}

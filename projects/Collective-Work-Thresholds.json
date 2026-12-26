@@ -1,0 +1,27 @@
+{
+  "id": "Collective-Work-Thresholds",
+  "title": "Collective Work Thresholds",
+  "repository": "https://github.com/GoGoKo699/Collective-Work-Thresholds",
+  "subjects": [
+    "thermodynamics"
+  ],
+  "focus": "Two sharp collective-work thresholds on energy lattices",
+  "methods": [
+    "passive likelihood clipping",
+    "relative entropy",
+    "type matching"
+  ],
+  "platforms": [
+    "finite commensurate spectra"
+  ],
+  "resources": [
+    "joint block size",
+    "mean-work yield"
+  ],
+  "release": "https://github.com/GoGoKo699/Collective-Work-Thresholds/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Collective-Work-Thresholds/blob/79689300d19dc8cda1d8ddd3f02fd755ef1d0ee8/README.md",
+  "sisters": "sisters/work-threshold-detuning.json",
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

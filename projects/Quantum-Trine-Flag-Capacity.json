@@ -1,0 +1,30 @@
+{
+  "id": "Quantum-Trine-Flag-Capacity",
+  "title": "Quantum Trine Flag Capacity",
+  "repository": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity",
+  "subjects": [
+    "communication",
+    "algorithms",
+    "storage"
+  ],
+  "focus": "Syndrome-first decoding for nonorthogonal quantum error flags",
+  "methods": [
+    "conditional square-root measurement",
+    "Pauli repetition code",
+    "syndrome-first decoding"
+  ],
+  "platforms": [
+    "trine-flagged qubit Pauli channel"
+  ],
+  "resources": [
+    "retained flag qubits",
+    "syndrome bits",
+    "unassisted capacity"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md",
+  "sisters": "sisters/trine-flag-capacity-with-paid-memory.json",
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

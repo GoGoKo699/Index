@@ -1,0 +1,25 @@
+{
+  "id": "Quantum-Superresolution-Memory",
+  "title": "Quantum Superresolution Memory",
+  "repository": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory",
+  "subjects": [
+    "sensing",
+    "learning",
+    "storage"
+  ],
+  "focus": "Optical discrimination with coherent memory",
+  "methods": [
+    "flagged readout",
+    "Optical discrimination with coherent memory"
+  ],
+  "platforms": [
+    "incoherent point sources"
+  ],
+  "resources": [
+    "interphoton memory",
+    "record size"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/blob/86bb6b5ff003d04b2659218c6d0e7f0fd32edbca/README.md",
+  "sisters": "sisters/telescope-erasure-readout.json"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Quantum-Clock-Calibration-Cost",
+  "title": "Quantum Clock Calibration Cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Clock-Calibration-Cost",
+  "subjects": [
+    "sensing",
+    "dynamics",
+    "thermodynamics"
+  ],
+  "focus": "Finite-reference autonomous timing",
+  "methods": [
+    "minimax calibration",
+    "signed counting",
+    "stopped CTMC"
+  ],
+  "platforms": [
+    "autonomous finite-state clocks"
+  ],
+  "resources": [
+    "calibration time",
+    "clock activity",
+    "reference events"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Clock-Calibration-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Clock-Calibration-Cost/blob/097c559f31bd7bef2ae1fb175462242cd9649f5d/README.md"
+}
