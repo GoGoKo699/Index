@@ -9,7 +9,7 @@
   },
   "projects/Borrowed-Qubit-State-Preparation.json": {
     "text": "At error 1/64, can every n-qubit target be prepared at constant T-depth with O(√N) borrowed wires, O(√N) T gates and O(N/n) total gates for N = 2ⁿ?",
-    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/e76f15c684e5a3b701d0f9f6b40d5b9a9dae87ae/README.md#L64-L66"
+    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L26-L28"
   },
   "projects/Delayed-Entanglement-Routing.json": {
     "text": "For six equally likely matching requests, one early bit and one retained qubit, what is the maximum mean whole-product squared fidelity with arbitrary late measurements and individual local unitary corrections?",
@@ -71,9 +71,13 @@
     "text": "How many spare qubits first allow constant mean two-qubit depth for good codes at the prescribed angle and accuracy?",
     "evidence": "https://github.com/GoGoKo699/Hamiltonian-Compression-Locality/blob/2053ad0723ff46f00a52e7731d5659262f2a0cd1/README.md#L64-L66"
   },
+  "projects/Hopf-Coherent-Updates.json": {
+    "text": "With few initialized helpers, how far below the full-frame tolerance threshold can a live circuit go at the threshold call order?",
+    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L42-L52"
+  },
   "projects/Hopf-Frame-Compilation.json": {
     "text": "Can complete Hopf frames be compiled at constant T-depth under all simultaneous resource bounds of Theorem 2?",
-    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/9fb3ae1c823209bbd30a1503298771cd3b260585/README.md#L181-L187"
+    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L181-L187"
   },
   "projects/Hot-Quantum-Bus-Speed-Limit.json": {
     "text": "For a lossless bus with finite control switching slopes, what is the optimal gate duration?",
@@ -110,6 +114,10 @@
   "projects/Noisy-Readout-Depth.json": {
     "text": "With ideal two-qubit gates and independent terminal bit flips, what is the leading coefficient of the log log N all-to-all readout depth needed for Heisenberg precision?",
     "evidence": "https://github.com/GoGoKo699/Noisy-Readout-Depth/blob/3de17f2f6900ab5cefe9c4ed8475d2415781e1d8/README.md#L18-L18"
+  },
+  "projects/NOON-Threshold-Readout.json": {
+    "text": "What is the optimal NOON sign contrast when detector count divided by N² and dark probability times N² both approach positive finite limits?",
+    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L31-L31"
   },
   "projects/Parallel-Rydberg-Phase-Crosstalk.json": {
     "text": "Can an experiment resolve the predicted separation between the Ramsey signal and return-phase zero crossings near 16.07% delay in the phase-only example?",

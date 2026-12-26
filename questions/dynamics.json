@@ -101,7 +101,7 @@
   },
   "projects/Quantum-Repeater-Memory-Limits.json": {
     "text": "For depolarizing memory lifetime growing linearly with chain length, where is the transition out of exponential rate suppression across all allowed repeater scheduling policies?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/0e7746c48158524964bc94cf365f66293720ab66/README.md#L58-L71"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/48fe22c5604c03384e44bf8a3889496c163e7931/README.md#L73-L83"
   },
   "projects/Quantum-Single-Sink-Reset.json": {
     "text": "What are the exact order-N time offsets for fixed-error reset through one lossy endpoint when the coupling cap is at or below one quarter of the loss rate?",
@@ -110,6 +110,10 @@
   "projects/Quantum-Thermometry-Locality.json": {
     "text": "What are the exact minimax coefficients for estimating the initial temperature of a one-dimensional finite-bandwidth bath with fixed spatial access?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L78-L82"
+  },
+  "projects/Quantum-Timestamped-Entanglement.json": {
+    "text": "For a genuine herald probability of 0.8 and the specified phase drift, what is the maximum success probability with one stored qubit per node at Bell fidelity at least (1+exp(−0.1))/2?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/d5f33cc20b9e74f85641489830b40c5d382d5170/README.md#L3-L12"
   },
   "projects/Spin-Diffusion-Classicalization.json": {
     "text": "For rank-two spin diffusion, is divergence of n^(2/3)t sufficient for the whole channel to approach the entanglement-breaking set?",

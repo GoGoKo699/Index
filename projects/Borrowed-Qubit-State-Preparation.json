@@ -19,28 +19,38 @@
     "elementary gates",
     "T depth"
   ],
-  "release": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/e76f15c684e5a3b701d0f9f6b40d5b9a9dae87ae/README.md",
+  "release": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md",
   "aliases": [
     "dirty ancillas",
     "T-depth"
   ],
   "scope": {
     "text": "Borrowed workspace matches initialized workspace in worst-case T count and total gate count up to constants, yet initialization can reduce T-depth by an unbounded factor as precision increases.",
-    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/e76f15c684e5a3b701d0f9f6b40d5b9a9dae87ae/README.md#L5-L7"
+    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L5-L7"
+  },
+  "result": {
+    "text": "At error 1/64, almost every homogeneous cubic phase state needs four T layers with exact borrowed return versus one with initialized helpers. Under shared near-minimal gate budgets, the borrowed depth grows linearly.",
+    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L30-L42"
   },
   "open_question": {
     "text": "At error 1/64, can every n-qubit target be prepared at constant T-depth with O(√N) borrowed wires, O(√N) T gates and O(N/n) total gates for N = 2ⁿ?",
-    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/e76f15c684e5a3b701d0f9f6b40d5b9a9dae87ae/README.md#L64-L66"
+    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L26-L28"
   },
   "references": [
     {
       "kind": "cites",
+      "project": "projects/Hopf-Coherent-Updates.json",
+      "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L86-L86"
+    },
+    {
+      "kind": "cites",
       "project": "projects/Hopf-Frame-Compilation.json",
-      "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/e76f15c684e5a3b701d0f9f6b40d5b9a9dae87ae/README.md#L122-L122"
+      "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L86-L86"
     }
   ],
   "referenced_by": [
+    "projects/Hopf-Coherent-Updates.json",
     "projects/Hopf-Frame-Compilation.json"
   ],
   "map": [

@@ -11,6 +11,10 @@
     "text": "For the promised unital channel pair in dimension 3n, how many calls achieve constant confidence when both bases are arbitrary, fixed and unknown?",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md#L3-L11"
   },
+  "projects/NOON-Threshold-Readout.json": {
+    "text": "What is the optimal NOON sign contrast when detector count divided by N² and dark probability times N² both approach positive finite limits?",
+    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L31-L31"
+  },
   "projects/Pauli-Learning-Memory-Thresholds.json": {
     "text": "Does the stronger extremal formula proposed by Kim and Oh hold for the weighted Pauli bounds?",
     "evidence": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/blob/3fbe052a28e46e8779eeaba9ec94278650da5fd8/README.md#L106-L108"
@@ -29,7 +33,7 @@
   },
   "projects/Quantum-Delayed-Syndrome-Decoder.json": {
     "text": "How much quantum memory is necessary for delayed syndrome decoding with one fixed prior and several logical labels?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md#L41-L41"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L46-L46"
   },
   "projects/Quantum-Detailed-Balance-Readout.json": {
     "text": "Can detailed balance at the maximally mixed state be reconstructed efficiently in large dimension with ideal matched-basis experiments and no ancillary system or control during a shot?",
@@ -134,5 +138,9 @@
   "projects/Weak-Drive-Work-Readout.json": {
     "text": "What closed form gives the common limiting product of flip probability and minimum copy count for work and energy-pair readout under weak cyclic drives?",
     "evidence": "https://github.com/GoGoKo699/Weak-Drive-Work-Readout/blob/1da4633a969f2f9951cd6d9f3d451c955ba3ce15/README.md#L7-L17"
+  },
+  "projects/Werner-Parity-Readout.json": {
+    "text": "At what exact depolarizing retention does a carried qubit first allow a strict parity advantage for fair qutrit sector labels?",
+    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L29-L37"
   }
 }

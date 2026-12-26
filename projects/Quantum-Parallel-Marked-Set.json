@@ -21,25 +21,29 @@
     "protected qutrit",
     "query width"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/releases/tag/v1.6.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/f30d0967af27c20abcd1774a47f3b34ac36168e0/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/releases/tag/v1.7.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md",
   "aliases": [
     "marked set size"
   ],
+  "result": {
+    "text": "For one mark among N≥8 addresses, a single flagged loss costs no protected memory at the optimal parallel call count. At half width for N divisible by four, support of size N² is possible exactly when a real Hadamard matrix of order N exists.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md#L3-L7"
+  },
   "open_question": {
     "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/f30d0967af27c20abcd1774a47f3b34ac36168e0/README.md#L51-L66"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md#L68-L74"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Hamming-Weight-Query-Depth.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/f30d0967af27c20abcd1774a47f3b34ac36168e0/README.md#L9-L9"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md#L11-L11"
     },
     {
       "kind": "cites",
       "project": "projects/Quantum-Phase-Gate-Erasure.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/f30d0967af27c20abcd1774a47f3b34ac36168e0/README.md#L77-L77"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md#L84-L84"
     }
   ],
   "referenced_by": [
@@ -49,9 +53,6 @@
   "sisters": "sisters/two-port-counting.json",
   "joint_result": {
     "text": "Two protected checksums recover the lost address and response labels without measuring the parity mask, yielding a finite optimization.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/f30d0967af27c20abcd1774a47f3b34ac36168e0/README.md#L9-L9"
-  },
-  "map": [
-    "map/causal-cuts.json"
-  ]
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md#L11-L11"
+  }
 }

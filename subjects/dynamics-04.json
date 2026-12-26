@@ -29,6 +29,6 @@
   "projects/Quantum-Single-Sink-Reset.json": "Static and switched reset through a single vacuum sink",
   "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
   "projects/Quantum-Thermometry-Locality.json": "Local-access thermometry and information propagation",
-  "projects/Quantum-Timestamped-Entanglement.json": "Distillation rates from timestamped heralds under matched phase laws",
+  "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
   "projects/Quantum-Transport-Precision.json": "Precision and throughput in quantum transport"
 }

@@ -5,7 +5,7 @@
   },
   "projects/Borrowed-Qubit-State-Preparation.json": {
     "text": "At error 1/64, can every n-qubit target be prepared at constant T-depth with O(√N) borrowed wires, O(√N) T gates and O(N/n) total gates for N = 2ⁿ?",
-    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/e76f15c684e5a3b701d0f9f6b40d5b9a9dae87ae/README.md#L64-L66"
+    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L26-L28"
   },
   "projects/Coherent-Block-Process-Tomography.json": {
     "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
@@ -31,9 +31,13 @@
     "text": "How many spare qubits first allow constant mean two-qubit depth for good codes at the prescribed angle and accuracy?",
     "evidence": "https://github.com/GoGoKo699/Hamiltonian-Compression-Locality/blob/2053ad0723ff46f00a52e7731d5659262f2a0cd1/README.md#L64-L66"
   },
+  "projects/Hopf-Coherent-Updates.json": {
+    "text": "With few initialized helpers, how far below the full-frame tolerance threshold can a live circuit go at the threshold call order?",
+    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L42-L52"
+  },
   "projects/Hopf-Frame-Compilation.json": {
     "text": "Can complete Hopf frames be compiled at constant T-depth under all simultaneous resource bounds of Theorem 2?",
-    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/9fb3ae1c823209bbd30a1503298771cd3b260585/README.md#L181-L187"
+    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L181-L187"
   },
   "projects/Imaginary-Time-Filter-Locality.json": {
     "text": "How much of the approximate imaginary-time filtering success penalty persists when the support of a complete measured step grows with system size?",
@@ -69,7 +73,7 @@
   },
   "projects/Quantum-Delayed-Syndrome-Decoder.json": {
     "text": "How much quantum memory is necessary for delayed syndrome decoding with one fixed prior and several logical labels?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md#L41-L41"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L46-L46"
   },
   "projects/Quantum-Dephasing-Threshold.json": {
     "text": "What is the optimal joint dependence on simulation time and error tolerance of the worst-case serial reflection query count for binary dephasing processes?",
@@ -117,7 +121,7 @@
   },
   "projects/Quantum-Parallel-Marked-Set.json": {
     "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/f30d0967af27c20abcd1774a47f3b34ac36168e0/README.md#L51-L66"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md#L68-L74"
   },
   "projects/Quantum-Polynomial-Dilation-Workspace.json": {
     "text": "For a nonzero contraction, how does the minimum dimension of a scalar-uniform approximate dilation depend on defect, polynomial degree and accuracy?",

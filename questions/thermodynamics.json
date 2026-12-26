@@ -56,8 +56,8 @@
     "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L78-L82"
   },
   "projects/Shuffled-Dimer-Thermometry.json": {
-    "text": "What are the exact exponential constants in inverse-temperature risk below the logarithmic preparation scale with one bit per tray of randomly permuted dimers?",
-    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/5fd80f40b788df11bb75124614ee12faabf11fa0/README.md#L9-L23"
+    "text": "What is the sharp constant in the logarithmic preparation threshold for the one-bit thermometer with access to k intact pairs?",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/564e4e00c0cbb89d6f2bc22cb207e56d60910245/README.md#L19-L27"
   },
   "projects/Thermal-Reservoir-Rate-Flatness.json": {
     "text": "For rate variation η_R = exp(−αR) with α strictly between zero and κ, what is the optimal leading coefficient of the superexponential stationary covariance accuracy law?",

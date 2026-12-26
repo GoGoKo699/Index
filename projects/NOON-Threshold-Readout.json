@@ -23,16 +23,24 @@
     "detector modes",
     "fresh state preparations"
   ],
-  "release": "https://github.com/GoGoKo699/NOON-Threshold-Readout/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5ee924f601c351ea0581964b058cd17532f7a389/README.md",
+  "release": "https://github.com/GoGoKo699/NOON-Threshold-Readout/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md",
   "aliases": [
     "on off detectors"
   ],
+  "result": {
+    "text": "For fixed-error NOON sign readout with passive optics and vacuum inputs, bounded shots are possible exactly with at least order N² detector modes, independent dark probability O(N⁻²) per detector and uniform loss O(N⁻¹) per photon.",
+    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L3-L11"
+  },
+  "open_question": {
+    "text": "What is the optimal NOON sign contrast when detector count divided by N² and dark probability times N² both approach positive finite limits?",
+    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L31-L31"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Photonic-Cycle-Phase-Cost.json",
-      "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5ee924f601c351ea0581964b058cd17532f7a389/README.md#L23-L23"
+      "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L35-L35"
     }
   ],
   "referenced_by": [
@@ -41,6 +49,6 @@
   "sisters": "sisters/threshold-detector-cycle-fisher.json",
   "joint_result": {
     "text": "At M scaling as αN², one-arm fanout attains limiting equal-prior sign success of (1 + exp(−1/(4α)))/2.",
-    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5ee924f601c351ea0581964b058cd17532f7a389/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L13-L21"
   }
 }

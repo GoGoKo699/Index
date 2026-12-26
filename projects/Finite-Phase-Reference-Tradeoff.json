@@ -22,21 +22,25 @@
     "signal count",
     "wrong-label and abstention probabilities"
   ],
-  "release": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/8e7e968afd0d9c60cc23e41010fa63e69525e360/README.md",
+  "release": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/46451e44f7ed03b2d82b65be36e00e3a4fa01884/README.md",
   "aliases": [
     "charge span",
     "phase token"
   ],
+  "result": {
+    "text": "For unambiguous readout using M disposable reference qubits and ⌈γM⌉ same-sign signals, the optimal exponential abstention rate needs groups of four for γ from 1 up to but excluding 1+√2 and pairs for γ≥1+√2.",
+    "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/46451e44f7ed03b2d82b65be36e00e3a4fa01884/README.md#L3-L16"
+  },
   "open_question": {
     "text": "As signal count and reference charge span grow equally with no wrong labels allowed, does the ratio of optimal exact-return to disposable abstention tend to one?",
-    "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/8e7e968afd0d9c60cc23e41010fa63e69525e360/README.md#L18-L26"
+    "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/46451e44f7ed03b2d82b65be36e00e3a4fa01884/README.md#L35-L43"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Heralded-Phase-Reference.json",
-      "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/8e7e968afd0d9c60cc23e41010fa63e69525e360/README.md#L26-L26"
+      "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/46451e44f7ed03b2d82b65be36e00e3a4fa01884/README.md#L43-L43"
     }
   ],
   "referenced_by": [
@@ -45,6 +49,6 @@
   "sisters": "sisters/equal-span-phase-return.json",
   "joint_result": {
     "text": "Bounds disposable failure for every token and identifies a profile attaining the optimal order for even and odd n.",
-    "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/8e7e968afd0d9c60cc23e41010fa63e69525e360/README.md#L18-L28"
+    "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/46451e44f7ed03b2d82b65be36e00e3a4fa01884/README.md#L35-L45"
   }
 }

@@ -47,6 +47,10 @@
     "text": "For a general finite static bath under ideal local controls, what is the minimum persistent quantum memory needed to emulate the dynamics over a finite time horizon?",
     "evidence": "https://github.com/GoGoKo699/Hamiltonian-Quantum-Memory/blob/07c4bab22fad1c8f0ad19c9794d943402c0417b3/README.md#L71-L75"
   },
+  "projects/Hopf-Coherent-Updates.json": {
+    "text": "With few initialized helpers, how far below the full-frame tolerance threshold can a live circuit go at the threshold call order?",
+    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L42-L52"
+  },
   "projects/Measurement-Free-Memory-Cost.json": {
     "text": "With 40% loss per wait and a 50% alarm rate, what detector sensitivity suffices for arbitrarily accurate finite-duration storage using zero internal T gates?",
     "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md#L55-L57"
@@ -69,7 +73,7 @@
   },
   "projects/Quantum-Delayed-Syndrome-Decoder.json": {
     "text": "How much quantum memory is necessary for delayed syndrome decoding with one fixed prior and several logical labels?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md#L41-L41"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L46-L46"
   },
   "projects/Quantum-Deletion-Capacity.json": {
     "text": "What is the exact transmission capacity at general positive deletion probability when output length is known but deleted positions and timing labels are unavailable?",
@@ -97,7 +101,7 @@
   },
   "projects/Quantum-Parallel-Marked-Set.json": {
     "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/f30d0967af27c20abcd1774a47f3b34ac36168e0/README.md#L51-L66"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md#L68-L74"
   },
   "projects/Quantum-Phase-Gate-Erasure.json": {
     "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
@@ -113,15 +117,15 @@
   },
   "projects/Quantum-Repeater-Memory-Limits.json": {
     "text": "For depolarizing memory lifetime growing linearly with chain length, where is the transition out of exponential rate suppression across all allowed repeater scheduling policies?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/0e7746c48158524964bc94cf365f66293720ab66/README.md#L58-L71"
-  },
-  "projects/Quantum-Singleton-Metadata-Cost.json": {
-    "text": "For the five-qubit code with a uniformly random pair of mixed replacements, can arbitrary one-qubit flag states and joint recovery beat entanglement fidelity (47 + 9√5)/128?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/c4f4a2ba2931e94d8e48660487442af7333297b5/README.md#L37-L44"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/48fe22c5604c03384e44bf8a3889496c163e7931/README.md#L73-L83"
   },
   "projects/Quantum-Superresolution-Memory.json": {
     "text": "In the 4-to-1 telescope experiment, what is the exact limiting success probability with only classical information retained between the two exposure halves?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/blob/86bb6b5ff003d04b2659218c6d0e7f0fd32edbca/README.md#L9-L19"
+  },
+  "projects/Quantum-Timestamped-Entanglement.json": {
+    "text": "For a genuine herald probability of 0.8 and the specified phase drift, what is the maximum success probability with one stored qubit per node at Bell fidelity at least (1+exp(−0.1))/2?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/d5f33cc20b9e74f85641489830b40c5d382d5170/README.md#L3-L12"
   },
   "projects/Quantum-Trine-Flag-Capacity.json": {
     "text": "What is the capacity with arbitrary encoded inputs for trine error flags when the retained quantum memory lies strictly between zero and one flag qubit per use?",
@@ -146,5 +150,9 @@
   "projects/Tetrahedral-Environment-Erasure.json": {
     "text": "Can finite-round local operations and classical communication recover the split tetrahedral phase exactly using one shared qubit pair with larger Schmidt probability 3/4?",
     "evidence": "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure/blob/528d4b482a0122c20663f5d095c3f0150cddf0a6/README.md#L39-L48"
+  },
+  "projects/Werner-Parity-Readout.json": {
+    "text": "At what exact depolarizing retention does a carried qubit first allow a strict parity advantage for fair qutrit sector labels?",
+    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L29-L37"
   }
 }

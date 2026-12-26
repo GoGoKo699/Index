@@ -19,25 +19,25 @@
     "coherent flag memory",
     "monitor dimension"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/c4f4a2ba2931e94d8e48660487442af7333297b5/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/293d65ead4b008cd0e4095d8fcb8ce84060b75e5/README.md",
   "aliases": [
     "erasure locations"
   ],
-  "open_question": {
-    "text": "For the five-qubit code with a uniformly random pair of mixed replacements, can arbitrary one-qubit flag states and joint recovery beat entanglement fidelity (47 + 9√5)/128?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/c4f4a2ba2931e94d8e48660487442af7333297b5/README.md#L37-L44"
+  "result": {
+    "text": "With a uniform pair of maximally mixed replacements in the perfect five-qubit code, the best one-qubit flag gives entanglement fidelity (47+9√5)/128 over all flag encodings and joint recoveries. Immediate readout gives 41/80.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/293d65ead4b008cd0e4095d8fcb8ce84060b75e5/README.md#L35-L52"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Delayed-Syndrome-Decoder.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/c4f4a2ba2931e94d8e48660487442af7333297b5/README.md#L48-L48"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/293d65ead4b008cd0e4095d8fcb8ce84060b75e5/README.md#L52-L52"
     },
     {
       "kind": "cites",
       "project": "projects/Quantum-Erasure-Flag-Compression.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/c4f4a2ba2931e94d8e48660487442af7333297b5/README.md#L33-L33"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/293d65ead4b008cd0e4095d8fcb8ce84060b75e5/README.md#L33-L33"
     }
   ],
   "referenced_by": [
@@ -46,10 +46,7 @@
   ],
   "sisters": "sisters/delayed-syndrome-ray-register.json",
   "joint_result": {
-    "text": "Proves a five-qubit timing separation with one flag qubit and bounds the remaining gap for unrestricted encoding and joint recovery.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/c4f4a2ba2931e94d8e48660487442af7333297b5/README.md#L37-L48"
-  },
-  "map": [
-    "map/quantum-access.json"
-  ]
+    "text": "Proves that ten regular decagon flags attain the global optimum (47+9√5)/128 for one stored qubit, versus 41/80 after immediate measurement.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/293d65ead4b008cd0e4095d8fcb8ce84060b75e5/README.md#L35-L52"
+  }
 }

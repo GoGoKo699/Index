@@ -24,7 +24,7 @@
   "projects/Quantum-Syndrome-Covering-Radius.json": "Sharp logical error from the geometry of partial syndrome measurements",
   "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
   "projects/Quantum-Syndrome-Memory.json": "Retained information under early syndrome advice",
-  "projects/Quantum-Timestamped-Entanglement.json": "Distillation rates from timestamped heralds under matched phase laws",
+  "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
   "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags",
   "projects/Quantum-Weak-Swap-Purification.json": "One-register streaming purity amplification",
   "projects/Qutrit-Environment-Memory.json": "Exact recovery using sequential qutrit environment memory",

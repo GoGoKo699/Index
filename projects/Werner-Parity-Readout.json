@@ -21,16 +21,24 @@
     "carry dimension",
     "classical record"
   ],
-  "release": "https://github.com/GoGoKo699/Werner-Parity-Readout/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/cc0b5029e17083624f1e515e874c05434c9ab6bb/README.md",
+  "release": "https://github.com/GoGoKo699/Werner-Parity-Readout/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md",
   "aliases": [
     "quantum parity readout"
   ],
+  "result": {
+    "text": "With two independent fair Werner labels and a single depolarizing qubit of retention 1/3+δ, the least local dimension giving a strict parity advantage over classical storage grows as Θ(1/δ) as δ decreases to zero.",
+    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L29-L41"
+  },
+  "open_question": {
+    "text": "At what exact depolarizing retention does a carried qubit first allow a strict parity advantage for fair qutrit sector labels?",
+    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L29-L37"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Label-Parity-Memory.json",
-      "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/cc0b5029e17083624f1e515e874c05434c9ab6bb/README.md#L27-L27"
+      "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L27-L27"
     }
   ],
   "referenced_by": [
@@ -39,6 +47,6 @@
   "sisters": "sisters/qutrit-parity-with-one-carried-qubit.json",
   "joint_result": {
     "text": "A two-plane instrument and its product-Weyl orbit attain bias 27/64 for fair qutrit sector labels, above the independent allocation value 3/8.",
-    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/cc0b5029e17083624f1e515e874c05434c9ab6bb/README.md#L25-L27"
+    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L25-L27"
   }
 }

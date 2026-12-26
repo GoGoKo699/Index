@@ -15,7 +15,6 @@
     "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",
     "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations",
     "projects/Quantum-Measurement-Lifting.json": "Coherent measurement instruments from destructive detector calls",
-    "projects/Quantum-Singleton-Metadata-Cost.json": "Metadata at the quantum Singleton bound",
     "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
     "projects/Schur-Sampling-Memory.json": "Memory for approximate Schur labels",
     "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance",

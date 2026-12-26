@@ -11,7 +11,6 @@
     "projects/Approximate-Degradability-Separation.json": "Stability of channel simulation",
     "projects/Discrete-Phase-Loss-Capacity.json": "Assisted and unassisted capacities under cyclic phase noise and loss",
     "projects/Fourier-Measurement-Compression.json": "Preserving measurement incompatibility",
-    "projects/Histogram-Bell-Nonlocality.json": "Bell nonlocality of exact counts",
     "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records",
     "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
     "projects/Quantum-Fluorescence-Markov-Cost.json": "Classical memory needed to reproduce photon arrival times",
@@ -21,7 +20,6 @@
     "projects/Quantum-Logical-Y-Readout.json": "Terminal logical Y computation with a fixed-fold report-noise threshold",
     "projects/Quantum-Parity-Under-Erasure.json": "Shallow parity readout with imperfect erasure records",
     "projects/Quantum-Training-Robustness.json": "Channel certification from training probes",
-    "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
-    "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels"
+    "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts"
   }
 }

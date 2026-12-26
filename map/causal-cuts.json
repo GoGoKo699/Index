@@ -16,7 +16,6 @@
     "projects/Quantum-Detector-Memory.json": "Simultaneous detector calibration with delayed settings and bounded memory",
     "projects/Quantum-Echo-Memory-Cost.json": "Memory and confidence for detecting intermittent inverse pairs",
     "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
-    "projects/Quantum-Parallel-Marked-Set.json": "Exact parallel search under flagged port losses",
     "projects/Quantum-Probe-Design.json": "Coherent specimen-to-probe conversion for one detector use",
     "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
     "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags",

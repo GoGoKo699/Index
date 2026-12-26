@@ -19,33 +19,50 @@
     "controlled reflections",
     "saved program memory"
   ],
-  "release": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/e10a8a60e1fc2da03c54845b0d2f29d98a71d9e7/README.md",
+  "release": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/releases/tag/v1.5.0",
+  "readme": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md",
   "aliases": [
     "gradient step",
     "quantum program"
   ],
   "scope": {
-    "text": "For one future use at fixed small step and error, a real Hopf gradient update needs constant objective calls for a quantum program versus order n calls for a classical file.",
-    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/e10a8a60e1fc2da03c54845b0d2f29d98a71d9e7/README.md#L3-L7"
+    "text": "A program for one adaptive use after disconnection costs constant controlled calls versus order n for a classical file, at fixed small step and error.",
+    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L54-L63"
+  },
+  "result": {
+    "text": "With real reflections, fixed step and zero initialized helpers, preparing the updated state at joint error β²/4 costs constant calls. The next coherent response costs order log² n. At β=1/8 and the full-frame tolerance threshold near 0.00496573, the frame needs order log log n calls.",
+    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L5-L52"
+  },
+  "open_question": {
+    "text": "With few initialized helpers, how far below the full-frame tolerance threshold can a live circuit go at the threshold call order?",
+    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L42-L52"
   },
   "references": [
     {
       "kind": "cites",
+      "project": "projects/Borrowed-Qubit-State-Preparation.json",
+      "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L79-L79"
+    },
+    {
+      "kind": "cites",
       "project": "projects/Hopf-Frame-Compilation.json",
-      "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/e10a8a60e1fc2da03c54845b0d2f29d98a71d9e7/README.md#L62-L62"
+      "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L79-L79"
     },
     {
       "kind": "cites",
       "project": "projects/Hopf-QBP.json",
-      "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/e10a8a60e1fc2da03c54845b0d2f29d98a71d9e7/README.md#L62-L62"
+      "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L79-L79"
     },
     {
       "kind": "uses_method",
       "project": "projects/Hopf-ansatz.json",
       "text": "Uses the tree coordinates to describe new angles determined by an objective.",
-      "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/e10a8a60e1fc2da03c54845b0d2f29d98a71d9e7/README.md#L62-L62"
+      "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L79-L79"
     }
+  ],
+  "referenced_by": [
+    "projects/Borrowed-Qubit-State-Preparation.json",
+    "projects/Hopf-Frame-Compilation.json"
   ],
   "map": [
     "map/causal-cuts.json"

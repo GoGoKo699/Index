@@ -21,25 +21,29 @@
     "one streaming accumulator",
     "quantum flag memory"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/releases/tag/v1.5.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md",
   "aliases": [
     "erasure locations"
   ],
+  "result": {
+    "text": "For odd repetition blocks of n≥3 sites with bit-flip probability 2/5, overlap 1/e and rational phase noise strictly between 0 and 8/35, exact optimality requires n qubits. One qubit keeps excess logical error at most the phase noise probability.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L15-L17"
+  },
   "open_question": {
     "text": "How much quantum memory is necessary for delayed syndrome decoding with one fixed prior and several logical labels?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md#L41-L41"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L46-L46"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Erasure-Flag-Compression.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md#L19-L19"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L23-L23"
     },
     {
       "kind": "cites",
       "project": "projects/Quantum-Singleton-Metadata-Cost.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md#L23-L23"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L27-L27"
     }
   ],
   "referenced_by": [
@@ -48,7 +52,7 @@
   ],
   "sisters": "sisters/delayed-syndrome-ray-register.json",
   "joint_result": {
-    "text": "Shows that one retained qubit and a classical index suffice for the delayed decision with pure nonorthogonal repetition-code flags.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/f254e818c9854621c7e3d420990bdd22d349e53a/README.md#L3-L11"
+    "text": "Gives a streaming decoder for pure repetition flags and distinguishes exact optimality from small excess error under phase noise.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L3-L17"
   }
 }
