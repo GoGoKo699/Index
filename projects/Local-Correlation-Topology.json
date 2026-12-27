@@ -33,5 +33,11 @@
   "scope": {
     "text": "For gapped translation-invariant free fermions, two-point correlations through the interaction range suffice to certify a two-dimensional Chern number or a scalar chiral chain’s winding number.",
     "evidence": "https://github.com/GoGoKo699/Local-Correlation-Topology/blob/35634da27d23b37561ecfcb6b22fdf76555b0583/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "How far apart must correlation measurements reach to identify band topology?",
+    "answer": "The full interaction range suffices. Shorter distances can hide distinct Chern or winding numbers.",
+    "limits": "The model is gapped, translation invariant and free fermionic. The decoder needs bounds on the gap, strength and range.",
+    "evidence": "https://github.com/GoGoKo699/Local-Correlation-Topology/blob/35634da27d23b37561ecfcb6b22fdf76555b0583/README.md#L3-L9"
   }
 }

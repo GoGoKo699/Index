@@ -24,5 +24,11 @@
   "scope": {
     "text": "With an exact majority of pure copies and entangled faults in the orthogonal complement, optimal worst-case recovery fidelity equals the qubit benchmark in every dimension.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Majority-Recovery/blob/412690a286713e8682f8febf71865c9300fef0c2/README.md#L5-L9"
+  },
+  "summary": {
+    "question": "Can entangled faults make quantum majority recovery harder in higher dimensions?",
+    "answer": "No. Optimal worst-case fidelity matches the qubit benchmark in every dimension. Identical pure orthogonal faults already attain the worst case.",
+    "limits": "A strict majority contains exact copies of one pure state. All faulty registers are supported on its orthogonal complement.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Majority-Recovery/blob/412690a286713e8682f8febf71865c9300fef0c2/README.md#L3-L7"
   }
 }

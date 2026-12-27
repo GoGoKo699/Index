@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "Cancels finite-ring effects through 2L − 1 bond transfers with second-order weak step bias using two orders at a real seam or four phase and order settings at ±i.",
     "evidence": "https://github.com/GoGoKo699/Twist-Averaged-Quantum-Dynamics/blob/03033e38597b9ff4f5c2df5194e9b1485ab486e9/README.md#L13-L17"
+  },
+  "summary": {
+    "question": "Can changing one bond reduce finite-size bias in a simulation of bulk dynamics?",
+    "answer": "Averaging opposite seam signs on a ring of length L matches the infinite-chain local expansion through order 2L minus one. Periodic evolution alone can fail at order L.",
+    "limits": "The input is periodic and locally charge invariant. The readout is charge invariant and nearest-neighbor transfers move one charge unit.",
+    "evidence": "https://github.com/GoGoKo699/Twist-Averaged-Quantum-Dynamics/blob/03033e38597b9ff4f5c2df5194e9b1485ab486e9/README.md#L3-L12"
   }
 }

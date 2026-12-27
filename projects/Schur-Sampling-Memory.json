@@ -45,6 +45,15 @@
     "text": "Shows why a fixed memory falls short of the collective optimum and constructs a ten-level detector with fidelity above 0.197283 at scaled risk 33/32 + o(1).",
     "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L9-L13"
   },
+  "summary": {
+    "question": "How much coherent memory does total-spin measurement across two batches need?",
+    "answer": "Exact measurement needs levels linear in qubit count. Classical storage suffices if tolerated error is a sufficiently large multiple of the square root of that count.",
+    "limits": "The batches are nearly equal and may be entangled. Only coherent dimension between arrivals counts, and classical records are unlimited.",
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L3-L7"
+  },
+  "routes": [
+    "routes/quantum-memory-lower-bounds.json"
+  ],
   "map": [
     "map/quantum-access.json"
   ],

@@ -27,5 +27,11 @@
   "scope": {
     "text": "In a four-site Ramsey experiment where full occupancy hides the bond map, a secret uniformly random vacancy allows 95% discrimination success with exactly 61 images at fixed readout.",
     "evidence": "https://github.com/GoGoKo699/Hidden-Vacancy-Spectroscopy/blob/817296b6f0bc6b095dcbffc1021e5fb7ed31740f/README.md#L3-L3"
+  },
+  "summary": {
+    "question": "Can a hidden vacancy reveal interactions that a filled atom array conceals?",
+    "answer": "The filled square cannot distinguish the two bond maps. With one hidden vacancy, 61 images are necessary and sufficient for 95% success at the specified readout.",
+    "limits": "The four-site Ramsey experiment removes one uniformly random atom before each interaction and discards the common analyzer phase.",
+    "evidence": "https://github.com/GoGoKo699/Hidden-Vacancy-Spectroscopy/blob/817296b6f0bc6b095dcbffc1021e5fb7ed31740f/README.md#L3-L7"
   }
 }

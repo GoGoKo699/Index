@@ -44,6 +44,12 @@
     "text": "Derives the correlation weight versus coherent memory frontier for fresh experiments and relates the purity obstruction to physical side width.",
     "evidence": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/blob/3fbe052a28e46e8779eeaba9ec94278650da5fd8/README.md#L3-L5"
   },
+  "summary": {
+    "question": "How much coherent memory allows efficient learning of a Pauli coefficient requested later?",
+    "answer": "Polynomially many channel calls suffice exactly when the maximum requested weight times the fraction of missing side qubits grows at most logarithmically in register size.",
+    "limits": "Side memory is measured relative to one register of matching size. Resets are allowed and accuracy and confidence are fixed.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/blob/3fbe052a28e46e8779eeaba9ec94278650da5fd8/README.md#L9-L19"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

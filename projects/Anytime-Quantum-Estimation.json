@@ -36,5 +36,11 @@
   "joint_result": {
     "text": "The confidence transfer interprets the sampler theorem as a guarantee for answers already emitted at successive resolutions.",
     "evidence": "https://github.com/GoGoKo699/Anytime-Quantum-Estimation/blob/f78a5a295ee8737ef24a9f774108a327a6d83f8f/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "What does phase estimation cost if every intermediate answer must stay valid?",
+    "answer": "At fixed confidence, the optimal simultaneous error radius scales as the double logarithm of the query budget divided by that budget.",
+    "limits": "One run commits to classical estimates. Inverse and controlled oracle calls count even with adaptive measurements and coherent memory.",
+    "evidence": "https://github.com/GoGoKo699/Anytime-Quantum-Estimation/blob/f78a5a295ee8737ef24a9f774108a327a6d83f8f/README.md#L3-L29"
   }
 }

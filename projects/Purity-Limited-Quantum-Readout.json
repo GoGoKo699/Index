@@ -30,6 +30,12 @@
     "text": "For vanishing polarization s, k clean helpers and readout flip probability p bounded away from zero, full local sensitivity in all three directions is possible exactly when (1−2p)²(k+ns²) diverges.",
     "evidence": "https://github.com/GoGoKo699/Purity-Limited-Quantum-Readout/blob/ecac7fab017beacf9874413aed22fec5ea1e837b/README.md#L3-L21"
   },
+  "summary": {
+    "question": "Can tiny spin polarization compensate for detector bit flips?",
+    "answer": "At one-quarter flip probability, completely mixed spins retain at most a quarter of ideal local information. Polarization equal to the inverse cube root of spin count permits asymptotically full information.",
+    "limits": "The readout estimates all three components without clean helpers.",
+    "evidence": "https://github.com/GoGoKo699/Purity-Limited-Quantum-Readout/blob/ecac7fab017beacf9874413aed22fec5ea1e837b/README.md#L3-L7"
+  },
   "map": [
     "map/physical-realization.json"
   ]

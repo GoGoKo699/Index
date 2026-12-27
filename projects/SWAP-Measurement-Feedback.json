@@ -26,6 +26,12 @@
     "text": "For the stated shared state and two inputs of n qubits each with n at least two, exact SWAP measurement requires n bits from Bob to Alice.",
     "evidence": "https://github.com/GoGoKo699/SWAP-Measurement-Feedback/blob/28ad54f126bc6a1ffac96c2b8a425bcf3931bc6f/README.md#L3-L5"
   },
+  "summary": {
+    "question": "Can two laboratories measure SWAP using a state unable to teleport either input?",
+    "answer": "An explicit resource permits an exact measurement with one reverse bit per input qubit. Without feedback the pure-state requirement coincides with exact teleportation.",
+    "limits": "Each input has at least two qubits. The task returns one sign with the correct distribution on arbitrary joint inputs and may discard the registers.",
+    "evidence": "https://github.com/GoGoKo699/SWAP-Measurement-Feedback/blob/28ad54f126bc6a1ffac96c2b8a425bcf3931bc6f/README.md#L3-L19"
+  },
   "map": [
     "map/quantum-access.json"
   ]

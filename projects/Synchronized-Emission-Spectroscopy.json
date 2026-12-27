@@ -28,5 +28,11 @@
   "scope": {
     "text": "Labeled exponential photons with fixed summed linewidth and line center retain all contrast experiments without a shared launch timestamp.",
     "evidence": "https://github.com/GoGoKo699/Synchronized-Emission-Spectroscopy/blob/218bcfbf8a2e6940f8959e77853a23970fe987ad/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "What information survives when synchronized photons lack a launch timestamp?",
+    "answer": "One collective temporal mode holds all timing uncertainty. Every calibrated contrast experiment remains reproducible if summed linewidth and summed line center stay fixed.",
+    "limits": "The photons are labeled and transform limited, with exponential pulses and a common onset. Common parameter shifts can lose information.",
+    "evidence": "https://github.com/GoGoKo699/Synchronized-Emission-Spectroscopy/blob/218bcfbf8a2e6940f8959e77853a23970fe987ad/README.md#L3-L12"
   }
 }

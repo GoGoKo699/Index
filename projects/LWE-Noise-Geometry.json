@@ -37,5 +37,6 @@
   "joint_result": {
     "text": "Supplies the phase-channel comparison and explains why distinct channel geometries can agree on this operational cost.",
     "evidence": "https://github.com/GoGoKo699/LWE-Noise-Geometry/blob/bdf763b8db92c74e4df256862cd0f5a6f876e5d4/README.md#L11-L11"
-  }
+  },
+  "coverage": "Source pointer only. Consult the published document for claims and assumptions."
 }

@@ -28,6 +28,12 @@
     "text": "With three ideal labels per shot and R independent repetitions on a fixed phase band, reaching the best worst-case precision requires order R calls per shot.",
     "evidence": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/blob/db947182222340acfba9bae743fa2645a7f60a4f/README.md#L3-L12"
   },
+  "summary": {
+    "question": "How many phase calls per shot are useful when the detector reports only three labels?",
+    "answer": "The full coherent gain lasts up to roughly the square root of the ratio of repetitions to their logarithm. Optimal precision requires calls per shot proportional to repetitions.",
+    "limits": "The criterion is worst-case mean-square error on a fixed phase band with independent repetitions and ideal labels.",
+    "evidence": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/blob/db947182222340acfba9bae743fa2645a7f60a4f/README.md#L3-L12"
+  },
   "map": [
     "map/fixed-readouts.json"
   ]

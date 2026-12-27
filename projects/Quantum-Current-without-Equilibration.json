@@ -28,5 +28,11 @@
   "scope": {
     "text": "For noninteracting fermions with filled sources and empty drains, bounds mean residence time by orbital count divided by bare injection rate to estimate current despite arbitrarily slow modes.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Current-without-Equilibration/blob/98f5365e36a8b0fc9862222b2242f867ba1232ad/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can a steady quantum transport current be estimated before the slowest mode decays?",
+    "answer": "Source balance bounds mean residence time by orbital count divided by bare injection rate. This enables estimation of one current even with arbitrarily slow decay.",
+    "limits": "The fermions are noninteracting with a filled source and empty drain coupled through Markovian contacts.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Current-without-Equilibration/blob/98f5365e36a8b0fc9862222b2242f867ba1232ad/README.md#L3-L13"
   }
 }

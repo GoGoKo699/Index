@@ -26,6 +26,12 @@
     "text": "With two interchangeable receiver slots and a known pure qubit target, optimal asymptotic forward communication costs log₂ 3 bits per target.",
     "evidence": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/07cc4c6811fa273d4d66571188976ed6041613d1/README.md#L3-L11"
   },
+  "summary": {
+    "question": "Can a shareable state support remote preparation when one-way Bell distillation fails?",
+    "answer": "Yes. For a pure qubit target and two interchangeable receiver slots, the optimal asymptotic cost is about 1.585 forward classical bits per target.",
+    "limits": "The sender knows the target state. Only one receiver needs to be present.",
+    "evidence": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/07cc4c6811fa273d4d66571188976ed6041613d1/README.md#L3-L11"
+  },
   "map": [
     "map/quantum-access.json"
   ]

@@ -36,5 +36,11 @@
   "joint_result": {
     "text": "Certifies separability for the retained three-call output alongside entanglement on the accepted four-call branch throughout the stated tilt interval.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Order-Entanglement/blob/c00e4394e916c0936b18e6300f9db78cc03f0631/README.md#L34-L43"
+  },
+  "summary": {
+    "question": "Which coherent orders of identical channels can generate controller-target entanglement?",
+    "answer": "Some channel can generate entanglement exactly when relative permutations of the occupied orders generate a nonabelian group.",
+    "limits": "The criterion concerns a pure controller with nonzero amplitudes on its specified support and independent copies of the same channel.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Order-Entanglement/blob/c00e4394e916c0936b18e6300f9db78cc03f0631/README.md#L3-L15"
   }
 }

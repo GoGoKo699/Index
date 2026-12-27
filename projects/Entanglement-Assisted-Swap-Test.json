@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "Applies the one-Bell distributed SWAP comparison to the two-past-specimen prediction problem.",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Assisted-Swap-Test/blob/73835519e229350df0cc20b4fe5d591635878554/README.md#L32-L37"
+  },
+  "summary": {
+    "question": "How much of a distributed SWAP test can one shared Bell pair reproduce?",
+    "answer": "For dimension eight a one-way protocol identifies the symmetric state with probability one third and the antisymmetric state with probability one seventh without false conclusive flags.",
+    "limits": "The inputs are the extremal Werner states. Classical processing of the outcomes reproduces the full decision tradeoff under the positive-partial-transpose relaxation.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Assisted-Swap-Test/blob/73835519e229350df0cc20b4fe5d591635878554/README.md#L3-L13"
   }
 }

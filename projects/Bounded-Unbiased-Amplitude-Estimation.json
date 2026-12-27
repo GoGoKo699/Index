@@ -37,5 +37,11 @@
   "joint_result": {
     "text": "Supplies a bounded sine-clock estimator for one probability and describes its use in the three-label construction.",
     "evidence": "https://github.com/GoGoKo699/Bounded-Unbiased-Amplitude-Estimation/blob/231feac78ac96e59fd95b4bb678fecea9652e6ab/README.md#L3-L26"
+  },
+  "summary": {
+    "question": "Can quantum amplitude estimation be unbiased and always report a valid probability?",
+    "answer": "A sine clock and discrete sine transform give an estimate between zero and one with variance decreasing quadratically in coherent work.",
+    "limits": "The construction assumes an ideal circuit with access to a unitary sampler.",
+    "evidence": "https://github.com/GoGoKo699/Bounded-Unbiased-Amplitude-Estimation/blob/231feac78ac96e59fd95b4bb678fecea9652e6ab/README.md#L3-L12"
   }
 }

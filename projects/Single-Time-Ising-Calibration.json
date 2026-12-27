@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "Uses local outcomes at one duration to learn all signed couplings and relates the shot budget to the time allowed for the gate layer.",
     "evidence": "https://github.com/GoGoKo699/Single-Time-Ising-Calibration/blob/ae32d33c36e145359bf1c54990e2ab7e7355f0e5/README.md#L3-L29"
+  },
+  "summary": {
+    "question": "Can one evolution time identify every signed coupling in a dense Ising processor?",
+    "answer": "One dataset estimates all pairs with optimal shot cost logarithmic in system size and inverse quadratic in error at fixed confidence and coupling scale.",
+    "limits": "The input is a product of plus states. A known bound on coupling row norms sets the duration, and local Pauli measurements suffice.",
+    "evidence": "https://github.com/GoGoKo699/Single-Time-Ising-Calibration/blob/ae32d33c36e145359bf1c54990e2ab7e7355f0e5/README.md#L3-L11"
   }
 }

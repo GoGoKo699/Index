@@ -33,6 +33,12 @@
     "text": "How many spare qubits first allow constant mean two-qubit depth for good codes at the prescribed angle and accuracy?",
     "evidence": "https://github.com/GoGoKo699/Hamiltonian-Compression-Locality/blob/2053ad0723ff46f00a52e7731d5659262f2a0cd1/README.md#L64-L66"
   },
+  "summary": {
+    "question": "Can exact Hamiltonian compression preserve inexpensive local field rotations?",
+    "answer": "A constant number of spare qubits still leaves linear average two-qubit gate cost and logarithmic average depth.",
+    "limits": "One encoding must serve all field rotations for a good binary linear code family at a fixed nontrivial angle and small constant error.",
+    "evidence": "https://github.com/GoGoKo699/Hamiltonian-Compression-Locality/blob/2053ad0723ff46f00a52e7731d5659262f2a0cd1/README.md#L3-L9"
+  },
   "map": [
     "map/physical-realization.json"
   ]

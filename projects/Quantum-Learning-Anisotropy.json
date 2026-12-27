@@ -25,5 +25,11 @@
   "scope": {
     "text": "At the stated diffusive depth in number-conserving random circuits, density labels retain inverse-polynomial gradient energy while relative-phase labels give exponentially small gradients despite identical unlabeled averages.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Anisotropy/blob/fd95fdb2d868171961eb21b12cf5e58c56269e62/README.md#L3-L20"
+  },
+  "summary": {
+    "question": "How does conserved transport affect classifier gradients for different labels?",
+    "answer": "At diffusive depth, density labels retain at least inverse fourth-power gradient energy while relative-phase labels have exponentially small gradient energy.",
+    "limits": "The local number-conserving random circuits and unlabeled average input are identical, with depth coefficient above inverse pi squared.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Anisotropy/blob/fd95fdb2d868171961eb21b12cf5e58c56269e62/README.md#L3-L20"
   }
 }

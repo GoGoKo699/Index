@@ -43,5 +43,11 @@
   "joint_result": {
     "text": "Certifies about 3.4283% success with a fixed twelve-mode analyzer and bounds adaptive optical success by 10.4830% at unit fidelity.",
     "evidence": "https://github.com/GoGoKo699/Photonic-Swapping-Fidelity/blob/00301839711a66e2706bb481cc0851f1a6752331/README.md#L13-L15"
+  },
+  "summary": {
+    "question": "Can stricter click selection undo mode mismatch in photonic entanglement swapping?",
+    "answer": "Bell fidelity is bounded by the average of one and the squared hidden-mode overlap. Accepting half of all trials already attains that bound.",
+    "limits": "The passive analyzer uses two photons and cannot resolve the mismatched mode. Matched auxiliary photons change the bound.",
+    "evidence": "https://github.com/GoGoKo699/Photonic-Swapping-Fidelity/blob/00301839711a66e2706bb481cc0851f1a6752331/README.md#L3-L5"
   }
 }

@@ -30,5 +30,11 @@
   "scope": {
     "text": "For independent identical inputs with finite relative entropy to equilibrium, source-independent thermal operations attain the free-energy work rate under a known discrete Hamiltonian with finite partition function.",
     "evidence": "https://github.com/GoGoKo699/Universal-Quantum-Work/blob/3fb8e9dca2eaec4c1ab449323820c2f97251c15b/README.md#L3-L12"
+  },
+  "summary": {
+    "question": "Can one thermal engine attain the free-energy rate for unknown quantum sources?",
+    "answer": "One source-independent sequence of thermal operations reaches the free-energy work rate in mean absolute deviation, counting training specimens.",
+    "limits": "The source supplies independent identical states of finite relative entropy to equilibrium. The Hamiltonian is known, and convergence need not be uniform across sources.",
+    "evidence": "https://github.com/GoGoKo699/Universal-Quantum-Work/blob/3fb8e9dca2eaec4c1ab449323820c2f97251c15b/README.md#L3-L13"
   }
 }

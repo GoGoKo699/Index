@@ -27,5 +27,11 @@
   "scope": {
     "text": "For ferromagnetic chains with bonds between 1 and 2, a transverse-field contrast of two suffices for linear-time preparation, while smaller fixed contrasts can require exponential time.",
     "evidence": "https://github.com/GoGoKo699/Ising-Annealing-Control-Threshold/blob/6915f1b0f2d07ffcf11cafb3963bc146d3e15eda/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "How much transverse-field contrast lets one pinned spin orient an Ising chain quickly?",
+    "answer": "A factor of two permits linear-time preparation. Every smaller fixed contrast can require exponential time.",
+    "limits": "The chain is ferromagnetic with bond strengths between one and two and begins aligned with the transverse field.",
+    "evidence": "https://github.com/GoGoKo699/Ising-Annealing-Control-Threshold/blob/6915f1b0f2d07ffcf11cafb3963bc146d3e15eda/README.md#L3-L7"
   }
 }

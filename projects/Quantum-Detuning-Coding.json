@@ -45,5 +45,11 @@
   "joint_result": {
     "text": "Quantifies the qubit redundancy for an unknown frequency offset and identifies the two occupation constraints used in the optical construction.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L30-L38"
+  },
+  "summary": {
+    "question": "When does uncertain oscillator drift add redundancy to lossless qubit transmission?",
+    "answer": "For n slots, frequency offset starts costing redundancy at width n to the power −3/2 and chirp at n to the power −5/2.",
+    "limits": "The phase is a fixed-degree polynomial in slot position and entanglement infidelity is fixed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L3-L13"
   }
 }

@@ -57,6 +57,18 @@
     "text": "Bounds the effect of any stochastic message about a noisy matching. For one bit about six possible future pairing requests, bounds routing fidelity with one qubit by 0.730589305.",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md#L34-L55"
   },
+  "summary": {
+    "question": "How much entanglement can be recovered when Bell-pair matching records are compressed?",
+    "answer": "The asymptotic fraction of available ebits recovered equals the helper budget as a fraction of the leading cost of specifying the permutation.",
+    "limits": "Each batch has a fresh uniform matching, fixed local dimension and ideal pairs. The limiting budget fraction lies between zero and one.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md#L3-L13"
+  },
+  "routes": [
+    "routes/lost-pair-labels.json"
+  ],
+  "techniques": [
+    "methods/anonymous-entanglement-bound.json"
+  ],
   "map": [
     "map/symmetry-information.json"
   ],

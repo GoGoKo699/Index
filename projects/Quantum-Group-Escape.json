@@ -25,5 +25,11 @@
   "scope": {
     "text": "For a known finite group with an unknown unitary representation, relates optimal simulation error at a hard generator-call cap to twice the probability that shortest word length exceeds the cap.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Group-Escape/blob/116ba5fcdeee44c1df9357c9512476d2c58f5522/README.md#L5-L18"
+  },
+  "summary": {
+    "question": "How do cancellations affect the cost of simulating random-unitary noise?",
+    "answer": "The optimal full diamond error is twice the probability that the shortest word for a sampled endpoint exceeds the query cap.",
+    "limits": "The finite group and endpoint law are known. Only the unitary representation requires oracle calls.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Group-Escape/blob/116ba5fcdeee44c1df9357c9512476d2c58f5522/README.md#L3-L15"
   }
 }

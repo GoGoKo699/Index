@@ -38,5 +38,11 @@
   "joint_result": {
     "text": "The static jitter model charges the calibration source and distinguishes its four-outcome receiver from the general joint mode-resolving construction.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Imaging-Calibration/blob/d9087c70d4b1a9f7e8dcca631ccac922d9879a3e/README.md#L7-L11"
+  },
+  "summary": {
+    "question": "Can a fixed optical measurement attain quantum superresolution with unknown jitter?",
+    "answer": "A four-outcome measurement resolving three spatial modes and their complement matches the collective resolution order.",
+    "limits": "The two equal incoherent sources have known centroid and independent Gaussian jitter. Calibration photons count.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Imaging-Calibration/blob/d9087c70d4b1a9f7e8dcca631ccac922d9879a3e/README.md#L3-L5"
   }
 }

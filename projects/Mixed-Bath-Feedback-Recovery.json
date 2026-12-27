@@ -42,5 +42,11 @@
   "joint_result": {
     "text": "Constructs four separable effects on bath and purifier with all-trial entanglement fidelity about 0.501259, above the fixed local Z/X benchmark.",
     "evidence": "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery/blob/f41281b0f8e25fe1c307d37701a36d2343113c2b/README.md#L88-L99"
+  },
+  "summary": {
+    "question": "Can monitoring a mixed bath undo a partial SWAP?",
+    "answer": "A joint Bell measurement on the bath and its purifier enables perfect recovery. With bath access alone, dissipation can outperform unitary corrections.",
+    "limits": "One collision with a maximally mixed bath is allowed. The receiver uses classical feedback and counts every trial.",
+    "evidence": "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery/blob/f41281b0f8e25fe1c307d37701a36d2343113c2b/README.md#L3-L28"
   }
 }

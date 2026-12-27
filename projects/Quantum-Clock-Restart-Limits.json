@@ -42,5 +42,11 @@
   "joint_result": {
     "text": "The signed restart transform retains elapsed time and reverse ticks from interrupted attempts for an independent renewal calculation.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md#L40-L42"
+  },
+  "summary": {
+    "question": "How do undetected restarts limit autonomous clock precision?",
+    "answer": "As the ratio of intrinsic strength to restart rate grows, optimal precision has exponent two thirds for quantum clocks and one half for classical Markov clocks.",
+    "limits": "Each independent fault resets the whole clock without a tick. Precision uses the full time between observed ticks, including failed attempts.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md#L3-L21"
   }
 }

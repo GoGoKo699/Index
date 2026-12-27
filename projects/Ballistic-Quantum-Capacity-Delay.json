@@ -30,5 +30,11 @@
   "scope": {
     "text": "In a passive bosonic lattice with vacuum outside the sender, the first positive unassisted quantum capacity between facing half-lines occurs after the fastest wavefront arrives.",
     "evidence": "https://github.com/GoGoKo699/Ballistic-Quantum-Capacity-Delay/blob/43282446e829b4c7cae8e0b2ff16b000548474ab/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "Does a ballistic wavefront immediately carry quantum information?",
+    "answer": "Positive unassisted capacity starts later. For nearest-neighbor coupling the delay scales as the cube root of the separation.",
+    "limits": "The passive bosonic lattice starts in vacuum outside the sender. Sender and receiver occupy facing half-lines.",
+    "evidence": "https://github.com/GoGoKo699/Ballistic-Quantum-Capacity-Delay/blob/43282446e829b4c7cae8e0b2ff16b000548474ab/README.md#L3-L15"
   }
 }

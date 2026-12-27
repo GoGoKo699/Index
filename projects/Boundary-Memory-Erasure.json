@@ -27,5 +27,11 @@
   "scope": {
     "text": "For a coherent chain of particles that cannot pass each other, every sequence of unital endpoint operations needs exponential time to erase the memory.",
     "evidence": "https://github.com/GoGoKo699/Boundary-Memory-Erasure/blob/f7f5728d481c95663b99642073afd9295ec904d7/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "Can controlling one endpoint erase an exponentially long-lived quantum memory?",
+    "answer": "Unital operations require exponential time. Pure particle loss followed by an unbiased reservoir achieves erasure in at most cubic time.",
+    "limits": "Particles in the coherent chain cannot pass one another. The fixed-accuracy target is the maximally mixed chain decoupled from external references.",
+    "evidence": "https://github.com/GoGoKo699/Boundary-Memory-Erasure/blob/f7f5728d481c95663b99642073afd9295ec904d7/README.md#L3-L11"
   }
 }

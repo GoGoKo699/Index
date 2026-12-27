@@ -25,5 +25,11 @@
   "scope": {
     "text": "With commuting Hermitian dephasing operators and bounded Hamiltonian spectral width, a shortest path between noise signatures determines the leading optimal transition error.",
     "evidence": "https://github.com/GoGoKo699/Dephasing-Control-Geometry/blob/d9c316b43b81253527b42a15f5ddac0687db05e9/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How does dephasing set the smallest population error for a controlled transition?",
+    "answer": "The leading optimal error is a shortest-path distance between noise signatures. Selective two-level rotations attain it.",
+    "limits": "The finite-dimensional system has commuting Hermitian dephasing operators and bounded Hamiltonian spectral width.",
+    "evidence": "https://github.com/GoGoKo699/Dephasing-Control-Geometry/blob/d9c316b43b81253527b42a15f5ddac0687db05e9/README.md#L3-L7"
   }
 }

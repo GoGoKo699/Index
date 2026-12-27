@@ -43,6 +43,12 @@
     "text": "A balanced encoding and a converse for deterministic joint codes give optimal two-oscillator dimension √(2N) + O(1).",
     "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md#L24-L32"
   },
+  "summary": {
+    "question": "How accurately can one oscillator preserve a quantum register under phase noise?",
+    "answer": "Optimal entanglement fidelity equals the phase probability in one centered angular cell. Minimum half-diamond error is its complement.",
+    "limits": "The phase density is symmetric and nonincreasing away from its known center. Divide the circle into as many equal cells as the logical dimension.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md#L3-L16"
+  },
   "comparisons": [
     "comparisons/two-oscillator-dephasing.json"
   ]

@@ -28,6 +28,12 @@
     "text": "For known candidate outputs separated by amplitude ε in sufficiently large dimension, the constant-success boundary obeys F(K + 1) + K² = Θ(1/ε²) with F forward and K inverse calls.",
     "evidence": "https://github.com/GoGoKo699/Inverse-Query-Tradeoffs/blob/98e469c172d7104a1ec6ae6d437d928c272fcfc8/README.md#L3-L13"
   },
+  "summary": {
+    "question": "Can a few inverse quantum queries reduce the cost of distinguishing nearby states?",
+    "answer": "A fixed number of inverse calls leaves the forward count quadratic in inverse amplitude separation. Inverse access alone needs only linear growth in that quantity.",
+    "limits": "The other unitary columns are arbitrary. Matching bounds apply in sufficiently large dimension at constant success.",
+    "evidence": "https://github.com/GoGoKo699/Inverse-Query-Tradeoffs/blob/98e469c172d7104a1ec6ae6d437d928c272fcfc8/README.md#L3-L21"
+  },
   "map": [
     "map/reversible-access.json"
   ],

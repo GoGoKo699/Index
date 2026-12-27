@@ -39,6 +39,12 @@
     "text": "The joint sampler proof and construction account for changing sources and the local limit on replay calls.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Mean-Replay/blob/4d4687ee917da7dc239ad279c33a8ef7b2d6643c/README.md#L5-L7"
   },
+  "summary": {
+    "question": "Can limited replay of changing quantum samplers recover inverse-error mean estimation?",
+    "answer": "At fixed probability scale, one call per sampler costs inverse squared error overall. Two allowed calls per sampler suffice for inverse-error scaling.",
+    "limits": "Exact inverse access is available inside each window, means agree within the stated tolerance and past sources cannot be revisited.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mean-Replay/blob/4d4687ee917da7dc239ad279c33a8ef7b2d6643c/README.md#L3-L25"
+  },
   "map": [
     "map/reversible-access.json"
   ]

@@ -40,5 +40,11 @@
       "project": "projects/Markovian-Resolution-Limit.json",
       "evidence": "https://github.com/GoGoKo699/Autonomous-Markovian-Noise/blob/3d743d7a740fff773b9b95a4bbc4f3a2afcc3785/README.md#L43-L43"
     }
-  ]
+  ],
+  "summary": {
+    "question": "Can a finite autonomous environment mimic Markovian dephasing under interventions?",
+    "answer": "A closed bath achieves logarithmic memory, square-root interaction strength and linear spectral width in the number of allowed interventions.",
+    "limits": "The construction concerns qubit dephasing over a fixed observation time equal to the inverse dephasing rate.",
+    "evidence": "https://github.com/GoGoKo699/Autonomous-Markovian-Noise/blob/3d743d7a740fff773b9b95a4bbc4f3a2afcc3785/README.md#L3-L11"
+  }
 }

@@ -25,5 +25,11 @@
   "scope": {
     "text": "Independent copies of a possibly coherent mixed state suffice to estimate its energy distribution in Wasserstein distance without a preparation oracle.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Readout/blob/5931d66c3281bdbe0ed34267e93dfffdc883201e/README.md#L3-L15"
+  },
+  "summary": {
+    "question": "Can independent source copies reveal the full energy distribution without a preparation oracle?",
+    "answer": "Repeated phase measurements at several resolutions recover a classical law within the requested Wasserstein error with probability at least two thirds.",
+    "limits": "The Hamiltonian has norm at most one. The source can be mixed and coherent across energies.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Readout/blob/5931d66c3281bdbe0ed34267e93dfffdc883201e/README.md#L3-L15"
   }
 }

@@ -32,5 +32,11 @@
   "open_question": {
     "text": "What is the optimal simultaneous T count for K quantum addresses querying a dense N-bit table?",
     "evidence": "https://github.com/GoGoKo699/Batched-Quantum-Table-Lookup/blob/30aac650afcfc43785af8bc5b942c4adf16c59e6/README.md#L24-L28"
+  },
+  "summary": {
+    "question": "How many T gates can be saved by batching quantum table lookups?",
+    "answer": "For a square-root number of addresses, an exact batch uses at most the table size to the three-quarters power times logarithmic factors. Sequential answers have linear worst-case cost.",
+    "limits": "The table is known and binary. Quantum addresses may repeat or be entangled, and the sequential lower bound concerns unitary circuits.",
+    "evidence": "https://github.com/GoGoKo699/Batched-Quantum-Table-Lookup/blob/30aac650afcfc43785af8bc5b942c4adf16c59e6/README.md#L3-L14"
   }
 }

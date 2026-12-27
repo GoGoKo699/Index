@@ -39,6 +39,12 @@
     "text": "Accounts for paid eigenbasis calibration and bounds every classically adaptive single-copy protocol by one quarter.",
     "evidence": "https://github.com/GoGoKo699/Calibrated-Quantum-Readout/blob/d78e32a44cd99de01d00e38e8d65d0ddfc0e908b/README.md#L31-L41"
   },
+  "summary": {
+    "question": "How much quantum Fisher information can one calibrated measurement preserve in every direction?",
+    "answer": "The optimal guaranteed fraction is one divided by twice the occupied rank, independent of the spread of positive eigenvalues.",
+    "limits": "A single copy is measured with a known nominal eigenbasis. The local model fixes the rank at two or more and below full dimension.",
+    "evidence": "https://github.com/GoGoKo699/Calibrated-Quantum-Readout/blob/d78e32a44cd99de01d00e38e8d65d0ddfc0e908b/README.md#L3-L9"
+  },
   "map": [
     "map/fixed-readouts.json"
   ]

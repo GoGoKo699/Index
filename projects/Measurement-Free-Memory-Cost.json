@@ -37,6 +37,12 @@
     "text": "Applies delayed-basis guessing as an external test of the processing needed during noisy storage.",
     "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md#L89-L94"
   },
+  "summary": {
+    "question": "Can a quantum memory defer nonlinear correction until the final readout?",
+    "answer": "Replacing a lost qubit with the ground state permits zero internal T gates. Maximally mixed replacements require order D log D internal T gates over D waits.",
+    "limits": "Both models store one qubit in at most D² live qubits with independent replacement probability 1/256 and half-diamond error at most 0.1.",
+    "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md#L28-L39"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

@@ -16,5 +16,11 @@
   "scope": {
     "text": "For bounded-strength repeatable three-qubit evolution, a temporal leakage bound quantifies how parity tests can distinguish symmetry breaking from genuine three-body interactions.",
     "evidence": "https://github.com/GoGoKo699/Symmetry-Audit-Limits/blob/b45f7d9dbbcc083d73976301cfb54be6afd04f25/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "Can a parity phase certify a three-body interaction when symmetry is checked only at fixed times?",
+    "answer": "Two-body dynamics can pass every regular checkpoint. Randomized parity tests combined with endpoint tomography can exclude the allowed two-body explanations at controlled error.",
+    "limits": "The three-qubit evolution is closed and repeatable, with a known Hamiltonian strength bound and a declared phase resolution.",
+    "evidence": "https://github.com/GoGoKo699/Symmetry-Audit-Limits/blob/b45f7d9dbbcc083d73976301cfb54be6afd04f25/README.md#L3-L19"
   }
 }

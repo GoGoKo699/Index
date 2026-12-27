@@ -30,5 +30,11 @@
   "scope": {
     "text": "For four-pass Ising phases without direct gates between registers, the phase matrix’s Smith invariants determine the optimal borrowed bus width with all external correlations restored.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Dirty-Bus-Phase-Compilation/blob/4639a5fd916b39a4d9327d6bcc7b9b14a764ff3e/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How many borrowed qubits does a four-pass bus need for an Ising phase layer?",
+    "answer": "Pairing Smith invariants attains the minimum. Binary sign layers need half the matrix rank rounded up.",
+    "limits": "The four passes alternate between registers without direct data gates. All bus correlations must return intact.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Dirty-Bus-Phase-Compilation/blob/4639a5fd916b39a4d9327d6bcc7b9b14a764ff3e/README.md#L3-L12"
   }
 }

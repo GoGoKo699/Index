@@ -1,0 +1,25 @@
+{
+  "question": "How can collective coding transmit qubits when the best single-use coherent information vanishes?",
+  "aliases": [
+    "coherent information superadditivity",
+    "destructive monitoring",
+    "noisy outcome records",
+    "random measurement axes"
+  ],
+  "name": "Repetition coding with all measurement records",
+  "requires": "Each qubit either survives or is measured along a known random axis. The receiver gets the axis and a sign corrupted by symmetric reporting error. The finite-ensemble guarantee assumes the axes span three Bloch directions.",
+  "yields": "Evaluate the repetition block over all masks and records, including the all-measured branch. Positive block coherent information supplies a rate through an outer coding theorem.",
+  "limits": "The finite-block witness alone does not establish reliable decoding. A sufficient interval for a fixed ensemble does not specify its full capacity curve.",
+  "applications": [
+    {
+      "project": "projects/Measurement-Geometry-Superadditivity.json",
+      "use": "Establishes a collective advantage for spanning ensembles and gives a balanced eight-use example with equally weighted Pauli axes.",
+      "evidence": "https://github.com/GoGoKo699/Measurement-Geometry-Superadditivity/blob/df7f253c1fea439712ff64ebedade3f797bf6d0a/README.md#L3-L25"
+    },
+    {
+      "project": "projects/Quantum-Monitoring-Thresholds.json",
+      "use": "Reuses repetition coding with all records to separate the actual capacity activation scale from the one-use threshold for growing measurement menus.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Monitoring-Thresholds/blob/3f451dc0b63068a256f193e64f7ea8b83f2c1d6b/README.md#L5-L25"
+    }
+  ]
+}

@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "A finite coordinate-plane instrument raises accuracy for clean qutrits from 2/3 to 161/240.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Label-Parity-Memory/blob/ca490394d8680dd7ad8438d48970cabb5536a06d/README.md#L15-L17"
+  },
+  "summary": {
+    "question": "Can quantum training memory help predict whether two test labels agree?",
+    "answer": "Optimal accuracy rises from 5/8 with classical records to 61/96 with a retained qubit and 23/36 with a qutrit.",
+    "limits": "Two independent Haar-random qubit prototypes provide one training example each. Test labels are independent and fair.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Label-Parity-Memory/blob/ca490394d8680dd7ad8438d48970cabb5536a06d/README.md#L3-L13"
   }
 }

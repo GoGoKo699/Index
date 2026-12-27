@@ -44,6 +44,15 @@
     "text": "Compares adjacent arrivals and declares two emitters on an antisymmetric outcome. Provides a common distribution of allowed paths for the two hypotheses.",
     "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md#L7-L11"
   },
+  "summary": {
+    "question": "Do photon pairs improve resolution when a source moves along an unknown path?",
+    "answer": "With N photons and bounded speed, pairs achieve resolution proportional to N raised to minus one half. The optimal adaptive single-photon exponent is only minus two fifths.",
+    "limits": "Arrival times are independent and uniform, the Gaussian width is known and the motion path is fixed before the arrivals.",
+    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md#L13-L29"
+  },
+  "routes": [
+    "routes/moving-source-resolution.json"
+  ],
   "map": [
     "map/collective-processing.json"
   ],

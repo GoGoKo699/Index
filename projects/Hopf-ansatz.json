@@ -40,6 +40,15 @@
     "text": "Constructs real and complex charts with an amplitude-to-angle inverse, diagonal metric and preparable normalized tangents.",
     "evidence": "https://github.com/GoGoKo699/Hopf-ansatz/blob/e118a7cd7b4e7f84d3aa569259e261dfff2ecc14/README.md#L3-L13"
   },
+  "summary": {
+    "question": "Can one circuit family prepare arbitrary pure states and their optimization directions?",
+    "answer": "A binary Hopf tree supplies inverse coordinates, a diagonal metric and a preparation circuit for every nonzero normalized coordinate tangent.",
+    "limits": "The complex chart retains global phase and uses the round metric on the state-vector sphere.",
+    "evidence": "https://github.com/GoGoKo699/Hopf-ansatz/blob/e118a7cd7b4e7f84d3aa569259e261dfff2ecc14/README.md#L3-L15"
+  },
+  "techniques": [
+    "methods/hopf-tree-coordinates.json"
+  ],
   "map": [
     "map/quantum-access.json"
   ]

@@ -24,5 +24,11 @@
   "scope": {
     "text": "A finite-temperature Gibbs state of a one-dimensional commuting Hamiltonian retains finite Markov length under bounded-depth uniformly faithful local circuits.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Markov-Stability/blob/b107de4d9302e2fcd46eb64e5464aae45939ccc4/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "When does a shallow local quantum circuit preserve short-range conditional dependence in thermal states?",
+    "answer": "Uniformly faithful bounded-depth layers preserve finite Markov length, even with an optional final layer of arbitrary one-site channels.",
+    "limits": "The thermal input has fixed finite inverse temperature and bounded commuting nearest-neighbor and on-site interactions in one dimension.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Markov-Stability/blob/b107de4d9302e2fcd46eb64e5464aae45939ccc4/README.md#L3-L9"
   }
 }

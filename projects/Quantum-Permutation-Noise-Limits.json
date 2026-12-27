@@ -35,5 +35,11 @@
   "joint_result": {
     "text": "The ordinary permutation case provides exact finite-block flagged-erasure capacities via a Schur and symmetric-loss reduction.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Permutation-Noise-Limits/blob/1ae12780408c9b120a90a6dd55b1ea1fe74d62cd/README.md#L5-L16"
+  },
+  "summary": {
+    "question": "How much quantum information survives loss of particle identities?",
+    "answer": "A uniformly permuted n-qubit block carries log₂(n+1) coherent qubits without local noise. Fixed positive independent replacement noise imposes a size-independent ceiling.",
+    "limits": "The ceiling allows arbitrary encodings and reference-entangled inputs.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Permutation-Noise-Limits/blob/1ae12780408c9b120a90a6dd55b1ea1fe74d62cd/README.md#L3-L5"
   }
 }

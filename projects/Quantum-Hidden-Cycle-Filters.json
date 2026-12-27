@@ -30,5 +30,11 @@
   "scope": {
     "text": "At small constant error on large hidden cycles, implementing t random-walk steps takes order √t permutation calls for unbiased motion and order of the drift distance once it dominates diffusion.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Cycle-Filters/blob/cd9237e7f9c37372171dfa3f23f57ad679b0f7ba/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "How fast can a quantum circuit simulate many steps of a hidden-cycle random walk?",
+    "answer": "At fixed small error the query cost grows as the square root of step count until directed displacement dominates, then scales with displacement.",
+    "limits": "Coherent successor and predecessor access is available on a sufficiently large cycle and the target is a block encoding.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Cycle-Filters/blob/cd9237e7f9c37372171dfa3f23f57ad679b0f7ba/README.md#L3-L9"
   }
 }

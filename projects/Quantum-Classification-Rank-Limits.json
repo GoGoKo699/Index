@@ -45,5 +45,11 @@
   "joint_result": {
     "text": "Provides the all-rank classification converse behind the single-target reflection lower bound and specifies the limits of the batch transfer.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Classification-Rank-Limits/blob/38d4ac0643ce1c70dde6bf916aafa92c48dba6f0/README.md#L47-L51"
+  },
+  "summary": {
+    "question": "How does mixture rank affect the benefit of keeping quantum training examples coherent?",
+    "answer": "At the same excess error, measuring training data before the test multiplies the required copy order by the dimension divided by rank.",
+    "limits": "The class is uniform on an unknown subspace of at most half the ambient dimension. The test has equal priors and excess error at most one eighth.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Classification-Rank-Limits/blob/38d4ac0643ce1c70dde6bf916aafa92c48dba6f0/README.md#L3-L26"
   }
 }

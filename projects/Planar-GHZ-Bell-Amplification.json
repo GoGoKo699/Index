@@ -27,5 +27,11 @@
   "scope": {
     "text": "For finite families of fixed unbiased binary qubit measurements in a plane, a phase-adjusted GHZ state attains the optimal exponential full-correlation Bell rate.",
     "evidence": "https://github.com/GoGoKo699/Planar-GHZ-Bell-Amplification/blob/7a9aed2633a1dea43a7c4f797a8b5b1b421cf0d3/README.md#L14-L18"
+  },
+  "summary": {
+    "question": "Which state maximizes the exponential rate of Bell amplification with fixed noisy planar qubit detectors?",
+    "answer": "A phase-adjusted GHZ state attains the optimal full-correlation growth rate and exposes every incompatible family in this class.",
+    "limits": "Each party uses the same finite collection of unbiased binary measurements in a common plane through the Bloch-sphere origin.",
+    "evidence": "https://github.com/GoGoKo699/Planar-GHZ-Bell-Amplification/blob/7a9aed2633a1dea43a7c4f797a8b5b1b421cf0d3/README.md#L16-L18"
   }
 }

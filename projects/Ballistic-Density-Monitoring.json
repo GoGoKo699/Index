@@ -31,5 +31,11 @@
   "scope": {
     "text": "At fixed gain and with a translation-invariant coupling Gram matrix, recovering the free-fermion ballistic covariance requires and permits detector span growing faster than the cube root of chain length.",
     "evidence": "https://github.com/GoGoKo699/Ballistic-Density-Monitoring/blob/7a95ddd34d2b62a719ac58799930b44a5a24aed1/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "How far must a density monitor reach to preserve a ballistic transport signal?",
+    "answer": "Convergence to the undisturbed covariance is possible exactly when detector span grows faster than the cube root of the chain length.",
+    "limits": "The periodic free-fermion chain has fixed positive gain on the longest nonzero density mode and translation-invariant coupling correlations.",
+    "evidence": "https://github.com/GoGoKo699/Ballistic-Density-Monitoring/blob/7a95ddd34d2b62a719ac58799930b44a5a24aed1/README.md#L3-L11"
   }
 }

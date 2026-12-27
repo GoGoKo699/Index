@@ -39,5 +39,14 @@
   "joint_result": {
     "text": "Constructs the ordered label extraction directly from independent copies, including the off-diagonal entries of mixed states.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Coherent-Collisions/blob/f24d6e6d69d5f7b830c313318b20396bf8e58773/README.md#L56-L60"
-  }
+  },
+  "summary": {
+    "question": "How many copies suffice to square quantum amplitudes while preserving doubled phases?",
+    "answer": "For squaring, optimal worst-case copy count grows as the square root of dimension. For fixed power r, the dimension exponent is one minus one over r.",
+    "limits": "The input is an unknown pure state in a known basis. A finite schedule achieves constant heralded success.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Coherent-Collisions/blob/f24d6e6d69d5f7b830c313318b20396bf8e58773/README.md#L5-L37"
+  },
+  "techniques": [
+    "methods/coherent-collision-extraction.json"
+  ]
 }

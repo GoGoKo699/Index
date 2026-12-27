@@ -33,6 +33,12 @@
     "text": "Are the two-exposure upper bounds attainable for sites partitioned into groups of bounded size?",
     "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md#L10-L10"
   },
+  "summary": {
+    "question": "Can an extra exposure replace joint readout of a Ramsey sensor array?",
+    "answer": "With two exposures separate sites have limiting success at most one quarter. Three exposures allow individual measurements with vanishing error.",
+    "limits": "Each exposure adds a fresh uniform common phase. The task is to recover a fixed binary sign pattern up to global reversal.",
+    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md#L3-L10"
+  },
   "map": [
     "map/collective-processing.json"
   ]

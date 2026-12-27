@@ -42,5 +42,11 @@
   "joint_result": {
     "text": "For two Haar-distributed qutrits, a survival-optimal encoder stays optimal down to survival probability 73/121.",
     "evidence": "https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/blob/5e5c69f1c25074ec69b98138385aa3e0c1858665/README.md#L17-L17"
+  },
+  "summary": {
+    "question": "Can weak measurement improve comparisons when quantum storage may fail?",
+    "answer": "At survival probability twice the reciprocal dimension, weak measurement improves the leading decision bias by 25% over projective measurement or storage alone.",
+    "limits": "Two sequential states are equally likely to be identical or orthogonal with random orientation. The receiver learns whether the first state survived.",
+    "evidence": "https://github.com/GoGoKo699/Erasure-Hedged-Quantum-Readout/blob/5e5c69f1c25074ec69b98138385aa3e0c1858665/README.md#L3-L13"
   }
 }

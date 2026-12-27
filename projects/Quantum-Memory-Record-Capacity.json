@@ -40,6 +40,15 @@
     "text": "Derives the full preview-rate curve and the price of raising storage from 1/4 to 1/2 qubit per site at 25% loss, about 0.0737613 bits per site per round.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/b324e6da1cb1197d104349e6067efadd7809a614/README.md#L7-L14"
   },
+  "summary": {
+    "question": "How useful are measurement records delivered only at the end of quantum storage?",
+    "answer": "One final bit per logical qubit restores the single-round rate through many losses. Without a final message or advance warning, long-storage capacity halves.",
+    "limits": "Loss locations are known immediately and recovering the full rate also requires enough intermediate measurements.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/b324e6da1cb1197d104349e6067efadd7809a614/README.md#L3-L5"
+  },
+  "routes": [
+    "routes/forecasting-erasure.json"
+  ],
   "map": [
     "map/composition-reuse.json"
   ]

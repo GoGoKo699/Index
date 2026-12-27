@@ -25,5 +25,11 @@
   "scope": {
     "text": "For a noninteracting N-site chain between full and empty reservoirs with energy-independent contacts, the optimal long-time particle-count Fano factor scales as N⁻².",
     "evidence": "https://github.com/GoGoKo699/Quantum-Transport-Precision/blob/df613145abba4986acd6a3e6e8ac7dcedd06a7d7/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "How quietly can a finite coherent chain transmit particles?",
+    "answer": "The minimum long-time variance-to-mean ratio of transmitted counts falls as the inverse square of the orbital count.",
+    "limits": "The noninteracting chain has energy-independent contacts, a full source and an empty drain.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transport-Precision/blob/df613145abba4986acd6a3e6e8ac7dcedd06a7d7/README.md#L3-L13"
   }
 }

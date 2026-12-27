@@ -23,5 +23,11 @@
   "scope": {
     "text": "For a fresh Haar or Clifford gate crossing a cut, the mean normalized linear-entropy response depends on neighboring purities beyond the central Schmidt spectrum.",
     "evidence": "https://github.com/GoGoKo699/Boundary-Entangling-Susceptibility/blob/99ac4c783ee6d320bfea5974cfb167a1e3b111d4/README.md#L7-L9"
+  },
+  "summary": {
+    "question": "Does a complete Schmidt spectrum predict the entanglement change from a gate crossing a cut?",
+    "answer": "Purities at neighboring cuts also matter. In the tested circuits, heavier monitoring correlated with a lower response at fixed central spectrum.",
+    "limits": "The response is an average normalized linear-entropy change from one two-qubit probe. The numerical association does not establish causality.",
+    "evidence": "https://github.com/GoGoKo699/Boundary-Entangling-Susceptibility/blob/99ac4c783ee6d320bfea5974cfb167a1e3b111d4/README.md#L7-L11"
   }
 }

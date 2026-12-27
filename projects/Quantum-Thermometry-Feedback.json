@@ -31,5 +31,14 @@
   "open_question": {
     "text": "For a fixed number of Gibbs preparation batches and a pathwise budget of thermalized qubits, what are the optimal leading constants in worst-case squared log-temperature risk?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Feedback/blob/6e1753171c1a235449fc7e7a60650cf5011849fb/README.md#L55-L59"
-  }
+  },
+  "summary": {
+    "question": "How many rounds of thermometry feedback yield inverse-square global risk?",
+    "answer": "With N thermalized qubit uses, the sharp batch count is the base-two logarithm of the natural logarithm of N up to an additive constant.",
+    "limits": "Temperature lies in a fixed positive bounded interval. Calibration counts toward the budget and Hamiltonians change only between batches.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Feedback/blob/6e1753171c1a235449fc7e7a60650cf5011849fb/README.md#L3-L13"
+  },
+  "routes": [
+    "routes/thermometer-calibration.json"
+  ]
 }

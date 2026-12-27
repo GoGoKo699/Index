@@ -28,5 +28,11 @@
   "scope": {
     "text": "Simulates purely dissipative dynamics of bounded decay depth with square-root duration dependence up to logarithms given controlled and inverse access to the encoded jump operators.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Decay-Fast-Forwarding/blob/2087d9c1fa58a2c7b34a8f819dfb97b916b9d0dd/README.md#L3-L18"
+  },
+  "summary": {
+    "question": "Can a quantum simulator skip long intervals between irreversible decays?",
+    "answer": "At fixed positive decay depth and accuracy, full-channel simulation requires square-root growth in duration up to logarithmic factors.",
+    "limits": "The process is purely dissipative with bounded downward excitation grading and controlled and inverse access to the encoded jumps.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Decay-Fast-Forwarding/blob/2087d9c1fa58a2c7b34a8f819dfb97b916b9d0dd/README.md#L3-L22"
   }
 }

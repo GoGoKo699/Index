@@ -34,6 +34,12 @@
     "text": "How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/5eeca0be91334f73e80f2a2332ab905562d3ee3b/README.md#L12-L14"
   },
+  "summary": {
+    "question": "How many observations identify which quantum ports share sources?",
+    "answer": "For fixed visibility and error, the joint shot count grows logarithmically in the number of ports. Separable readout costs an extra factor of local dimension.",
+    "limits": "Connected ports occasionally receive identical random states. The states are redrawn independently each shot.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/5eeca0be91334f73e80f2a2332ab905562d3ee3b/README.md#L3-L10"
+  },
   "map": [
     "map/collective-processing.json"
   ]

@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "For two calls and a fixed two-qubit GHZ probe, the optimal full-record Fisher information is about 2.208451840839 at width one and exactly 500/219 at width two.",
     "evidence": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/6565a994495baed7942901f606ed9f4a8cb7aa13/README.md#L23-L25"
+  },
+  "summary": {
+    "question": "Can monitoring a thermal bath recover noiseless phase sensitivity?",
+    "answer": "Equatorial readout of each outgoing bath qubit followed by conditioned sensor measurements recovers the full quadratic Fisher information, even for mixed thermal inputs.",
+    "limits": "The phase is encoded before pure exchange. The protocol uses a GHZ probe, a calibrated phase reference and one fresh bath qubit per use.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/6565a994495baed7942901f606ed9f4a8cb7aa13/README.md#L3-L13"
   }
 }

@@ -29,5 +29,11 @@
   "scope": {
     "text": "With fewer than k idle reference qubits, a number-conserving receiver has zero guaranteed success in unambiguously locating k rotated sensors when at most half are affected.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Trajectory-Reference-Threshold/blob/41e1fa4e9ed063b4b3e284f623846af99cd2a14c/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "How many idle qubits enable fault localization without wrong answers?",
+    "answer": "At least one idle qubit per affected site is needed for nonzero normalized success. For a single fault, the square root of sensor count rounded up matches full gain.",
+    "limits": "The pulse has known axis and unknown angle. A number-conserving receiver can abstain and at most half the sensors are affected.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trajectory-Reference-Threshold/blob/41e1fa4e9ed063b4b3e284f623846af99cd2a14c/README.md#L3-L14"
   }
 }

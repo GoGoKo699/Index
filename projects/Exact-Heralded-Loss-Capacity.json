@@ -35,6 +35,12 @@
     "text": "Is the achievable Gaussian term optimal for exact heralded loss coding with independent channel uses and every trial counted?",
     "evidence": "https://github.com/GoGoKo699/Exact-Heralded-Loss-Capacity/blob/bee26836bc7a65f27e90f8d6fe2cf91ed95e2543/README.md#L46-L48"
   },
+  "summary": {
+    "question": "Can every accepted block be recovered exactly at rates approaching ordinary quantum capacity?",
+    "answer": "Qubit amplitude damping and bosonic vacuum loss admit exact heralded recovery at any rate below capacity with rejection tending to zero.",
+    "limits": "The receiver counts surviving excitations without knowing loss positions. The bosonic result imposes a hard total photon cap.",
+    "evidence": "https://github.com/GoGoKo699/Exact-Heralded-Loss-Capacity/blob/bee26836bc7a65f27e90f8d6fe2cf91ed95e2543/README.md#L3-L10"
+  },
   "map": [
     "map/quantum-access.json"
   ]

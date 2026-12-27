@@ -30,5 +30,11 @@
   "scope": {
     "text": "For an unknown qubit field in the thermal unit ball, a common deadline costs logarithmically in inverse error while exact random stopping has finite worst-case mean time.",
     "evidence": "https://github.com/GoGoKo699/Thermalization-Deadline-Limits/blob/44fe849a16c315e7af487b3eda12aa8880f590da/README.md#L3-L12"
+  },
+  "summary": {
+    "question": "Does a common deadline increase the cost of thermalizing a qubit?",
+    "answer": "With unknown direction and strength, deterministic deadlines grow logarithmically in inverse error. Exact random stopping has finite optimal worst-case mean.",
+    "limits": "Temperature is known and the unknown Hamiltonian ranges over the unit ball in thermal units.",
+    "evidence": "https://github.com/GoGoKo699/Thermalization-Deadline-Limits/blob/44fe849a16c315e7af487b3eda12aa8880f590da/README.md#L3-L12"
   }
 }

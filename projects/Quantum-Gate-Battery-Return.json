@@ -28,5 +28,11 @@
   "scope": {
     "text": "For a high-accuracy bit flip, requiring the output and battery to return in product form multiplies the required battery energy span by π relative to separate inspections.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Gate-Battery-Return/blob/5d9d49c5cc28cdf0ac131ed01c20d2ee21243793/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "Can separate tests miss a correlation between a gate output and its returned battery?",
+    "answer": "Yes. Requiring product output for a bit flip increases the required energy span by a factor of π at high accuracy.",
+    "limits": "With only the initial mean energy constrained, the corresponding factor is 2.752.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Gate-Battery-Return/blob/5d9d49c5cc28cdf0ac131ed01c20d2ee21243793/README.md#L3-L3"
   }
 }

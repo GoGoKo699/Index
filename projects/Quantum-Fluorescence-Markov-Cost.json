@@ -44,6 +44,12 @@
     "text": "Shows that full-period bins need at most four states without dark counts, even along a family with diverging exact timestamp cost.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/580e9cdae2f4ce23fe3589897c292e1b95887956/README.md#L17-L21"
   },
+  "summary": {
+    "question": "Can a finite classical Markov model reproduce photon timestamps from a driven two-level atom?",
+    "answer": "When the Rabi frequency exceeds half the decay rate, perfect detection rules out a finite simulator. Any fixed positive loss permits one.",
+    "limits": "The emitter is driven resonantly and the autonomous simulator must reproduce the full timestamp record exactly.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/580e9cdae2f4ce23fe3589897c292e1b95887956/README.md#L3-L11"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

@@ -28,5 +28,11 @@
   "scope": {
     "text": "Adds two thermal recycling levels to a complete-reset clock and bounds its mean period and signed-count variance while retaining reverse transitions and finite waiting times.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Thermal-Reset/blob/46b39e2bc0eb0afc88e2593d5b1cba514bb289a4/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can a quantum clock retain its precision advantage with a finite thermal reset?",
+    "answer": "Adding two levels to a quasiideal clock allows precision to grow with any fixed exponent just below two in the core dimension.",
+    "limits": "The reset is time independent and the analysis includes both waiting times and reverse transitions.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Thermal-Reset/blob/46b39e2bc0eb0afc88e2593d5b1cba514bb289a4/README.md#L3-L11"
   }
 }

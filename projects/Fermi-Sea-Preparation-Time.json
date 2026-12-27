@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "Derives the time law as a function of jump radius and shows that polynomial time requires nearly linear radius even with pairing.",
     "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Preparation-Time/blob/d3137df64e55b04143ac46cc565a43df5f152792/README.md#L3-L19"
+  },
+  "summary": {
+    "question": "How far must dissipative jumps reach to prepare a critical Fermi sea in polynomial time?",
+    "answer": "The required radius is almost linear in the ring size. Two families of linear jumps achieve that scale.",
+    "limits": "The ring has two more sites than a multiple of four. Autonomous translation-invariant dynamics must achieve fixed whole-state overlap from every initial state without auxiliary modes.",
+    "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Preparation-Time/blob/d3137df64e55b04143ac46cc565a43df5f152792/README.md#L3-L17"
   }
 }

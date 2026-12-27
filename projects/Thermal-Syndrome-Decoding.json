@@ -29,5 +29,11 @@
   "scope": {
     "text": "For four levels at inverse temperature times spacing equal to ln 3, energy-conserving decoding with finite Gibbs baths has Choi fidelity supremum 25/48.",
     "evidence": "https://github.com/GoGoKo699/Thermal-Syndrome-Decoding/blob/ce8c6507373d6454d1825ec824a430829e3e6a7a/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "Can a Gibbs bath match every covariant Gibbs-preserving decoder?",
+    "answer": "The best finite-bath fidelity has supremum about 0.52083, below the broader channel optimum of about 0.53746.",
+    "limits": "A four-level system encodes the qubit in its extreme levels and the error moves it to the middle pair. Inverse temperature times spacing is the natural logarithm of three.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Syndrome-Decoding/blob/ce8c6507373d6454d1825ec824a430829e3e6a7a/README.md#L3-L11"
   }
 }

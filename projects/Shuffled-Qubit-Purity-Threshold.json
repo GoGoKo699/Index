@@ -51,6 +51,12 @@
     "text": "Bounds preparable polarization at phase flip probability 1/8 and unflagged replacement probability 1/5. With one clean input in five, the Bell yield stays bounded through about 48.09% fixed positions and grows linearly above the exact threshold.",
     "evidence": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/2272f1209c7e2bbdbc6672677ae0f025d13ede3a/README.md#L11-L19"
   },
+  "summary": {
+    "question": "How much clean input is needed to preserve entanglement after random permutation and half loss?",
+    "answer": "The critical fraction is about 8.17042%. Yield vanishes at the boundary, while 9% clean qubits and joint encoding keep it bounded away from zero.",
+    "limits": "Each batch loses exactly half its carriers. The yield counts ebits per supplied batch as batch size grows.",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/2272f1209c7e2bbdbc6672677ae0f025d13ede3a/README.md#L3-L7"
+  },
   "map": [
     "map/symmetry-information.json"
   ],

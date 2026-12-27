@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "Proves the first-order limit with independent offsets and excludes sixth-order suppression even when phases are tied.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Common-Mode-Magic-Distillation/blob/db8ba623fdd3d57ae39a7ce8da66d4e39522b334/README.md#L9-L9"
+  },
+  "summary": {
+    "question": "Can correlated phase errors permit exact T-state distillation?",
+    "answer": "A fixed three-input stabilizer filter achieves the optimal heralded success probability of one quarter, independently of the unknown phases.",
+    "limits": "The third input’s phase error equals the sum of the other two. Three inputs are minimal when all are phase sensitive.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Common-Mode-Magic-Distillation/blob/db8ba623fdd3d57ae39a7ce8da66d4e39522b334/README.md#L3-L5"
   }
 }

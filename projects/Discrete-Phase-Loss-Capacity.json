@@ -47,6 +47,12 @@
     "text": "Derives a limiting capacity with displacement variance of order 1/J that accounts for information retained within each net shift.",
     "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md#L55-L59"
   },
+  "summary": {
+    "question": "How much light does two-way entanglement distribution need under cyclic phase noise?",
+    "answer": "Fixed partial loss raises the photon cost from linear to quadratic in the number of equally likely phase shifts.",
+    "limits": "The phase is redrawn independently. The positive target rate stays below the pure-loss two-way capacity, and the mean budget includes failed trials.",
+    "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md#L3-L19"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

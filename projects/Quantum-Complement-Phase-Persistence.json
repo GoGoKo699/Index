@@ -41,5 +41,14 @@
   "joint_result": {
     "text": "Extends phase recovery to the measured-prefix interface and identifies the N/2^m term in the worst-case copy bound for m retained qubits.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/blob/db19e27a79954200c66ea59fba1e2727fe0c6cac/README.md#L46-L48"
-  }
+  },
+  "summary": {
+    "question": "How long must hidden random signs persist to lower the cost of sampling a missing label?",
+    "answer": "For N labels and sign blocks of length B, the optimal copy count scales as the larger of the square root of N and N divided by B.",
+    "limits": "The hidden set covers half the labels, block boundaries are known and success must reach two thirds without a membership oracle.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Complement-Phase-Persistence/blob/db19e27a79954200c66ea59fba1e2727fe0c6cac/README.md#L5-L24"
+  },
+  "techniques": [
+    "methods/coherent-collision-extraction.json"
+  ]
 }

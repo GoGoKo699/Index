@@ -21,5 +21,11 @@
   "open_question": {
     "text": "For signed Pauli learning under privacy with an intermediate reference dimension k, what is the optimal adaptive training sample count?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Privacy/blob/84a9dade33acd9c8d4edf5cbd80fb11d8150cef4/README.md#L5-L13"
+  },
+  "summary": {
+    "question": "How does protection of an entangled reference affect quantum training reports?",
+    "answer": "At fixed schedules, quantum reports reduce the specimen requirement by order specimen dimension divided by reference dimension.",
+    "limits": "The learner identifies a signed Pauli or predicts a clean label. The adaptive rate at intermediate reference dimensions remains open.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Privacy/blob/84a9dade33acd9c8d4edf5cbd80fb11d8150cef4/README.md#L3-L13"
   }
 }

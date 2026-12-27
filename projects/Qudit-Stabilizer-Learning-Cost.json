@@ -39,6 +39,12 @@
     "text": "Gives an optimal copy bound for learning all unsigned Weyl symmetries of a gapped pure-state input while measuring at most five copies together.",
     "evidence": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/README.md#L3-L11"
   },
+  "summary": {
+    "question": "How many specimens reveal every exact unsigned Weyl symmetry of a qudit state?",
+    "answer": "At fixed gap, confidence and local dimension, optimal copy cost grows linearly with the number of qudits. Measuring at most five copies together suffices.",
+    "limits": "The source provides independent copies of a pure state. All nonsymmetries have expectation magnitude separated from one by a promised gap.",
+    "evidence": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/README.md#L3-L22"
+  },
   "map": [
     "map/collective-processing.json"
   ]

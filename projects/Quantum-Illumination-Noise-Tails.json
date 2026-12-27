@@ -27,6 +27,12 @@
     "text": "In the low photon-density limit with unknown common phase, a total background photon cap preserves exponential reliability while a mean bound alone permits only inverse-energy guarantees.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/460c334da34c45a782ef8d581a03ab2fe07aa93a/README.md#L3-L5"
   },
+  "summary": {
+    "question": "How do background photon tails affect target detection?",
+    "answer": "A total photon cap preserves exponential reliability even for entangled modes. A mean bound alone allows worst-case error of inverse-energy order.",
+    "limits": "Signal photon count grows sublinearly in mode count, reflectivity is fixed and the common phase is unknown.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/460c334da34c45a782ef8d581a03ab2fe07aa93a/README.md#L3-L5"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

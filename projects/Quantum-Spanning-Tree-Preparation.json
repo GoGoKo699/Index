@@ -15,5 +15,11 @@
   "scope": {
     "text": "Sorted local access to a connected graph with positive weights lets a circuit prepare a clean superposition with amplitudes proportional to square roots of tree weights.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Spanning-Tree-Preparation/blob/5b87340fcfc501129c42b12f34ab7563b4ca9490/README.md#L3-L8"
+  },
+  "summary": {
+    "question": "Can a quantum circuit prepare weighted spanning trees coherently from local graph queries?",
+    "answer": "Up to logarithmic factors, the query bound is the vertex count times the square root of the ratio of weight contrast to normalized gap.",
+    "limits": "It needs a connected simple graph, positive weights, coherent sorted adjacency access and bounds on weight range and normalized gap.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Spanning-Tree-Preparation/blob/5b87340fcfc501129c42b12f34ab7563b4ca9490/README.md#L3-L13"
   }
 }

@@ -31,6 +31,12 @@
     "text": "Can measurements on separate copies achieve the collective copy complexity throughout the high-precision regime for instantaneous flux estimation?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Fluid-Flux-Readout/blob/6fbca1b70a7c820d4fc409ffcb1eeb24caab1f5a/README.md#L23-L31"
   },
+  "summary": {
+    "question": "Does reading every cell address increase the copy cost of estimating fluid flux?",
+    "answer": "Full address measurement increases the optimal exponent in cell count from one half to three quarters. Partial address coherence avoids the penalty.",
+    "limits": "The reference amplitude is the inverse fourth root of cell count and the normalized flux error is fixed and small.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Fluid-Flux-Readout/blob/6fbca1b70a7c820d4fc409ffcb1eeb24caab1f5a/README.md#L3-L11"
+  },
   "map": [
     "map/quantum-access.json"
   ]

@@ -29,5 +29,11 @@
   "scope": {
     "text": "For universal qubit fidelity gain over a noise interval, stabilizer processing first succeeds with four copies under heralding or five with mandatory output.",
     "evidence": "https://github.com/GoGoKo699/Stabilizer-Purification-Thresholds/blob/09c8db473776b4d01b1627f79d7788e0eb805577/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How many copies first allow universal qubit purification using stabilizer operations?",
+    "answer": "Four copies suffice with heralding and five when every run must return an output. Both thresholds are minimal.",
+    "limits": "The copies are independently depolarized. The constructions improve fidelity for every target direction over a specified noise interval.",
+    "evidence": "https://github.com/GoGoKo699/Stabilizer-Purification-Thresholds/blob/09c8db473776b4d01b1627f79d7788e0eb805577/README.md#L3-L12"
   }
 }

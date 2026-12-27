@@ -24,5 +24,11 @@
   "scope": {
     "text": "Spectral allocation improved the primary GPT-2 validation suite over equal-cost uniform allocation while a different projection suite reversed the effect.",
     "evidence": "https://github.com/GoGoKo699/early-gradient-spectra-lora/blob/5bf03dc1c5472b9297208a2df5da8bb44854f5da/README.md#L10-L21"
+  },
+  "summary": {
+    "question": "Can early gradient spectra guide the allocation of low-rank adaptation parameters?",
+    "answer": "Spectral allocation lowered validation loss against an equal-cost uniform baseline in all eight seeds of the main GPT-2 test.",
+    "limits": "The allocation rule did not win the synthetic transformer comparison, and a different GPT-2 projection choice reversed the effect.",
+    "evidence": "https://github.com/GoGoKo699/early-gradient-spectra-lora/blob/5bf03dc1c5472b9297208a2df5da8bb44854f5da/README.md#L10-L21"
   }
 }

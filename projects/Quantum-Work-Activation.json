@@ -40,6 +40,12 @@
     "text": "Two copies give positive work but recover a vanishing fraction on this path, whereas a different harmonic-gap detuning can already yield one tenth.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Work-Activation/blob/64bcd8d61fea7ead061a137c65261c75e7ac7c6c/README.md#L49-L54"
   },
+  "summary": {
+    "question": "Can uncertain energy levels change how many copies are needed to extract work?",
+    "answer": "For a rational nominal upper level the required block grows inversely with squared perturbation. For the golden ratio it grows inversely with the perturbation itself.",
+    "limits": "A single global unitary must recover a fixed fraction of available mean work from tilted Gibbs qutrits throughout an uncertainty interval proportional to the tilt.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Work-Activation/blob/64bcd8d61fea7ead061a137c65261c75e7ac7c6c/README.md#L3-L25"
+  },
   "map": [
     "map/collective-processing.json"
   ]

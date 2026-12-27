@@ -32,6 +32,15 @@
     "text": "What is the exact optimal block success probability at a fixed positive offset on the cube-root scale?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Compression-Fluctuations/blob/a633d1e2ae4845ea13f36c1cdc841809fc21df31/README.md#L11-L19"
   },
+  "summary": {
+    "question": "How sharply does a compressed quantum block cross its Bell-test success threshold?",
+    "answer": "At fixed interior communication rate, the transition in the number of passed tests has width of order the cube root of block length.",
+    "limits": "The inputs are independent maximally mixed systems. Forward classical communication is unlimited, the quantum message is capped and no entanglement is shared in advance.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Compression-Fluctuations/blob/a633d1e2ae4845ea13f36c1cdc841809fc21df31/README.md#L7-L19"
+  },
+  "routes": [
+    "routes/finite-block-fluctuations.json"
+  ],
   "map": [
     "map/composition-reuse.json"
   ]

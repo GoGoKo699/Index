@@ -45,5 +45,11 @@
   "joint_result": {
     "text": "With M/n² tending to positive finite α at weak overlap, equal fanout retains the optimal fraction exp(−1/(2α)) of Fourier Fisher information.",
     "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "How costly is a phase visible only around an entire photon-overlap cycle?",
+    "answer": "Fourier counts match the optimal spatial measurement order. The required batch count scales as the reciprocal of all-photon survival times the reciprocal of the squared cycle overlap.",
+    "limits": "Only neighbors overlap, the candidate phases are zero and π, and photon count times the fourth power of adjacent overlap magnitude stays bounded.",
+    "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/README.md#L3-L8"
   }
 }

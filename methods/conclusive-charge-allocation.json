@@ -1,0 +1,25 @@
+{
+  "question": "How much charge range is needed to read a stream without errors and return the phase token at the end?",
+  "aliases": [
+    "abstention",
+    "binary phase readout",
+    "charge span",
+    "terminal return"
+  ],
+  "name": "Coherent charge allocation for a returned phase reference",
+  "requires": "Each independent sign arrives in three aligned copies. A balanced two-level token supplies a shared phase. The receiver must respond immediately and may abstain, but cannot give a wrong label. It must restore the token on complete success.",
+  "yields": "Track the conclusive charge weights, preserve coherence between charges and redistribute weight inward near the boundaries. Apply the final pairing rule to recover the token.",
+  "limits": "For n signs a span of order n^(1/3) suffices for a nonvanishing success probability. Matching the unlimited-span limiting probability requires a ratio to n^(1/3) that diverges. Mandatory one-copy guesses define a different task.",
+  "applications": [
+    {
+      "project": "projects/Quantum-Heralded-Phase-Reference.json",
+      "use": "Derives the per-sign charge budget and the final pairing rule, allowing the token to change between signs.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md#L29-L33"
+    },
+    {
+      "project": "projects/Streaming-Phase-Reference-Readout.json",
+      "use": "Allocates the budget across a growing word and separates the two success criteria.",
+      "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/README.md#L34-L40"
+    }
+  ]
+}

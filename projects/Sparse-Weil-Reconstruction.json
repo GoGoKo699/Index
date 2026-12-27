@@ -20,5 +20,11 @@
   "scope": {
     "text": "Scope",
     "evidence": "https://github.com/GoGoKo699/Sparse-Weil-Reconstruction/blob/6af1409cfda98c0da015b987c976403801f1c7ac/README.md#L185-L203"
+  },
+  "summary": {
+    "question": "How many extension-field counts determine the Frobenius polynomial of an abelian variety?",
+    "answer": "For dimension g of at least 32, fewer than 2g selected counts suffice over any finite field.",
+    "limits": "The counts are exact. Using just the first g counts has a separate sufficient condition on field size.",
+    "evidence": "https://github.com/GoGoKo699/Sparse-Weil-Reconstruction/blob/6af1409cfda98c0da015b987c976403801f1c7ac/README.md#L5-L13"
   }
 }

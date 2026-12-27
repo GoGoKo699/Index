@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "For a conserved shift alias and fixed transfer floor p between zero and one, proves a logarithmic collision budget necessary and sufficient for uniform mean-squared error O(1/N).",
     "evidence": "https://github.com/GoGoKo699/Quantum-Sensing-Without-Bath-Resets/blob/163a77ea959ec73058440866ae05b9b6a7123ecb/README.md#L48-L50"
+  },
+  "summary": {
+    "question": "Can repeated sensing reach shot-noise precision without resetting a finite environment?",
+    "answer": "An explicit protocol bounds mean-square frequency error by a constant divided by the number of repetitions, uniformly over initial bath states.",
+    "limits": "The joint Lindblad model is known and the signal acts only on the probe. The general construction needs increasingly frequent ideal local recovery.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Sensing-Without-Bath-Resets/blob/163a77ea959ec73058440866ae05b9b6a7123ecb/README.md#L3-L15"
   }
 }

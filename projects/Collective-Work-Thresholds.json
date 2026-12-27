@@ -38,6 +38,12 @@
     "text": "A finite entropy comparison gives a tenth-work threshold of order δ^(−2) along the specified detuning path.",
     "evidence": "https://github.com/GoGoKo699/Collective-Work-Thresholds/blob/79689300d19dc8cda1d8ddd3f02fd755ef1d0ee8/README.md#L26-L33"
   },
+  "summary": {
+    "question": "How many nearly thermal copies are needed to extract useful work?",
+    "answer": "The first positive work needs a block inversely proportional to perturbation size. Recovering one quarter of available mean work needs inverse-square growth.",
+    "limits": "The finite energy lattice has a smooth diagonal perturbation departing from the positive-temperature Gibbs curve at first order. Global cyclic unitaries are allowed.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Work-Thresholds/blob/79689300d19dc8cda1d8ddd3f02fd755ef1d0ee8/README.md#L3-L11"
+  },
   "map": [
     "map/collective-processing.json"
   ]

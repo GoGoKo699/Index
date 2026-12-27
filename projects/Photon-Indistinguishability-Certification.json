@@ -44,6 +44,15 @@
     "text": "Extends the six-port response to correlated batches. For multiples of six starting at twelve inputs the sharp guarantee is 0.5194125 n/(n−1) for Fourier blocks and 0.405 n/(n−1) for pairs.",
     "evidence": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/d0095607af4265fb59e0c7d7795cf6cf082370be/README.md#L7-L18"
   },
+  "summary": {
+    "question": "How do losses and dark counts affect tests of photon indistinguishability?",
+    "answer": "With both imperfections fixed and positive, the required batch count grows linearly with photon count. With either imperfection absent it stays bounded.",
+    "limits": "The symmetry deficit and confidence are fixed. Transmission is at least one half, mean dark counts per output at most 0.1 and internal correlations unrestricted.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/d0095607af4265fb59e0c7d7795cf6cf082370be/README.md#L32-L45"
+  },
+  "routes": [
+    "routes/photon-mismatch.json"
+  ],
   "map": [
     "map/observations-guarantees.json"
   ],

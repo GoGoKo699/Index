@@ -33,5 +33,11 @@
   "open_question": {
     "text": "At fixed imperfect pair fidelity, what is the leading coefficient of the logarithmic shared-seed budget for local preparation of strongly symmetric states?",
     "evidence": "https://github.com/GoGoKo699/Mixed-State-Order-Entropy/blob/90bb72f1b9b63673b089ce54c6aee4a9dfbe82d0/README.md#L27-L43"
+  },
+  "summary": {
+    "question": "How does local preparation time constrain the entropy of states with global fidelity order?",
+    "answer": "Independent local apparatus incurs a logarithmic entropy cost in each causal volume. A shared random seed can reduce the cost by reusing randomness across volumes.",
+    "limits": "The bounds concern strongly symmetric spin states prepared in limited local time.",
+    "evidence": "https://github.com/GoGoKo699/Mixed-State-Order-Entropy/blob/90bb72f1b9b63673b089ce54c6aee4a9dfbe82d0/README.md#L3-L5"
   }
 }

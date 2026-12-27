@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "Compares receivers with identical survival masks and shows the advantage of retaining the two-survivor spin tag for deciding handedness.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/b0523de1c73541fcea567529b5f06b1da5678bb1/README.md#L27-L29"
+  },
+  "summary": {
+    "question": "When does quantum memory help identify the handedness of three Bloch vectors?",
+    "answer": "A depolarizing qubit retained across the first gap improves success above visibility one over the square root of three. Later storage alone cannot improve on a classical first record.",
+    "limits": "One specimen of each qubit arrives in order with unknown common orientation and a positive absolute triple product.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/b0523de1c73541fcea567529b5f06b1da5678bb1/README.md#L3-L17"
   }
 }

@@ -29,6 +29,12 @@
     "text": "Bounds the coherent memory needed to calibrate a destructive detector that chooses a random Pauli setting on every use and reveals it only after consuming the probe.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Detector-Memory/blob/0b624ed09ce176618bc52d15f069eb54daea35c9/README.md#L3-L5"
   },
+  "summary": {
+    "question": "How does delayed disclosure of detector settings affect calibration of a destructive detector?",
+    "answer": "Simultaneously estimating all contrasts adds a logarithmic factor in the number of settings. Which observables are rare can change the cost exponentially.",
+    "limits": "The probe is consumed before the random Pauli setting is revealed. The bound counts the dimension of all retained quantum systems during a call.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detector-Memory/blob/0b624ed09ce176618bc52d15f069eb54daea35c9/README.md#L3-L7"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

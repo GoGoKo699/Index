@@ -28,5 +28,11 @@
   "scope": {
     "text": "For joint readout with an unknown receiver-side system, exact generic classical simulation of a qubit channel has a finite message alphabet exactly when it has no pure output or breaks entanglement.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Classical-Cost/blob/5e3003993527277b8467fb84c1e6e3d8b6a8e565/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Which qubit channels can be simulated exactly with a finite classical message alphabet?",
+    "answer": "A finite alphabet suffices exactly when the channel has no pure output or breaks entanglement. Unlimited input-independent shared randomness leaves the criterion unchanged.",
+    "limits": "The sender knows the input state. The receiver must reproduce joint measurements with an unknown local quantum system.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Classical-Cost/blob/5e3003993527277b8467fb84c1e6e3d8b6a8e565/README.md#L3-L5"
   }
 }

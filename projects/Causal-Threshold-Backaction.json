@@ -30,6 +30,12 @@
     "text": "With exact threshold calibration and one-way nonsignalling, survival probability at least s on each selected charge input sets the minimum mean entropy within 3.220 bits of s times the coarse-charge entropy, averaged over known Fourier phases.",
     "evidence": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/2b29c1035533e80d8274e73e9dc041fda9df6af2/README.md#L191-L205"
   },
+  "summary": {
+    "question": "Can a causal threshold detector create entropy even when its answer is certain?",
+    "answer": "The optimal entropy cost agrees with coarse-charge entropy up to universal additive constants. A finite distributed apparatus attains this accuracy.",
+    "limits": "The detector preserves all states of definite total occupation and prevents signaling from background spins to the measured block.",
+    "evidence": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/2b29c1035533e80d8274e73e9dc041fda9df6af2/README.md#L3-L22"
+  },
   "map": [
     "map/physical-realization.json"
   ]

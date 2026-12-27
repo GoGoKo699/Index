@@ -46,6 +46,12 @@
     "text": "For L blocks of L bins and a total of floor(L log₂ L / 8) Bell pairs, obtains limiting information per block 2/5 one-way and 1 with return messages.",
     "evidence": "https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/7dd10d7efd4b5ca509f6512657f790d693da19fd/README.md#L9-L17"
   },
+  "summary": {
+    "question": "How much shared entanglement lets distant telescopes measure a faint interference fringe?",
+    "answer": "The Bell-pair cost scales as the square root of expected photon count times the logarithm of inverse brightness.",
+    "limits": "The error target is a fixed factor above inverse photon count. Brightness per mode pair decreases at least as an inverse power of count with exponent above one half.",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/7dd10d7efd4b5ca509f6512657f790d693da19fd/README.md#L3-L28"
+  },
   "map": [
     "map/quantum-access.json"
   ],

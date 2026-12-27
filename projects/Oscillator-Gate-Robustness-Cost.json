@@ -26,5 +26,11 @@
   "scope": {
     "text": "Determines the minimum integrated squared force for making a closed two-qubit oscillator gate insensitive to first-order frequency errors under the specified force constraints.",
     "evidence": "https://github.com/GoGoKo699/Oscillator-Gate-Robustness-Cost/blob/da1f876b186ddb8f5045e61a6cba8a3c1b496e87/README.md#L3-L10"
+  },
+  "summary": {
+    "question": "How much extra force makes an oscillator-mediated entangling angle insensitive to detuning?",
+    "answer": "Robustness costs no extra force for a conjugation-invariant force space. If the phase matrix is a nonzero multiple of the trajectory-overlap matrix, robustness is impossible.",
+    "limits": "The result concerns first-order angle robustness at a fixed nonzero target angle and measures integrated squared effective force.",
+    "evidence": "https://github.com/GoGoKo699/Oscillator-Gate-Robustness-Cost/blob/da1f876b186ddb8f5045e61a6cba8a3c1b496e87/README.md#L23-L66"
   }
 }

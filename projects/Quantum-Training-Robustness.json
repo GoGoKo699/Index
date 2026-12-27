@@ -25,6 +25,12 @@
     "text": "A common right-eigenoperator criterion separates linear and square-root robustness for probe menus that identify a quantum gate.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Training-Robustness/blob/b5015e347fb916e38445939133d1801ff703d999/README.md#L13-L17"
   },
+  "summary": {
+    "question": "Does exact gate identification by pure probes ensure linear sensitivity to weak noise?",
+    "answer": "Two probes can identify a qubit gate exactly yet have quadratic mean loss for a weak dissipative error. A third probe detects the same error at first order.",
+    "limits": "The example concerns survival tests. A positive operator variance gap gives a linear guarantee for a fixed probe menu.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Training-Robustness/blob/b5015e347fb916e38445939133d1801ff703d999/README.md#L5-L13"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

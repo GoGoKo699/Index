@@ -26,5 +26,11 @@
   "joint_result": {
     "text": "Combines the clocks with a final categorical draw to return an unbiased simplex vector under a hard call cap, with a covariance bound sensitive to rare outcomes.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Simplex-Estimation/blob/cddedf830610e9b8e170b9711d84e10e01537d8b/README.md#L3-L23"
+  },
+  "summary": {
+    "question": "Can quantum estimation return a valid probability vector without bias on every run?",
+    "answer": "Every finite alphabet admits a simplex-valued estimator with the correct mean. For three outcomes, covariance falls inversely with squared query budget even for rare outcomes.",
+    "limits": "The source circuit is reversible. Calls to both the circuit and its inverse count.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Simplex-Estimation/blob/cddedf830610e9b8e170b9711d84e10e01537d8b/README.md#L3-L7"
   }
 }

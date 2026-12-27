@@ -16,5 +16,11 @@
   "scope": {
     "text": "For a fixed finite measurement menu with uniform classical contexts and one conditional state per example, the sample exponent for nonlinear training loss depends on required accuracy.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Repeatability/blob/aa2741995b0a2b4ba3bb19cae7609d0b5b480141/README.md#L3-L10"
+  },
+  "summary": {
+    "question": "Can accuracy change the sample exponent when training examples cannot be replayed?",
+    "answer": "Between successive moment thresholds, requiring k coincident observations gives a worst-case exponent of one minus 1/k in context count.",
+    "limits": "Examples use uniform classical contexts with one conditional state each. The hypothesis class is finite and the exponential loss tilt is fixed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Repeatability/blob/aa2741995b0a2b4ba3bb19cae7609d0b5b480141/README.md#L3-L24"
   }
 }

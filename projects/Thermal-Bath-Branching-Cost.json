@@ -39,6 +39,12 @@
     "text": "Compares optimized thermal log dimension of order 1/ε with the order 1/ε² required by independent spins.",
     "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md#L44-L53"
   },
+  "summary": {
+    "question": "How large must a thermal reservoir be to cool a whole excited subspace?",
+    "answer": "For several excited levels, dimension grows polynomially in inverse error below the critical temperature and exponentially at that temperature. A qubit needs only logarithmic growth.",
+    "limits": "The system has fixed gaps and one ground level. An independent finite Gibbs bath interacts once through an energy-conserving unitary.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md#L3-L21"
+  },
   "map": [
     "map/physical-realization.json"
   ]

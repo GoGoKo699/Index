@@ -32,5 +32,11 @@
   "scope": {
     "text": "Compiles a scalar LCCSD energy estimate with volume-independent operator and source normalizations for a nonuniform discrete Poisson model.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Local-Correlation-Energy/blob/82520095f93e8420e279761ec06d95c7205d9f69/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "Can quantum estimation of a local correlation energy avoid normalization costs that grow with volume?",
+    "answer": "An explicit compiler bounds operator and source normalizations independently of volume while accounting for preparation and scalar readout.",
+    "limits": "The result concerns linearized coupled-cluster energy in a nonuniform discrete-Poisson model. End-to-end quantum advantage remains unproven.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Local-Correlation-Energy/blob/82520095f93e8420e279761ec06d95c7205d9f69/README.md#L3-L9"
   }
 }

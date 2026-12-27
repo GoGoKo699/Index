@@ -17,5 +17,11 @@
   "scope": {
     "text": "For long preparation times under independent depolarization, optimal phase sensitivity depends on the local repair strength even with arbitrary total-spin-preserving control.",
     "evidence": "https://github.com/GoGoKo699/Collective-Spin-Repair-Cost/blob/22131485a369c69ddc794f544ad52f6befc5826e/README.md#L3-L24"
+  },
+  "summary": {
+    "question": "How much local repair restores quadratic phase sensitivity under persistent depolarization?",
+    "answer": "The optimal quantum Fisher information scales as the sensor count plus the squared repair-to-noise ratio, capped at the squared sensor count.",
+    "limits": "Each repair term touches a fixed number of sensors. The law applies after at least log(N+2) decay times for N sensors.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Spin-Repair-Cost/blob/22131485a369c69ddc794f544ad52f6befc5826e/README.md#L3-L26"
   }
 }

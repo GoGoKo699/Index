@@ -26,5 +26,11 @@
   "joint_result": {
     "text": "Provides the logarithmically growing displacement-only baseline against the finite limit with cyclic phase noise.",
     "evidence": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md#L57-L59"
+  },
+  "summary": {
+    "question": "How do random displacements limit oscillator communication?",
+    "answer": "Ordinary and two-way-assisted capacities both equal the logarithm in bits of one plus the photon budget minus the noise histogram entropy, up to bounded error.",
+    "limits": "The kicks are independent and unobserved with fixed finite second moment. The inverse bin width is the square root of one plus the mean photon budget.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md#L3-L14"
   }
 }

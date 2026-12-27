@@ -65,11 +65,22 @@
     "text": "For the fixed positive wall at design error 1/8, even allowing stationary wall infidelity 1/(8n³) leaves the optimal mixing time cubic in chain length for bounded adjacent centered jumps.",
     "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md#L9-L25"
   },
+  "summary": {
+    "question": "Does the inverse Hamiltonian gap predict the mixing time for dissipative GHZ preparation?",
+    "answer": "For a prescribed positive domain wall, optimal worst-input mixing takes a factor of the chain length longer than the inverse gap at fixed accuracy.",
+    "limits": "The Hamiltonian stays fixed. Bounded adjacent jumps annihilate the target and no auxiliaries are allowed.",
+    "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md#L9-L19"
+  },
+  "routes": [
+    "routes/ghz-gap-and-mixing.json"
+  ],
+  "techniques": [
+    "methods/stationary-jump-balance.json"
+  ],
   "map": [
     "map/local-targets.json"
   ],
   "comparisons": [
-    "comparisons/positive-wall-mixing.json",
     "comparisons/positive-wall-mixing.json"
   ]
 }

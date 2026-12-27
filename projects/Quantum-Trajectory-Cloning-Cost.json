@@ -31,5 +31,11 @@
   "open_question": {
     "text": "Can a linear versus square-root copy separation be proved for reproducing two conditional trajectory outputs when the assignment of probabilities to labels is hidden versus known?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Trajectory-Cloning-Cost/blob/94798b20a91637dbbed6ddfb0b9d0dd92560040e/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "Can a processor reproduce two copies of a measured trajectory with the original outcome probabilities?",
+    "answer": "Repeated labels give an exact protocol costing one more expected source copy than the number of labels.",
+    "limits": "The labeled pure-state source has full support. The proposed separation between known and hidden probability assignments is unproved.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trajectory-Cloning-Cost/blob/94798b20a91637dbbed6ddfb0b9d0dd92560040e/README.md#L3-L9"
   }
 }

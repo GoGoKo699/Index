@@ -24,5 +24,11 @@
   "scope": {
     "text": "For a known common reward observable on quantum arms, separate spectral measurements and classical KL-UCB attain the optimal leading logarithmic regret even against joint quantum policies.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Bandit-Certification/blob/1c28f479d33cf56c1efa41918292bb77f6be271b/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can retaining quantum specimens reduce regret in a bandit with a known reward observable?",
+    "answer": "Separate spectral measurements and a classical bandit policy attain optimal leading logarithmic regret even against joint measurements on all stored specimens.",
+    "limits": "All arms share a known reward observable. A hidden improving reward among incompatible observables changes the certification problem.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bandit-Certification/blob/1c28f479d33cf56c1efa41918292bb77f6be271b/README.md#L3-L5"
   }
 }

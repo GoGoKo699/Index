@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "The photon model requires exactly eight photons in one stable window for the two linked triangles and supplies the mixed-loop observable.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Holonomy-Readout/blob/f7f0d9447ffc3bfa73019c588d8b916589523c86/README.md#L3-L18"
+  },
+  "summary": {
+    "question": "Can distant photon stations estimate relative loop axes without a common polarization frame?",
+    "answer": "The exact informative-window photon threshold equals the sum of the two loop lengths plus twice their bridge length.",
+    "limits": "Individual loop spectra are fixed and nondegenerate and each local frame stays stable within a window.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Holonomy-Readout/blob/f7f0d9447ffc3bfa73019c588d8b916589523c86/README.md#L3-L5"
   }
 }

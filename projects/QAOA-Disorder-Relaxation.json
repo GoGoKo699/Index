@@ -32,5 +32,11 @@
   "open_question": {
     "text": "What is the optimal global first-moment mixing upper bound for random standard QAOA layers on the weighted star?",
     "evidence": "https://github.com/GoGoKo699/QAOA-Disorder-Relaxation/blob/10ef1c77484cd30cbbcbf0ce4e3b59a77707f086/README.md#L35-L35"
+  },
+  "summary": {
+    "question": "Do equivalent QAOA control algebras imply similar random-circuit mixing times?",
+    "answer": "Independent uniform angles reproduce the group’s first moment in one round. Standard shared angles can remain far from that moment for every subquartic layer count.",
+    "limits": "The example uses a star with independent uniform edge weights between one and two and compares layer counts under different angle budgets.",
+    "evidence": "https://github.com/GoGoKo699/QAOA-Disorder-Relaxation/blob/10ef1c77484cd30cbbcbf0ce4e3b59a77707f086/README.md#L3-L14"
   }
 }

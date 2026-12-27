@@ -46,5 +46,11 @@
   "joint_result": {
     "text": "Finds the exact waiting-memory tradeoff for designed flags of a fixed encoder, including six transmitted qubits compressed to five qubits and a three-symbol record.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression/blob/ce6ab9f2d6e57967d8e6175a6cd6e7d3abad3417/README.md#L21-L25"
+  },
+  "summary": {
+    "question": "Can a quantum flag compress replacement locations for exact recovery?",
+    "answer": "Two flag qubits suffice where a classical flag needs five symbols. The syndrome selects the flag measurement.",
+    "limits": "The comparison uses one specified 18-qubit CSS code with 14 correlated replacement events.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression/blob/ce6ab9f2d6e57967d8e6175a6cd6e7d3abad3417/README.md#L3-L10"
   }
 }

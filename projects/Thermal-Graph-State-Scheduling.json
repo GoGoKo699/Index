@@ -27,6 +27,12 @@
     "text": "A classical emission order correlated with the preparation branch can reduce coherent memory from linear to logarithmic for one fixed mixed state on labeled outputs.",
     "evidence": "https://github.com/GoGoKo699/Thermal-Graph-State-Scheduling/blob/7f5b2ac5dc98a50b089081043dcf8b00f2a1d2c4/README.md#L3-L7"
   },
+  "summary": {
+    "question": "Can flexible emission order reduce coherent memory for thermal graph states?",
+    "answer": "On three-regular edge expanders, every fixed order needs linear memory. A schedule chosen from the preparation branch uses at most logarithmic memory.",
+    "limits": "The result holds in a specified temperature interval at fixed global trace error. Released qubits cannot be revisited and the full labeled state is scored.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Graph-State-Scheduling/blob/7f5b2ac5dc98a50b089081043dcf8b00f2a1d2c4/README.md#L3-L24"
+  },
   "map": [
     "map/physical-realization.json"
   ]

@@ -28,5 +28,11 @@
   "scope": {
     "text": "For three spin-half bosons on four sites, interactions enable parity-based chirality estimation beyond the passive four-mode precision bound.",
     "evidence": "https://github.com/GoGoKo699/Vacancy-Chirality-Readout/blob/6b22b2a06c0c8adc53d69765fa907ebb8a6d33ef/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can interactions improve chirality readout when detectors see only occupation parity?",
+    "answer": "Spin-independent motion and repulsion turn scalar spin chirality into parity statistics with better precision than any passive four-mode interferometer of the specified type.",
+    "limits": "The example uses three spin-half bosons and a vacancy on a four-site ring. Every prepared copy counts.",
+    "evidence": "https://github.com/GoGoKo699/Vacancy-Chirality-Readout/blob/6b22b2a06c0c8adc53d69765fa907ebb8a6d33ef/README.md#L3-L5"
   }
 }

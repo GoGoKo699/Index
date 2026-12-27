@@ -34,5 +34,11 @@
   "open_question": {
     "text": "For a battery with a thermal energy histogram, what control cost is necessary to extract the work whose presence is detected by the copy test?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/blob/840a6fbd360101fef8b9efdd2bc438e9390ffeb6/README.md#L58-L58"
+  },
+  "summary": {
+    "question": "How much coherence makes hidden extractable work hardest to detect?",
+    "answer": "Coherence across a thermal width of energy shells already matches the worst-case copy cost of unrestricted coherence.",
+    "limits": "The test uses independent copies of equal-gap spins with a known Gibbs excitation histogram and a fixed work-density gap.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/blob/840a6fbd360101fef8b9efdd2bc438e9390ffeb6/README.md#L3-L5"
   }
 }

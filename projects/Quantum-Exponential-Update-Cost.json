@@ -28,5 +28,11 @@
   "open_question": {
     "text": "For one normalized Esscher output at fixed tilt, accuracy and spectral scale, what collective copy count closes the gap between linear and quadratic dimension dependence?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Exponential-Update-Cost/blob/278710a6d746a1b1af0f5e43ed765ba0938999b6/README.md#L17-L25"
+  },
+  "summary": {
+    "question": "Can a weak exponential update of an unknown state require many specimens?",
+    "answer": "Even one updated output can require a copy count at least linear in dimension despite knowing the spectrum.",
+    "limits": "The states have eigenvalue ratio nine, the tilt is a known single-qubit operator and half-trace error is 0.001.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exponential-Update-Cost/blob/278710a6d746a1b1af0f5e43ed765ba0938999b6/README.md#L3-L13"
   }
 }

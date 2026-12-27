@@ -48,6 +48,15 @@
     "text": "For additive error 1/8 and success 2/3, the logarithm of the minimax shot count scales as u log u + Bρ³, so at ρ = B^(−1/4) even known rates require exponentially many shots in B^(1/4).",
     "evidence": "https://github.com/GoGoKo699/Logical-Error-Calibration-Threshold/blob/d5ef8ce7acfeaf32cdc97c4376fb112ad22bd39a/README.md#L9-L17"
   },
+  "summary": {
+    "question": "Does calibrating syndrome readout make logical failure easy to estimate?",
+    "answer": "At noise scale equal to the inverse fourth root of the row count, estimating majority failure still requires exponentially many shots in the fourth root of that count, even for known rates.",
+    "limits": "The Shor experiment compares rows up to distance three and limits true fault labels to at most 6u on the first row of u² sites.",
+    "evidence": "https://github.com/GoGoKo699/Logical-Error-Calibration-Threshold/blob/d5ef8ce7acfeaf32cdc97c4376fb112ad22bd39a/README.md#L7-L17"
+  },
+  "routes": [
+    "routes/logical-error-estimation.json"
+  ],
   "comparisons": [
     "comparisons/noisy-shor-comparisons.json"
   ]

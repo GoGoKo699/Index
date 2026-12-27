@@ -54,6 +54,18 @@
     "text": "Proves the cube-root span threshold with abstention and terminal return. For two thermal calls the width-one full record already beats the width-two sign benchmark.",
     "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/README.md#L34-L54"
   },
+  "summary": {
+    "question": "How much charge range lets streaming phase readout match a joint measurement?",
+    "answer": "The exact retained span equals the initial token span plus the word length minus one.",
+    "limits": "Independent uniform bits arrive in equatorial qubits with an aligned token and unknown phase. Every sign must be reported immediately and the entire word must be correct.",
+    "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/README.md#L3-L11"
+  },
+  "routes": [
+    "routes/returning-a-reference.json"
+  ],
+  "techniques": [
+    "methods/conclusive-charge-allocation.json"
+  ],
   "map": [
     "map/symmetry-information.json"
   ],

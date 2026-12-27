@@ -26,5 +26,11 @@
   "scope": {
     "text": "At fixed sufficiently low nonzero CCZ noise and sufficient fixed input budget, exact catalyst marginal return requires quantum width logarithmic in inverse output infidelity.",
     "evidence": "https://github.com/GoGoKo699/Catalytic-Magic-Memory/blob/6706209e5b56dcb5e48b4feb1ef335b4887acf62/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "How much quantum memory must a reusable CCZ factory retain as output error falls?",
+    "answer": "The minimum catalyst width grows logarithmically in inverse state infidelity.",
+    "limits": "A sufficiently clean depolarized CCZ source and a sufficiently large fixed input budget are assumed. The catalyst marginal returns exactly, with correlations allowed.",
+    "evidence": "https://github.com/GoGoKo699/Catalytic-Magic-Memory/blob/6706209e5b56dcb5e48b4feb1ef335b4887acf62/README.md#L3-L11"
   }
 }

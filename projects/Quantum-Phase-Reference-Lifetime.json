@@ -35,6 +35,12 @@
     "text": "With neutral quantum memory, a fixed chance of making at most k mistakes on n signs requires a number of charge levels of order √(n/(k+1)) times log(k+2) to the power 3/2, uniformly up to any fixed error fraction below one half.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/81135a0a7dd1d3ab8f8d5d6273c6c5ad1cd177af/README.md#L25-L34"
   },
+  "summary": {
+    "question": "Can memory with no phase of its own extend a finite phase reference’s lifetime?",
+    "answer": "With D consecutive charge levels, lifetime grows as D⁴ with classical records alone. Neutral quantum storage allows stretched exponential growth with exponent 2/3.",
+    "limits": "Each independent sign must be read before the next arrives at fixed per-answer error below one half. Operations respect phase rotations.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/81135a0a7dd1d3ab8f8d5d6273c6c5ad1cd177af/README.md#L3-L12"
+  },
   "map": [
     "map/symmetry-information.json"
   ]

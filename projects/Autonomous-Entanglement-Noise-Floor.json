@@ -33,6 +33,12 @@
     "text": "For two qubits with local dephasing and strict local-sum engineering, what is the globally optimal prefactor of the square-root stationary infidelity law?",
     "evidence": "https://github.com/GoGoKo699/Autonomous-Entanglement-Noise-Floor/blob/0f529102e171b5cd013c4ab23b429e540385adc1/README.md#L49-L59"
   },
+  "summary": {
+    "question": "When does weak nonlocal dissipation improve autonomous entanglement stabilization?",
+    "answer": "Local-sum jumps give a stationary error of order the square root of the noise ratio. Nonlocal amplitudes above its fourth root change that scaling.",
+    "limits": "The ratio compares additive noise with the engineered jump budget at fixed equal local dimension and positive jump variance on the maximally entangled target.",
+    "evidence": "https://github.com/GoGoKo699/Autonomous-Entanglement-Noise-Floor/blob/0f529102e171b5cd013c4ab23b429e540385adc1/README.md#L3-L36"
+  },
   "map": [
     "map/physical-realization.json"
   ]

@@ -19,5 +19,11 @@
   "open_question": {
     "text": "For an independent Boolean stream with unknown address probabilities bounded below by b, how does optimal sample cost depend on diamond error for one coherent oracle call?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Stream-Flattening/blob/178712d3bd71b21f9d46a18d17c1ca741a01cc90/README.md#L5-L13"
+  },
+  "summary": {
+    "question": "Can an uneven classical sample stream supply coherent quantum access?",
+    "answer": "A single pass implements a coherent query using samples of order the reciprocal of the probability floor times the reciprocal of the allowed error.",
+    "limits": "Independent Boolean examples have a known positive lower bound on address probabilities. Every later query needs fresh samples.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Stream-Flattening/blob/178712d3bd71b21f9d46a18d17c1ca741a01cc90/README.md#L3-L11"
   }
 }

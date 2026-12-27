@@ -30,5 +30,11 @@
   "scope": {
     "text": "Distinguishing opposite bond orderings on a Su–Schrieffer–Heeger chain by first loss has a deadline-dependent sample cost, including trials without clicks.",
     "evidence": "https://github.com/GoGoKo699/Dissipative-Topology-Readout/blob/54c7ca1c9b57f9d3692abfe478dfebcc9450400f/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "How many lossy quantum walks are needed to resolve a winding-number transition?",
+    "answer": "An inverse-square deadline in the bond difference reduces the required walker count to inverse-linear order. One late time window and two spatial bins suffice.",
+    "limits": "The calibrated chains have reversed bond order. Every start counts, including no-click trials, and click times alone cannot distinguish them.",
+    "evidence": "https://github.com/GoGoKo699/Dissipative-Topology-Readout/blob/54c7ca1c9b57f9d3692abfe478dfebcc9450400f/README.md#L3-L23"
   }
 }

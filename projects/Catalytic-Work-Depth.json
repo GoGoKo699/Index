@@ -30,5 +30,11 @@
   "scope": {
     "text": "For full discharge on a 2L-site ring with odd L, the optimal uniform catalyst budget is floor((L − 1)/(2d)) qubits per site for d nearest-neighbor layers.",
     "evidence": "https://github.com/GoGoKo699/Catalytic-Work-Depth/blob/7a1852e6045e02063c6fc183716ea70be0a84cfd/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How much catalyst memory can shorten a battery discharge circuit?",
+    "answer": "Subtract one from the odd half-length of the ring, divide by twice the allowed circuit depth and round down. This gives the minimum uniform catalyst qubits per site.",
+    "limits": "The half-length is odd. Antipodal pairs have thermal marginals, the catalyst returns exactly, and product-state preparation leaves the first discharge at native depth.",
+    "evidence": "https://github.com/GoGoKo699/Catalytic-Work-Depth/blob/7a1852e6045e02063c6fc183716ea70be0a84cfd/README.md#L3-L9"
   }
 }

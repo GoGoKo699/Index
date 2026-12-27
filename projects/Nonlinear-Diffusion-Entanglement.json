@@ -38,5 +38,11 @@
   "joint_result": {
     "text": "The oscillator analysis supplies conditional covariance estimates, exceptional-path bounds and finite-energy witnesses of surviving entanglement.",
     "evidence": "https://github.com/GoGoKo699/Nonlinear-Diffusion-Entanglement/blob/1c8959d56294ec4ecaefaa9a8ce33f2a10d7f4f4/README.md#L32-L36"
+  },
+  "summary": {
+    "question": "Can diffusion approach an entanglement-breaking channel without ever reaching one?",
+    "answer": "Quadratic stochastic motion allows exponentially close approach without exact entanglement loss. Independent position diffusion restores a finite threshold.",
+    "limits": "The model has one noncompact canonical degree of freedom and random-unitary dynamics.",
+    "evidence": "https://github.com/GoGoKo699/Nonlinear-Diffusion-Entanglement/blob/1c8959d56294ec4ecaefaa9a8ce33f2a10d7f4f4/README.md#L3-L11"
   }
 }

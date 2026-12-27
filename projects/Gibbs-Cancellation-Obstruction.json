@@ -51,5 +51,11 @@
   "joint_result": {
     "text": "For the five-qubit Gibbs example with global coherent control, certifies exact attractive preparation for inverse temperatures from 0 to 0.01 and excludes dissipative stationarity from 2.4 upward.",
     "evidence": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md#L11-L15"
+  },
+  "summary": {
+    "question": "Can overlapping local dissipators stabilize an interacting chain’s exact Gibbs state?",
+    "answer": "Even cancellation between adjacent terms cannot produce genuine dissipation that preserves the generic target.",
+    "limits": "The theorem concerns an open five-qubit chain at each fixed positive inverse temperature, with one-site or adjacent-pair terms.",
+    "evidence": "https://github.com/GoGoKo699/Gibbs-Cancellation-Obstruction/blob/64b9ca97b2a34bb8ba37130625e0a0d4ab088524/README.md#L3-L7"
   }
 }

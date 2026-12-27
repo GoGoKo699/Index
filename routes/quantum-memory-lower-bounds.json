@@ -1,0 +1,27 @@
+{
+  "question": "How can I lower-bound the quantum memory needed to process a stream?",
+  "aliases": [
+    "classical side information",
+    "coherent storage",
+    "lower bound on quantum memory",
+    "streaming quantum algorithms"
+  ],
+  "distinction": "Specify the observable or output and the allowed error. A lower bound on retained levels converts to qubits by taking a base-two logarithm.",
+  "cases": [
+    {
+      "project": "projects/Quantum-Delayed-Syndrome-Decoder.json",
+      "why": "In the odd repetition-block example with phase noise on the flags, exactly matching the optimal decoder takes all n flag qubits. One qubit keeps excess logical error within the phase-flip probability.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L13-L17"
+    },
+    {
+      "project": "projects/Schur-Sampling-Memory.json",
+      "why": "For total spin on two balanced batches of n qubits, tolerance w reduces the required number of coherent levels to order n/(w+1)², with a minimum of one.",
+      "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L3-L7"
+    },
+    {
+      "project": "projects/Quantum-Purification-Memory.json",
+      "why": "For purification from independent copies with a known full-rank spectrum and simple leading eigenvalue, even one level less than the output dimension increases the leading infidelity.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L3-L5"
+    }
+  ]
+}

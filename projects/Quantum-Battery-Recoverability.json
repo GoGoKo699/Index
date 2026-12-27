@@ -28,5 +28,11 @@
   "scope": {
     "text": "In the fixed-excitation interface with Ω = g√N and bounded κ/Ω, vanishing recovery error on the inverse-Ω time scale requires κn²/(NΩ) to vanish.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Battery-Recoverability/blob/dda67a41ffa79568ae38fe9f610cc1fc5a593be0/README.md#L5-L17"
+  },
+  "summary": {
+    "question": "How much excitation protects a quantum register during a gate powered by a lossy oscillator?",
+    "answer": "With fixed positive bare coupling and photon loss rate, the total excitation budget must grow faster than the register size to the four-thirds power. Resonant gates attain this scale.",
+    "limits": "Total excitation includes register and battery. The construction uses switchable spectator couplers and ideal terminal recovery.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Battery-Recoverability/blob/dda67a41ffa79568ae38fe9f610cc1fc5a593be0/README.md#L11-L24"
   }
 }

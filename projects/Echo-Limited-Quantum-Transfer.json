@@ -31,6 +31,12 @@
     "text": "What is the minimum perfect transfer time on a lossless dispersionless line when the peak population decay rate times the one-way flight time is below ln 2?",
     "evidence": "https://github.com/GoGoKo699/Echo-Limited-Quantum-Transfer/blob/8d3f865c6ec55a4b0a9b42c0f241138cb7b227fb/README.md#L3-L14"
   },
+  "summary": {
+    "question": "Can an echo enable perfect qubit transfer within five one-way flights?",
+    "answer": "Perfect transfer is possible exactly when the peak population decay rate times the flight time reaches at least the natural logarithm of two.",
+    "limits": "Both endpoints share the same rate cap on a lossless dispersionless line.",
+    "evidence": "https://github.com/GoGoKo699/Echo-Limited-Quantum-Transfer/blob/8d3f865c6ec55a4b0a9b42c0f241138cb7b227fb/README.md#L3-L10"
+  },
   "map": [
     "map/physical-realization.json"
   ]

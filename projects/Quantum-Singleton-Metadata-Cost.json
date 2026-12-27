@@ -62,6 +62,18 @@
     "text": "Ten decagon messages attain the ideal one-qubit optimum. At the noisy crossing no early instrument improves those fixed messages. The tested weak binary instruments also lose near both endpoints after message redesign.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/28378844fc8a9f0610f38a08dcc8c625bcb36cc2/README.md#L35-L56"
   },
+  "summary": {
+    "question": "Can a quantum flag reduce the cost of exact erasure correction at the Singleton boundary?",
+    "answer": "Exact recovery requires flag dimension equal to the number of possible location patterns. A smaller quantum flag cannot replace the full classical record.",
+    "limits": "An exact Singleton-saturating code suffers uniform unmarked replacements by maximally mixed states. Only the location set is available to the monitor.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/28378844fc8a9f0610f38a08dcc8c625bcb36cc2/README.md#L3-L30"
+  },
+  "routes": [
+    "routes/early-flag-readout.json"
+  ],
+  "techniques": [
+    "methods/residual-flag-instrument.json"
+  ],
   "map": [
     "map/quantum-access.json"
   ],

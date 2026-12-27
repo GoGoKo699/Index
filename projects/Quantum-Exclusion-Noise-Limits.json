@@ -30,5 +30,11 @@
   "scope": {
     "text": "For three pure qubit states whose Bloch triangle strictly encloses the origin, exact state exclusion against t corruptions requires and permits 3t + 1 specimens.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Exclusion-Noise-Limits/blob/159958a9ffbd48cf1be8eb4cf9bb2e3b8a12c767/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "How many imperfect preparations allow certain exclusion of one of three qubit states?",
+    "answer": "Exactly three times the number of allowed corruptions plus one preparation suffice and are necessary. Separate measurements attain the threshold.",
+    "limits": "The three distinct pure-state Bloch vectors form a triangle strictly containing the origin.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exclusion-Noise-Limits/blob/159958a9ffbd48cf1be8eb4cf9bb2e3b8a12c767/README.md#L3-L11"
   }
 }

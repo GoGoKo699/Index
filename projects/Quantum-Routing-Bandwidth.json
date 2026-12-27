@@ -26,5 +26,11 @@
   "scope": {
     "text": "In register exchange through a one-qubit bus with bounded pairwise contacts, occupied qubits can assist transfers without losing their payload.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Routing-Bandwidth/blob/03435de579e4a051907775300a486e1c39b317fd/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Do initialized helpers speed up register exchange through a one-qubit bus?",
+    "answer": "Clean reusable helpers improve optimal exact transfer time over equally many unknown occupied helpers by a factor of order the square root of one plus the helper count per module.",
+    "limits": "Each pairwise bus contact has bounded strength, simultaneous contacts are allowed, and internal operations take no charged time.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Routing-Bandwidth/blob/03435de579e4a051907775300a486e1c39b317fd/README.md#L3-L21"
   }
 }

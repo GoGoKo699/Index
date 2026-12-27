@@ -37,6 +37,12 @@
     "text": "For each fixed finite deformation r above one and erasure probability strictly between zero and one, two-way capacity per block remains positive and uniformly bounded.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Group-Memory-Laws/blob/0d585db681ebc66fe0f2c7acb75f0c636869beef/README.md#L7-L27"
   },
+  "summary": {
+    "question": "Does a deformed spin symmetry allow quantum capacity to grow with chain length under physical erasure?",
+    "answer": "Capacity stays bounded independently of length even though the symmetry changes the spatial profile of local spin memory.",
+    "limits": "The open spin-half chain undergoes full symmetry projection at fixed finite real deformation, then independent erasures at a fixed positive rate.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Group-Memory-Laws/blob/0d585db681ebc66fe0f2c7acb75f0c636869beef/README.md#L3-L11"
+  },
   "map": [
     "map/symmetry-information.json"
   ]

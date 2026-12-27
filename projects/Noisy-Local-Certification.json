@@ -37,5 +37,11 @@
   ],
   "referenced_by": [
     "projects/Quantum-Shallow-Circuit-Certification.json"
-  ]
+  ],
+  "summary": {
+    "question": "How many copies identify a known random pure state with noisy local detectors?",
+    "answer": "Distinguishing a typical target from the maximally mixed state already requires exponentially many copies, even with adaptive bases and unlimited classical computation.",
+    "limits": "Each qubit gives one local report with fixed independent flip probability strictly between zero and one half.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Local-Certification/blob/f6854c29402fd0385f2e578a40ddd6d86c996a06/README.md#L3-L7"
+  }
 }

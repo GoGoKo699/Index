@@ -28,5 +28,14 @@
   "scope": {
     "text": "With unknown dephasing, two thermal contact durations can recover a coherent advantage exceeding a factor of 2.08 in information over classical feedback.",
     "evidence": "https://github.com/GoGoKo699/Coherence-Calibration-Thermometry/blob/21c2e6493d019956477f5270a6cf9da24dfdab13/README.md#L3-L5"
-  }
+  },
+  "summary": {
+    "question": "Can a thermometer recover a coherent feedback advantage without separate dephasing calibration?",
+    "answer": "Two contact durations can self-calibrate. A finite experiment exceeds the best classical feedback information by a factor above 2.08.",
+    "limits": "At a single duration energy readout is optimal. The advantage disappears when only exposure time counts and arbitrarily short contacts and free resets are allowed.",
+    "evidence": "https://github.com/GoGoKo699/Coherence-Calibration-Thermometry/blob/21c2e6493d019956477f5270a6cf9da24dfdab13/README.md#L3-L13"
+  },
+  "routes": [
+    "routes/measurement-and-feedback.json"
+  ]
 }

@@ -30,5 +30,11 @@
   "scope": {
     "text": "For a vacuum-start linear resonator at fixed photon budget, an intermediate residual cap yields 16 times the leading short-time contrast of exact reset.",
     "evidence": "https://github.com/GoGoKo699/Dispersive-Readout-Reset-Frontier/blob/cb7a850611b618359ab78347cbdeda2fae592953/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How much readout contrast can be gained by relaxing dispersive resonator reset?",
+    "answer": "At short times an intermediate residual-photon cap gives sixteen times the leading exact-reset contrast. A loose cap gives about 40.49 times as much.",
+    "limits": "A linear resonator starts in vacuum. The receiver measures the entire drive window at the same duration and incident photon budget.",
+    "evidence": "https://github.com/GoGoKo699/Dispersive-Readout-Reset-Frontier/blob/cb7a850611b618359ab78347cbdeda2fae592953/README.md#L3-L11"
   }
 }

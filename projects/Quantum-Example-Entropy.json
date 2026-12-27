@@ -23,5 +23,11 @@
   "scope": {
     "text": "Scope",
     "evidence": "https://github.com/GoGoKo699/Quantum-Example-Entropy/blob/d1077fac179d33972a63f57d60d54b822721b328/README.md#L91-L95"
+  },
+  "summary": {
+    "question": "When can classical examples reproduce noisy quantum examples?",
+    "answer": "A quantum simulator uses the same number of classical samples, with error bounded by conditional label collisions and repeated inputs.",
+    "limits": "Noisy labels are drawn once per input and remain fixed across all copies. The simulator can process its samples coherently.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Example-Entropy/blob/d1077fac179d33972a63f57d60d54b822721b328/README.md#L3-L27"
   }
 }

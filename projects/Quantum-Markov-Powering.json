@@ -25,5 +25,11 @@
   "scope": {
     "text": "An explicit chain mixes classically in two steps but costs more to implement as a clean quantum transition after squaring.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Markov-Powering/blob/b05b36d051ddc6406886f35640d177ed75d55fcc/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Does complete classical mixing after two steps ensure cheap coherent access to the squared chain?",
+    "answer": "A full-support family uses one evaluation per clean step but needs square-root order in the injection domain size for the squared transition.",
+    "limits": "The construction uses a hidden injection with fourth-power codomain size and fixed error 0.001.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Markov-Powering/blob/b05b36d051ddc6406886f35640d177ed75d55fcc/README.md#L3-L12"
   }
 }

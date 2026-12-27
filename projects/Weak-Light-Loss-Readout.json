@@ -39,6 +39,12 @@
     "text": "At equal fixed transmission, a correlated tag with logarithmically many auxiliary photons recovers the leading heralded precision, with sharp logarithmic coefficient 2/log(1/(1−η)).",
     "evidence": "https://github.com/GoGoKo699/Weak-Light-Loss-Readout/blob/ea67afb614cf2557527b6f8ad52ebeeb291e98f0/README.md#L16-L18"
   },
+  "summary": {
+    "question": "Can a lossy optical reference still reveal the phase of an unheralded photon?",
+    "answer": "With one reference mode per station, only full survival contributes at leading order. A dual-rail tag can recover information from partial loss.",
+    "limits": "The stations act locally within photon-number sectors and exchange classical records. Fisher information counts vacuum and loss trials in the faint-source limit.",
+    "evidence": "https://github.com/GoGoKo699/Weak-Light-Loss-Readout/blob/ea67afb614cf2557527b6f8ad52ebeeb291e98f0/README.md#L3-L13"
+  },
   "map": [
     "map/quantum-access.json"
   ]

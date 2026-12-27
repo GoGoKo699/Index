@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "For the three-site ring with jitter amplitude ε, the mean first-return crossover occurs at a probe cap of order 1/(p ε²).",
     "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Clock-Correlations/blob/a57411f7b8843a0de096ce9268237bb706c6ba3e/README.md#L7-L18"
+  },
+  "summary": {
+    "question": "Can changing only the order of probe intervals alter quantum return times?",
+    "answer": "Independent jitter gives mean first return in three probes. Alternating the same intervals preserves a dark mode and gives two.",
+    "limits": "The example uses a three-site ring with two equally likely intervals.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Clock-Correlations/blob/a57411f7b8843a0de096ce9268237bb706c6ba3e/README.md#L3-L10"
   }
 }

@@ -22,5 +22,11 @@
   "open_question": {
     "text": "At fixed error, how many logical qubits can be stored optimally at intermediate times under unobserved adjacent random swaps on a path?",
     "evidence": "https://github.com/GoGoKo699/Diffusive-Quantum-Storage/blob/f6feda65d8ffc4a6e5c3ebcbd73698a74102e6ce/README.md#L15-L24"
+  },
+  "summary": {
+    "question": "How much quantum information can survive random exchanges along a chain?",
+    "answer": "A deterministic code stores at least a constant times the chain length divided by one plus the square root of swap rate times duration, up to an additive constant.",
+    "limits": "Independent swap clocks act on adjacent spins without an accessible record. This is a one-use lower bound at fixed half-diamond error below one eighth.",
+    "evidence": "https://github.com/GoGoKo699/Diffusive-Quantum-Storage/blob/f6feda65d8ffc4a6e5c3ebcbd73698a74102e6ce/README.md#L3-L13"
   }
 }

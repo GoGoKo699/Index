@@ -31,5 +31,14 @@
   "open_question": {
     "text": "For noncommuting signals with a randomly switching, temporally correlated source bit, how large is the gain in optimal mean work from doubling coherent memory dimension?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L5-L21"
-  }
+  },
+  "summary": {
+    "question": "How much memory extracts all the work available from a correlated qubit stream?",
+    "answer": "No finite quantum register suffices. Adding one qubit strictly raises the best long-run mean work even with arbitrarily large finite classical records.",
+    "limits": "A hidden bit switches randomly with nonzero temporal correlation and emits one of two noncommuting qubit states.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L3-L7"
+  },
+  "routes": [
+    "routes/memory-and-work.json"
+  ]
 }

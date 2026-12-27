@@ -34,5 +34,11 @@
   "open_question": {
     "text": "For the promised unital channel pair in dimension 3n, how many calls achieve constant confidence when both bases are arbitrary, fixed and unknown?",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "When can unknown-basis channels first be distinguished by whether they break entanglement?",
+    "answer": "In an explicit family the first positive worst-case advantage appears at exactly four thirds of the channel dimension in calls. It remains exponentially small there.",
+    "limits": "The unknown bases are fixed across calls. Adaptive tests with arbitrary quantum memory are allowed, and constant-confidence testing needs more queries.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md#L3-L11"
   }
 }

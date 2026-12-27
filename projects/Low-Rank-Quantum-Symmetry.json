@@ -28,5 +28,11 @@
   "scope": {
     "text": "Recovers a mixed state’s exact conjugation-symmetry subgroup from copies given a rank bound, a controlled finite abelian group action and a trace-distance gap.",
     "evidence": "https://github.com/GoGoKo699/Low-Rank-Quantum-Symmetry/blob/9b3e644fce290fbf4ba88eb619887e8f09c0ce84/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can independent copies reveal every symmetry of a low-rank mixed state?",
+    "answer": "A quantum algorithm recovers generators of the exact symmetry subgroup with probability at least two thirds without knowing the eigenvalues.",
+    "limits": "The finite abelian group action is known, rank is bounded and every nonsymmetry moves the state by a promised trace-distance gap.",
+    "evidence": "https://github.com/GoGoKo699/Low-Rank-Quantum-Symmetry/blob/9b3e644fce290fbf4ba88eb619887e8f09c0ce84/README.md#L3-L5"
   }
 }

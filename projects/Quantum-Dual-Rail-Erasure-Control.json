@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "Determines the optimal pulse for state-independent erasure and its deadline-dependent worst-case survival, including the single-sensor application.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Dual-Rail-Erasure-Control/blob/078ff88a6e0d7bcf7eab875ffc9e18ae0d9aa640/README.md#L3-L18"
+  },
+  "summary": {
+    "question": "How quickly can a bounded coupling turn unequal rail loss into a state-independent erasure?",
+    "answer": "A constant resonant pulse is optimal at every deadline. Exact coherent correction requires coupling above a quarter of the decay-rate difference.",
+    "limits": "The two excitation decay rates are fixed. An orthogonal vacuum flags loss.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Dual-Rail-Erasure-Control/blob/078ff88a6e0d7bcf7eab875ffc9e18ae0d9aa640/README.md#L3-L14"
   }
 }

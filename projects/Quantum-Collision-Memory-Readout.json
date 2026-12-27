@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "Recovers the channel of a retained bath at fixed accuracy and confidence with order 1/p² blocks when each transfer probability is at least p.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout/blob/960dc14e9963d6eda8665358ebe3648c584e96a6/README.md#L23-L27"
+  },
+  "summary": {
+    "question": "Can two uncalibrated collisions identify an inaccessible qubit’s channel?",
+    "answer": "An intermediate Pauli measurement sometimes prepares a known bath input. A randomized probe reset and second readout eliminate both unknown exchange strengths from the estimator.",
+    "limits": "The bath qubit starts maximally mixed in each block. Trusted probe preparations and Pauli measurements are available.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout/blob/960dc14e9963d6eda8665358ebe3648c584e96a6/README.md#L3-L5"
   }
 }

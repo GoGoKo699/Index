@@ -32,5 +32,11 @@
   "open_question": {
     "text": "What is the exact regularized success base for the ternary example of collective input-blind extraction?",
     "evidence": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction/blob/52c67f36620656e1874d0c88e9be3cbadbda59a9/README.md#L61-L63"
+  },
+  "summary": {
+    "question": "Can screening several environment records together make a public output independent of its input more often?",
+    "answer": "Joint screening of two or three records can strictly improve success even for a classical record with only three labels.",
+    "limits": "The helper tests only the exposed records of independent channel uses. The accepted public subchannel must be an exact replacement.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction/blob/52c67f36620656e1874d0c88e9be3cbadbda59a9/README.md#L3-L13"
   }
 }

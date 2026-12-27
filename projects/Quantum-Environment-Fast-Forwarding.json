@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "The coherent field obeys the same hierarchy using a dark-port measurement for two reflections and a modified leaf coupling for three.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Environment-Fast-Forwarding/blob/60ca3029ce64f8d7d9d7b4fe2c081c33d3e82158/README.md#L5-L7"
+  },
+  "summary": {
+    "question": "Can simulating the emitted quantum field cost fewer queries than following the full dynamics?",
+    "answer": "Discarding the system permits square-root query cost for one unitary jump. A noncommuting observer can restore linear cost.",
+    "limits": "The specified vacuum dilation has zero Hamiltonian and phase-referenced controlled oracle access.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Environment-Fast-Forwarding/blob/60ca3029ce64f8d7d9d7b4fe2c081c33d3e82158/README.md#L3-L5"
   }
 }

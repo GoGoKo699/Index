@@ -47,6 +47,12 @@
     "text": "Uses the Bell-path construction to estimate global magic-product fidelity with one layer of neighboring CNOTs and terminal measurements.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md#L7-L18"
   },
+  "summary": {
+    "question": "Can deeper local gates reduce noisy readout cost for magic-state batch fidelity?",
+    "answer": "Detector cost falls from order n log n at depth one to linear in n at logarithmic depth.",
+    "limits": "The line has ideal gates, clean auxiliaries, bounded batch count and independent terminal flips at fixed rate below one half.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md#L3-L5"
+  },
   "map": [
     "map/collective-processing.json"
   ]

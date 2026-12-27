@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "An explicit qutrit improves precision by 5.326% over the optimal qubit at matched rate and budgets.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits/blob/09bda3c1e999cde0f9785e5f76230bfecaa8a005/README.md#L60-L62"
+  },
+  "summary": {
+    "question": "What reset bias is needed for a precise quantum clock?",
+    "answer": "The minimum reset affinity grows logarithmically in desired precision. The construction ticks more slowly as precision increases at fixed forward jump rate.",
+    "limits": "The finite clock uses a time-independent Hamiltonian and a forward and reverse jump pair that resets the full clockwork.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits/blob/09bda3c1e999cde0f9785e5f76230bfecaa8a005/README.md#L7-L40"
   }
 }

@@ -32,5 +32,11 @@
   "scope": {
     "text": "For a driven dephasing source, one-bit displaced counting attains the leading tracking limit while adaptive homodyne detection retains a logarithmic error penalty.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Observer-Redundancy/blob/c526b4eeca1364678f8ccaeacf4c54ea2676955c/README.md#L3-L3"
+  },
+  "summary": {
+    "question": "Can independent observers track a fluctuating qubit with only one bit of receiver memory?",
+    "answer": "A one-bit displaced-counting receiver attains the leading quantum limit. Even adaptive homodyne detection pays a logarithmic error penalty.",
+    "limits": "Each observer sees its own fixed fraction of the driven dephasing output and predicts a terminal Z measurement without source feedback.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Observer-Redundancy/blob/c526b4eeca1364678f8ccaeacf4c54ea2676955c/README.md#L3-L12"
   }
 }

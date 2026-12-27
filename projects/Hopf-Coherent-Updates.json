@@ -64,6 +64,15 @@
     "projects/Borrowed-Qubit-State-Preparation.json",
     "projects/Hopf-Frame-Compilation.json"
   ],
+  "summary": {
+    "question": "How many objective calls does a quantum model need after a gradient step?",
+    "answer": "For one future input, creating a quantum program takes constant calls while a classical file costs order n calls.",
+    "limits": "The known real Hopf tree has n qubits and the updated angles are unavailable. Continued training poses a different task.",
+    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L3-L9"
+  },
+  "techniques": [
+    "methods/hopf-tree-coordinates.json"
+  ],
   "map": [
     "map/causal-cuts.json"
   ]

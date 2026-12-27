@@ -12,5 +12,11 @@
   "scope": {
     "text": "Scope and resources",
     "evidence": "https://github.com/GoGoKo699/BB84-Basis-Information/blob/5ef6cc9fc14112d2465ddf16c82be465de5d700e/README.md#L82-L88"
+  },
+  "summary": {
+    "question": "How much random basis choice suffices for the BB84 encoding model?",
+    "answer": "A restricted distribution of bases can retain the independent-basis security guarantee asymptotically.",
+    "limits": "The model uses uniform input strings and delayed basis announcements to separated recipients.",
+    "evidence": "https://github.com/GoGoKo699/BB84-Basis-Information/blob/5ef6cc9fc14112d2465ddf16c82be465de5d700e/README.md#L3-L5"
   }
 }

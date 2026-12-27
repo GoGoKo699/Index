@@ -42,5 +42,14 @@
       "text": "Adapts the covariance diagonalization and Gaussian entropy bound from a discrete carrier train to a continuous photon-count process. Entropy flow and capacity loss have different units.",
       "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/7069e0bbff0098487df4a2c897ac3d0ca185c0b1/references/RELATED_WORK.md#L9-L13"
     }
+  ],
+  "summary": {
+    "question": "Does a laser spectrum determine the rate of quantum entropy emission?",
+    "answer": "Two beams with identical Lorentzian spectra and direct photon-count statistics can have parametrically different entropy rates.",
+    "limits": "Each beam is a constant-flux mixture of coherent states with random phase. Duration tends to infinity before the flux or coherence limit.",
+    "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/7069e0bbff0098487df4a2c897ac3d0ca185c0b1/README.md#L3-L9"
+  },
+  "techniques": [
+    "methods/gaussian-covariance-bound.json"
   ]
 }

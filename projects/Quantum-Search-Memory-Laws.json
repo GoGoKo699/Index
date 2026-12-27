@@ -26,5 +26,11 @@
   "scope": {
     "text": "For at most one mark and a hidden switching oracle, the model distinguishes elapsed slots from paid calls because idling advances the fault process.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Search-Memory-Laws/blob/cb9cffdffbdf18bf6e2c75ff52236a09e4557c34/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How does switching speed affect search with an intermittently available oracle?",
+    "answer": "Calls scale as the square root of the address count plus that count times the smaller of switch and stay probabilities. Elapsed time adds an inverse switching cost.",
+    "limits": "The stationary oracle is unavailable half the time. Idle slots advance the hidden process and at most one address is marked.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Search-Memory-Laws/blob/cb9cffdffbdf18bf6e2c75ff52236a09e4557c34/README.md#L3-L10"
   }
 }

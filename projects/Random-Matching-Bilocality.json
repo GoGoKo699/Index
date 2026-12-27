@@ -31,5 +31,11 @@
   "scope": {
     "text": "Randomly pairing buffered links yields a finite-sample entanglement-swapping test against correlated source schedules when endpoint settings are fresh and records isolated.",
     "evidence": "https://github.com/GoGoKo699/Random-Matching-Bilocality/blob/09ef2bcd0227799369180f8c641e93cad0419c04/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "Can an entanglement-swapping test tolerate correlated source schedules?",
+    "answer": "A fixed pairing admits classical reproduction of the pooled two-setting data. Randomly pairing stored links instead gives a finite-sample test against correlated schedules.",
+    "limits": "Endpoints use fresh settings and seal records before learning the pairing. The relay has no access to those settings or outcomes.",
+    "evidence": "https://github.com/GoGoKo699/Random-Matching-Bilocality/blob/09ef2bcd0227799369180f8c641e93cad0419c04/README.md#L3-L12"
   }
 }

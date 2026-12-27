@@ -29,5 +29,11 @@
   "scope": {
     "text": "Under real signed permutations of the magnetic basis on m fully used qubits, every transverse spin generator needs at least 2^(m − 1) Pauli terms and one term of full weight.",
     "evidence": "https://github.com/GoGoKo699/Compact-Spin-Pauli-Locality/blob/4b023c44c217eedbd1d7aad667b0c49fe5a55ee9/README.md#L5-L9"
+  },
+  "summary": {
+    "question": "Can compact spin encodings reduce the Pauli weight of transverse generators?",
+    "answer": "At small fixed error the reflected Gray encoding reduces the first transverse axis to square-root weight in the qubit count, but the second still requires full weight.",
+    "limits": "The spin occupies every basis state. The comparison uses normalized generators and operator-norm error.",
+    "evidence": "https://github.com/GoGoKo699/Compact-Spin-Pauli-Locality/blob/4b023c44c217eedbd1d7aad667b0c49fe5a55ee9/README.md#L3-L12"
   }
 }

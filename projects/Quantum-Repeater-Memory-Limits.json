@@ -39,6 +39,12 @@
     "text": "For depolarizing memory lifetime growing linearly with chain length, where is the transition out of exponential rate suppression across all allowed repeater scheduling policies?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/48fe22c5604c03384e44bf8a3889496c163e7931/README.md#L73-L83"
   },
+  "summary": {
+    "question": "Can a repeater chain maintain a constant rate with noisy memories?",
+    "answer": "Using segments from the preceding slot achieves a positive constant rate. Schedules with only sublinearly many reversals of link birth times have exponentially small rate.",
+    "limits": "Each edge succeeds half the time. Memory lifetime in slots is 80% of the edge count, with ideal endpoints and no intermediate purification.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Memory-Limits/blob/48fe22c5604c03384e44bf8a3889496c163e7931/README.md#L3-L7"
+  },
   "map": [
     "map/composition-reuse.json"
   ]

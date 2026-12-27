@@ -56,6 +56,15 @@
     "text": "Bounds the total jump rate using stationary infidelity. The separate Gibbs example uses a pure-target bound to certify a half-trace-distance floor above 0.00002978 at inverse temperature 4.",
     "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/aa27e1b87f0e1a42a650b1f28f217242dec95a1b/README.md#L45-L53"
   },
+  "summary": {
+    "question": "Can local reservoirs stabilize a pure state with unrestricted coherent control?",
+    "answer": "Exact stabilization is possible precisely when some allowed marginal has a zero eigenvalue. Otherwise the optimal infidelity lies between half the smallest local eigenvalue and that eigenvalue.",
+    "limits": "The generator is time independent, uses no auxiliary systems and must have a unique globally attractive stationary state.",
+    "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/aa27e1b87f0e1a42a650b1f28f217242dec95a1b/README.md#L3-L25"
+  },
+  "techniques": [
+    "methods/stationary-jump-balance.json"
+  ],
   "map": [
     "map/local-targets.json"
   ],

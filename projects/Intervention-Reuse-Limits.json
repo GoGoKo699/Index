@@ -25,5 +25,11 @@
   "scope": {
     "text": "For two interacting equilibrium switches under rapid control, retaining the leading hidden lag needs three Markov states and preserving equilibrium structure at finer accuracy needs four.",
     "evidence": "https://github.com/GoGoKo699/Intervention-Reuse-Limits/blob/248fc750096a6cf07b2d8fd1cdaa1390a0063d51/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "How many states must a kinetic model retain when the applied field alternates?",
+    "answer": "Rapid control makes a third state necessary to capture the leading hidden lag. Preserving equilibrium structure at finer accuracy requires a fourth.",
+    "limits": "The model describes two interacting equilibrium switches using positive Markov dynamics.",
+    "evidence": "https://github.com/GoGoKo699/Intervention-Reuse-Limits/blob/248fc750096a6cf07b2d8fd1cdaa1390a0063d51/README.md#L3-L13"
   }
 }

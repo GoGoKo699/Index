@@ -36,5 +36,11 @@
       "project": "projects/Hopf-QBP.json",
       "evidence": "https://github.com/GoGoKo699/Quantum-Backpropagation-Frames/blob/33dfa7099b111c76b13244c061e570cc3c8ef774/README.md#L28-L28"
     }
-  ]
+  ],
+  "summary": {
+    "question": "How many outcomes suffice for a minimum-variance measurement of a full quantum gradient?",
+    "answer": "For tangent rank r, a measurement with at most 2r plus one outcomes attains the least worst-case sum of coordinate variances.",
+    "limits": "The known real tangent matrix has equal nonzero singular values. The decoder is unbiased for every real unit response with reference interference.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Backpropagation-Frames/blob/33dfa7099b111c76b13244c061e570cc3c8ef774/README.md#L46-L69"
+  }
 }

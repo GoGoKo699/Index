@@ -41,6 +41,12 @@
     "text": "Shows that a parity measurement with continuous Haar readout on pairs strictly exceeds one quarter for sufficiently small positive second eigenvalue.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/blob/6e620aadee453168c43dd0a1ad901f8753d01a4f/README.md#L37-L43"
   },
+  "summary": {
+    "question": "How many copies must a fixed readout process jointly to retain sensitivity without knowing the eigenbasis?",
+    "answer": "Two copies attain a sharp uniform quarter of quantum Fisher information for rank-two states. No fixed finite block suffices for full-rank qutrits.",
+    "limits": "The rank-two result allows unknown moving support in ambient dimension at least three, without a lower eigenvalue bound.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/blob/6e620aadee453168c43dd0a1ad901f8753d01a4f/README.md#L3-L13"
+  },
   "map": [
     "map/fixed-readouts.json"
   ]

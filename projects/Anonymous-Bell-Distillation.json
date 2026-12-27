@@ -62,6 +62,18 @@
     "text": "For unencoded noisy Bell pairs, a rare exact address beats balanced bins of one address. With a clean zero per five travellers instead, protocols give constant yield at 45% fixed positions and linear yield at 49%.",
     "evidence": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/fb60ab2ff88f561eb95f4ec44ede81bc4bd73406/README.md#L7-L23"
   },
+  "summary": {
+    "question": "Can two laboratories distill entanglement after losing the pairing labels?",
+    "answer": "With a 25% phase-flip probability and no replacements, large batches yield about 0.374454 ebits per batch.",
+    "limits": "Bob's qubits are independently permuted between batches. The yield uses many batches and changes under additional replacement noise.",
+    "evidence": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/fb60ab2ff88f561eb95f4ec44ede81bc4bd73406/README.md#L3-L5"
+  },
+  "routes": [
+    "routes/lost-pair-labels.json"
+  ],
+  "techniques": [
+    "methods/anonymous-entanglement-bound.json"
+  ],
   "map": [
     "map/symmetry-information.json"
   ],

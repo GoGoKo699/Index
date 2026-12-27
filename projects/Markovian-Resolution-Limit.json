@@ -39,5 +39,11 @@
   "joint_result": {
     "text": "With fixed coupling, cell duration h and n cells, proves worst-case squared risk of order 1/(h²(n + m²)) with at most m interior contacts and at most n − 1 contacts overall.",
     "evidence": "https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/70752f3c606d7acc63ce8a83a3a3ad9a0099b8c4/README.md#L88-L88"
+  },
+  "summary": {
+    "question": "How many interventions distinguish Markovian noise from bounded microscopic dynamics?",
+    "answer": "A constant distinguishing advantage needs a number of contacts of order the squared ratio of the microscopic interaction bound to the intrinsic loss rate.",
+    "limits": "The centered dissipator has no Hamiltonian term. The observation time is one inverse loss rate.",
+    "evidence": "https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/70752f3c606d7acc63ce8a83a3a3ad9a0099b8c4/README.md#L3-L22"
   }
 }

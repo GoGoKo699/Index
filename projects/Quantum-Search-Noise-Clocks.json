@@ -37,5 +37,11 @@
   "joint_result": {
     "text": "At clock parameters α = 3 and β = 4, the joint analysis gives an optimal cost of order N^(27/40) for the specified two bank sizes.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks/blob/a7e2a443458389233f3b7be96e39ec584886a75d/README.md#L41-L41"
+  },
+  "summary": {
+    "question": "How does the timing of flagged dephasing affect quantum search?",
+    "answer": "The optimal call order is the address count times the mean event gap divided by the expected squared gap capped at the address count.",
+    "limits": "The stationary renewal clock has finite mean gap and hazard at least a positive constant divided by one plus age. Protected memory is available.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks/blob/a7e2a443458389233f3b7be96e39ec584886a75d/README.md#L3-L21"
   }
 }

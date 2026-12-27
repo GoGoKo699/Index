@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "Near resonance on the four-by-four torus, detuning ε and repeats give a fixed-confidence deadline of order q/(p + ε²), versus order q for independent waits with the same marginals.",
     "evidence": "https://github.com/GoGoKo699/Quantum-First-Detection-Cadence/blob/eb6571c7d9d23aceec3bbcd0931f648e38697a76/README.md#L17-L17"
+  },
+  "summary": {
+    "question": "Can changing the detection cadence speed up finding a quantum walker?",
+    "answer": "Waiting to resolve split energies reduces the deadline from inverse squared anisotropy to inverse anisotropy.",
+    "limits": "Four ideal site detectors occupy one plaquette on a fixed even square torus at fixed confidence and weak anisotropy.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-First-Detection-Cadence/blob/eb6571c7d9d23aceec3bbcd0931f648e38697a76/README.md#L3-L5"
   }
 }

@@ -43,5 +43,11 @@
   "joint_result": {
     "text": "The reduced-system threshold supplies the reflection-word geometry and branching parity construction.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Dephasing-Threshold/blob/ffb22dac2dd43df5160206134a6806a2ad58f20d/README.md#L30-L34"
+  },
+  "summary": {
+    "question": "How does the number of binary dephasing processes affect quantum simulation cost?",
+    "answer": "One reflection takes constant queries, two admit square-root growth in time and three can force linear growth.",
+    "limits": "The total jump rate and channel error are fixed. Simulation must preserve correlations with arbitrary references.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Dephasing-Threshold/blob/ffb22dac2dd43df5160206134a6806a2ad58f20d/README.md#L3-L14"
   }
 }

@@ -31,5 +31,11 @@
   "scope": {
     "text": "At nonzero filling in a nearest-neighbor free-fermion chain, coherently mixing nearby detector modes reduces the shots needed to resolve an onsite phase pulse.",
     "evidence": "https://github.com/GoGoKo699/Ballistic-Front-Phase-Witness/blob/0f335616ba508cd7d632e9894234af44a77e2afa/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can coherent detection reduce the shots needed to see a phase pulse at a ballistic front?",
+    "answer": "At fixed positive filling, mixing detector modes reduces the shot order from linear in propagation time to its two-thirds power. In vacuum both scale as its cube root.",
+    "limits": "This comparison uses a free-fermion chain, a fixed local excess occupation and pulse and detector widths on the front scale.",
+    "evidence": "https://github.com/GoGoKo699/Ballistic-Front-Phase-Witness/blob/0f335616ba508cd7d632e9894234af44a77e2afa/README.md#L3-L18"
   }
 }

@@ -49,6 +49,12 @@
     "text": "Obtains the distinct exact-return success probability 2/(1 + λ) from an extra extraction branch, with λ = (d + M − 1)/M.",
     "evidence": "https://github.com/GoGoKo699/Canonical-Purification-Cost/blob/fd3a10b4616f1f904618ec3c0cecf487c3d0ba5e/README.md#L51-L53"
   },
+  "summary": {
+    "question": "How many copies are needed to prepare a canonical purification when the spectrum is known?",
+    "answer": "The optimal total copy count scales as the square root of the signal dimension at fixed nontrivial fidelity and success probability.",
+    "limits": "Independent copies of a rank-two state and its complex conjugate are available. The state equally mixes a known reference and an unknown orthogonal vector.",
+    "evidence": "https://github.com/GoGoKo699/Canonical-Purification-Cost/blob/fd3a10b4616f1f904618ec3c0cecf487c3d0ba5e/README.md#L3-L17"
+  },
   "map": [
     "map/operator-encodings.json"
   ]

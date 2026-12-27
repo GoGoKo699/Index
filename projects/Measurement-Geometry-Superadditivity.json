@@ -28,5 +28,14 @@
   },
   "referenced_by": [
     "projects/Quantum-Monitoring-Thresholds.json"
+  ],
+  "summary": {
+    "question": "Can collective coding transmit quantum information when every single-qubit input has nonpositive coherent information?",
+    "answer": "Yes. A nonempty interval of destructive measurement probabilities allows positive unassisted quantum capacity.",
+    "limits": "The finite ensemble of axes spans all three Bloch directions and its common symmetric reporting error lies strictly between zero and one half.",
+    "evidence": "https://github.com/GoGoKo699/Measurement-Geometry-Superadditivity/blob/df7f253c1fea439712ff64ebedade3f797bf6d0a/README.md#L3-L11"
+  },
+  "techniques": [
+    "methods/all-record-repetition.json"
   ]
 }

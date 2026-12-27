@@ -29,5 +29,11 @@
   "scope": {
     "text": "At minimum delivery delay under the sliding-window erasure constraint, required receiver storage scales as qubits per slot times the smaller of acknowledgment delay and erasure span.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Streaming-Memory/blob/f13d93a1308ff3c9868e8a64e34da2f7a3904112/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "How much coherent receiver storage does delayed erasure feedback require?",
+    "answer": "At minimum delivery delay, optimal memory scales as arriving logical qubits per slot times the smaller of feedback delay and allowed erasure span.",
+    "limits": "Each window of twice the erasure span plus one slot confines all losses to that span. Acknowledgments are reliable.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Streaming-Memory/blob/f13d93a1308ff3c9868e8a64e34da2f7a3904112/README.md#L3-L11"
   }
 }

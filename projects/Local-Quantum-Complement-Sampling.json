@@ -34,5 +34,11 @@
   "joint_result": {
     "text": "For two retained qubits, one frozen sign table and random balanced supports, finds order √N copies collectively versus √(N log N) with immediate measurements.",
     "evidence": "https://github.com/GoGoKo699/Local-Quantum-Complement-Sampling/blob/e0707a35448c7b67043e6dec65f346e0c5027b44/README.md#L45-L47"
+  },
+  "summary": {
+    "question": "How much of a quantum sample must remain coherent to find a missing element?",
+    "answer": "Retaining just one input qubit after computational measurement of all others gives a constant average success advantage.",
+    "limits": "The sample has positive uniform amplitudes over a uniformly random subset containing half the strings.",
+    "evidence": "https://github.com/GoGoKo699/Local-Quantum-Complement-Sampling/blob/e0707a35448c7b67043e6dec65f346e0c5027b44/README.md#L3-L9"
   }
 }

@@ -33,5 +33,11 @@
   "open_question": {
     "text": "From eight spins onward, what is the largest logical dimension allowing exact first-order correction of independent local vector fields within the full singlet space?",
     "evidence": "https://github.com/GoGoKo699/Spin-Gradient-Error-Correction/blob/b017fcf91f6a56e837ce763caa9ce51db5b847a7/README.md#L20-L22"
+  },
+  "summary": {
+    "question": "Can a singlet register protect quantum information against fluctuating magnetic gradients?",
+    "answer": "At integrated perturbation 0.01 per spin a large register can store 0.90 logical qubits per spin with exponentially small worst-case infidelity.",
+    "limits": "A fixed recovery acts only after storage. Local fields may fluctuate independently and interact through a shared bath without calibrated error locations.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Gradient-Error-Correction/blob/b017fcf91f6a56e837ce763caa9ce51db5b847a7/README.md#L3-L7"
   }
 }

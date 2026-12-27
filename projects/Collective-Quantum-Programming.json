@@ -49,6 +49,12 @@
     "text": "Transfers the classification converse via a known eigenstate and shows a stronger error floor for programming with contaminated specimens.",
     "evidence": "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/eb4df5561b532bfcfbdb70adc715b0b9130fe393/README.md#L41-L49"
   },
+  "summary": {
+    "question": "How many copies of a flat-rank program state implement one unknown reflection?",
+    "answer": "The optimal specimen count grows quadratically with projector rank and inversely with the allowed error.",
+    "limits": "The normalized projector has nonzero rank below the full dimension. The operation is deterministic and uses the unhalved diamond norm, with error at most one eighth.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/eb4df5561b532bfcfbdb70adc715b0b9130fe393/README.md#L3-L29"
+  },
   "map": [
     "map/operator-encodings.json"
   ]

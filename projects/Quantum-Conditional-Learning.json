@@ -26,5 +26,11 @@
   "scope": {
     "text": "After n public commuting Pauli measurements on a fresh stabilizer copy, n plus a logarithmic failure allowance and three extra training copies suffice to herald the exact residual state.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Conditional-Learning/blob/90bbe9cfcfe4f4b0d5541d77524f66115b2fbf66/README.md#L5-L10"
+  },
+  "summary": {
+    "question": "How many examples let a learner supply a conditional stabilizer state?",
+    "answer": "Direct quantum processing needs at most the measured observable count plus three copies and a logarithmic failure allowance. Producing a classical description first can require nearly one copy per input qubit.",
+    "limits": "A fresh copy undergoes public commuting Pauli measurements. The classical lower bound keeps a positive fraction of qubits unmeasured.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Conditional-Learning/blob/90bbe9cfcfe4f4b0d5541d77524f66115b2fbf66/README.md#L3-L10"
   }
 }

@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "Controlled contraction transfers the witnesses to finite spins and shows that vanishing distance requires n^(2/3)t to diverge.",
     "evidence": "https://github.com/GoGoKo699/Spin-Diffusion-Classicalization/blob/0b981c2bf70d8da17e81ec7686d1133cc38de87f/README.md#L7-L11"
+  },
+  "summary": {
+    "question": "When does rotational diffusion make a large spin effectively classical?",
+    "answer": "Half-diamond distance to entanglement-breaking channels vanishes once twice the spin times dimensionless diffusion time reaches one. At any fixed lower value the distance stays positive.",
+    "limits": "The sharp threshold concerns isotropic rotational diffusion on one irreducible spin. Classical capacity remains within two bits of its dimensional maximum at the threshold.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Diffusion-Classicalization/blob/0b981c2bf70d8da17e81ec7686d1133cc38de87f/README.md#L3-L33"
   }
 }

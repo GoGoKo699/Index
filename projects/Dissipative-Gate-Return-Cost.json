@@ -34,5 +34,11 @@
   "open_question": {
     "text": "For the Z gate with exact return of a mixed controller marginal, what is the sharp coefficient of the optimal action cost?",
     "evidence": "https://github.com/GoGoKo699/Dissipative-Gate-Return-Cost/blob/d526de8588e4ebb9e3820b7245b86937eea7b4d3/README.md#L39-L43"
+  },
+  "summary": {
+    "question": "What does an accurate dissipative gate cost when its controller must be returned?",
+    "answer": "Optimal dissipative action grows inversely with joint error for an initially pure controller approximately returned with the gate output.",
+    "limits": "Control uses predetermined Hermitian Lindblad jumps with zero Hamiltonian and unobserved bath outcomes. Exact marginal return for mixed controllers depends on their spectrum.",
+    "evidence": "https://github.com/GoGoKo699/Dissipative-Gate-Return-Cost/blob/d526de8588e4ebb9e3820b7245b86937eea7b4d3/README.md#L3-L5"
   }
 }

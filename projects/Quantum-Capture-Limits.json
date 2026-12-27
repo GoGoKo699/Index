@@ -29,5 +29,11 @@
   "scope": {
     "text": "For a bounded Markov-noisy two-level receiver with free temporal source encoding, maximum coupling preceded by a source channel reproduces every allowed receiving schedule.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Capture-Limits/blob/0473a7d523648d2e29ddc12e8c9c1bbd18fc106c/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can varying receiver coupling improve quantum capture if the source freely shapes the signal?",
+    "answer": "Maximum coupling reproduces every allowed schedule when preceded by a suitable source channel. The simulation preserves vacuum coherence and entanglement with a reference.",
+    "limits": "The receiver has two levels, bounded coupling and Markovian noise. Temporal encoding is unrestricted.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Capture-Limits/blob/0473a7d523648d2e29ddc12e8c9c1bbd18fc106c/README.md#L3-L5"
   }
 }

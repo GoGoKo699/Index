@@ -22,5 +22,11 @@
   "scope": {
     "text": "Scientific status",
     "evidence": "https://github.com/GoGoKo699/DCP-challenge/blob/38fe74d9fa8dc0a0d740fcf50b8b0a76ee304379/README.md#L8-L41"
+  },
+  "summary": {
+    "question": "Does the original circuit justify the proposed device verification claim?",
+    "answer": "The authors retain the circuit on the selected branch and withdraw the original interpretation of its score.",
+    "limits": "The correction concerns the verification claim of the 2022 article.",
+    "evidence": "https://github.com/GoGoKo699/DCP-challenge/blob/38fe74d9fa8dc0a0d740fcf50b8b0a76ee304379/README.md#L3-L10"
   }
 }

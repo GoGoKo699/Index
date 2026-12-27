@@ -28,6 +28,12 @@
     "text": "With two trusted product bases and growing depth deficit s at most n/100, bounded-copy certification for suitable targets has a transition at s/4 hidden outcomes with a square-root window.",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Depth-Under-Erasure/blob/9cf0c87b7fc5cd49421e58d203e243f5ee346dd4/README.md#L5-L13"
   },
+  "summary": {
+    "question": "How many selectively erased outcomes can two-setting entanglement depth tests tolerate?",
+    "answer": "For suitable targets, bounded-copy certification tolerates one erased result per four qubits of depth deficit plus a fixed multiple of its square root.",
+    "limits": "The deficit grows but stays below one percent of system size. The detector can inspect the trusted product basis and outcomes before erasing visible positions.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Depth-Under-Erasure/blob/9cf0c87b7fc5cd49421e58d203e243f5ee346dd4/README.md#L3-L20"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

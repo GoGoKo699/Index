@@ -15,5 +15,11 @@
   "scope": {
     "text": "An explicit graph admits polynomial traversal despite nonuniform bounded positive onsite potentials confined to one sublattice.",
     "evidence": "https://github.com/GoGoKo699/Sublattice-Disorder-Quantum-Walks/blob/69bb3caf9eed8c0a94b1265645f84eadf8dc1d0b/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can a quantum walk remain fast when disorder breaks its layer symmetry?",
+    "answer": "A protected zero mode and a bound on cancellation from other modes preserve polynomial entrance-to-exit traversal on an explicit hidden graph.",
+    "limits": "Bounded positive onsite potentials act on only one sublattice. Values may differ even within the same layer.",
+    "evidence": "https://github.com/GoGoKo699/Sublattice-Disorder-Quantum-Walks/blob/69bb3caf9eed8c0a94b1265645f84eadf8dc1d0b/README.md#L3-L14"
   }
 }

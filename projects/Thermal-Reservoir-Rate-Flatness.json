@@ -33,5 +33,11 @@
   "open_question": {
     "text": "For rate variation η_R = exp(−αR) with α strictly between zero and κ, what is the optimal leading coefficient of the superexponential stationary covariance accuracy law?",
     "evidence": "https://github.com/GoGoKo699/Thermal-Reservoir-Rate-Flatness/blob/92aa8b751209276ee6e29531203ce1d14af8a6a0/README.md#L20-L20"
+  },
+  "summary": {
+    "question": "Does relaxation-rate flexibility change the accuracy of local thermal state preparation?",
+    "answer": "Exactly flat rates give exponential error decay in jump diameter. Any fixed nonzero allowed variation below one permits superexponential decay.",
+    "limits": "The one-dimensional fermion chain has fixed positive temperature. The comparison uses worst-case stationary occupation error across momenta.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Reservoir-Rate-Flatness/blob/92aa8b751209276ee6e29531203ce1d14af8a6a0/README.md#L3-L11"
   }
 }

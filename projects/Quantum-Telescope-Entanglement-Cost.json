@@ -45,6 +45,12 @@
     "text": "For two four-bin photons and one Bell pair, achieves total Fisher information 353/315 against a fixed separate-allocation ceiling of 16/15.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/48c54f86ade354f82f3665ed82e86994c41625c9/README.md#L7-L11"
   },
+  "summary": {
+    "question": "Can two telescopes learn a photon arrival time without destroying path coherence?",
+    "answer": "One Bell pair handles four possible time bins and five pairs handle 1,024. The path state survives even with an external reference.",
+    "limits": "Each block contains exactly one photon and the telescopes can exchange classical messages before their quantum memories decohere.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/48c54f86ade354f82f3665ed82e86994c41625c9/README.md#L3-L5"
+  },
   "map": [
     "map/quantum-access.json"
   ],

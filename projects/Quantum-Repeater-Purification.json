@@ -27,5 +27,11 @@
   "scope": {
     "text": "At joint fidelity of at least 90%, network-wide coordination adds at most one Bell pair over separate purification and swapping on a finite chain of independent phase-flip links.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/blob/692f103557cacc02d3495a05fa25972e1585e3b0/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How much can coordinated repeater purification improve on purifying links separately?",
+    "answer": "Network coordination adds at most one Bell pair to the output of separate purification followed by swapping.",
+    "limits": "This bound covers an entire finite chain of independent links with phase-flip noise at joint fidelity of at least 90%.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/blob/692f103557cacc02d3495a05fa25972e1585e3b0/README.md#L3-L5"
   }
 }

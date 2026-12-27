@@ -43,6 +43,15 @@
     "text": "Locates the crossover in worst-case capacity deficit as local loss vanishes and identifies the leading term using uniform groups.",
     "evidence": "https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/7b876d108f887db73223d3f3e346fb6fcce948d9/README.md#L19-L21"
   },
+  "summary": {
+    "question": "How much capacity does dark encoding cost under independent local damping?",
+    "answer": "The worst capacity penalty grows linearly with the number of independent collective decay profiles. Disjoint pairs attain that order.",
+    "limits": "Storage uses the common dark subspace and each emitter has the same fixed excitation survival strictly between one half and one.",
+    "evidence": "https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/7b876d108f887db73223d3f3e346fb6fcce948d9/README.md#L9-L19"
+  },
+  "routes": [
+    "routes/dark-state-storage.json"
+  ],
   "comparisons": [
     "comparisons/dark-memory-loss-crossover.json"
   ]

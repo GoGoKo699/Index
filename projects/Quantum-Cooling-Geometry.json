@@ -28,5 +28,11 @@
   "scope": {
     "text": "On a filled fixed-dimensional rectangular grid with independent depolarization p per site and round, optimal initialization error scales as p times the summed nearest-contact distances, capped at unit order.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Cooling-Geometry/blob/78f4367ec26cf0852865f6f2aa92e0f2b07fd889/README.md#L3-L14"
+  },
+  "summary": {
+    "question": "How do cold contact locations affect initialization of a noisy quantum grid?",
+    "answer": "The optimal error scales as the depolarization probability times the sum of distances to the nearest contact, capped at order one.",
+    "limits": "The grid is a filled rectangle of fixed dimension, contacts are nonempty and each site depolarizes independently per round.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Cooling-Geometry/blob/78f4367ec26cf0852865f6f2aa92e0f2b07fd889/README.md#L3-L15"
   }
 }

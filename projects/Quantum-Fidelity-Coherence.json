@@ -38,5 +38,11 @@
   "joint_result": {
     "text": "Supplies the adaptive transcript comparison for fixed unknown pure sources used to bound coherence for the loop phase.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Fidelity-Coherence/blob/48f5bd750329907616ece1d9194cac84f3d9ad02/README.md#L7-L11"
+  },
+  "summary": {
+    "question": "How does limited coherent processing affect root-fidelity estimation?",
+    "answer": "The optimal copy count scales as inverse squared error plus inverse fourth-power error divided by the coherent batch size.",
+    "limits": "Two fixed pure sources have sufficiently large dimension. At least two copies fit in a run and only classical records survive resets.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Fidelity-Coherence/blob/48f5bd750329907616ece1d9194cac84f3d9ad02/README.md#L3-L22"
   }
 }

@@ -30,5 +30,11 @@
   "scope": {
     "text": "Bounds timing risk when an autonomous classical reference calibrates an unknown clock speed before removal, charging its expected event count and the stable reuse needed for an advantage.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Calibration-Cost/blob/097c559f31bd7bef2ae1fb175462242cd9649f5d/README.md#L3-L12"
+  },
+  "summary": {
+    "question": "How does uncertainty in a quantum clock’s speed constrain elapsed-time precision?",
+    "answer": "Even a noiseless operational-time readout faces a risk floor proportional to squared interval scale divided by expected calibration events at large event budgets.",
+    "limits": "The unknown speed has fixed uncertainty width. The independent finite-state classical reference is removed before timing begins.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Calibration-Cost/blob/097c559f31bd7bef2ae1fb175462242cd9649f5d/README.md#L3-L12"
   }
 }

@@ -40,6 +40,12 @@
     "text": "The joint search strategy parks coherence at risky ages and matches a lower bound that permits adaptive use of all bank outcomes.",
     "evidence": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/fe3f3eda654cbc657900373205bd7752f3b77602/README.md#L13-L15"
   },
+  "summary": {
+    "question": "Does average gate fidelity predict the cost of quantum search when the address leaks partially?",
+    "answer": "Bank sizes matter. At the same measurement rate and fidelity, one layout needs square-root query growth and another needs the three-quarters power of the address count.",
+    "limits": "There is at most one marked address. Each oracle call independently risks a measurement of the bank label.",
+    "evidence": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/fe3f3eda654cbc657900373205bd7752f3b77602/README.md#L3-L11"
+  },
   "map": [
     "map/noise-diagnostics.json"
   ]

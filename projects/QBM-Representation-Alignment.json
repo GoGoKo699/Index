@@ -29,5 +29,11 @@
   "scope": {
     "text": "On 24 held-out sparse Ising targets, target-supported spanning trees trained better than generic chains at matched treewidth and parameter count in a commuting Boltzmann machine.",
     "evidence": "https://github.com/GoGoKo699/QBM-Representation-Alignment/blob/1fc02e89f283225b1d3503749b33c62c30d0a550/README.md#L13-L19"
+  },
+  "summary": {
+    "question": "Can the interaction graph improve training of commuting quantum Boltzmann machines at fixed parameter count?",
+    "answer": "In 24 test cases, spanning trees using target edges trained better than generic chains. Choosing edges by absolute coupling strength improved performance further.",
+    "limits": "These are internal tests on sparse Ising targets in a classically tractable setting.",
+    "evidence": "https://github.com/GoGoKo699/QBM-Representation-Alignment/blob/1fc02e89f283225b1d3503749b33c62c30d0a550/README.md#L13-L19"
   }
 }

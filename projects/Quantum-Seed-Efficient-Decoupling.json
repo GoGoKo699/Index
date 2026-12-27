@@ -30,5 +30,11 @@
   "scope": {
     "text": "For n equal-strength slots at fixed total coupling to a bath with memory, log₂ n + O(1) random bits suffice for process error O(1/n).",
     "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/ed32baaa6a2cd6e7e86cf9a1d80de5be3fea9d86/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How many random bits protect a qubit against a bath with memory?",
+    "answer": "A seed logarithmic in the slot count suffices for inverse-linear process error, with a matching entropy lower bound for randomized unitary frames.",
+    "limits": "Total coupling is fixed, slot strengths are equal and the realized Pauli frames stay hidden from the bath.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/ed32baaa6a2cd6e7e86cf9a1d80de5be3fea9d86/README.md#L3-L5"
   }
 }

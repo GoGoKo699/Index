@@ -30,5 +30,11 @@
   "scope": {
     "text": "For one uniformly located amplitude-damping fault in a parallel array, improving the second success correction by a fixed fraction requires protected dimension linear in array size.",
     "evidence": "https://github.com/GoGoKo699/Ancilla-Free-Damping-Localization/blob/2a1f851ca4baffb888bd95923277f9dcceade369/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How much protected memory helps locate a single amplitude-damping fault?",
+    "answer": "No protected memory is needed for the first correction to optimal success. Improving the next correction by a fixed fraction needs logarithmically many protected qubits.",
+    "limits": "The fault site is uniform, damping strength and basis are known, and each device is used once in parallel.",
+    "evidence": "https://github.com/GoGoKo699/Ancilla-Free-Damping-Localization/blob/2a1f851ca4baffb888bd95923277f9dcceade369/README.md#L3-L14"
   }
 }

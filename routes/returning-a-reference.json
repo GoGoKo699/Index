@@ -1,0 +1,28 @@
+{
+  "question": "How expensive is it to return a quantum phase reference after a measurement?",
+  "aliases": [
+    "exact return",
+    "heralded readout",
+    "phase reference reuse",
+    "phase token",
+    "reusable quantum reference frame"
+  ],
+  "distinction": "Specify when the reference returns, whether abstention is allowed and how much charge can persist between signals. The size of the initial token alone does not fix these costs.",
+  "cases": [
+    {
+      "project": "projects/Finite-Phase-Reference-Tradeoff.json",
+      "why": "With equal signal count and token span, optimizing each token separately gives the same asymptotic order of abstention with or without exact return. The four-signal example separates the finite costs.",
+      "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/46451e44f7ed03b2d82b65be36e00e3a4fa01884/README.md#L35-L45"
+    },
+    {
+      "project": "projects/Quantum-Heralded-Phase-Reference.json",
+      "why": "For two signs in triples, a restored two-level token alone gives success 1/4. Waiting until the word ends raises success to 5/16 on two levels or 7/16 on three.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md#L29-L33"
+    },
+    {
+      "project": "projects/Streaming-Phase-Reference-Readout.json",
+      "why": "For n signs in triples with error-free conclusive readout and exact return on success, a retained charge span of order n^(1/3) suffices and is necessary for nonvanishing success. Matching unrestricted success requires faster growth.",
+      "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/README.md#L34-L40"
+    }
+  ]
+}

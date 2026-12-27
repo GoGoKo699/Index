@@ -26,5 +26,11 @@
   "scope": {
     "text": "Determines how many noisy gate rounds suffice to erase arbitrary inputs and all reference correlations at fixed global accuracy while retaining every output qubit.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/blob/754b965b3d5f340884c4449e73aa4439b787aa8d/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "How quickly can local noise erase an entire unknown register with coherent control?",
+    "answer": "Passive depolarization takes logarithmic depth. Optimal depth drops to the square root of that scale on a chain and to doubly logarithmic depth with unrestricted pair gates.",
+    "limits": "Noise and global error are fixed. All outputs are retained and must be decoupled from external references.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/blob/754b965b3d5f340884c4449e73aa4439b787aa8d/README.md#L3-L17"
   }
 }

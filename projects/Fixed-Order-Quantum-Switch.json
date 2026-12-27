@@ -30,5 +30,11 @@
   "scope": {
     "text": "When all calls to A precede one call to B, optimal worst-case half-diamond switch simulation error equals the error of learning A for later use.",
     "evidence": "https://github.com/GoGoKo699/Fixed-Order-Quantum-Switch/blob/189c50470142bda1aa088416906dd19fb98db347/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How well can a fixed query order simulate a coherent quantum switch?",
+    "answer": "The optimal worst-case half-diamond error equals the error of learning the first channel for later use with the same call budget.",
+    "limits": "All queries to the early channel finish before one call to the arbitrary late channel. The early channel can belong to any promised family.",
+    "evidence": "https://github.com/GoGoKo699/Fixed-Order-Quantum-Switch/blob/189c50470142bda1aa088416906dd19fb98db347/README.md#L3-L13"
   }
 }

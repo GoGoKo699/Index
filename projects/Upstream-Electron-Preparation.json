@@ -25,5 +25,11 @@
   "scope": {
     "text": "With only one driven upstream contact, an energy–fidelity bound governs preparation of a prescribed Lorentzian electron after two interacting quantum Hall edge channels.",
     "evidence": "https://github.com/GoGoKo699/Upstream-Electron-Preparation/blob/994c845fca95f065625be0e1852b9096c6f138e2/README.md#L3-L8"
+  },
+  "summary": {
+    "question": "Can an upstream pulse prepare a prescribed outgoing electron with perfect fidelity at equal splitting?",
+    "answer": "Perfect preparation requires unbounded source energy. An explicit pulse achieves the minimum energy for every positive fidelity below one.",
+    "limits": "The guarantee concerns full-state fidelity at equal splitting in the ideal input class.",
+    "evidence": "https://github.com/GoGoKo699/Upstream-Electron-Preparation/blob/994c845fca95f065625be0e1852b9096c6f138e2/README.md#L53-L67"
   }
 }

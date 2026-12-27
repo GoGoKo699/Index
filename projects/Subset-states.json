@@ -28,5 +28,11 @@
   "open_question": {
     "text": "For random fixed-cardinality supports with equal positive amplitudes, at what support size does bipartite von Neumann entropy peak asymptotically?",
     "evidence": "https://github.com/GoGoKo699/Subset-states/blob/d3729b4d4c5e6f4441da469d626c2d998500cfb8/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How does support size affect entanglement in a uniform positive superposition?",
+    "answer": "One basis label and the entire basis both give product states. Random intermediate supports can be highly entangled, with exact finite formulas for average purity.",
+    "limits": "Supports have fixed cardinality. The asymptotic location of the von Neumann entropy maximum remains unresolved in the source.",
+    "evidence": "https://github.com/GoGoKo699/Subset-states/blob/d3729b4d4c5e6f4441da469d626c2d998500cfb8/README.md#L3-L11"
   }
 }

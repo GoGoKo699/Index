@@ -36,5 +36,11 @@
   "joint_result": {
     "text": "Determines the four-call Bell fidelity versus acceptance frontier at orthogonal axes and proves robustness of the optimal readout to the stated small tilts.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Order-Distillation/blob/2f00d79bafb4d8bc0481678bf503b19605a7ecc1/README.md#L75-L86"
+  },
+  "summary": {
+    "question": "How many noisy channel uses can herald an exact identity through order control alone?",
+    "answer": "The minimum call count equals the least degree of a multilinear central polynomial that is not an identity.",
+    "limits": "The finite-dimensional channel has full Choi rank. Each independent slot is used once and the order controller supplies the success flag.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Order-Distillation/blob/2f00d79bafb4d8bc0481678bf503b19605a7ecc1/README.md#L3-L9"
   }
 }

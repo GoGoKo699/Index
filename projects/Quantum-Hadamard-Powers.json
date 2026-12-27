@@ -42,6 +42,12 @@
     "text": "Uses reversible preparation to accelerate coherent squaring and extends the same ordered mark to purification access.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Hadamard-Powers/blob/601cbc3d30992bae22b44d176e129b51fdd5388e/README.md#L11-L22"
   },
+  "summary": {
+    "question": "How much does reversible access help when squaring unknown quantum amplitudes?",
+    "answer": "The reversible construction takes at most order N to the one-third power in dimension N. Ordinary forward calls require square-root order in the worst case.",
+    "limits": "The output is the normalized amplitude square of a pure state at fixed trace error.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hadamard-Powers/blob/601cbc3d30992bae22b44d176e129b51fdd5388e/README.md#L3-L3"
+  },
   "map": [
     "map/quantum-access.json"
   ]

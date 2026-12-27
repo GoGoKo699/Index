@@ -36,5 +36,11 @@
   "joint_result": {
     "text": "Proves exact extent 49 for both channels and gives the streaming construction with a complete parity instrument.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Circuit-Cutting/blob/458ed6eb28f992aee32ce68791049aea5122b726/README.md#L9-L9"
+  },
+  "summary": {
+    "question": "How do two laboratories’ memory reset schedules affect circuit cutting?",
+    "answer": "Each complete reset at either laboratory splits the sequence. The optimal signed extent multiplies the interval costs, each twice its wire dimension product minus one.",
+    "limits": "For identity wires, each reset breaks entanglement and arbitrary adaptive classical communication is allowed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Circuit-Cutting/blob/458ed6eb28f992aee32ce68791049aea5122b726/README.md#L13-L21"
   }
 }

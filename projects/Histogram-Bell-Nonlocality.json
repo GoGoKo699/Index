@@ -31,6 +31,15 @@
     "text": "In magic-square batches with independent detection losses, five symbols per side recover histogram distance to locality up to order 1/√n. Four can lose a positive limiting gap.",
     "evidence": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/blob/7d196f45be2b91c2641c02258d0469e00fe49335/README.md#L5-L29"
   },
+  "summary": {
+    "question": "How much information preserves Bell nonlocality after pair labels disappear?",
+    "answer": "Fixed modular outcome counters preserve the full histograms’ distance from locality up to vanishing error.",
+    "limits": "The Bell experiment is finite and fixed. Detection losses that vary with batch size can change the conclusion.",
+    "evidence": "https://github.com/GoGoKo699/Histogram-Bell-Nonlocality/blob/7d196f45be2b91c2641c02258d0469e00fe49335/README.md#L3-L5"
+  },
+  "routes": [
+    "routes/lost-pair-labels.json"
+  ],
   "map": [
     "map/observations-guarantees.json"
   ]

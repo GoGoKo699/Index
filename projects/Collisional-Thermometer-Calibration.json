@@ -31,5 +31,14 @@
   "scope": {
     "text": "With both couplings unknown and probes sent at a fixed cadence, distinct bath temperatures can induce identical joint quantum states of all outgoing probes.",
     "evidence": "https://github.com/GoGoKo699/Collisional-Thermometer-Calibration/blob/d09be0e6369d00c6339a071d6969f5135e8f070d/README.md#L3-L5"
-  }
+  },
+  "summary": {
+    "question": "Can an indirect thermometer infer temperature when both couplings are unknown?",
+    "answer": "At fixed cadence the entire probe stream can coincide at different temperatures. Varying selected waiting times supplies the missing calibration.",
+    "limits": "A qubit mediator relaxes toward a bath with known energy gap and exchanges excitations with successive ground-state probes.",
+    "evidence": "https://github.com/GoGoKo699/Collisional-Thermometer-Calibration/blob/d09be0e6369d00c6339a071d6969f5135e8f070d/README.md#L3-L11"
+  },
+  "routes": [
+    "routes/thermometer-calibration.json"
+  ]
 }

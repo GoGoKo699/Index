@@ -29,5 +29,11 @@
   "scope": {
     "text": "Across one full relative-phase winding, exact qubit recovery with K disjoint contiguous coherent windows requires exactly K phase correction labels for K at least two.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Temporal-Feedback-Eraser/blob/8841d050e8983ae01e27197dc78f03d30856c392/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "How many feedback labels suffice to recover a qubit by coherent temporal detection?",
+    "answer": "With K separate coherent windows, exactly K phase correction labels are needed and sufficient.",
+    "limits": "The photon spans one full relative-phase winding, K is at least two and the helper has calibrated local phase control.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Temporal-Feedback-Eraser/blob/8841d050e8983ae01e27197dc78f03d30856c392/README.md#L3-L11"
   }
 }

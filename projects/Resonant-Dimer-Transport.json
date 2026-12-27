@@ -24,5 +24,11 @@
   "scope": {
     "text": "On a fractional kinetic lattice at the rest-binding threshold, local same-site creation and detection reveal an algebraic tail of unbounded pair velocities.",
     "evidence": "https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/f7467bb5328069f0c978813b90d593102de76c49/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "Can a locally created bound pair have an unbounded velocity distribution?",
+    "answer": "At the rest-binding threshold, same-site coincidence has an algebraic fast tail. Slightly weakening or increasing attraction restores a finite speed cutoff.",
+    "limits": "Two distinguishable particles move on a one-dimensional lattice with fractional kinetic energy and onsite attraction. Fast events are rare.",
+    "evidence": "https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/f7467bb5328069f0c978813b90d593102de76c49/README.md#L3-L7"
   }
 }

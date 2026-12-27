@@ -29,5 +29,11 @@
   "scope": {
     "text": "A gapped fermionic chain with full-rank finite reductions can acquire infinite Markov length under arbitrarily weak depth-two local noise.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Markov-Rank-Limits/blob/aa805a4b650c8854de2bfe2ba2ea4cbb9634c96d/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Does full rank on every finite region protect Markov length against weak local noise?",
+    "answer": "A depth-two circuit can induce algebraic conditional mutual information and infinite Markov length despite full rank before and after noise.",
+    "limits": "The example starts from a gapped one-dimensional fermionic ground state. Gaussian states with a uniform occupation margin have stronger protection.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Markov-Rank-Limits/blob/aa805a4b650c8854de2bfe2ba2ea4cbb9634c96d/README.md#L3-L3"
   }
 }

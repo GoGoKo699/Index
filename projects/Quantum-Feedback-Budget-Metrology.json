@@ -34,5 +34,14 @@
   "open_question": {
     "text": "With a hard budget on changes to the physical signal observables, what local frequency precision can general coherent controls attain under delayed or incomplete reports?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Budget-Metrology/blob/d624d1522eb742b364f7ce6e3ac2abffb918dd1e/README.md#L48-L48"
-  }
+  },
+  "summary": {
+    "question": "How should a sensor allocate limited feedback among sites with different flip rates?",
+    "answer": "Protecting sites in decreasing order of signal strength per flip rate achieves optimal long-time local Fisher information.",
+    "limits": "The array is fixed and each transverse flip is reported immediately with its site and time. The correction budget is capped.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Budget-Metrology/blob/d624d1522eb742b364f7ce6e3ac2abffb918dd1e/README.md#L3-L15"
+  },
+  "routes": [
+    "routes/measurement-and-feedback.json"
+  ]
 }

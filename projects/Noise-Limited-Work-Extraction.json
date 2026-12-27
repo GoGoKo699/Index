@@ -38,5 +38,11 @@
   "joint_result": {
     "text": "A linear-depth strategy attains exp(−c/2) of noiseless ergotropy in the limit, and coherent branching cannot improve this fraction.",
     "evidence": "https://github.com/GoGoKo699/Noise-Limited-Work-Extraction/blob/2730e70c3374680a0fc7c649fb12e7995c4f73b6/README.md#L29-L31"
+  },
+  "summary": {
+    "question": "How much work can a single pure spin unlock in a noisy lattice?",
+    "answer": "Mean gate work scales with the square root of the smallest of three volumes set by box size, available depth and inverse noise strength.",
+    "limits": "All other equal-gap spins start maximally mixed. Each local layer is followed by independent depolarization, including on idle sites.",
+    "evidence": "https://github.com/GoGoKo699/Noise-Limited-Work-Extraction/blob/2730e70c3374680a0fc7c649fb12e7995c4f73b6/README.md#L3-L13"
   }
 }

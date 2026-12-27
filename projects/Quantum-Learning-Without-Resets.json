@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "Proves that without resets any finite query count requires initial entropy deficit at least 4n/3 bits, hence at least n/3 side qubits when all records count.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/blob/f814f1e2df0b8e4a83df3b97bc1b50a0e1cd89b1/README.md#L40-L46"
+  },
+  "summary": {
+    "question": "Can protected mixed memory replace initial purity in learning without resets?",
+    "answer": "Even unlimited mixed memory cannot eliminate the signal limit with one pure qubit. Linear initial purity suffices for the attenuated weight-one task at logarithmic query cost.",
+    "limits": "The hidden Pauli component stays fixed and intermediate processing is unital, with one final measurement.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/blob/f814f1e2df0b8e4a83df3b97bc1b50a0e1cd89b1/README.md#L3-L7"
   }
 }

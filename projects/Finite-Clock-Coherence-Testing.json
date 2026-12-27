@@ -31,5 +31,11 @@
   "scope": {
     "text": "With charge-conserving joint readout of a biased qubit source and a disposable aligned clock, recovering the full coherence-test exponent requires superlinear clock span in the copy count.",
     "evidence": "https://github.com/GoGoKo699/Finite-Clock-Coherence-Testing/blob/7b0b496e2e43a3df2d0fe993967cf3ab4596761a/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "What size quantum clock restores the full reliability of a coherence test?",
+    "answer": "For a biased signal, clock charge span must grow faster than the number of copies. Any fixed span per copy leaves a smaller error exponent.",
+    "limits": "A disposable aligned clock and a charge-conserving joint measurement distinguish a pure qubit source from independent dephasing with the same charge populations.",
+    "evidence": "https://github.com/GoGoKo699/Finite-Clock-Coherence-Testing/blob/7b0b496e2e43a3df2d0fe993967cf3ab4596761a/README.md#L3-L13"
   }
 }

@@ -36,6 +36,12 @@
     "text": "Bounds exact delayed-basis recovery in terms of the retained quantum dimension, even with unlimited classical storage.",
     "evidence": "https://github.com/GoGoKo699/Lattice-Memory-Certification/blob/3206ce9d7ae4d0573dfb53904b4fc62ed827ec9f/README.md#L3-L9"
   },
+  "summary": {
+    "question": "Can delayed basis disclosure certify how many qubits were retained?",
+    "answer": "A fixed positive probability of recovering the entire string requires storage within a constant number of qubits of the input length.",
+    "limits": "The inputs are independent uniform BB84 states. Joint processing and unlimited classical records are allowed.",
+    "evidence": "https://github.com/GoGoKo699/Lattice-Memory-Certification/blob/3206ce9d7ae4d0573dfb53904b4fc62ed827ec9f/README.md#L3-L9"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

@@ -41,5 +41,11 @@
       "project": "projects/Noise-Assisted-Fermionic-Reset.json",
       "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L50-L50"
     }
-  ]
+  ],
+  "summary": {
+    "question": "How fast can a single lossy endpoint reset an entire spin chain?",
+    "answer": "Switched nearest-neighbor exchange attains the optimal time of order chain length times its logarithm. The leading reset rate doubles just above the critical coupling.",
+    "limits": "The one-particle norm threshold is one quarter of the endpoint loss rate. Both rates and the allowed half-diamond error stay fixed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L3-L17"
+  }
 }

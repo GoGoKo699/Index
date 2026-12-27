@@ -25,5 +25,11 @@
   "scope": {
     "text": "A classical closed-walk sampler handles nonnegative Gaussian pairing matrices with entrywise magnitude of spectral norm below one, and complex phases admit signed estimators.",
     "evidence": "https://github.com/GoGoKo699/Gaussian-Loop-Sampling/blob/7bac95b8e05520ed7652c1f8345f9ee9aba168e2/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "When can classical closed walks sample Gaussian photon counts?",
+    "answer": "For a nonnegative pairing matrix the loop sampler generates the exact count distribution including collisions in ideal arithmetic.",
+    "limits": "The state is pure with zero displacement. The entrywise magnitude matrix needs spectral norm below one, a stronger condition than physical validity alone.",
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Loop-Sampling/blob/7bac95b8e05520ed7652c1f8345f9ee9aba168e2/README.md#L3-L14"
   }
 }

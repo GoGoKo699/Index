@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "Proves five forward calls are necessary and sufficient for global Kerr estimation with affine drift using a code that fixes both moments.",
     "evidence": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md#L5-L5"
+  },
+  "summary": {
+    "question": "How many Kerr gate calls allow increasingly accurate global phase estimation?",
+    "answer": "The threshold is three forward calls with known linear phase, four with a common unknown phase lasting at least four calls and five with affine drift.",
+    "limits": "The persistence of the nuisance phase matters. Resets after blocks of two calls raise the requirement to six.",
+    "evidence": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md#L3-L5"
   }
 }

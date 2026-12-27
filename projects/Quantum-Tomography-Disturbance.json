@@ -16,5 +16,11 @@
   "scope": {
     "text": "At final infidelity A/T for sufficiently large fixed A, adaptive projective tomography of known-radius qubits incurs logarithmic cumulative disturbance for pure inputs and linear disturbance at fixed nonzero mixedness.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Tomography-Disturbance/blob/b6c55f3825d89e6b838c9dfd148f2e82d1ec666f/README.md#L3-L15"
+  },
+  "summary": {
+    "question": "How much disturbance accumulates during adaptive tomography of a pure qubit?",
+    "answer": "For a pure source, minimum expected cumulative fidelity disturbance grows logarithmically in preparation count over the stated accuracy range.",
+    "limits": "The Bloch radius is known. Each rank-one projective measurement releases its output without repair, and no quantum memory passes between copies.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tomography-Disturbance/blob/b6c55f3825d89e6b838c9dfd148f2e82d1ec666f/README.md#L3-L13"
   }
 }

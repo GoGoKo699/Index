@@ -30,5 +30,11 @@
   "scope": {
     "text": "Given a fixed reversible evolution and a known upper bound on return time, two traversals implement a clean first-return operation on the checkpoint set.",
     "evidence": "https://github.com/GoGoKo699/Quantum-First-Return-Search/blob/75639821fdc744bec68052167139d40e2f9426c8/README.md#L3-L10"
+  },
+  "summary": {
+    "question": "Can a reversible process be searched for an earlier checkpoint with only forward calls?",
+    "answer": "A coherent first-return operation permits a quadratic query saving in the number of checkpoints.",
+    "limits": "The process is an unknown permutation with a known checkpoint set and a bound on return times.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-First-Return-Search/blob/75639821fdc744bec68052167139d40e2f9426c8/README.md#L3-L16"
   }
 }

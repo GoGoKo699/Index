@@ -44,6 +44,15 @@
     "text": "Derives the lowest rate and its weight in the mean density for the inverse-cube network with a free end opposite the sink.",
     "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L25-L34"
   },
+  "summary": {
+    "question": "Can a resistor network predict current in interacting quantum spins?",
+    "answer": "Network resistance tracks quantum resistance within size-independent factors when conductances use squared exchange amplitudes and the calculation includes both contacts.",
+    "limits": "The connected system has fixed positive independent dephasing, bounded total coupling per site and bounded energy change per exchange.",
+    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L3-L11"
+  },
+  "techniques": [
+    "methods/absorbing-interval-spectrum.json"
+  ],
   "map": [
     "map/physical-realization.json"
   ]

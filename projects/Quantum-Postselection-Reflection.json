@@ -29,5 +29,11 @@
   "scope": {
     "text": "With a reversible source and full column rank on the accepted input subspace, the circuit provides controlled reflection on independent quantum data.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Postselection-Reflection/blob/590af2486a83cdd8e775d4b7d11e5e4f29f62b0d/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "What is the query cost of reflecting about an entire accepted subspace?",
+    "answer": "At fixed rank the optimal expected cost is inverse in the smallest nonzero singular value of the accepted source map.",
+    "limits": "The source is reversible and the accepted map has full column rank on the known input subspace. The algorithm need not know the singular value.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Postselection-Reflection/blob/590af2486a83cdd8e775d4b7d11e5e4f29f62b0d/README.md#L3-L9"
   }
 }

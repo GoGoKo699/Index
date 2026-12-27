@@ -46,6 +46,12 @@
     "text": "Gives the single-encoder benchmark and combines the constraints with survivor-count weights to certify an upper limit strictly below 0.410914.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/0f79e97e0d818a1b5eec18ac11a85def758623e0/README.md#L33-L39"
   },
+  "summary": {
+    "question": "What Bell fidelity is possible when half the carriers survive on average?",
+    "answer": "The best limiting fidelity is 75 percent for one logical qubit.",
+    "limits": "Erasures are independent and flagged to the receiver. The sender has no feedback, preshared entanglement or side channel.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Crossover/blob/0f79e97e0d818a1b5eec18ac11a85def758623e0/README.md#L3-L5"
+  },
   "map": [
     "map/composition-reuse.json"
   ],

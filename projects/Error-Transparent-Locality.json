@@ -47,5 +47,11 @@
   "joint_result": {
     "text": "For logical Z transparent to two Pauli faults, proves native interaction order at least d + 6 at odd distance d of five or more, with equality at five and seven.",
     "evidence": "https://github.com/GoGoKo699/Error-Transparent-Locality/blob/24d3cb3d72d37340608c6f73772f0f61707386d8/README.md#L15-L17"
+  },
+  "summary": {
+    "question": "How can a logical gate keep its evolution rate when a correctable fault occurs at an unknown time?",
+    "answer": "Implementing the same logical generator in every protected error image removes timing dependence. The work bounds interaction order and coupling strength.",
+    "limits": "The resource-optimal control and entangling constructions use fixed concatenated five-qubit codes.",
+    "evidence": "https://github.com/GoGoKo699/Error-Transparent-Locality/blob/24d3cb3d72d37340608c6f73772f0f61707386d8/README.md#L3-L5"
   }
 }

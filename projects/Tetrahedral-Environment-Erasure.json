@@ -51,6 +51,12 @@
     "text": "For the split bath and a shared qubit pair with larger Schmidt probability about 0.746208, four messages suffice while both one-way orders fail.",
     "evidence": "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure/blob/528d4b482a0122c20663f5d095c3f0150cddf0a6/README.md#L37-L41"
   },
+  "summary": {
+    "question": "Can reversing dephasing require a joint measurement even when the bath records are product states?",
+    "answer": "A Bell measurement and phase correction restore the full four-level input on every outcome. Separated bath holders without entanglement cannot match this using classical communication.",
+    "limits": "Two bath qubits record the system basis label. Each coherence is reduced to one third of its original value.",
+    "evidence": "https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure/blob/528d4b482a0122c20663f5d095c3f0150cddf0a6/README.md#L3-L11"
+  },
   "map": [
     "map/quantum-access.json"
   ]
