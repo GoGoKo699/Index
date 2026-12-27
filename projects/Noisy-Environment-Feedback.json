@@ -42,5 +42,11 @@
   "joint_result": {
     "text": "Gives the exact unrestricted four-symbol optimum (6 + √8)/16 for the same biased partial-SWAP example.",
     "evidence": "https://github.com/GoGoKo699/Noisy-Environment-Feedback/blob/9f34b9e82d42f27c8f71e9d3c198c0e561246477/README.md#L14-L14"
+  },
+  "summary": {
+    "question": "How far can coherent environment measurements improve correction with noisy reports?",
+    "answer": "If classical error-label coding fails with probability e, both entanglement infidelity and half-diamond error are at least half of e squared. A biased phase flip attains the quadratic power.",
+    "limits": "The comparison uses the best classical code for the error labels.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Environment-Feedback/blob/9f34b9e82d42f27c8f71e9d3c198c0e561246477/README.md#L2-L4"
   }
 }

@@ -35,5 +35,11 @@
   "open_question": {
     "text": "Can detailed balance at the maximally mixed state be reconstructed efficiently in large dimension with ideal matched-basis experiments and no ancillary system or control during a shot?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/blob/b8bf357b9ead3f5699ee1654c2dc44cf3a33b9a4/README.md#L32-L32"
+  },
+  "summary": {
+    "question": "How many shots test detailed balance with preparation and readout in the same basis?",
+    "answer": "The shot exponent in inverse defect falls from three with one delay to five halves with two optimized delays and two with a fixed grid.",
+    "limits": "The dimension is fixed at three or higher and the generator norm is bounded. The basis may change between shots.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/blob/b8bf357b9ead3f5699ee1654c2dc44cf3a33b9a4/README.md#L3-L11"
   }
 }

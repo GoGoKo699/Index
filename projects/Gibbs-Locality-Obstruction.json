@@ -33,6 +33,12 @@
   "referenced_by": [
     "projects/Gibbs-Cancellation-Obstruction.json"
   ],
+  "summary": {
+    "question": "Which local operations leave a generic interacting Gibbs state unchanged?",
+    "answer": "Only the identity channel on any proper subsystem preserves the entire state.",
+    "limits": "The Hamiltonian has generic two-body qubit interactions on a fixed finite connected graph at finite nonzero inverse temperature.",
+    "evidence": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/5b23522cff77ffcf9764ab80dca036b135b832a0/README.md#L3-L5"
+  },
   "map": [
     "map/local-targets.json"
   ]

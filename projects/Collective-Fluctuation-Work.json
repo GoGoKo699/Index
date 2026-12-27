@@ -27,5 +27,11 @@
   "joint_result": {
     "text": "For populations 0.60, 0.20, 0.20, derives the tied-sector fluctuation law with zero-message work of order √n.",
     "evidence": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/83ac82848122e3b1235b78524c7c02f269292287/README.md#L95-L97"
+  },
+  "summary": {
+    "question": "How much work can permutation-invariant controls extract from many passive copies?",
+    "answer": "Total work stays bounded and approaches a positive limit exactly for a non-Gibbs source.",
+    "limits": "The source is fixed, strictly passive and full rank. Closing a population gap as the copy count grows can change the scaling.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/83ac82848122e3b1235b78524c7c02f269292287/README.md#L3-L9"
   }
 }

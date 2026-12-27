@@ -27,5 +27,11 @@
   "scope": {
     "text": "Optimizing a reference-preserving Clifford for the initial energy gradient can be hard even when a commuting two-local Hamiltonian has a known product ground state.",
     "evidence": "https://github.com/GoGoKo699/Clifford-Gradient-Alignment/blob/d2dd3f6b319d806e6925caff6a4d50595e73f58e/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "Can choosing a Clifford transformation to maximize an initial variational gradient be hard even for a simple ground state?",
+    "answer": "The choice can be computationally hard for a commuting two-local Hamiltonian with a known product ground state.",
+    "limits": "The Clifford preserves a computational-basis reference. The objective sums squared initial energy derivatives of a fixed shallow circuit.",
+    "evidence": "https://github.com/GoGoKo699/Clifford-Gradient-Alignment/blob/d2dd3f6b319d806e6925caff6a4d50595e73f58e/README.md#L3-L13"
   }
 }

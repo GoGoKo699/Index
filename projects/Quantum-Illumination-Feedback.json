@@ -29,5 +29,11 @@
   "scope": {
     "text": "For an unknown fixed return phase, a one-output optical parametric amplifier with one classical phase update beats the phase-informed classical error exponent in the specified regime even counting all pilots.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Feedback/blob/2b47472b7930168b5aab53f040c6730a4bbb4cf9/README.md#L3-L16"
+  },
+  "summary": {
+    "question": "Can quantum illumination outperform coherent signals after paying to learn the return phase?",
+    "answer": "With one classical phase update, the full-record receiver beats even phase-informed coherent mixtures in asymptotic detection exponent.",
+    "limits": "The phase is static. The certificate uses brightness 0.001, background 10, specified gain and pilot fraction, and positive reflectivity up to 0.1.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Feedback/blob/2b47472b7930168b5aab53f040c6730a4bbb4cf9/README.md#L3-L20"
   }
 }

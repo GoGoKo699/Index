@@ -42,6 +42,15 @@
     "text": "Under confinement and an invertible compressed prefix, a matrix quotient cancels the prefix and preparation gains, and a positive Gram singular gap identifies readout ratios.",
     "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/51d81d11e6b2ab4201369543d9d68c6c430d45ea/README.md#L14-L14"
   },
+  "summary": {
+    "question": "Can two fixed forward evolutions identify all local Hamiltonian couplings?",
+    "answer": "Two settings recover the local short-time response even when a single long evolution aliases distinct Hamiltonians. Classical reconstruction cancels a shared unknown unitary prefix.",
+    "limits": "The interaction pattern has known bounded degree. Product preparations and single-qubit readout are used with a calibrated time gap.",
+    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/51d81d11e6b2ab4201369543d9d68c6c430d45ea/README.md#L3-L12"
+  },
+  "routes": [
+    "routes/hamiltonian-access.json"
+  ],
   "map": [
     "map/reversible-access.json"
   ]

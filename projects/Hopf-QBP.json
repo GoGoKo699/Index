@@ -42,6 +42,12 @@
     "text": "Inverts the addressed tangent frame to reuse each global magnitude outcome across coordinates, with a separate leaf record for phase derivatives.",
     "evidence": "https://github.com/GoGoKo699/Hopf-QBP/blob/bcc7333c94cd6bd5f1c4abeb559594b7777b6b0b/README.md#L3-L7"
   },
+  "summary": {
+    "question": "Can one quantum measurement record inform an entire variational gradient?",
+    "answer": "Inverting the Hopf frame makes each global magnitude outcome informative about every magnitude coordinate. A leaf record provides phase derivatives.",
+    "limits": "The objective is a known phase-calibrated controlled reflection. The full classical gradient still has exponentially many entries in the qubit count.",
+    "evidence": "https://github.com/GoGoKo699/Hopf-QBP/blob/bcc7333c94cd6bd5f1c4abeb559594b7777b6b0b/README.md#L3-L17"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

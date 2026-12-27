@@ -29,5 +29,11 @@
   "scope": {
     "text": "At the calibrated temperature, sequential weak contacts retain a finite information fraction while returning the spin sample, whereas the fraction vanishes in one parallel round.",
     "evidence": "https://github.com/GoGoKo699/Bath-Preserving-Thermometry/blob/a845fe2dd04abd00a2035f980a10de267c829f52/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can a thermometer learn the temperature while returning an entire spin sample intact?",
+    "answer": "Sequential weak contacts preserve a finite fraction of the available Fisher information. With exact return, that fraction vanishes for a single parallel round.",
+    "limits": "The temperature is calibrated and each independent thermal spin undergoes one partial swap in the weak-contact limit.",
+    "evidence": "https://github.com/GoGoKo699/Bath-Preserving-Thermometry/blob/a845fe2dd04abd00a2035f980a10de267c829f52/README.md#L3-L14"
   }
 }

@@ -28,5 +28,11 @@
   "scope": {
     "text": "Studies single-photon phase reading with four candidate paths for a π flip or eight Walsh patterns, with input amplitudes chosen using known loss and error cost.",
     "evidence": "https://github.com/GoGoKo699/Loss-Aware-Optical-Reading/blob/20cabd06edd36564192dec9f1413ad7fd84d15d9/README.md#L15-L32"
+  },
+  "summary": {
+    "question": "How can a single-photon phase reader adapt to known path losses?",
+    "answer": "The proposed protocol retunes the incident photon for loss and required reliability while keeping a fixed decoder in the applicable regimes.",
+    "limits": "The four-path and eight-mode designs have reference calculations and synthetic records. Experimental performance remains unmeasured.",
+    "evidence": "https://github.com/GoGoKo699/Loss-Aware-Optical-Reading/blob/20cabd06edd36564192dec9f1413ad7fd84d15d9/README.md#L3-L24"
   }
 }

@@ -42,6 +42,12 @@
     "text": "For bath spins whose pairs are thermal products at excitation probability 1/4 and a correlation budget of half the thermal entropy, a sector permutation and block exchange reset floor(log₄⁄₃ n) targets with optimal half-diamond error tending to 1 − Φ(x)/2 when √n r − 2√(ln n) tends to x.",
     "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/73dc47170d7373546a88a4b646613179a79aefde/README.md#L9-L17"
   },
+  "summary": {
+    "question": "Can a bath whose individual sites look thermal reset a whole quantum register?",
+    "answer": "An optimal bath concentrates the required correlation in orbitals jointly empty with the desired probability. A rotation and exchange transfer that resource to the targets.",
+    "limits": "One energy-conserving unitary must reset the full register even for inputs entangled with a reference.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/73dc47170d7373546a88a4b646613179a79aefde/README.md#L3-L5"
+  },
   "map": [
     "map/collective-processing.json"
   ]

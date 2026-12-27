@@ -29,5 +29,11 @@
   "scope": {
     "text": "At sufficiently high known temperature with M bounded-weight Pauli interactions of bounded overlap degree, local Pauli measurements optimally test equality against trace-norm gap ε using order √M/ε² copies.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Gibbs-Testing/blob/5bcde8d9f0215f5b05fc309c17e47ec108ef64e6/README.md#L5-L13"
+  },
+  "summary": {
+    "question": "Can local measurements optimally compare two unknown thermal sources?",
+    "answer": "Single-qubit Pauli measurements require order square root of interaction count divided by squared trace-norm separation in the matching regime.",
+    "limits": "The sources share known high temperature and a bounded-weight, bounded-overlap interaction menu with bounded coefficients.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Gibbs-Testing/blob/5bcde8d9f0215f5b05fc309c17e47ec108ef64e6/README.md#L3-L13"
   }
 }

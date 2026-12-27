@@ -53,6 +53,15 @@
     "projects/Hopf-Coherent-Updates.json",
     "projects/Hopf-Frame-Compilation.json"
   ],
+  "summary": {
+    "question": "Can borrowed qubits match initialized workspace for quantum state preparation?",
+    "answer": "Borrowing matches the optimal worst-case T count and total gate count. Initialized helpers can still reduce T depth by an unbounded factor.",
+    "limits": "The target vector is known and the borrowed register must return exactly intact even if entangled with a reference.",
+    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L5-L24"
+  },
+  "routes": [
+    "routes/borrowed-qubits.json"
+  ],
   "map": [
     "map/returned-resources.json"
   ]

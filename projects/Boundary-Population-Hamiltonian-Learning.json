@@ -30,5 +30,14 @@
   "scope": {
     "text": "Endpoint return probabilities before and after one known nonzero energy shift identify the coupling magnitudes and relative site energies of every finite irreducible real chain.",
     "evidence": "https://github.com/GoGoKo699/Boundary-Population-Hamiltonian-Learning/blob/05cd73490c52bc2cb8ec508387b2152c7a90cefd/README.md#L3-L8"
-  }
+  },
+  "summary": {
+    "question": "Can endpoint return probabilities identify an entire spin chain?",
+    "answer": "An unshifted trace and a second trace with any known nonzero endpoint shift determine all coupling magnitudes and relative site energies.",
+    "limits": "Exact identification holds for finite irreducible real chains. Short observation windows can still have poor statistical sensitivity.",
+    "evidence": "https://github.com/GoGoKo699/Boundary-Population-Hamiltonian-Learning/blob/05cd73490c52bc2cb8ec508387b2152c7a90cefd/README.md#L3-L12"
+  },
+  "routes": [
+    "routes/hamiltonian-access.json"
+  ]
 }

@@ -42,5 +42,11 @@
   "joint_result": {
     "text": "Shows every known product unitary on the odd rotated patch is exactly reversible after measurement of the original syndrome.",
     "evidence": "https://github.com/GoGoKo699/Syndrome-Reversibility-Distance/blob/84b234427728419c36ba466c2a72fd8858c630ef/README.md#L15-L15"
+  },
+  "summary": {
+    "question": "When is every known product rotation reversible after a stabilizer syndrome measurement?",
+    "answer": "Exact recovery for all such rotations holds precisely when no stabilizer has the same physical support as a nontrivial logical Pauli.",
+    "limits": "The full original syndrome is measured after the rotation. Recovery receives both the classical syndrome and the remaining state.",
+    "evidence": "https://github.com/GoGoKo699/Syndrome-Reversibility-Distance/blob/84b234427728419c36ba466c2a72fd8858c630ef/README.md#L3-L21"
   }
 }

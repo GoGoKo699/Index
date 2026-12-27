@@ -30,5 +30,11 @@
   "scope": {
     "text": "On an open Ising chain with independently drifting bond groups, one odd-sized group precludes any exact Bell yield under adaptive local operations and classical communication.",
     "evidence": "https://github.com/GoGoKo699/Calibration-Free-Entanglement-Wire/blob/7266f5609486178101801bc521d2b44d60993d5b/README.md#L3-L3"
+  },
+  "summary": {
+    "question": "When can an uncalibrated Ising chain deliver a perfect Bell pair?",
+    "answer": "Any independently drifting group with an odd bond count forces zero exact yield. If every group is even, single-qubit X measurements attain the optimum.",
+    "limits": "The result concerns a single open chain and permits adaptive local operations with classical communication.",
+    "evidence": "https://github.com/GoGoKo699/Calibration-Free-Entanglement-Wire/blob/7266f5609486178101801bc521d2b44d60993d5b/README.md#L3-L13"
   }
 }

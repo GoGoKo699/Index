@@ -31,5 +31,11 @@
   "open_question": {
     "text": "For a nonzero contraction, how does the minimum dimension of a scalar-uniform approximate dilation depend on defect, polynomial degree and accuracy?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Polynomial-Dilation-Workspace/blob/c31cb23a05806a38e208f0092a441b1bf1d76bfb/README.md#L86-L88"
+  },
+  "summary": {
+    "question": "How large a phase bank implements a prescribed analytic polynomial of a nonnormal contraction?",
+    "answer": "A coherent sample of phases logarithmic in matrix dimension suffices at fixed accuracy and confidence.",
+    "limits": "The exact block encoding and polynomial are fixed. The polynomial is bounded by one on the closed unit disk.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Polynomial-Dilation-Workspace/blob/c31cb23a05806a38e208f0092a441b1bf1d76bfb/README.md#L7-L40"
   }
 }

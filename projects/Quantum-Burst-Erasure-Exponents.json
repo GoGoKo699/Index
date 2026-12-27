@@ -30,5 +30,11 @@
   "scope": {
     "text": "In modular memories with dilute power-law erasure bursts, the optimal suppression exponent depends on which modules a burst can strike jointly even at identical per-module exposure.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Burst-Erasure-Exponents/blob/c827f22333296b9d7fbe4d66874c5f567b4392c8/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Do individual module erasure rates determine how well a quantum memory suppresses burst errors?",
+    "answer": "The optimal suppression exponent depends on which groups of modules one burst can hit. Weighted covers of complementary module sets determine the exponent.",
+    "limits": "The result concerns dilute erasures with two-sided power tails of exponent above two and heralded locations.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Burst-Erasure-Exponents/blob/c827f22333296b9d7fbe4d66874c5f567b4392c8/README.md#L3-L12"
   }
 }

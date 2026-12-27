@@ -38,5 +38,11 @@
   "joint_result": {
     "text": "Relates heralding failure f and flag-discarded half-diamond error δ on an L-level resonant ladder by fδ ≥ 1/(4⌈L/2⌉²).",
     "evidence": "https://github.com/GoGoKo699/Quantum-Control-Coherence/blob/42f048e842a97d1e6203ae28bcff01274e732b3b/README.md#L49-L51"
+  },
+  "summary": {
+    "question": "What determines the coherence cost of implementing a gate under exact energy conservation?",
+    "answer": "Each rationally independent transition frequency contributes half a bit to the leading coherence requirement for each halving of the error tolerance.",
+    "limits": "The finite system Hamiltonian and target gate are fixed. The controller starts independently of the unknown input.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Control-Coherence/blob/42f048e842a97d1e6203ae28bcff01274e732b3b/README.md#L3-L9"
   }
 }

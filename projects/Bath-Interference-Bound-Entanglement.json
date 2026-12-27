@@ -30,5 +30,11 @@
   "scope": {
     "text": "A four-level Davies model loses quantum communication before all input–reference entanglement vanishes while its classical population generator stays fixed.",
     "evidence": "https://github.com/GoGoKo699/Bath-Interference-Bound-Entanglement/blob/ca040c878de82dcbc8b9101f2bc30cdaaaca067b/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can an equilibrium bath suppress quantum communication without changing population relaxation?",
+    "answer": "A four-level Davies model loses quantum communication before all input-reference entanglement disappears. Interference changes coherence transfer while leaving the population generator fixed.",
+    "limits": "The model has distinct energy levels, repeated transition frequencies and quantum detailed balance.",
+    "evidence": "https://github.com/GoGoKo699/Bath-Interference-Bound-Entanglement/blob/ca040c878de82dcbc8b9101f2bc30cdaaaca067b/README.md#L3-L5"
   }
 }

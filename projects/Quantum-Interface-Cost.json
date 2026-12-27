@@ -32,5 +32,11 @@
   "open_question": {
     "text": "What is the optimal common accuracy for delayed local X or Z measurement of five input qubits with two retained qubits and free classical storage?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Interface-Cost/blob/a6b183cc31bbc4b94c271ff3d25766440576aba4/README.md#L131-L134"
+  },
+  "summary": {
+    "question": "Can collective encoding help when the local measurement is chosen after storage?",
+    "answer": "A collective advantage occurs for a specified unequal-accuracy task. Exact common-accuracy costs are known through four inputs.",
+    "limits": "The encoder stores one unknown register before learning which local X or Z measurement is needed. Classical records are free.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Interface-Cost/blob/a6b183cc31bbc4b94c271ff3d25766440576aba4/README.md#L3-L13"
   }
 }

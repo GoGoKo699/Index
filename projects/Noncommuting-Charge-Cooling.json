@@ -39,6 +39,12 @@
     "text": "Shows that longitudinal and full spin conservation share the leading error for independent bath spins and separates the two at four spins.",
     "evidence": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md#L45-L58"
   },
+  "summary": {
+    "question": "How does conserving all three spin components affect the bath size for a beta-swap?",
+    "answer": "Conserving only total z-spin requires logarithmically many bath spins in inverse error. Conserving all three components raises the cost to linear in inverse error.",
+    "limits": "One joint unitary acts on a qubit and independently prepared bath spins at fixed nontrivial polarization without an extra reference.",
+    "evidence": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md#L3-L24"
+  },
   "map": [
     "map/symmetry-information.json"
   ]

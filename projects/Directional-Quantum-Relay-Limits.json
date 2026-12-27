@@ -31,5 +31,11 @@
   "scope": {
     "text": "Static passive one-way oscillator chains can sustain nonzero transmission over arbitrarily many ideal relays with bounded local couplings and vacuum outside the sender.",
     "evidence": "https://github.com/GoGoKo699/Directional-Quantum-Relay-Limits/blob/2740eeb0537537bf7cb9d1504e23e972f8a21393/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "Can a passive one-way relay chain retain nonzero transmission over arbitrarily many sites?",
+    "answer": "Yes. Bounded local couplings can approach the optimum, although a pulse mismatch remains.",
+    "limits": "The ideal chain has static nearest-neighbor dynamics, vacuum inputs beyond the sender and no bypass couplings.",
+    "evidence": "https://github.com/GoGoKo699/Directional-Quantum-Relay-Limits/blob/2740eeb0537537bf7cb9d1504e23e972f8a21393/README.md#L3-L11"
   }
 }

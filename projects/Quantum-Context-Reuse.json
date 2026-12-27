@@ -45,6 +45,12 @@
     "text": "Parity coordinates compress the two-copy setup to 29 labels, with unrestricted visibility about 0.893027424 for both query families.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/ee530c461b70e0aad6cda84280b1d151f9809a7d/README.md#L28-L30"
   },
+  "summary": {
+    "question": "How many independent answers can a quantum cache generate before its memory advantage disappears?",
+    "answer": "A quantum cache saves memory for any sublinear answer count. Once that count is proportional to prompt length, both quantum and classical caches require linear memory.",
+    "limits": "The prompt is a sign list, the learned question has logarithmic length and the prescribed distribution comes from interference without prior entanglement.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/ee530c461b70e0aad6cda84280b1d151f9809a7d/README.md#L3-L9"
+  },
   "map": [
     "map/composition-reuse.json"
   ]

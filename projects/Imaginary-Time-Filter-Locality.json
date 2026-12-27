@@ -32,5 +32,11 @@
   "open_question": {
     "text": "How much of the approximate imaginary-time filtering success penalty persists when the support of a complete measured step grows with system size?",
     "evidence": "https://github.com/GoGoKo699/Imaginary-Time-Filter-Locality/blob/1e15c89859f2771ef2d52d8e9b523261e71ef230/README.md#L60-L64"
+  },
+  "summary": {
+    "question": "When do measured local steps reduce the success of an imaginary-time filter?",
+    "answer": "The best relative success probability decays exponentially in imaginary time times the gap between the true minimum energy and the consistent local marginal bound.",
+    "limits": "The filter is diagonal and exact. Local instruments can adapt to classical records but cannot retain coherent auxiliaries between stages.",
+    "evidence": "https://github.com/GoGoKo699/Imaginary-Time-Filter-Locality/blob/1e15c89859f2771ef2d52d8e9b523261e71ef230/README.md#L3-L27"
   }
 }

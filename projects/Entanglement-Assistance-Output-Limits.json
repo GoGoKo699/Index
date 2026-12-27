@@ -33,6 +33,12 @@
     "text": "For channels of arbitrary finite input dimension and effective output dimension at most three, is the supremum of the entanglement-assisted to ordinary classical capacity ratio exactly 14?",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Assistance-Output-Limits/blob/4c545fa9aa3927d34b422a773ef57f2a2f7ca7bb/README.md#L7-L24"
   },
+  "summary": {
+    "question": "How much can preshared entanglement increase classical channel capacity?",
+    "answer": "The supremum gain for qubit output is about 5.07976. For larger outputs it grows as twice the squared output dimension minus the dimension, up to a bounded term.",
+    "limits": "The comparison uses the same memoryless channel with positive ordinary capacity. The finite input dimension is unrestricted.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Assistance-Output-Limits/blob/4c545fa9aa3927d34b422a773ef57f2a2f7ca7bb/README.md#L3-L14"
+  },
   "map": [
     "map/quantum-access.json"
   ]

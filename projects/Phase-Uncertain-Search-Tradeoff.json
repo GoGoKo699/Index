@@ -38,6 +38,12 @@
     "text": "Uses paid calibration and randomized resonance transport to attain the product frontier of order N for forward and inverse budgets, each augmented by one.",
     "evidence": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/f942099a1d163dbc935fb521a86e25f0ce6ef4e6/README.md#L41-L55"
   },
+  "summary": {
+    "question": "How do forward and inverse queries trade off when a marked phase is unknown?",
+    "answer": "The optimal product of the two call budgets, each increased by one, scales linearly with the address count. This order suffices to recover the address.",
+    "limits": "The oracle is clean and fixed across calls, with at most one marked address and any marked phase separated from zero by at least a sixth of a turn.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/f942099a1d163dbc935fb521a86e25f0ce6ef4e6/README.md#L3-L18"
+  },
   "map": [
     "map/reversible-access.json"
   ]

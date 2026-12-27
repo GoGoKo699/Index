@@ -32,5 +32,11 @@
   "scope": {
     "text": "With fixed oscillator mode counts, the target Schmidt spectrum sets the critical success probability for heralded borrowing when failure may consume the catalyst.",
     "evidence": "https://github.com/GoGoKo699/Heralded-Entanglement-Borrowing/blob/8798a229f07a7d02b85a27228706dcfac80d0976/README.md#L3-L15"
+  },
+  "summary": {
+    "question": "When can a pure entangled target be borrowed with finite oscillator energy?",
+    "answer": "A Rényi entropy of the target spectrum sets the success threshold. Below it exact return costs finite energy. At the threshold energy grows logarithmically in inverse error.",
+    "limits": "The number of oscillator modes is fixed and a failed trial may consume the catalyst.",
+    "evidence": "https://github.com/GoGoKo699/Heralded-Entanglement-Borrowing/blob/8798a229f07a7d02b85a27228706dcfac80d0976/README.md#L3-L24"
   }
 }

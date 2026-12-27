@@ -28,6 +28,12 @@
     "text": "For a fixed local-charge target sector and no shared entanglement, raising the total excitations from two to three reduces transmission cost from linear to logarithmic in Schmidt rank.",
     "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/33023edae58fa4a9accd7bbe06255353ee64e138/README.md#L3-L11"
   },
+  "summary": {
+    "question": "How does a third excitation change the cost of distributing entanglement?",
+    "answer": "With two excitations, transmissions grow linearly with target Schmidt rank. Three reduce the cost to logarithmic growth.",
+    "limits": "Processors exchange physical occupancy qubits without a charge reservoir or prior entanglement. The target lies in an interior fixed local-charge sector.",
+    "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/33023edae58fa4a9accd7bbe06255353ee64e138/README.md#L3-L11"
+  },
   "map": [
     "map/symmetry-information.json"
   ]

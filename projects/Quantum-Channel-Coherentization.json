@@ -29,5 +29,11 @@
   "open_question": {
     "text": "How does the optimal ordinary-channel query count for coherent Liouville evolution of an unknown unital channel depend jointly on dimension, time and diamond error?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization/blob/3d31c13979eb52055afa052f1f8c0f70c9077e71/README.md#L23-L29"
+  },
+  "summary": {
+    "question": "How many ordinary channel uses let a quantum algorithm access a channel matrix coherently?",
+    "answer": "At fixed sufficiently small error the required number of calls scales quadratically in dimension for the specified spectral evolution and block encoding.",
+    "limits": "Access is forward only to an unknown memoryless unital channel. Accuracy includes inputs entangled with an external reference.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization/blob/3d31c13979eb52055afa052f1f8c0f70c9077e71/README.md#L9-L27"
   }
 }

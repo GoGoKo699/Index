@@ -33,5 +33,11 @@
   "open_question": {
     "text": "What is the optimal exponential rate of Bell violation for typical many-qubit states measured with a fixed incompatible family of unbiased binary qubit measurements?",
     "evidence": "https://github.com/GoGoKo699/Typical-Bell-Activation/blob/03a6f707922a7c8998b0596bdd20b34efb964412/README.md#L42-L46"
+  },
+  "summary": {
+    "question": "Can typical many-qubit states retain Bell nonlocality under independent depolarization?",
+    "answer": "Above one-half retained polarization a fixed finite menu makes the fraction of nonlocal Haar inputs approach one. At or below one half the outputs are Bell local.",
+    "limits": "Each party holds one qubit. The inequality may depend on the input state and use correlations on arbitrary subsets.",
+    "evidence": "https://github.com/GoGoKo699/Typical-Bell-Activation/blob/03a6f707922a7c8998b0596bdd20b34efb964412/README.md#L3-L13"
   }
 }

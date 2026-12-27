@@ -26,5 +26,11 @@
   "scope": {
     "text": "For independent pure error records, a predetermined sublinear number of early linear syndrome bits leaves the asymptotic information versus quantum memory curve unchanged.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Memory/blob/84530d40345838801443b2ce7f2fb06a84a820f0/README.md#L3-L8"
+  },
+  "summary": {
+    "question": "Can a small early syndrome replace a coherent memory for quantum error records?",
+    "answer": "A sublinear number of predetermined linear syndrome bits leaves the entire asymptotic information versus quantum memory tradeoff unchanged.",
+    "limits": "The source supplies independent pure nonorthogonal records from a fixed finite ensemble. The conclusion need not cover a linear number of checks.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Memory/blob/84530d40345838801443b2ce7f2fb06a84a820f0/README.md#L3-L11"
   }
 }

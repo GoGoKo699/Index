@@ -36,5 +36,11 @@
   "joint_result": {
     "text": "Proves a stationary jump radius of order log² N is necessary and attains that order with two families of gain and loss jumps.",
     "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Reservoir-Locality/blob/b7629bcce83565d154d814e59bbe1545b0960fd5/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "How far must dissipative jumps reach to prepare a critical Fermi sea?",
+    "answer": "The minimum jump radius grows as the square of the logarithm of chain length at fixed global overlap, even with unrestricted coherent range.",
+    "limits": "The stationary Gaussian generator is translation invariant, with linear jumps on a periodic single-mode chain of length two modulo four.",
+    "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Reservoir-Locality/blob/b7629bcce83565d154d814e59bbe1545b0960fd5/README.md#L3-L13"
   }
 }

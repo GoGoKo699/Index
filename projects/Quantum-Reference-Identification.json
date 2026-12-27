@@ -36,5 +36,11 @@
   "joint_result": {
     "text": "With m reference copies, classical training helps exactly when the largest prior is less than the second largest times the binomial coefficient for choosing m from m + t.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Identification/blob/0cde9148ccd366266ba876c07ab3b6dabe40e7c6/README.md#L31-L33"
+  },
+  "summary": {
+    "question": "Can measuring a reference library before a query discard useful identification information?",
+    "answer": "With fixed copies per reference and uniform priors, optimal classical-record success vanishes even if the exact query is later revealed.",
+    "limits": "Independent Haar references form a growing library with dimension growing faster than the logarithm of library size.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Identification/blob/0cde9148ccd366266ba876c07ab3b6dabe40e7c6/README.md#L3-L27"
   }
 }

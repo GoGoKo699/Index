@@ -43,6 +43,12 @@
     "text": "The exact cutoff capacity shows that the two-use bits per use approach half the ordinary capacity in ratio as N grows.",
     "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/646988a752a165261443b94c44f4dfcd4b5e9321/README.md#L42-L52"
   },
+  "summary": {
+    "question": "What sets oscillator capacity under arbitrary random phase rotations?",
+    "answer": "Unassisted capacity equals the base-two logarithm of the mean photon budget minus the phase histogram entropy up to a universal additive constant.",
+    "limits": "For a mean photon budget of at least one, divide the circle into as many equal bins as the budget rounded up. Each use has independent noise.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/646988a752a165261443b94c44f4dfcd4b5e9321/README.md#L3-L13"
+  },
   "comparisons": [
     "comparisons/two-oscillator-dephasing.json"
   ]

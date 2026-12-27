@@ -39,6 +39,15 @@
     "text": "Quantifies how detector block width and prepared reference photons jointly determine the number-conserving detector rate up to bounded additive error.",
     "evidence": "https://github.com/GoGoKo699/Optical-Detector-Capacity/blob/4184abe539bfaa6f8f73086d5fd5a5992efad2ae/README.md#L57-L66"
   },
+  "summary": {
+    "question": "Can reading lost light one mode at a time recover the leading quantum communication rate?",
+    "answer": "Coherent individual measurements achieve the leading collective rate. Photon counting achieves half its leading coefficient.",
+    "limits": "The optical splitter has a fixed receiver fraction. The asymptotic law takes increasing energy and nearly complete collection.",
+    "evidence": "https://github.com/GoGoKo699/Optical-Detector-Capacity/blob/4184abe539bfaa6f8f73086d5fd5a5992efad2ae/README.md#L5-L17"
+  },
+  "techniques": [
+    "methods/photon-count-reduction.json"
+  ],
   "map": [
     "map/collective-processing.json"
   ]

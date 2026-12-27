@@ -29,5 +29,11 @@
   "scope": {
     "text": "With unknown idler attenuation and added noise, reuses correlation-to-displacement outputs as a noise reference to retain a detection advantage while charging calibration and storage.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Memory-Calibration/blob/dedcc93ef56ea8a6f92a6f11aa4edff6b9276f96/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "Can a quantum illumination receiver detect a target without separately estimating idler loss and added noise?",
+    "answer": "Conditioning on total idler count removes unknown memory brightness from the target-absent law and enables an advantage over phase-informed coherent mixtures.",
+    "limits": "The guarantee uses independent stationary Gaussian memory in the specified low-noise, high-transmission regime.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Memory-Calibration/blob/dedcc93ef56ea8a6f92a6f11aa4edff6b9276f96/README.md#L3-L22"
   }
 }

@@ -1,0 +1,20 @@
+{
+  "question": "How can I estimate a spectrum while preserving entanglement with an untouched reference?",
+  "aliases": [
+    "gentle spectrum estimation",
+    "measurement disturbance",
+    "purification fidelity",
+    "Schur diagram"
+  ],
+  "name": "Coherent Schur readout with a pointer",
+  "requires": "The system has a fixed number of levels. Identical copies share an unknown eigenbasis. The smallest eigenvalue and neighboring gaps are bounded below by a positive constant in the asymptotic tradeoff.",
+  "yields": "Keep the Schur diagram coherent, prepare a pointer conditioned on it, uncompute the diagram and measure only the pointer. Test the returned samples against their original purification.",
+  "limits": "A coarse report obtained by adding noise after sharp measurement can disturb the purification more. The explicit three-width design demonstrates an improvement without identifying a unique physical optimum.",
+  "applications": [
+    {
+      "project": "projects/Gentle-Spectrum-Estimation.json",
+      "use": "Compares direct noisy coupling with blurring a sharp outcome and gives a six-level pointer design beating independent classical mixtures of additive Gaussian pointer instruments.",
+      "evidence": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md#L3-L44"
+    }
+  ]
+}

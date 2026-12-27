@@ -29,5 +29,11 @@
   "scope": {
     "text": "At fixed transmissivity, signal energy and a supported positive rate, separable non-Gaussian reservoirs need bounded mutual information while Gaussian cost grows logarithmically with thermal occupation.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Thermal-Correlation-Cost/blob/4c95d9ee7ab552479eceb2d2782653823feaf1e0/README.md#L3-L14"
+  },
+  "summary": {
+    "question": "How much reservoir correlation preserves quantum communication as temperature rises?",
+    "answer": "A separable non-Gaussian reservoir achieves bounded correlation cost. Restricting the reservoir to Gaussian states requires mutual information growing logarithmically with thermal occupation.",
+    "limits": "Two reservoir modes have exactly thermal marginals. Transmissivity, signal energy and a positive rate in the demonstrated range stay fixed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermal-Correlation-Cost/blob/4c95d9ee7ab552479eceb2d2782653823feaf1e0/README.md#L3-L14"
   }
 }

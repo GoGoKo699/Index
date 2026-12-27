@@ -33,5 +33,11 @@
   "open_question": {
     "text": "At what separation does Hotta’s protocol first attain the exact one-site energy-transfer optimum in the critical Ising model?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits/blob/9aefb9de09f7147a367b108c14f7a7e990787ba3/README.md#L74-L76"
+  },
+  "summary": {
+    "question": "What limits energy extraction after a weakly informative remote measurement?",
+    "answer": "Local excitation stiffness controls a quadratic response bound and can remain positive even when the bulk gap closes.",
+    "limits": "The input is a pure ground state and no Hamiltonian evolution occurs between measurement and feedback.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits/blob/9aefb9de09f7147a367b108c14f7a7e990787ba3/README.md#L3-L9"
   }
 }

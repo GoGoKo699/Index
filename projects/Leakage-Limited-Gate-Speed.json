@@ -28,5 +28,11 @@
   "scope": {
     "text": "Bounds the minimum duration of a controlled-Z gate with exact return and a cap on the total auxiliary population for every input throughout the gate.",
     "evidence": "https://github.com/GoGoKo699/Leakage-Limited-Gate-Speed/blob/b2391e278d1a8df668b31e7df8efef64d562face/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How does suppressing leakage change the minimum time for a controlled-Z gate?",
+    "answer": "Reducing peak auxiliary population sixteenfold multiplies the leading time by four with unrestricted complex modulation, eight with bounded slew and sixteen with fixed positive bandwidth.",
+    "limits": "The gate acts only through auxiliary levels, returns exactly and obeys a leakage cap for every input at all times.",
+    "evidence": "https://github.com/GoGoKo699/Leakage-Limited-Gate-Speed/blob/b2391e278d1a8df668b31e7df8efef64d562face/README.md#L3-L15"
   }
 }

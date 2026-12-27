@@ -16,5 +16,11 @@
   "scope": {
     "text": "For independent unobserved Gaussian squeezing on a known axis at fixed positive noise width, unassisted capacity grows doubly logarithmically with input energy.",
     "evidence": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/blob/c22e49ccbdeb0e2b371c09f0a85854c28ae5007f/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "How much quantum information can extra energy protect against fluctuating squeezing?",
+    "answer": "Unassisted quantum capacity grows without bound but only as a double logarithm of the input photon budget.",
+    "limits": "The squeezing is independent, unobserved and Gaussian along a known axis with fixed positive width.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/blob/c22e49ccbdeb0e2b371c09f0a85854c28ae5007f/README.md#L3-L11"
   }
 }

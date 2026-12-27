@@ -62,6 +62,15 @@
     "text": "Bounds Bell yield at the critical fixed fraction. With pairwise maximally mixed inputs at small visibility r, bounds trace distance to independent noise at reduced visibility by order r, including a reference.",
     "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/bff201c2d4ad6aad939115c5e0fb3080cc147041/README.md#L32-L44"
   },
+  "summary": {
+    "question": "Can partially entangled pairs outperform Bell pairs when the receiver loses position labels?",
+    "answer": "Pairs with Schmidt probabilities 95% and 5% guarantee positive rate in a regime where Bell pairs cannot.",
+    "limits": "Every qubit arrives, at least 40% reach their correct slots and each independently retains 75% of its Bloch vector.",
+    "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/bff201c2d4ad6aad939115c5e0fb3080cc147041/README.md#L3-L7"
+  },
+  "techniques": [
+    "methods/hidden-label-approximation.json"
+  ],
   "map": [
     "map/symmetry-information.json"
   ],

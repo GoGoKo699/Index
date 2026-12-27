@@ -28,5 +28,11 @@
   "scope": {
     "text": "For even qubit counts and fixed local sign retention strictly between one third and one, removing the purity promise doubles the exponential shot rate for certifying typical Haar states against biseparable alternatives.",
     "evidence": "https://github.com/GoGoKo699/Lossy-SWAP-Entanglement-Certification/blob/93430b0e61ccc5b507572e1b4d666862e1e15eb0/README.md#L5-L14"
+  },
+  "summary": {
+    "question": "How does uncertainty about purity affect entanglement certification with lossy SWAP measurements?",
+    "answer": "Dropping the purity promise doubles the exponential rate of the required shot count for certifying typical random pure states against biseparable alternatives.",
+    "limits": "Local SWAP signs are independently retained at fixed probability strictly between one third and one, with missing positions known.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-SWAP-Entanglement-Certification/blob/93430b0e61ccc5b507572e1b4d666862e1e15eb0/README.md#L3-L9"
   }
 }

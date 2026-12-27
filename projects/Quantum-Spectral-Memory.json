@@ -44,5 +44,11 @@
   "joint_result": {
     "text": "Uses a Schur comparison to bound the storage rate under a transcript describing the unknown binary profile.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Memory/blob/39401e5fb03361525970b2e4c6ce5a2f863bbcf2/README.md#L88-L90"
+  },
+  "summary": {
+    "question": "How much information survives a single interval of collective dephasing?",
+    "answer": "For one Gaussian noise direction the count of eigenvalues inside one resolution interval controls storage. With several commuting directions, a joint cluster can underestimate recoverable information.",
+    "limits": "The comparison concerns a finite quantum register and noise resolution at the chosen storage time.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Memory/blob/39401e5fb03361525970b2e4c6ce5a2f863bbcf2/README.md#L3-L9"
   }
 }

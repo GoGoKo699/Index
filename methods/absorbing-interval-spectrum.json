@@ -1,0 +1,25 @@
+{
+  "question": "How can the slowest mode of a classical network predict quantum reset time?",
+  "aliases": [
+    "boundary loss",
+    "cutoff window",
+    "fermion chain",
+    "inverse-cube network"
+  ],
+  "name": "Slow modes of an interval with one absorbing end",
+  "requires": "The interval has inverse-cube conductances, one unit sink and a free opposite end. The fermion application uses real exchange amplitudes decaying as distance to the power −3/2, unit onsite dephasing and unit vacuum loss at one end.",
+  "yields": "Find both the lowest decay rate and the weight of that mode in the mean density. Establish the same asymptotics for the fermionic covariance and use the remaining particle count to control global reset.",
+  "limits": "The network estimate alone does not bound channel error. Fermionic exchanges acquire parity signs absent from ordinary spin exchange.",
+  "applications": [
+    {
+      "project": "projects/Dephased-Spin-Transport.json",
+      "use": "Computes the slow rate and the limiting weight 8/π² from a uniform start. The extensive initial count requires about log N decay times.",
+      "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L25-L34"
+    },
+    {
+      "project": "projects/Noise-Assisted-Fermionic-Reset.json",
+      "use": "Transfers these spectral estimates to the covariance and derives a half-diamond cutoff at 2N²/π² for arbitrary inputs and external references.",
+      "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L24-L32"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "question": "What can parallel quantum queries recover after some oracle outputs are lost?",
+  "aliases": [
+    "flagged port loss",
+    "Hamming weight",
+    "marked set",
+    "parallel query complexity",
+    "quantum counting"
+  ],
+  "distinction": "Specify whether the number of marks is supplied, what the oracle does and whether the goal is the count or every address. A known lost port position does not reveal the missing data.",
+  "cases": [
+    {
+      "project": "projects/Quantum-Parallel-Marked-Set.json",
+      "why": "Given that exactly one of N addresses is marked, for N at least eight, one missing phase-query port permits exact recovery at the optimal call budget without protected memory. With four fixed losses, the required fraction of N calls tends to one.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md#L3-L11"
+    },
+    {
+      "project": "projects/Quantum-Hamming-Weight-Query-Depth.json",
+      "why": "With floor(3n/5) simultaneous bit queries and two lost ports, the optimal worst-case success tends to about 0.771137 for the count and 0.761567 for the entire string.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L28-L28"
+    }
+  ]
+}

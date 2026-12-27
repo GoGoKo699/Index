@@ -30,6 +30,12 @@
     "text": "In the 64-dimensional example with signal probability 1/16, four coherent calibration specimens suffice for 90% success with one detector use.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Probe-Design/blob/0ac46dc1705c9cf02e8e6db890183cbd78d38802/README.md#L9-L15"
   },
+  "summary": {
+    "question": "Can coherent calibration reduce the number of examples needed to design a single detector probe?",
+    "answer": "Four specimens reach 90 percent identification success, while measuring the full training set before designing the experiment requires 1,807.",
+    "limits": "The mode has dimension 64 and occupation probability 1/16, with equal detector priors and one detector use.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Probe-Design/blob/0ac46dc1705c9cf02e8e6db890183cbd78d38802/README.md#L3-L15"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

@@ -1,0 +1,28 @@
+{
+  "question": "Can measurement and feedback outperform coherent control?",
+  "aliases": [
+    "coherent feedback",
+    "feedback delay",
+    "measurement based feedback",
+    "open loop control",
+    "syndrome feedback"
+  ],
+  "distinction": "Check which records and actions each controller can use. A gain over a predetermined pulse schedule leaves the comparison with general coherent control undecided.",
+  "cases": [
+    {
+      "project": "projects/Quantum-Syndrome-Feedback.json",
+      "why": "For repeated common rotations in an odd repetition memory, causal syndrome feedback limits long-time logical infidelity to order u² at small rotation magnitude u. Open-loop sign scheduling allows order-one error.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/98a8b51bf8812204855bdc196740adb29e149c74/README.md#L3-L12"
+    },
+    {
+      "project": "projects/Quantum-Feedback-Budget-Metrology.json",
+      "why": "With immediate transverse-flip reports and a hard action cap, pulse feedback attains the coherent optimum. With delay, a coherent sensor–ancilla refresh can beat the sign-preserving pulse class.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Budget-Metrology/blob/d624d1522eb742b364f7ce6e3ac2abffb918dd1e/README.md#L3-L21"
+    },
+    {
+      "project": "projects/Coherence-Calibration-Thermometry.json",
+      "why": "In a finite thermometer with unknown dephasing, one contact duration loses the coherent advantage. A two-duration experiment gives more than 2.08 times the information available to classical feedback.",
+      "evidence": "https://github.com/GoGoKo699/Coherence-Calibration-Thermometry/blob/21c2e6493d019956477f5270a6cf9da24dfdab13/README.md#L3-L5"
+    }
+  ]
+}

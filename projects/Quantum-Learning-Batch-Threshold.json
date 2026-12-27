@@ -28,5 +28,11 @@
   "open_question": {
     "text": "What is the minimum storage required for preplanned block measurements of marked payloads encoding signed Pauli contrast?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md#L85-L85"
+  },
+  "summary": {
+    "question": "When can preplanned quantum learning batches achieve polynomial specimen cost?",
+    "answer": "The sharp condition is that the number of qubits times the worst-case optimal axis-omission probability per site grows at most logarithmically in qubit count.",
+    "limits": "Three distinct finite classical marker laws are given and only within-batch measurements can adapt to records.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md#L3-L11"
   }
 }

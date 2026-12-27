@@ -31,5 +31,11 @@
   "scope": {
     "text": "With smooth bounded drift, finite moment feedback and the specified evaluation model, a quantum algorithm estimates a diffusion observable at nearly inverse-error logical gate cost.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Mean-Field-Dynamics/blob/6ba632df5a6d8f7034776c0ef810c3980d6fc3f6/README.md#L5-L17"
+  },
+  "summary": {
+    "question": "Can quantum simulation learn an unknown mean-field feedback curve while estimating a final observable?",
+    "answer": "Reconstructing the feedback moments gives a logical gate upper bound inverse linear in additive error up to logarithmic factors.",
+    "limits": "The diffusion matrix is constant, feedback uses finitely many moments and fixed parameters satisfy specified regularity and finite-precision conditions.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mean-Field-Dynamics/blob/6ba632df5a6d8f7034776c0ef810c3980d6fc3f6/README.md#L5-L17"
   }
 }

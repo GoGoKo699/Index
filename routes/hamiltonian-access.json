@@ -1,0 +1,28 @@
+{
+  "question": "What experimental access is enough to learn an unknown Hamiltonian?",
+  "aliases": [
+    "boundary measurements",
+    "coherent replay",
+    "forward evolution",
+    "Hamiltonian identification",
+    "interaction learning"
+  ],
+  "distinction": "Identify which interactions are known in advance, whether the Hamiltonian varies in time and which settings can be repeated. Exact identification from ideal traces gives no finite-shot precision guarantee by itself.",
+  "cases": [
+    {
+      "project": "projects/Boundary-Population-Hamiltonian-Learning.json",
+      "why": "In a finite irreducible real chain, endpoint return probabilities before and after a known nonzero endpoint shift identify the coupling magnitudes and relative site energies.",
+      "evidence": "https://github.com/GoGoKo699/Boundary-Population-Hamiltonian-Learning/blob/05cd73490c52bc2cb8ec508387b2152c7a90cefd/README.md#L3-L8"
+    },
+    {
+      "project": "projects/Two-Snapshot-Hamiltonian-Learning.json",
+      "why": "With a known bounded-degree Pauli pattern, product inputs and single-qubit readout at two fixed settings can identify local couplings. A reproducible common unitary prefix cancels in the reconstruction.",
+      "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/51d81d11e6b2ab4201369543d9d68c6c430d45ea/README.md#L3-L10"
+    },
+    {
+      "project": "projects/Coherent-Replay-Hamiltonian-Learning.json",
+      "why": "For a driven finite-range Pauli model with known interaction pattern and polynomial waveforms, coherent replay of prefixes permits learning in total evolution time proportional to inverse precision.",
+      "evidence": "https://github.com/GoGoKo699/Coherent-Replay-Hamiltonian-Learning/blob/d8e24a59685414f264f2f7ca3939da17c108fa75/README.md#L3-L5"
+    }
+  ]
+}

@@ -29,5 +29,11 @@
   "scope": {
     "text": "For a low-rank Hermitian update with gapped endpoints, counting net level crossings costs queries governed by rank and gap independently of ambient dimension.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Shift-Counting/blob/99dd743834dbda0b1f50f5273f54593f7fa09b02/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "Can a quantum algorithm detect spectral crossings without scaling with the full matrix size?",
+    "answer": "For a positive update, detecting a crossing takes queries proportional to the square root of update rank divided by the endpoint gap, up to logarithmic factors.",
+    "limits": "The algorithm has controlled normalized block encodings of the initial Hermitian matrix and the update factors.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Shift-Counting/blob/99dd743834dbda0b1f50f5273f54593f7fa09b02/README.md#L3-L11"
   }
 }

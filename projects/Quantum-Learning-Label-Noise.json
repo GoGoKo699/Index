@@ -23,5 +23,11 @@
   "scope": {
     "text": "The task",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Label-Noise/blob/f305698454964e101311b3a337efe49c71808cff/README.md#L7-L23"
+  },
+  "summary": {
+    "question": "Can annotation noise leave quantum sample requirements unchanged?",
+    "answer": "Independent label errors preserve the optimal collective sample order for the specified hidden Pauli measurement task.",
+    "limits": "The training source, hypothesis class and clean test task remain fixed. The copy bound alone gives no efficient training guarantee.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Label-Noise/blob/f305698454964e101311b3a337efe49c71808cff/README.md#L3-L5"
   }
 }

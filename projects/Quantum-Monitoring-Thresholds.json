@@ -40,5 +40,14 @@
       "text": "Reuses the channel model and all-record repetition mechanism for a growing measurement menu.",
       "evidence": "https://github.com/GoGoKo699/Quantum-Monitoring-Thresholds/blob/3f451dc0b63068a256f193e64f7ea8b83f2c1d6b/README.md#L25-L25"
     }
+  ],
+  "summary": {
+    "question": "How many qubits must survive destructive measurements with noisy outcome records?",
+    "answer": "Positive quantum capacity needs intact-transmission odds of order reporting error. A dense measurement menu can make the one-use coherent-information threshold logarithmically larger.",
+    "limits": "The menu is finite, the axis is known and the receiver gets an imperfect sign instead of the measured qubit.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Monitoring-Thresholds/blob/3f451dc0b63068a256f193e64f7ea8b83f2c1d6b/README.md#L3-L14"
+  },
+  "techniques": [
+    "methods/all-record-repetition.json"
   ]
 }

@@ -40,6 +40,12 @@
     "text": "Extends the complementary-history checks to drifting phases and shows that four phase ties suffice for fifth-order suppression.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Burst-Routing/blob/74181396ec2353d4f9ae7b43244c4253ce1e0eb1/README.md#L31-L33"
   },
+  "summary": {
+    "question": "Can rerouting magic-state factory inputs suppress whole-source failures?",
+    "answer": "A suitable assignment accepts only zero or five source failures and suppresses conditional output infidelity to fifth order.",
+    "limits": "Each of five independent sources contributes three T states to a 15-to-1 factory and flips its entire bundle together.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Burst-Routing/blob/74181396ec2353d4f9ae7b43244c4253ce1e0eb1/README.md#L3-L9"
+  },
   "map": [
     "map/physical-realization.json"
   ]

@@ -25,5 +25,14 @@
   "scope": {
     "text": "For CCZ built from excitation-conserving two-qubit gates, derives exact deterministic and randomized half-diamond errors with arbitrary borrowed qubits and their correlations included in the return target.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Borrowed-Ancilla-Cost/blob/8702e6b06b3e0907aa5ede71aea34ed77f43de6d/README.md#L3-L16"
-  }
+  },
+  "summary": {
+    "question": "How accurately can borrowed qubits implement a CCZ gate under excitation conservation?",
+    "answer": "With the random choice discarded, the optimal randomized half-diamond error is the square of the deterministic optimum. Scoring the choice record restores the deterministic optimum.",
+    "limits": "Every elementary gate conserves excitation and acts on at most two qubits. Error includes the borrowed qubits and their correlations.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Borrowed-Ancilla-Cost/blob/8702e6b06b3e0907aa5ede71aea34ed77f43de6d/README.md#L3-L25"
+  },
+  "routes": [
+    "routes/borrowed-qubits.json"
+  ]
 }

@@ -39,6 +39,12 @@
     "text": "Transfers signed phase moments to exact grouped nuisance cancellation, using five forward calls and one inverse at four address bits.",
     "evidence": "https://github.com/GoGoKo699/Forward-Only-Oracle-Phase-Cleaning/blob/9030e4dc7fa76d5396b276a37e4dc6d67a0f998f/README.md#L47-L49"
   },
+  "summary": {
+    "question": "How many forward calls remove a static address phase from a coherent bit query?",
+    "answer": "For fixed interaction degree, the optimal call count scales as the address length raised to half the degree rounded down. This holds both exactly and at half-diamond error 1/64.",
+    "limits": "Unknown diagonal phases follow each call. Inverse calls, phase calibration and free controlled queries are unavailable.",
+    "evidence": "https://github.com/GoGoKo699/Forward-Only-Oracle-Phase-Cleaning/blob/9030e4dc7fa76d5396b276a37e4dc6d67a0f998f/README.md#L3-L13"
+  },
   "map": [
     "map/reversible-access.json"
   ]

@@ -39,5 +39,11 @@
   "joint_result": {
     "text": "Compiles the calibrated angles into refocused stages that cancel spectator interactions and compares short and composite controls.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Refocusing-Pulse-Cost/blob/4303f848b2d07b17f9ca91e9f6bcbd825ebd9521/README.md#L38-L40"
+  },
+  "summary": {
+    "question": "How many local pulses isolate parallel ZZ gates in a dense processor?",
+    "answer": "Exact cancellation of all cross-pair couplings needs a pulse count quadratic in the number of disjoint target pairs.",
+    "limits": "The target couplings retain their full native evolution. The bound allows instantaneous local rotations and unequal intervals.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Refocusing-Pulse-Cost/blob/4303f848b2d07b17f9ca91e9f6bcbd825ebd9521/README.md#L3-L11"
   }
 }

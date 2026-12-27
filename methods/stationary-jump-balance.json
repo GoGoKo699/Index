@@ -1,0 +1,25 @@
+{
+  "question": "Can a small steady-state error speed up local dissipative GHZ preparation?",
+  "aliases": [
+    "cat state",
+    "Hamiltonian gap",
+    "Lindblad jump rate",
+    "mixing time"
+  ],
+  "name": "Stationary population balance for local jumps",
+  "requires": "The pure target is an eigenvector of the centered Hamiltonian. Jumps have zero target expectation, bounded strength per support and a bounded number of disjoint support classes. Stationary infidelity is small compared with the least positive local weight.",
+  "yields": "Stationary population balance bounds the total jump rate on the target by a constant times its stationary infidelity.",
+  "limits": "To infer a mixing time, one still needs to relate the jump rate to a slow mode. The wall example fixes the Hamiltonian and compares error to the wall itself.",
+  "applications": [
+    {
+      "project": "projects/Dissipative-Locality-Accuracy.json",
+      "use": "Establishes the stationary estimate even when the ordinary stationary error floor vanishes.",
+      "evidence": "https://github.com/GoGoKo699/Dissipative-Locality-Accuracy/blob/aa27e1b87f0e1a42a650b1f28f217242dec95a1b/README.md#L45-L49"
+    },
+    {
+      "project": "projects/Local-GHZ-Stabilization.json",
+      "use": "Transfers the bound to the first excitation up to a boundary term. For the prescribed wall at design GHZ infidelity 1/8, allowing wall infidelity 1/(8n³) still gives cubic mixing at trace distance 1/4.",
+      "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md#L9-L25"
+    }
+  ]
+}

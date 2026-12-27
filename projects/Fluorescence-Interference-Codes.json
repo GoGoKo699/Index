@@ -44,5 +44,11 @@
   "joint_result": {
     "text": "Shows how coherent optical port labels restore a one-hole code and proves that joint measurements cannot reduce the six-bit cost for two arrays.",
     "evidence": "https://github.com/GoGoKo699/Fluorescence-Interference-Codes/blob/868085a10eb76d8936cc41ebcbfaa259ebda7b37/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "Can erasing which-atom information protect a quantum memory after photon emission?",
+    "answer": "Site-resolved counting preserves only one logical dimension exactly. A fixed interferometer permits exact recovery of seven logical dimensions after every first click.",
+    "limits": "Eight identical two-level emitters share seven excitations. The detector reports its output port and recovery must preserve external entanglement.",
+    "evidence": "https://github.com/GoGoKo699/Fluorescence-Interference-Codes/blob/868085a10eb76d8936cc41ebcbfaa259ebda7b37/README.md#L3-L7"
   }
 }

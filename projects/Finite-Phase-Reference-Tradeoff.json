@@ -50,5 +50,14 @@
   "joint_result": {
     "text": "When the number of copies and the charge span both equal n, bounds disposable failure for every token and identifies a profile attaining the optimal order for even and odd n.",
     "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/46451e44f7ed03b2d82b65be36e00e3a4fa01884/README.md#L35-L45"
-  }
+  },
+  "summary": {
+    "question": "How deeply must a phase reference be entangled for error-free sign readout?",
+    "answer": "For equally large signal and reference registers, groups of four attain the optimal abstention exponent. Restricting preparation to triples incurs an exponential penalty.",
+    "limits": "The disposable reference shares an unknown phase with equatorial signal qubits. Charge-conserving joint readout may abstain but must never give a wrong sign.",
+    "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/46451e44f7ed03b2d82b65be36e00e3a4fa01884/README.md#L3-L13"
+  },
+  "routes": [
+    "routes/returning-a-reference.json"
+  ]
 }

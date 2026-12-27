@@ -1,0 +1,25 @@
+{
+  "question": "Can a noisy hint about every batch outperform occasional exact Bell-pair addresses?",
+  "aliases": [
+    "anonymous Bell pairs",
+    "matching metadata",
+    "stochastic helper",
+    "unknown permutation"
+  ],
+  "name": "Bounding the gain from matching information",
+  "requires": "Unencoded qubit pairs have a fresh uniform matching in each batch. Phase flips occur with probability 1/8 and unflagged replacements with probability 1/5. A helper gets a separate message alphabet per batch without feedback.",
+  "yields": "Bound the residual entanglement when the helper says nothing. Then control the gain for every partition of the matching, including randomized messages.",
+  "limits": "The comparison excludes encoding before delivery and pooling message budgets. The noisy bound uses the specified error probabilities.",
+  "applications": [
+    {
+      "project": "projects/Anonymous-Bell-Distillation.json",
+      "use": "Bounds silent and balanced-bin yields exponentially while counting the entire batch.",
+      "evidence": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/fb60ab2ff88f561eb95f4ec44ede81bc4bd73406/README.md#L5-L11"
+    },
+    {
+      "project": "projects/Entanglement-Matching-Metadata.json",
+      "use": "For K messages with 2 ≤ K ≤ n, obtains optimal yield of order (K−1)/n ebits per batch under collective two-way distillation.",
+      "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md#L34-L38"
+    }
+  ]
+}

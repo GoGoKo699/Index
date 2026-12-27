@@ -26,5 +26,11 @@
   "scope": {
     "text": "For the two promised unitary columns under a global distance bound of 0.01 from identity, optimal forward query count scales as 1/ε independently of dimension.",
     "evidence": "https://github.com/GoGoKo699/Forward-Only-Quantum-Discrimination/blob/8d9f181627c45623194fafe16a809b006b62aec6/README.md#L3-L10"
+  },
+  "summary": {
+    "question": "Can a weak unitary transition be detected without reversing the unknown process?",
+    "answer": "A fixed pair of controls attains optimal forward query cost inversely proportional to transition strength, independent of dimension.",
+    "limits": "The unitary has a promised column and is within 0.01 of identity in operator norm.",
+    "evidence": "https://github.com/GoGoKo699/Forward-Only-Quantum-Discrimination/blob/8d9f181627c45623194fafe16a809b006b62aec6/README.md#L3-L10"
   }
 }

@@ -40,6 +40,15 @@
   "referenced_by": [
     "projects/Collective-Purity-Advantage.json"
   ],
+  "summary": {
+    "question": "How many noisy copies distinguish an unknown pure state from the maximally mixed state?",
+    "answer": "The optimal worst-case copy count scales as the inverse square root of the calibrated collision factor.",
+    "limits": "Local qubit noise must be independent, known and unital. The factor must be at least two divided by system dimension at fixed error below one half.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Purity-Noise-Budget/blob/26f8a84960aa8a4321b83c599842571273b70935/README.md#L3-L13"
+  },
+  "techniques": [
+    "methods/noise-weighted-purity.json"
+  ],
   "map": [
     "map/collective-processing.json"
   ]

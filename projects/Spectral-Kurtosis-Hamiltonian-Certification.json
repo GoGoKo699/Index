@@ -30,5 +30,11 @@
   "open_question": {
     "text": "For certification with a k-local residual and ideal preparation and readout, what is the optimal exponential base in k for the evolution-time bound?",
     "evidence": "https://github.com/GoGoKo699/Spectral-Kurtosis-Hamiltonian-Certification/blob/f95ba14a589c0f810d3e5078c1eabc50aa1aa45d/README.md#L35-L37"
+  },
+  "summary": {
+    "question": "How much forward evolution certifies a Hamiltonian when reversal is unavailable?",
+    "answer": "Bounded spectral kurtosis of the residual gives inverse-precision time. Allowing kurtosis as large as inverse squared precision raises the time to inverse-square order.",
+    "limits": "The Hamiltonians are traceless with norm at most one. The test uses normalized quadratic error, fixed relative tolerance and constant decision error.",
+    "evidence": "https://github.com/GoGoKo699/Spectral-Kurtosis-Hamiltonian-Certification/blob/f95ba14a589c0f810d3e5078c1eabc50aa1aa45d/README.md#L3-L22"
   }
 }

@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "A sitewise drive of rescaled peak π attains the clean inverse-eighth-power shot law for site-only readout.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Flux-Observability/blob/88bb1d0f954af38544eeea67be53e771c924f20e/README.md#L26-L28"
+  },
+  "summary": {
+    "question": "What determines the number of short experiments needed to distinguish magnetic flux patterns?",
+    "answer": "The shortest cycle with differing flux sets the optimum. The inverse-time exponent is twice the rounded-up half-length of that cycle.",
+    "limits": "The finite graph and candidate assignments are fixed, with ideal site detection and instantaneous phase control.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Flux-Observability/blob/88bb1d0f954af38544eeea67be53e771c924f20e/README.md#L3-L9"
   }
 }

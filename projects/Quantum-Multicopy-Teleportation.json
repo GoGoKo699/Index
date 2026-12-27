@@ -51,6 +51,12 @@
     "text": "Determines exact correction-free port selection success with all unused Bell pairs restored, even allowing unused input specimens to be discarded.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Multicopy-Teleportation/blob/873718a2d4d01aba1af6f952b7d9110b142bd686/README.md#L29-L41"
   },
+  "summary": {
+    "question": "How much entanglement can extra copies save in teleportation without a receiver correction?",
+    "answer": "With n copies in dimension d, the optimal port count scales as d plus d squared divided by n.",
+    "limits": "The input is pure, shared pairs are independent and maximally entangled, and uniform squared fidelity is fixed above one half.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Multicopy-Teleportation/blob/873718a2d4d01aba1af6f952b7d9110b142bd686/README.md#L3-L12"
+  },
   "map": [
     "map/returned-resources.json"
   ]

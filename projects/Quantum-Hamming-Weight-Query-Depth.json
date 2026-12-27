@@ -41,5 +41,14 @@
   "joint_result": {
     "text": "Optimal worst-case success tends to 0.771137464 for Hamming weight and 0.761566885 for the full string.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L28-L28"
-  }
+  },
+  "summary": {
+    "question": "Does one simultaneous query layer preserve the sequential savings for Hamming-weight recovery?",
+    "answer": "Above half the string length, one layer needs square-root excess queries while sequential access needs cube-root excess.",
+    "limits": "The ordinary bit oracle must yield the integer weight at sufficiently small fixed error. Entangled probes and collective measurements are allowed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L3-L12"
+  },
+  "routes": [
+    "routes/missing-oracle-outputs.json"
+  ]
 }

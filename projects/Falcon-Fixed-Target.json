@@ -11,5 +11,6 @@
   "scope": {
     "text": "Scope",
     "evidence": "https://github.com/GoGoKo699/Falcon-Fixed-Target/blob/c105f54e9e540ed0ff76eada9be833f2e487aeeb/README.md#L63-L67"
-  }
+  },
+  "coverage": "Source pointer only. Consult the published document for claims and assumptions."
 }

@@ -29,5 +29,11 @@
   "scope": {
     "text": "For single-excitation transfer through lossy bus modes, multiple long lifetimes contribute under an operator-norm coupling cap while the longest lifetime suffices at leading order under a total squared-coupling cap.",
     "evidence": "https://github.com/GoGoKo699/Multirail-Quantum-Transfer/blob/d0013bf07a7b2c1f4177331973494ec166bc1850/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "When does an extra bus mode improve quantum state transfer?",
+    "answer": "An operator-norm cap lets the longest lifetimes add up to one mode per code dimension. Under a total squared-coupling cap, the longest-lived mode alone attains optimal leading fidelity.",
+    "limits": "Endpoint loss tends to zero at fixed bus rates, dimensions and coupling cap in the single-excitation model.",
+    "evidence": "https://github.com/GoGoKo699/Multirail-Quantum-Transfer/blob/d0013bf07a7b2c1f4177331973494ec166bc1850/README.md#L3-L13"
   }
 }

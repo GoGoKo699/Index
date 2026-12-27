@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "Derives the covering-radius law and finds eighth-order error for two adjacent checks versus sixth order for two disjoint checks.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius/blob/9df990f1b8fdd4f656a88d0a989570203637466b/README.md#L11-L25"
+  },
+  "summary": {
+    "question": "Which syndrome checks suppress a common coherent rotation on a repetition code?",
+    "answer": "The covering radius of the check matrix kernel determines the optimal small-angle error exponent. Equal-length syndrome records can give different orders.",
+    "limits": "The odd block has fixed length, the rotation magnitude is known and its common sign is equally likely either way. The checks measure even Z parities.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Covering-Radius/blob/9df990f1b8fdd4f656a88d0a989570203637466b/README.md#L3-L12"
   }
 }

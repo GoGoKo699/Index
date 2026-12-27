@@ -27,5 +27,11 @@
   "scope": {
     "text": "Coherent access to a preparation unitary permits Bures tomography and certified Holevo precision bounds in low-rank sensing models.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Precision-Limits/blob/790f9106cde3f72c3c17f54e22d98fad63fcc763/README.md#L3-L8"
+  },
+  "summary": {
+    "question": "Can coherent circuit access determine a multiparameter Holevo precision bound without full-state reconstruction?",
+    "answer": "Bures tomography learns a compact state-and-derivative Gram matrix, permitting certified classical optimization on the smaller model.",
+    "limits": "The application concerns low-rank sensing models with coherent preparation access. The supplied purification workspace may be arbitrarily large.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Precision-Limits/blob/790f9106cde3f72c3c17f54e22d98fad63fcc763/README.md#L3-L10"
   }
 }

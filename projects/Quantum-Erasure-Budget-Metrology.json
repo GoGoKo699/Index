@@ -39,5 +39,11 @@
   "joint_result": {
     "text": "Derives the aligned-array sensing optimum with a protected charge register and gives a ten-sensor example where leaving the drive off improves sensitivity.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/6898521d143c52e3cd5bf159e87546a413f885ba/README.md#L32-L32"
+  },
+  "summary": {
+    "question": "How much phase information survives loss of any three of thirty sensors?",
+    "answer": "A four-level protected register and symmetric probes achieve optimal worst-case quantum Fisher information 115.20, compared with 27 for independent Ramsey probes.",
+    "limits": "The phase exposure is parallel and the erased positions are announced.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/6898521d143c52e3cd5bf159e87546a413f885ba/README.md#L3-L12"
   }
 }

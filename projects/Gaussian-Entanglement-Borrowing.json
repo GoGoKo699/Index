@@ -31,6 +31,12 @@
     "text": "For a pure Gaussian catalyst with fixed mode and photon budgets, local mode permutations attain the optimal joint fidelity with a prescribed pure Gaussian target, even allowing postselection.",
     "evidence": "https://github.com/GoGoKo699/Gaussian-Entanglement-Borrowing/blob/55193e4aed5d940515cf4e77098e4a17aed7f432/README.md#L3-L9"
   },
+  "summary": {
+    "question": "Can a rare measurement outcome improve borrowing entanglement from a pure Gaussian catalyst?",
+    "answer": "Optimizing a finite set of squeezing ladders and locally permuting modes attains the best joint fidelity. Postselection cannot improve it.",
+    "limits": "Both parties use local Gaussian processing with a fixed number of modes and an initial photon budget. The score includes catalyst return and decoupling.",
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Entanglement-Borrowing/blob/55193e4aed5d940515cf4e77098e4a17aed7f432/README.md#L3-L9"
+  },
   "map": [
     "map/returned-resources.json"
   ]

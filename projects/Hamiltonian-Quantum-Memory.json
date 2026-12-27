@@ -33,5 +33,11 @@
   "open_question": {
     "text": "For a general finite static bath under ideal local controls, what is the minimum persistent quantum memory needed to emulate the dynamics over a finite time horizon?",
     "evidence": "https://github.com/GoGoKo699/Hamiltonian-Quantum-Memory/blob/07c4bab22fad1c8f0ad19c9794d943402c0417b3/README.md#L71-L75"
+  },
+  "summary": {
+    "question": "How much coherent memory does a controlled system–bath emulator need?",
+    "answer": "Exact simulation requires the dimension of the largest occupied controllable bath factor. With less memory the optimal error equals the total weight of sectors too large to fit.",
+    "limits": "The Hamiltonian and initial bath state are known. Local control is complete and experiments can last arbitrarily long finite times.",
+    "evidence": "https://github.com/GoGoKo699/Hamiltonian-Quantum-Memory/blob/07c4bab22fad1c8f0ad19c9794d943402c0417b3/README.md#L3-L25"
   }
 }

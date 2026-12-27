@@ -43,6 +43,12 @@
     "text": "Bounds the minimum retained dimension for two forward calls and worst-case success of two thirds between d/2 − 5 and d/2.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/175af696aad4e3264cf62bd537ae16ba098e2e49/README.md#L28-L36"
   },
+  "summary": {
+    "question": "How much query depth reveals recurrence of an uncalibrated quantum evolution?",
+    "answer": "Two serial calls decide exactly, while simultaneous calls require a number linear in dimension for constant worst-case error.",
+    "limits": "A fixed unknown eigenbasis has balanced second or fourth roots of unity as eigenvalues up to common phase.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/175af696aad4e3264cf62bd537ae16ba098e2e49/README.md#L3-L7"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

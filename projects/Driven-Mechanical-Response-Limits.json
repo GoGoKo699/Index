@@ -25,5 +25,11 @@
   "scope": {
     "text": "In a periodically driven reciprocal spring network with bounded stiffness, a four-coordinate construction attains sharp nonreciprocal response limits.",
     "evidence": "https://github.com/GoGoKo699/Driven-Mechanical-Response-Limits/blob/6ee97febc9f077113991cb32f3b0ce1e02f08eea/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "Can periodic control of reciprocal springs break mechanical reciprocity?",
+    "answer": "Yes. A four-coordinate network attains sharp limits for two response measures at different stiffness allocations.",
+    "limits": "The entire network has bounded stiffness. The periodic drive supplies energy.",
+    "evidence": "https://github.com/GoGoKo699/Driven-Mechanical-Response-Limits/blob/6ee97febc9f077113991cb32f3b0ce1e02f08eea/README.md#L5-L11"
   }
 }

@@ -26,6 +26,12 @@
     "text": "For an unknown Frobenius-normalized Lindblad jump supplied as state copies, the optimal copy cost for dissipative simulation grows linearly with dimension.",
     "evidence": "https://github.com/GoGoKo699/Lindblad-Program-Cost/blob/bb9f499143ef5d786d1c5b86ec0011c777f738f8/README.md#L3-L11"
   },
+  "summary": {
+    "question": "How many copies of a quantum program are needed to simulate an unknown Lindblad jump?",
+    "answer": "Optimal copy cost grows linearly with system dimension. For rank-one jumps its time dependence crosses from quadratic to linear.",
+    "limits": "The jump has unit Frobenius norm and the error is half the diamond norm, allowing an entangled reference.",
+    "evidence": "https://github.com/GoGoKo699/Lindblad-Program-Cost/blob/bb9f499143ef5d786d1c5b86ec0011c777f738f8/README.md#L3-L11"
+  },
   "map": [
     "map/operator-encodings.json"
   ]

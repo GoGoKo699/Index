@@ -12,5 +12,6 @@
   "scope": {
     "text": "Source structure matters",
     "evidence": "https://github.com/GoGoKo699/Shamir-Network-Leakage/blob/7eb7319e30abe0d1b29bd4104c22cc901bf75a81/README.md#L70-L72"
-  }
+  },
+  "coverage": "Source pointer only. Consult the published document for claims and assumptions."
 }

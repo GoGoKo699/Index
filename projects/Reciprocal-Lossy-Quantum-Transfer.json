@@ -30,5 +30,11 @@
   "scope": {
     "text": "On finite chains with bounded nearest-neighbor couplings and known bulk losses, a convex program gives the arrival-probability supremum and resonant pulses approach it.",
     "evidence": "https://github.com/GoGoKo699/Reciprocal-Lossy-Quantum-Transfer/blob/ac710b02ed2c2f1721aebf5a5fc0ab6e85ac9ad5/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "How well can protected endpoints transfer a quantum excitation through a lossy chain?",
+    "answer": "A convex program gives the exact finite-chain supremum of arrival probability. Resonant pulses approach it under the same coupling caps.",
+    "limits": "Only the endpoints are protected. Bulk loss rates are known and the time-dependent nearest-neighbor couplings have bounded magnitudes.",
+    "evidence": "https://github.com/GoGoKo699/Reciprocal-Lossy-Quantum-Transfer/blob/ac710b02ed2c2f1721aebf5a5fc0ab6e85ac9ad5/README.md#L3-L12"
   }
 }

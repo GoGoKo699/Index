@@ -33,5 +33,11 @@
   "open_question": {
     "text": "What closed form gives the common limiting product of flip probability and minimum copy count for work and energy-pair readout under weak cyclic drives?",
     "evidence": "https://github.com/GoGoKo699/Weak-Drive-Work-Readout/blob/1da4633a969f2f9951cd6d9f3d451c955ba3ce15/README.md#L7-L17"
+  },
+  "summary": {
+    "question": "Can measuring a driven qubit reveal both energy labels with exact individual statistics?",
+    "answer": "A collective measurement gives exact marginals even on coherent inputs. For weak cyclic drives, the leading copy cost matches reporting work alone.",
+    "limits": "The drive is known and all identical preparations are consumed. Full agreement with ordinary two-point measurement holds for energy-diagonal inputs.",
+    "evidence": "https://github.com/GoGoKo699/Weak-Drive-Work-Readout/blob/1da4633a969f2f9951cd6d9f3d451c955ba3ce15/README.md#L3-L15"
   }
 }

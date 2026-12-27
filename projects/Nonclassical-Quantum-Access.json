@@ -28,5 +28,11 @@
   "scope": {
     "text": "For an unknown qubit encoded on a five-cycle of eight-dimensional carriers, every adjacent pair recovers it exactly with probability about 0.40362, above the 0.4 average ceiling for mixtures of binary access protocols.",
     "evidence": "https://github.com/GoGoKo699/Nonclassical-Quantum-Access/blob/195bc71936d298f01815629d7ca4fc137d022a9e/README.md#L5-L16"
+  },
+  "summary": {
+    "question": "Can a random mixture of deterministic access patterns explain every heralded recovery probability?",
+    "answer": "On a five-carrier cycle, each adjacent pair recovers a qubit exactly with probability about 0.403622. Every such mixture averages at most 0.4.",
+    "limits": "Each carrier in the construction has dimension eight. The benchmark allows arbitrary finite carrier dimensions.",
+    "evidence": "https://github.com/GoGoKo699/Nonclassical-Quantum-Access/blob/195bc71936d298f01815629d7ca4fc137d022a9e/README.md#L3-L16"
   }
 }

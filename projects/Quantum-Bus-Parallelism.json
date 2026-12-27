@@ -27,5 +27,11 @@
   "scope": {
     "text": "For K parallel pair gates on a lossless mode at fixed force, a branchwise occupation limit requires time linear in K while an averaged limit permits square-root scaling.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Bus-Parallelism/blob/3cf032c068fd34f8b40d7fd4d3720dee795364b3/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Does limiting oscillator occupation slow down parallel entangling gates?",
+    "answer": "For one lossless mode, limiting every spin branch to one quantum of mean added occupation forces linear duration in the pair count. Limiting only the average allows square-root duration.",
+    "limits": "Independent pairs use closed geometric gates with commuting linear conditional forces at fixed per-qubit force.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bus-Parallelism/blob/3cf032c068fd34f8b40d7fd4d3720dee795364b3/README.md#L3-L5"
   }
 }

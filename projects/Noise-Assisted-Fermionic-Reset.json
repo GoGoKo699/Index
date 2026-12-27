@@ -55,6 +55,15 @@
     "text": "Transfers the mode to fermionic covariance decay and derives a half-diamond vacuum reset cutoff at 2N²/π² with a window of order N²/log N.",
     "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L24-L34"
   },
+  "summary": {
+    "question": "Can unobserved dephasing speed up quantum chain reset through one boundary port?",
+    "answer": "Distributed dephasing at a rate inversely proportional to chain length reduces reset to order N log N for N modes. A clean chain can retain information for cubic time.",
+    "limits": "The chain has unit nearest-neighbor coupling, unit endpoint loss and a fixed global accuracy target.",
+    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L3-L5"
+  },
+  "techniques": [
+    "methods/absorbing-interval-spectrum.json"
+  ],
   "map": [
     "map/physical-realization.json"
   ]

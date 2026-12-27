@@ -42,6 +42,12 @@
     "text": "For five sites and four layers the optimal endpoint Fisher information has order θ⁸, improving on the Clifford order θ¹⁰.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/8e0a7f96c883147b5aee84cebc2e2d3f464e45a0/README.md#L34-L41"
   },
+  "summary": {
+    "question": "How well can shallow gates protect a many-body parity measurement against loss?",
+    "answer": "Optimal information per shot equals the highest joint survival probability among output sets whose backward light cones cover every input.",
+    "limits": "The schedule is fixed, erased positions are reported and no resets or intermediate measurements are available.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/8e0a7f96c883147b5aee84cebc2e2d3f464e45a0/README.md#L3-L5"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

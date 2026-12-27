@@ -1,0 +1,28 @@
+{
+  "question": "How much extra work can a quantum engine extract by retaining information?",
+  "aliases": [
+    "controller reset",
+    "dissipation",
+    "feedback bits",
+    "predictive quantum memory",
+    "work extraction"
+  ],
+  "distinction": "Distinguish the gross work of a feedback protocol, the work deficit from learning a source and the long-run work per carrier. Check how the controller is reset.",
+  "cases": [
+    {
+      "project": "projects/Quantum-Feedback-Work.json",
+      "why": "For n supplied Bell pairs, one classical feedback bit earns extra gross mean work proportional to √n at fixed battery gap. Resetting the uniform bit in isolation has a separate cost.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/0e809b8092bfa95ba87825cb357d664294c8a22d/README.md#L3-L11"
+    },
+    {
+      "project": "projects/Quantum-Learning-Dissipation.json",
+      "why": "For sequential copies of a fixed unknown pure qubit with all records restored, coherent memory reduces the optimal work deficit from squared-logarithmic to logarithmic order.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/blob/8fb43e5cd5a67c9987a40ecd373e771767dbec1c/README.md#L3-L5"
+    },
+    {
+      "project": "projects/Quantum-Predictive-Work-Hierarchy.json",
+      "why": "For two known noncommuting qubit signals driven by a randomly switching, temporally correlated bit, every additional memory qubit strictly improves optimal long-run mean work.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L3-L7"
+    }
+  ]
+}

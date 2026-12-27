@@ -25,5 +25,11 @@
   "scope": {
     "text": "At quarter filling across an unequal bipartition of a typical fixed-charge Haar catalyst, one unit of net exchange permits borrowing a maximally entangled qutrit pair with vanishing joint error.",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Charge-Cost/blob/2853849790b7179f9b0c8138d68b59e851eb9e75/README.md#L3-L17"
+  },
+  "summary": {
+    "question": "How much charge exchange lets a typical many-body catalyst supply a Bell pair?",
+    "answer": "At quarter filling one unit of exchange suffices for vanishing error even for a maximally entangled qutrit pair. Zero exchange limits squared fidelity to the reciprocal target dimension.",
+    "limits": "The known catalyst is Haar typical at fixed particle number across an unequal bipartition. Every charge-resolved outcome must respect the net exchange budget.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Charge-Cost/blob/2853849790b7179f9b0c8138d68b59e851eb9e75/README.md#L3-L17"
   }
 }

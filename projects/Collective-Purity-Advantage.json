@@ -40,5 +40,14 @@
   ],
   "referenced_by": [
     "projects/Quantum-Purity-Noise-Budget.json"
+  ],
+  "summary": {
+    "question": "Can collective measurements reduce the samples needed to detect a noisy pure source?",
+    "answer": "Collective readout needs exponentially fewer copies than adaptive two-copy measurements when the retained polarization exceeds the inverse fourth root of three and is below one.",
+    "limits": "A pure state is drawn once from the Haar distribution and compared with the maximally mixed source under independent local depolarization at fixed strength.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Purity-Advantage/blob/05730a0509b3f83e544b2709fa9fe685339e011d/README.md#L3-L32"
+  },
+  "techniques": [
+    "methods/noise-weighted-purity.json"
   ]
 }

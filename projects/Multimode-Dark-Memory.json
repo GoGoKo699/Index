@@ -45,6 +45,15 @@
     "text": "Bounds dark-code redundancy for arbitrary profiles and exhibits a finite extra penalty from overlapping modes.",
     "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/d03ce80cbc833b353fa97785b65008461fc87e67/README.md#L5-L16"
   },
+  "summary": {
+    "question": "How much quantum information can a dark space store under collective emission?",
+    "answer": "With N emitters and r independent radiation profiles, the worst redundancy is asymptotic to half of r times the base-two logarithm of the ratio N to r.",
+    "limits": "The ratio of emitter count to profile rank tends to infinity. Couplings may be uneven and rank may grow.",
+    "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/d03ce80cbc833b353fa97785b65008461fc87e67/README.md#L3-L12"
+  },
+  "routes": [
+    "routes/dark-state-storage.json"
+  ],
   "comparisons": [
     "comparisons/dark-memory-loss-crossover.json"
   ]

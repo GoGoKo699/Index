@@ -32,5 +32,11 @@
   "open_question": {
     "text": "Can an experiment resolve the predicted separation between the Ramsey signal and return-phase zero crossings near 16.07% delay in the phase-only example?",
     "evidence": "https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk/blob/6cb30f63f0f4f7b12da8f360b3ceebd251e1d2bf/README.md#L26-L28"
+  },
+  "summary": {
+    "question": "Can two simultaneous controlled-Z gates induce a phase involving all four atoms?",
+    "answer": "The isolated pair excitation history predicts the leading four-atom phase. Delaying one drive can cancel this term while the gates still overlap.",
+    "limits": "Interactions couple Rydberg excitations in distinct pairs. The cancellation concerns the leading phase contribution.",
+    "evidence": "https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk/blob/6cb30f63f0f4f7b12da8f360b3ceebd251e1d2bf/README.md#L3-L5"
   }
 }

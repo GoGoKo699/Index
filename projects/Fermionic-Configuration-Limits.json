@@ -25,5 +25,11 @@
   "scope": {
     "text": "In an explicit local fermionic model every state below a fixed energy density requires exponentially many Gaussian terms, even allowing independent orbital choices and nonorthogonal terms.",
     "evidence": "https://github.com/GoGoKo699/Fermionic-Configuration-Limits/blob/c152fae7a895c555e529f4f08eebe78af200d515/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "Can a state be easy to prepare yet need exponentially many Gaussian configurations?",
+    "answer": "A local fermion model has a constant-depth ground-state preparation, yet every state below a fixed energy-density threshold needs an exponentially long global Gaussian expansion.",
+    "limits": "The obstruction allows independently optimized nonorthogonal terms. It concerns linear expansions and permits compact descriptions in other formats.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Configuration-Limits/blob/c152fae7a895c555e529f4f08eebe78af200d515/README.md#L3-L12"
   }
 }

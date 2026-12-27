@@ -45,6 +45,12 @@
     "text": "At joint total variation 0.06 at least four coherent levels are necessary, while ten suffice for XOR and thirteen for field-affine queries.",
     "evidence": "https://github.com/GoGoKo699/Early-Quantum-Readout/blob/00a9f1ebb7f49fe1dbd3202afb9652aa266b8d71/README.md#L34-L40"
   },
+  "summary": {
+    "question": "How does announcing part of an address early limit a later quantum readout?",
+    "answer": "Announcing two leading bits caps worst-case sign accuracy at 75%. Announcing four reduces it to 62.5% and both bounds are attainable.",
+    "limits": "A single phase-encoded specimen supplies a uniform left address, and the possible later questions admit a uniformly distributed right partner for each address.",
+    "evidence": "https://github.com/GoGoKo699/Early-Quantum-Readout/blob/00a9f1ebb7f49fe1dbd3202afb9652aa266b8d71/README.md#L3-L18"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

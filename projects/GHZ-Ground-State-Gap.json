@@ -51,6 +51,15 @@
     "text": "At GHZ infidelity ε, the prescribed positive wall has optimal two-site gap fraction of order ε/n³. A chain attains this order with absolute gap of order ε/n².",
     "evidence": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md#L29-L33"
   },
+  "summary": {
+    "question": "How large can the energy gap above a nearly perfect GHZ ground state be?",
+    "answer": "At fixed interaction order and infidelity, the maximum gap as a fraction of spectral width falls as the inverse square of register size.",
+    "limits": "The ground state is unique, allowed infidelity is positive and at most one eighth, and the full width includes auxiliary levels.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Ground-State-Gap/blob/3fdaf3137339c1ffca4e0edfabe253daa504c6d5/README.md#L3-L19"
+  },
+  "routes": [
+    "routes/ghz-gap-and-mixing.json"
+  ],
   "map": [
     "map/local-targets.json"
   ]

@@ -28,5 +28,11 @@
   "scope": {
     "text": "A pure two-share encoder can suppress local evidence of channel noise even when the channel stays far from every exactly maskable channel.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Noise-Masking/blob/7bd2f1f98750747657bdd4a31a5a31af7b62d8ae/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Does nearly hiding channel noise in each of two shares imply proximity to exactly maskable noise?",
+    "answer": "No. A reversible encoder can suppress local distinguishability arbitrarily while the channel stays a fixed distance from all exactly maskable channels.",
+    "limits": "The encoder uses a pure ancilla and two outputs. Local observers can retain untouched references but cannot inspect the environment.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Noise-Masking/blob/7bd2f1f98750747657bdd4a31a5a31af7b62d8ae/README.md#L3-L5"
   }
 }

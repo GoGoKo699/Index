@@ -58,6 +58,18 @@
     "text": "Matches disposable failure in order when signal count and token span grow together. For three copies per sign, derives the allowed conclusive charge weights and the final pairing that restores the token.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md#L17-L33"
   },
+  "summary": {
+    "question": "Can a finite phase reference return intact after a binary phase measurement?",
+    "answer": "Two identical signal copies allow error-free conclusive labels with exact reference return. One copy cannot produce any conclusive outcome.",
+    "limits": "The receiver conserves charge and may consume the pure ladder reference on abstention.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md#L3-L10"
+  },
+  "routes": [
+    "routes/returning-a-reference.json"
+  ],
+  "techniques": [
+    "methods/conclusive-charge-allocation.json"
+  ],
   "map": [
     "map/returned-resources.json"
   ],

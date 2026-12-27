@@ -31,5 +31,11 @@
   "open_question": {
     "text": "Is there a matching quantum query lower bound for convex stochastic optimization under the heavy-tail sampling assumptions?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md#L68-L70"
+  },
+  "summary": {
+    "question": "Can quantum sampling estimate a heavy-tailed vector mean without bias at near-optimal cost?",
+    "answer": "Randomizing precision gives an unbiased estimator matching known query lower bounds up to logarithmic factors across dimensions and tail indices.",
+    "limits": "The sampling oracle is reusable and the bound charges expected query cost under a centered moment condition.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md#L3-L9"
   }
 }

@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "Derives the unrestricted joint-tail benchmark of 12% success, compared with 9% for cyclic Bell swapping followed by optimal filtering.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/32e751bbb5bb778011d2c3019b1c6d4316f8db9b/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How often can one repeater turn two imperfect qutrit links into a perfect pair?",
+    "answer": "The optimal success probability is 12% for two identical links that each convert with 30% probability. Cyclic Bell swapping with optimal filtering reaches 9%.",
+    "limits": "The links are pure and each has Schmidt probabilities of 0.8, 0.1 and 0.1.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/32e751bbb5bb778011d2c3019b1c6d4316f8db9b/README.md#L3-L9"
   }
 }

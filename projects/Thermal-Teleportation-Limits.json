@@ -15,5 +15,11 @@
   "scope": {
     "text": "For a collective antiferromagnet, single-spin entanglement appears at a higher temperature than a nonvanishing one-copy teleportation advantage even with joint receiver processing.",
     "evidence": "https://github.com/GoGoKo699/Thermal-Teleportation-Limits/blob/0820fd0a13b7dd305e214c1f972c467da8c5994c/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Does the onset of thermal spin entanglement guarantee a fixed teleportation advantage?",
+    "answer": "Single-spin entanglement appears at temperatures of inverse-logarithmic order in system size. A fixed excess above classical fidelity requires inverse-linear temperature.",
+    "limits": "One Gibbs state of an even collective antiferromagnet is used. All outcomes count and the converse permits joint processing at the receiver.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Teleportation-Limits/blob/0820fd0a13b7dd305e214c1f972c467da8c5994c/README.md#L3-L21"
   }
 }

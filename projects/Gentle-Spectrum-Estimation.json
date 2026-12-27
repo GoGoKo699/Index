@@ -44,6 +44,15 @@
     "text": "Uses one pointer across both batches. For larger eigenvalue between 0.6 and 0.8 and scaled risk at most 33/32 + o(1), classical records alone give limiting fidelity at most 0.145762.",
     "evidence": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md#L7-L20"
   },
+  "summary": {
+    "question": "Does reading a quantum spectrum sharply and adding noise later preserve entanglement as well as a gentle measurement?",
+    "answer": "In a two-qubit example direct coupling to a noisy pointer gives entanglement fidelity 0.86728. Blurring a sharp outcome afterward gives 0.66820.",
+    "limits": "The detector distinguishes symmetric and antisymmetric sectors. The score tests the original purification even when the returned density matrix and reports agree.",
+    "evidence": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md#L3-L9"
+  },
+  "techniques": [
+    "methods/coherent-schur-pointer.json"
+  ],
   "map": [
     "map/quantum-access.json"
   ],

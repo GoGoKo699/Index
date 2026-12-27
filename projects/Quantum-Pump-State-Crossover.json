@@ -24,5 +24,11 @@
   "scope": {
     "text": "In resonant parametric down-conversion, photon counts can become accurate under a classical pump approximation even while the joint signal and idler remain mixed.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Pump-State-Crossover/blob/44dd75079452ba28a9e1a78ab5b518f2a13604ff/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "Do accurate pair counts justify replacing a bright quantum pump with a classical amplitude?",
+    "answer": "Counts and thermal marginals can become accurate while the signal-idler state approaches unit trace distance from every pure state.",
+    "limits": "This occurs in resonant down-conversion along specified diverging-crossover sequences despite vanishing fractional pump depletion.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Pump-State-Crossover/blob/44dd75079452ba28a9e1a78ab5b518f2a13604ff/README.md#L3-L11"
   }
 }

@@ -31,6 +31,12 @@
     "text": "What is the best dimension-uniform lower bound on the full diamond distance from the ring channel to exactly degradable channels on the same spaces?",
     "evidence": "https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/README.md#L51-L51"
   },
+  "summary": {
+    "question": "Does approximate degradability imply closeness to an exactly degradable channel?",
+    "answer": "A ring channel has simulation error of order inverse dimension squared while its distance to every exactly degradable channel stays at least 1/400.",
+    "limits": "The comparison uses the full diamond norm, growing input and receiver dimensions, and a three-level environment.",
+    "evidence": "https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/README.md#L3-L17"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

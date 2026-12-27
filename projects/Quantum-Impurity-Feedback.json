@@ -28,5 +28,11 @@
   "scope": {
     "text": "Estimates the final charge of a driven impurity with a self-consistent field, achieving inverse-linear logical-gate scaling in accuracy up to logarithms at fixed physical parameters and failure probability.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Impurity-Feedback/blob/e4922023dd4e4b63c63a952f2a1b054fe80e9f25/README.md#L5-L10"
+  },
+  "summary": {
+    "question": "Can quantum simulation of a self-consistent impurity charge retain an advantage after feedback costs?",
+    "answer": "A programmable two-mode family exhibits a conditional complexity separation. A quadratic bath with sufficiently limited interaction and feedback also admits an efficient classical regime.",
+    "limits": "The separation assumes unequal classical randomized and quantum polynomial-time classes and concerns growing inputs, without a demonstrated device crossover.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Impurity-Feedback/blob/e4922023dd4e4b63c63a952f2a1b054fe80e9f25/README.md#L3-L13"
   }
 }

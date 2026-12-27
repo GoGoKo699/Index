@@ -30,5 +30,11 @@
   "scope": {
     "text": "On a complete five-spin array with unknown static Heisenberg couplings, first-order reversal for time t costs 4t with arbitrary instantaneous local rotations and 5t with Clifford rotations.",
     "evidence": "https://github.com/GoGoKo699/Exchange-Echo-Orthogonality/blob/8cac6f27c05b9eff2e8c99935a5b9e327fd4f481/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "How much native evolution is needed to reverse a spin array with unknown exchange couplings?",
+    "answer": "For a complete five-spin array arbitrary local rotations require four times the target duration. Local Clifford rotations require five times that duration.",
+    "limits": "This is first-order reversal of static isotropic Heisenberg exchange on a known graph with instantaneous addressed pulses.",
+    "evidence": "https://github.com/GoGoKo699/Exchange-Echo-Orthogonality/blob/8cac6f27c05b9eff2e8c99935a5b9e327fd4f481/README.md#L3-L13"
   }
 }

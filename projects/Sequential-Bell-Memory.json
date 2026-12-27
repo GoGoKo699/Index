@@ -33,6 +33,12 @@
     "text": "What is the smallest classical alphabet that improves sharing beyond a qubit alone?",
     "evidence": "https://github.com/GoGoKo699/Sequential-Bell-Memory/blob/ebb5109c8d70a92a36438484a717daa6b20256be/README.md#L20-L29"
   },
+  "summary": {
+    "question": "Does classical memory help successive observers share a Bell violation above a fixed resolution?",
+    "answer": "Adding a classical trit to the passed qubit raises the observer count from double-logarithmic to logarithmic growth in inverse resolution.",
+    "limits": "Alice measures once on a Bell pair. The observers have fresh uniform inputs, all trials count and there is no extra shared randomness.",
+    "evidence": "https://github.com/GoGoKo699/Sequential-Bell-Memory/blob/ebb5109c8d70a92a36438484a717daa6b20256be/README.md#L3-L9"
+  },
   "map": [
     "map/composition-reuse.json"
   ]

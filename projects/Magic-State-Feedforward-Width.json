@@ -27,5 +27,11 @@
   "scope": {
     "text": "Exhibits a Clifford circuit where two correction bits need only their parity before two T gates, yet both bits are needed after one T gate is removed.",
     "evidence": "https://github.com/GoGoKo699/Magic-State-Feedforward-Width/blob/499921884c86360f584c7e4defe8efd38b65eaf6/README.md#L5-L12"
+  },
+  "summary": {
+    "question": "Can removing a T gate increase how many measurement bits must arrive early?",
+    "answer": "Yes. In the two-wire example, two T gates need one parity bit but a single T gate needs both bits.",
+    "limits": "The intervening Clifford is fixed. A final Clifford correction can wait until the entire record arrives.",
+    "evidence": "https://github.com/GoGoKo699/Magic-State-Feedforward-Width/blob/499921884c86360f584c7e4defe8efd38b65eaf6/README.md#L3-L15"
   }
 }

@@ -30,5 +30,11 @@
   "scope": {
     "text": "For ordered triples of states with a common imaginary triple trace and resets between triples, the optimal sample order depends on the sum of coherent qubits retained across the two gaps.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Bargmann-Memory/blob/967a0486668fa5a986cd8de27d85463630f92cce/README.md#L5-L17"
+  },
+  "summary": {
+    "question": "How does memory between arrivals affect the cost of measuring the imaginary part of a triple trace?",
+    "answer": "Each extra coherent qubit in either gap halves the leading sample scale. Only the sum of both qubit budgets enters that scale.",
+    "limits": "The ordered state triples are independent with the same imaginary triple trace and the processor resets its quantum memory after each triple.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bargmann-Memory/blob/967a0486668fa5a986cd8de27d85463630f92cce/README.md#L3-L17"
   }
 }

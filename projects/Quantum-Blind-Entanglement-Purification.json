@@ -30,5 +30,11 @@
   "scope": {
     "text": "A fixed local filter on three pairs raises a common fidelity floor while preserving the unknown maximally entangled target, even when noise strengths and axes differ.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Blind-Entanglement-Purification/blob/65357bd6f7b2c534670eed2ce370e523d6fe00c7/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "Can two laboratories purify an entangled pair without learning the target orientation?",
+    "answer": "A fixed three-pair local filter increases any common fidelity floor above one half even when input noise strengths and axes differ.",
+    "limits": "The independent pairs have maximally mixed marginals and share one unknown maximally entangled target. Success is heralded.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Blind-Entanglement-Purification/blob/65357bd6f7b2c534670eed2ce370e523d6fe00c7/README.md#L3-L26"
   }
 }

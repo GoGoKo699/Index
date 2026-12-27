@@ -29,5 +29,11 @@
   "scope": {
     "text": "A CSS code with check weight and incidence at most six realizes every logical linear reversible transformation by permuting physical qubits.",
     "evidence": "https://github.com/GoGoKo699/Flag-Equivariant-Phantom-Codes/blob/c89222615ea0e9c09f498ae0233944fdeead766f/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can physical permutations implement every logical CNOT circuit in a quantum code with growing distance?",
+    "answer": "An explicit CSS code realizes every logical linear reversible map by permutation, with check weight and qubit degree at most six.",
+    "limits": "For three or more logical qubits the construction can achieve exponential distance in the logical count while the logarithm of physical length grows quadratically.",
+    "evidence": "https://github.com/GoGoKo699/Flag-Equivariant-Phantom-Codes/blob/c89222615ea0e9c09f498ae0233944fdeead766f/README.md#L3-L13"
   }
 }

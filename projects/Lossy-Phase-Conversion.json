@@ -30,6 +30,12 @@
     "text": "At fixed survival η strictly between zero and one with flagged erasures, parallel phase gates exchange reversibly with η/(1−η) pure clock qubits per use.",
     "evidence": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/7865dbac1847da98a9440731f1fc782ca890c475/README.md#L3-L16"
   },
+  "summary": {
+    "question": "Can noisy quantum phase gates be stored as clock qubits for future inputs?",
+    "answer": "At 75% survival each gate is asymptotically equivalent to three clock qubits. At 50% survival each gate is worth one clock qubit.",
+    "limits": "The gates share an unknown phase and losses produce a vacuum flag.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/7865dbac1847da98a9440731f1fc782ca890c475/README.md#L3-L9"
+  },
   "map": [
     "map/quantum-access.json"
   ]

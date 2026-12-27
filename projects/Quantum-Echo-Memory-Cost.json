@@ -43,6 +43,12 @@
     "text": "Supplies the charged memory cut and block compression method transferred from echo detection to forward recurrence.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L72-L80"
   },
+  "summary": {
+    "question": "How much quantum memory must survive between two unknown gates to detect an echo?",
+    "answer": "The optimal total variation distance is asymptotically the ratio of retained dimension to gate dimension.",
+    "limits": "One pair of hidden random calls is used. Retained dimension does not exceed gate dimension and classical records are free.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L3-L20"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

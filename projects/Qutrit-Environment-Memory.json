@@ -39,5 +39,11 @@
   ],
   "referenced_by": [
     "projects/Tetrahedral-Environment-Erasure.json"
-  ]
+  ],
+  "summary": {
+    "question": "Can a qubit of environment memory reverse two uses of the antisymmetric qutrit channel?",
+    "answer": "One qubit cannot restore the full nine-dimensional input with positive exact success. A qutrit permits optimal success of three quarters.",
+    "limits": "The helper retains memory between two Werner–Holevo environments and sends a measurement outcome to the receiver. Recovery must preserve external entanglement.",
+    "evidence": "https://github.com/GoGoKo699/Qutrit-Environment-Memory/blob/933b1de35cfb5e59a04d1d549a5eb2f3bd73e98e/README.md#L3-L11"
+  }
 }

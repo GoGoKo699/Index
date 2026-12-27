@@ -27,5 +27,11 @@
   "scope": {
     "text": "Bounds state-preparation queries for estimating bounded observables whose batches must be answered in order, allowing controlled and inverse calls and unlimited memory.",
     "evidence": "https://github.com/GoGoKo699/Online-Quantum-Readout/blob/60ae727bc30c96d63f7921203ff1106f8c77bd9d/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "Can answering observable requests online cost more than seeing the list in advance?",
+    "answer": "At high precision, revealing one request at a time can raise dependence on request count from square-root to linear, up to logarithmic factors.",
+    "limits": "The known menu has at least the squared request count. The learner has coherent preparation and inverse access with unrestricted memory.",
+    "evidence": "https://github.com/GoGoKo699/Online-Quantum-Readout/blob/60ae727bc30c96d63f7921203ff1106f8c77bd9d/README.md#L3-L28"
   }
 }

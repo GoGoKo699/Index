@@ -37,6 +37,12 @@
     "text": "Proves an information ceiling after erasing the pairing and shows that separate collective measurements of the two lists preserve all surviving bounded decision scores asymptotically.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Correspondence/blob/7eb52dd15b7209635d8f7ba579b1e7f51699b2bb/README.md#L15-L25"
   },
+  "summary": {
+    "question": "Can a learner identify a quantum transformation after losing input-output pairings?",
+    "answer": "In an explicit example, linearly many paired demonstrations suffice. Permuting all outputs and concealing the matching prevents reliable learning even with collective readout.",
+    "limits": "The hidden transformation is a Pauli operation and one permutation hides correspondence across the entire dataset.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Correspondence/blob/7eb52dd15b7209635d8f7ba579b1e7f51699b2bb/README.md#L3-L5"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

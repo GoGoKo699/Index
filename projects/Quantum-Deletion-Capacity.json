@@ -31,5 +31,11 @@
   "open_question": {
     "text": "What is the exact transmission capacity at general positive deletion probability when output length is known but deleted positions and timing labels are unavailable?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Deletion-Capacity/blob/50a8a59c6805f578df25597ce08efc575890dbfa/README.md#L85-L87"
+  },
+  "summary": {
+    "question": "How much shared entanglement halves the leading rate loss from unlocated qubit deletions?",
+    "answer": "About half a shared Bell pair per bit of deletion-pattern entropy suffices and is necessary to leading order.",
+    "limits": "Independent deletions preserve survivor order but reveal only final length. The small-deletion limit follows the long-code limit.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Deletion-Capacity/blob/50a8a59c6805f578df25597ce08efc575890dbfa/README.md#L3-L17"
   }
 }

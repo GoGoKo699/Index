@@ -29,5 +29,11 @@
   "scope": {
     "text": "With four pulse durations of arrival uncertainty, a two-path receiver achieves over 93% entanglement fidelity while two time bins permit at most 57.208%.",
     "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/f62b9c46726ff5e1a7457e1b1f0b5c4c256a5f67/README.md#L9-L16"
+  },
+  "summary": {
+    "question": "Can a receiver store a photonic qubit without a timing reference?",
+    "answer": "Two aligned paths achieve entanglement fidelity above 93.112%. Two adjacent time bins cannot exceed 57.208% even with access to the full field.",
+    "limits": "Rectangular pulses can shift by up to four pulse durations. The path receiver uses twenty fixed cavities per path and photon loss counts as erasure.",
+    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/f62b9c46726ff5e1a7457e1b1f0b5c4c256a5f67/README.md#L3-L16"
   }
 }

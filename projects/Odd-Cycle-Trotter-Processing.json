@@ -42,5 +42,11 @@
   "joint_result": {
     "text": "Proves a leading energy-gap obstruction for three-round deterministic schedules at the specified phase and gives a four-round construction.",
     "evidence": "https://github.com/GoGoKo699/Odd-Cycle-Trotter-Processing/blob/5fd0b59572c51e9990d0bc3b49e8c94f2757d600/README.md#L5-L7"
+  },
+  "summary": {
+    "question": "How many native pulses does a repeated second-order Trotter step require?",
+    "answer": "The minimum is one pulse per term plus one for each vertex in a smallest set whose removal makes the commutation graph bipartite.",
+    "limits": "The Hamiltonian split is fixed and the nonzero pair commutators are independent.",
+    "evidence": "https://github.com/GoGoKo699/Odd-Cycle-Trotter-Processing/blob/5fd0b59572c51e9990d0bc3b49e8c94f2757d600/README.md#L3-L5"
   }
 }

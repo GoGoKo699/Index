@@ -34,5 +34,11 @@
   "open_question": {
     "text": "At fixed filling and ballistic time, what is the success probability curve for an unknown pure Slater determinant through intermediate asymmetry in the Hatano–Nelson chain?",
     "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md#L18-L28"
+  },
+  "summary": {
+    "question": "Does a Slater determinant promise make weak non-Hermitian evolution easier to reproduce?",
+    "answer": "A single Gaussian unitary gives vanishing error for every Slater determinant, while arbitrary correlated inputs force exponentially small worst-case success in the fourth root of chain length.",
+    "limits": "One specimen is supplied at fixed filling on an open Hatano–Nelson chain. Asymmetry is the inverse seven-fourths power of length and evolution time grows linearly.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md#L3-L14"
   }
 }

@@ -43,5 +43,11 @@
   "joint_result": {
     "text": "At 90% survival in the telescope test, a four-record receiver achieves success 0.872905696, beating the mixture bound of 0.872250925.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/blob/86bb6b5ff003d04b2659218c6d0e7f0fd32edbca/README.md#L27-L29"
+  },
+  "summary": {
+    "question": "Can a classical record alone distinguish unresolved sources of different separations but equal image width?",
+    "answer": "The best limiting accuracy needs exactly one qubit retained between photons alongside classical feedback.",
+    "limits": "The wider pair has a four-to-one brightness ratio. Both scenes have the same centroid, a known Gaussian response and separations shrinking with photon count.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/blob/86bb6b5ff003d04b2659218c6d0e7f0fd32edbca/README.md#L3-L9"
   }
 }

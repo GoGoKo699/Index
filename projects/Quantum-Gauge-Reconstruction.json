@@ -33,5 +33,11 @@
   "scope": {
     "text": "On a one-dimensional Schwinger chain, reconstructs electric fields locally from matter charges and erases them after use, retaining near-linear spacetime gate scaling.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Gauge-Reconstruction/blob/656740cb1eae3d136e0f474a445d5c973c8eb286/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can a gauge simulation retain locality without storing the electric field throughout?",
+    "answer": "Reconstructing fields for each block and reversibly erasing them keeps near-linear spacetime gate scaling with only polylogarithmic extra serial storage.",
+    "limits": "An open one-dimensional Schwinger chain makes electric fields prefix sums of matter charges.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Gauge-Reconstruction/blob/656740cb1eae3d136e0f474a445d5c973c8eb286/README.md#L3-L5"
   }
 }

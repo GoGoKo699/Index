@@ -30,5 +30,11 @@
   "scope": {
     "text": "For a drift rate bounded by L and correction delay ℓ, endpoint detunings separated by at most 2Lℓ can share an entire observed history, limiting worst-case success to one half.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Endpoint-Drift-Calibration/blob/caf162cde764468ab13284a8ceeca44a9d7234b9/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "When does feedback delay prevent endpoint detuning calibration?",
+    "answer": "If the detuning gap is at most twice the drift-rate bound times the delay, worst-case success is one half regardless of observation time.",
+    "limits": "Only the detuning at correction time matters and drift can continue after observation ends.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Endpoint-Drift-Calibration/blob/caf162cde764468ab13284a8ceeca44a9d7234b9/README.md#L3-L9"
   }
 }

@@ -63,6 +63,15 @@
     "text": "Compiles entire real or phase-dressed complex magnitude frames at operator error 1/64 with sublogarithmic T-depth and no measurements.",
     "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L7-L16"
   },
+  "summary": {
+    "question": "Can a complete Hopf frame be compiled in sublogarithmic T-depth?",
+    "answer": "A measurement-free Clifford+T circuit attains sublogarithmic T-depth and optimal worst-case T-count and total gate count together.",
+    "limits": "The real or phase-dressed complex magnitude frame allows operator error 1/64 and borrowed qubits, with no initialized ancillas.",
+    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L7-L24"
+  },
+  "routes": [
+    "routes/borrowed-qubits.json"
+  ],
   "map": [
     "map/returned-resources.json"
   ]

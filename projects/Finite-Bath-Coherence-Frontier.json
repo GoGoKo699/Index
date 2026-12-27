@@ -32,5 +32,11 @@
   "scope": {
     "text": "An equally spaced thermal ladder maximizes retained qubit coherence at fixed relaxation probability under simultaneous bath dimension and spectral span caps.",
     "evidence": "https://github.com/GoGoKo699/Finite-Bath-Coherence-Frontier/blob/bb6a5fe9e9041042ee88fb3b55cc7179a2415536/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "Which finite thermal bath best preserves qubit coherence during relaxation?",
+    "answer": "A single equally spaced Gibbs ladder maximizes the coherence gain. Adjacent energy-conserving rotations can be chosen by solving one scalar equation.",
+    "limits": "The relaxation probability must be feasible. Both bath dimension and spectral span limit the ladder length.",
+    "evidence": "https://github.com/GoGoKo699/Finite-Bath-Coherence-Frontier/blob/bb6a5fe9e9041042ee88fb3b55cc7179a2415536/README.md#L3-L13"
   }
 }

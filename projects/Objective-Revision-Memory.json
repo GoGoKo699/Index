@@ -25,5 +25,11 @@
   "scope": {
     "text": "With one original bit available after a pair-parity query, retaining total archive parity to answer the exclusion version costs at most one additional summary bit.",
     "evidence": "https://github.com/GoGoKo699/Objective-Revision-Memory/blob/c0c9f7cb23cc0873ce8ce3857df47c50f1c629c1/README.md#L3-L15"
+  },
+  "summary": {
+    "question": "How much memory does it cost to revise a pair-parity query into an exclusion query?",
+    "answer": "Keeping total parity exactly adds at most one summary bit. A fixed endpoint read matches the leading memory rate of adaptive read addresses.",
+    "limits": "The binary archive is immutable, the query arrives after summarization and only one raw bit may be reread.",
+    "evidence": "https://github.com/GoGoKo699/Objective-Revision-Memory/blob/c0c9f7cb23cc0873ce8ce3857df47c50f1c629c1/README.md#L3-L15"
   }
 }

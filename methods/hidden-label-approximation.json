@@ -1,0 +1,25 @@
+{
+  "question": "How can I use an intact-label memory bound when only some positions are retained?",
+  "aliases": [
+    "hidden pins",
+    "locally thermal memory",
+    "lost labels",
+    "random permutation"
+  ],
+  "name": "Approximating hidden permutations by weaker depolarization",
+  "requires": "Every two traveling qubits are maximally mixed for each message. A uniformly chosen set stays fixed, the rest are uniformly permuted and independent depolarization has small visibility r.",
+  "yields": "Approximate the entire output, including any untouched reference, by independent depolarization at visibility r times the pinned fraction, with trace-distance error O(r).",
+  "limits": "The one-bit readout application uses no external reference. This small-visibility estimate does not give the fixed-noise entanglement rate.",
+  "applications": [
+    {
+      "project": "projects/Partial-Shuffle-Entanglement.json",
+      "use": "Controls the approximation uniformly over permitted inputs, including accidental matches outside the pinned set.",
+      "evidence": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/bff201c2d4ad6aad939115c5e0fb3080cc147041/README.md#L40-L44"
+    },
+    {
+      "project": "projects/Locally-Thermal-Memory.json",
+      "use": "Transfers the intact-label Gaussian readout profile to half the positions secretly pinned, including entangled encodings.",
+      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L13-L19"
+    }
+  ]
+}

@@ -49,6 +49,12 @@
     "text": "A two-plane instrument and its product-Weyl orbit attain bias 27/64 for fair qutrit sector labels, above the independent allocation value 3/8.",
     "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L25-L27"
   },
+  "summary": {
+    "question": "Does a joint early measurement improve parity readout without retaining quantum memory?",
+    "answer": "For two qubit Werner pairs a Bell measurement raises success from 13/18 to 5/6. Qutrits also benefit, whereas separate measurements suffice from dimension four onward.",
+    "limits": "The sector labels are independent and equally likely. Only classical information is retained until the late registers arrive.",
+    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L3-L11"
+  },
   "map": [
     "map/collective-processing.json"
   ]

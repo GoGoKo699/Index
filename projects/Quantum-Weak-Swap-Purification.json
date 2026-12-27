@@ -48,6 +48,12 @@
     "text": "Derives a restart-filter infidelity floor asymptotic to N^(−3/4)/√2 at λ = N^(−3/2), even when retries are allowed without a fixed cap.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/4e77099caa1c48669186f20e4469690c18a155cf/README.md#L16-L20"
   },
+  "summary": {
+    "question": "Can a receiver purify a noisy stream while retaining just one quantum register?",
+    "answer": "Sequential weak SWAP tests achieve expected copy cost inversely proportional to target infidelity with a dimension-independent constant for signal weight above one half.",
+    "limits": "The filter discards on rejection, counts failed attempts and uses a fresh copy plus a disposable control qubit per round.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/4e77099caa1c48669186f20e4469690c18a155cf/README.md#L3-L7"
+  },
   "map": [
     "map/quantum-access.json"
   ],

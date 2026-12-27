@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "Obtains the finite-band minimax law for Gibbs Fisher information and relates its approximation method to Ramsey phase prediction.",
     "evidence": "https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution/blob/1c09505ff829480a642a1b613429b8d97855a44a/README.md#L3-L30"
+  },
+  "summary": {
+    "question": "Can more samples compensate for a short evolution time when estimating thermal Fisher information?",
+    "answer": "With unrestricted transition frequencies, the required time cap grows logarithmically in inverse error even with unlimited samples. Known finite bandwidth permits any positive cap.",
+    "limits": "Each sample measures a binary probe twice on one fresh Gibbs copy separated by uncontrolled evolution. Temperature is known.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Fisher-Time-Resolution/blob/1c09505ff829480a642a1b613429b8d97855a44a/README.md#L3-L19"
   }
 }

@@ -26,5 +26,11 @@
   "scope": {
     "text": "For ideal Dicke emission from N fully excited emitters, optimal squared overlap with a single-mode N-photon Fock state falls as the inverse square root of N.",
     "evidence": "https://github.com/GoGoKo699/Collective-Photon-Fidelity/blob/9d2856f420c258f19fbf933a1c79d5e766c4fbac/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "Can a bright Dicke pulse place all emitted photons in one temporal mode?",
+    "answer": "The best squared overlap with a single-mode Fock state falls as the inverse square root of the emitter count, even with large dominant-mode occupation.",
+    "limits": "The source undergoes ideal collective emission from fully excited emitters. The choice of temporal mode is unrestricted.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Photon-Fidelity/blob/9d2856f420c258f19fbf933a1c79d5e766c4fbac/README.md#L3-L9"
   }
 }

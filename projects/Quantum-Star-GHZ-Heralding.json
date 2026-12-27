@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "For three equal links with smaller Schmidt probability 0.4, proves four one-way broadcast bits necessary and sufficient to attain success 0.8.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Star-GHZ-Heralding/blob/83afdd578b6986ef43640eb4c2984908cca1669f/README.md#L3-L15"
+  },
+  "summary": {
+    "question": "Can a hub improve on GHZ-basis swapping to herald an exact three-leaf GHZ state?",
+    "answer": "For three identical links with smaller Schmidt probability 0.4, optimal success is 0.800 versus 0.704 for swapping with branchwise concentration.",
+    "limits": "Each leaf supplies one calibrated pair and applies a local unitary after a single joint hub measurement and broadcast.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Star-GHZ-Heralding/blob/83afdd578b6986ef43640eb4c2984908cca1669f/README.md#L3-L13"
   }
 }

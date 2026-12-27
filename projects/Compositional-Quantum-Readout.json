@@ -37,5 +37,14 @@
   "result": {
     "text": "Hidden-sign pairs alone leave every sign parity undetermined. After learning the axes, 4n known-sign single-gate calibrations suffice.",
     "evidence": "https://github.com/GoGoKo699/Compositional-Quantum-Readout/blob/5258833e405a2afe4aba2ac7693ae154ca86bef3/science/signed-composition.md#L3-L9"
-  }
+  },
+  "summary": {
+    "question": "Can training on two Clifford gates separately reveal a bit after their composition?",
+    "answer": "Keeping paired examples and calibrating signs needs polynomially many samples. Measuring every training register immediately requires exponentially many to beat guessing by a fixed amount.",
+    "limits": "The ideal training pairs share the gate, input direction and hidden sign. The efficient decoder assumes ideal visibility.",
+    "evidence": "https://github.com/GoGoKo699/Compositional-Quantum-Readout/blob/5258833e405a2afe4aba2ac7693ae154ca86bef3/README.md#L3-L13"
+  },
+  "techniques": [
+    "methods/paired-pauli-readout.json"
+  ]
 }

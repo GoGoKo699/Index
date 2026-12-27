@@ -39,6 +39,12 @@
     "text": "Proves the phase-specific tradeoff with an inverse-cube saving in total copies as the coherent run cap grows up to the inverse squared overlap scale.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Holonomy-Sampling/blob/dce62110af50c8c8f714a4864e1d987dae3db057/README.md#L17-L26"
   },
+  "summary": {
+    "question": "Can geometric phase around a state loop be learned when cyclic interference is exponentially faint?",
+    "answer": "Copy cost can remain polynomial in loop length and inverse local overlap. Within a specified dimension range, measuring one specimen at a time is optimal up to constants.",
+    "limits": "The sources supply independent copies of labeled pure states with neighboring overlaps bounded away from zero.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Holonomy-Sampling/blob/dce62110af50c8c8f714a4864e1d987dae3db057/README.md#L3-L13"
+  },
   "map": [
     "map/collective-processing.json"
   ]

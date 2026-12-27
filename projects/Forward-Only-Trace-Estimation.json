@@ -31,5 +31,11 @@
   "open_question": {
     "text": "For forward-only trace estimation at intermediate precision, what is the optimal dependence of the query count on dimension?",
     "evidence": "https://github.com/GoGoKo699/Forward-Only-Trace-Estimation/blob/21c0bd1643bba662f6200ead80e7a5245707fcb1/README.md#L36-L40"
+  },
+  "summary": {
+    "question": "Can forward calls alone estimate the magnitude of a normalized unitary trace?",
+    "answer": "One algorithm uses at most a constant times the smaller of inverse squared error and square-root dimension divided by error.",
+    "limits": "A fixed unitary of known dimension is available without inverse or controlled calls. The bound guarantees success of at least two thirds.",
+    "evidence": "https://github.com/GoGoKo699/Forward-Only-Trace-Estimation/blob/21c0bd1643bba662f6200ead80e7a5245707fcb1/README.md#L3-L22"
   }
 }

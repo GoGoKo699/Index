@@ -30,5 +30,11 @@
   "scope": {
     "text": "Two binary shots per stable preparation and readout window permit rotation-angle identification despite arbitrary changes between pairs.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Paired-Ramsey-Calibration/blob/1cdf05bacaacc90f0f9b834e521cbb2035032618/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "How long must a qubit’s preparation and readout stay stable to identify its rotation angle?",
+    "answer": "Two successive binary shots per stability window suffice despite arbitrary changes between pairs. One can be uninformative.",
+    "limits": "The angle lies in a fixed interior interval. With a positive visibility floor below one, at most four rotations per shot suffice for consistency.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Paired-Ramsey-Calibration/blob/1cdf05bacaacc90f0f9b834e521cbb2035032618/README.md#L3-L21"
   }
 }

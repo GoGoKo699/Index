@@ -27,5 +27,11 @@
   "joint_result": {
     "text": "Uses the cut entropy identity to connect linear surviving entanglement across color classes to weak end-to-end routing on a four-regular block chain.",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Valence-Threshold/blob/8f460c0879cafc69a815182e633bdb2f0fb77aca/README.md#L5-L9"
+  },
+  "summary": {
+    "question": "How many links per node preserve extensive entanglement after local number dephasing?",
+    "answer": "Entanglement per vertex vanishes on locally tree-like networks of maximum degree three. Connected simple four-regular bipartite graphs retain positive density.",
+    "limits": "Each edge supplies a single-excitation Bell state. Nodes acquire independent random phases and each vertex-color class may process its modes collectively.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Valence-Threshold/blob/8f460c0879cafc69a815182e633bdb2f0fb77aca/README.md#L3-L28"
   }
 }

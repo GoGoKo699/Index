@@ -52,6 +52,18 @@
     "text": "Uses four-row comparison cycles to identify detector contrasts for unbiased inputs and bounds input-weighted errors in the biased case.",
     "evidence": "https://github.com/GoGoKo699/Syndrome-Readout-Self-Calibration/blob/c21b043b7ae90470a3388212e7b64d49693cf38e/README.md#L14-L24"
   },
+  "summary": {
+    "question": "Can ordinary syndrome shots calibrate the detector on a shared face of the toric code?",
+    "answer": "Using both neighboring cubes reduces local shot cost for a missed positive report from inverse fourth power to inverse square in the data fault rate.",
+    "limits": "The three-dimensional code has independent asymmetric detectors. Local estimation is taken first at each positive fault rate with detector probabilities in the interior.",
+    "evidence": "https://github.com/GoGoKo699/Syndrome-Readout-Self-Calibration/blob/c21b043b7ae90470a3388212e7b64d49693cf38e/README.md#L3-L12"
+  },
+  "routes": [
+    "routes/logical-error-estimation.json"
+  ],
+  "techniques": [
+    "methods/detector-cycle-contrast.json"
+  ],
   "comparisons": [
     "comparisons/noisy-shor-comparisons.json"
   ]

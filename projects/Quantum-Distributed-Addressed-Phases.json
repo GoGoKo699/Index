@@ -42,6 +42,12 @@
     "text": "Defines the coherent address XOR and selected parity operation, with exact lookup cost of 2k Bell pairs per tree edge for k-bit addresses.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Distributed-Addressed-Phases/blob/60a000f740ca1c8de40eac8c2a4a921bd39ad0b5/README.md#L5-L13"
   },
+  "summary": {
+    "question": "What is the Bell-pair cost of a coherent addressed phase lookup on a tree?",
+    "answer": "The minimum is two Bell pairs per address bit on every edge.",
+    "limits": "The gate combines addresses by XOR and phases the parity of selected data without moving input registers between modules.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Distributed-Addressed-Phases/blob/60a000f740ca1c8de40eac8c2a4a921bd39ad0b5/README.md#L3-L13"
+  },
   "map": [
     "map/composition-reuse.json"
   ]

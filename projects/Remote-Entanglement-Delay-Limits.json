@@ -33,5 +33,11 @@
   "scope": {
     "text": "For stationary emission without feedback, the bound concerns equal-time entanglement with a causal receiver that can coherently collect the delayed output field.",
     "evidence": "https://github.com/GoGoKo699/Remote-Entanglement-Delay-Limits/blob/703f199241e18ea7cbf7ed778771c687749f0959/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How long can a remote receiver share simultaneous entanglement with a stationary emitter?",
+    "answer": "The largest delay allowing entanglement is set by the source channel's entanglement-breaking time. Finite receiver memory can approach the optimal channel state.",
+    "limits": "The source is stationary, primitive and finite dimensional. The receiver can collect the whole purifying output coherently without feedback to the source.",
+    "evidence": "https://github.com/GoGoKo699/Remote-Entanglement-Delay-Limits/blob/703f199241e18ea7cbf7ed778771c687749f0959/README.md#L3-L16"
   }
 }

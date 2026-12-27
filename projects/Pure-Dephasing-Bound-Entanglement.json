@@ -31,5 +31,11 @@
   "scope": {
     "text": "Exhibits Markovian dephasing with zero system Hamiltonian that entangles a product input while preserving positive partial transpose across the same cut at all times.",
     "evidence": "https://github.com/GoGoKo699/Pure-Dephasing-Bound-Entanglement/blob/3edd9eb167aa4de5a5a5cf4d0c6e21a6bfd879f5/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can pure dephasing produce bound entanglement from unentangled qubits?",
+    "answer": "Yes. A correlated Markovian reservoir creates entanglement while preserving positive partial transpose across the same partition, including a certified 2,048-qubit example.",
+    "limits": "The dynamics have zero system Hamiltonian and a reservoir encoding a Gaussian covariance.",
+    "evidence": "https://github.com/GoGoKo699/Pure-Dephasing-Bound-Entanglement/blob/3edd9eb167aa4de5a5a5cf4d0c6e21a6bfd879f5/README.md#L3-L5"
   }
 }

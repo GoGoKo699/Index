@@ -25,5 +25,11 @@
   "scope": {
     "text": "For identical independently depolarized copies of an unknown pure qubit, a fixed stabilizer factory prepares CCZ with copy cost linear in suppression order at fixed separation and acceptance.",
     "evidence": "https://github.com/GoGoKo699/Universal-Magic-Noise-Cost/blob/5543bef7ba259600efb43ec854c444a60d30a2f8/README.md#L3-L17"
+  },
+  "summary": {
+    "question": "How many copies of an unknown noisy magic state prepare a fixed CCZ state?",
+    "answer": "The optimal budget grows linearly in the requested noise suppression order and inversely with the minimum infidelity to the nearest stabilizer ray.",
+    "limits": "A fixed stabilizer protocol must be exact for every pure nonstabilizer direction without noise and meet a fixed ideal acceptance floor away from stabilizer rays.",
+    "evidence": "https://github.com/GoGoKo699/Universal-Magic-Noise-Cost/blob/5543bef7ba259600efb43ec854c444a60d30a2f8/README.md#L3-L15"
   }
 }

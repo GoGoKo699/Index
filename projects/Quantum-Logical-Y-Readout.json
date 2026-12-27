@@ -44,6 +44,12 @@
   "referenced_by": [
     "projects/Quantum-Parity-Ancilla-Tradeoff.json"
   ],
+  "summary": {
+    "question": "How far must a single two-qubit gate reach to improve final logical Y readout?",
+    "answer": "One Bell gate spanning two grid edges achieves distance two. A disjoint nearest-neighbor layer still leaves a one-location ambiguity.",
+    "limits": "An odd rotated surface-code patch starts ideally encoded and one gate fault may affect both outputs.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/6eef96442e80a417e9190179c7d2303d6c28d9e4/README.md#L3-L5"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

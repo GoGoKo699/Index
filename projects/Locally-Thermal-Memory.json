@@ -51,11 +51,19 @@
     "text": "Transfers the optimal one-bit readout law to hidden fixed positions. Separately bounds rare-event acceptance for a stored bath at excitation probability 1/4, giving a converse for joint reset.",
     "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L15-L25"
   },
+  "summary": {
+    "question": "How long can spins store a bit invisible to every pairwise measurement?",
+    "answer": "For n spins, the best readout crosses 75% success when polarization retention is near the square root of the ratio of twice the natural logarithm of n to n.",
+    "limits": "Each pair is maximally mixed for either message and independent depolarization reduces polarization exponentially at unit rate.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L3-L13"
+  },
+  "techniques": [
+    "methods/hidden-label-approximation.json"
+  ],
   "map": [
     "map/symmetry-information.json"
   ],
   "comparisons": [
-    "comparisons/hidden-pins-one-bit.json",
     "comparisons/hidden-pins-one-bit.json"
   ]
 }

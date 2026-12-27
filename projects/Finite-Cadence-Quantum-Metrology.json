@@ -33,5 +33,11 @@
   "scope": {
     "text": "For the four-level cubic sensor with known commuting dephasing, order T² correction cells are needed for inverse-square mean-squared frequency error over time T.",
     "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/3e41d4d8079d779e7841c8a629ade37aaafdc3eb/README.md#L5-L13"
+  },
+  "summary": {
+    "question": "How many correction intervals preserve Heisenberg precision in noisy sensing?",
+    "answer": "The four-level cubic sensor needs a quadratic number of cells in sensing time. The six-level quintic sensor needs the three-halves power.",
+    "limits": "The dephasing jumps are known and commuting. The budget counts localization and measurement cells and permits feedback-selected intervals.",
+    "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/3e41d4d8079d779e7841c8a629ade37aaafdc3eb/README.md#L3-L13"
   }
 }

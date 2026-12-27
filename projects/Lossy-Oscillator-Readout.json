@@ -28,6 +28,12 @@
     "text": "At half transmission, three binary settings match the collective copy order for a chosen bounded observable of the input oscillator. Two settings cost exponentially more.",
     "evidence": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/blob/9299f10e9b8820f7a07c51533965f03d32dff845/README.md#L3-L17"
   },
+  "summary": {
+    "question": "How many binary detector settings are needed to estimate oscillator observables before loss?",
+    "answer": "At half transmission three settings attain the optimal copy order while two require exponentially more copies. At 10% transmission four are necessary.",
+    "limits": "The source has a photon cutoff and the experiment estimates one predetermined bounded observable through known vacuum loss.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/blob/9299f10e9b8820f7a07c51533965f03d32dff845/README.md#L3-L9"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

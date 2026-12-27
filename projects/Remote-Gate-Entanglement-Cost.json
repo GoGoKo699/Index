@@ -30,5 +30,11 @@
   "open_question": {
     "text": "What is the exact minimum entanglement of formation for a remote controlled phase gradient at finite half-diamond error with one simultaneous classical exchange?",
     "evidence": "https://github.com/GoGoKo699/Remote-Gate-Entanglement-Cost/blob/05f0640ea0705df1261a0501f9ae1c356adc1034/README.md#L5-L16"
+  },
+  "summary": {
+    "question": "How much entanglement replaces sequential feedback for a remote phase gradient?",
+    "answer": "The leading cost in ebits is the smaller of target qubit count and half the base-two logarithm of inverse error, up to a logarithmic additive gap.",
+    "limits": "The controller holds one qubit and only one simultaneous classical exchange is allowed. Cost uses entanglement of formation and half-diamond accuracy.",
+    "evidence": "https://github.com/GoGoKo699/Remote-Gate-Entanglement-Cost/blob/05f0640ea0705df1261a0501f9ae1c356adc1034/README.md#L3-L16"
   }
 }

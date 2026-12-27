@@ -34,5 +34,11 @@
   "open_question": {
     "text": "What is the best average decoding success over all quantum protocols with five qubit slots, feedback delay four and erasure probability one half?",
     "evidence": "https://github.com/GoGoKo699/Delayed-Erasure-Feedback/blob/58d99cb9a8611e3e7b261f8dbc1aff4d4b4efa38/README.md#L14-L22"
+  },
+  "summary": {
+    "question": "How late can acknowledgements arrive without reducing success for a two-symbol payload?",
+    "answer": "One-bit acknowledgements match instantaneous feedback exactly when the smaller of block length and delay is at most the carrier dimension plus one.",
+    "limits": "This concerns independent flagged erasures in prime-power dimension with no shared entanglement. Three-symbol payloads have an extra exception.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Erasure-Feedback/blob/58d99cb9a8611e3e7b261f8dbc1aff4d4b4efa38/README.md#L3-L12"
   }
 }

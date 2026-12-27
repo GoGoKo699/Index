@@ -45,6 +45,12 @@
     "text": "Proves the matching success law for composing unknown unitary Choi programs while returning all spare programs and gives an attaining Bell instrument.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Program-Composition/blob/8ba036e281e4f021675367f5ec3563608a44613c/README.md#L30-L38"
   },
+  "summary": {
+    "question": "How many quantum programs are needed to compose two unknown operations?",
+    "answer": "The product of the copy budgets must scale as dimension squared. Balanced supplies require linear copies of each program.",
+    "limits": "Inputs and output are Choi states of arbitrary unitaries at fixed error. No classical descriptions or unitary queries are supplied.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Program-Composition/blob/8ba036e281e4f021675367f5ec3563608a44613c/README.md#L3-L13"
+  },
   "map": [
     "map/operator-encodings.json"
   ]

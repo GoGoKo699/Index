@@ -35,5 +35,11 @@
   "joint_result": {
     "text": "Applies the exact accepted-channel criterion to an eight-qubit singlet example with a logical qutrit, distinct from the charged logical qubit.",
     "evidence": "https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/8e461009759ff478ee8a844199c857bb4a66d876/README.md#L5-L19"
+  },
+  "summary": {
+    "question": "How reliably can a phase-covariant code recover one logical qubit exactly after erasures?",
+    "answer": "The optimal worst-pattern failure probability falls as the inverse square root of the physical qubit count.",
+    "limits": "A fixed positive fraction below half is lost. The decoder knows the pattern and must return the exact identity channel whenever it announces success.",
+    "evidence": "https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/8e461009759ff478ee8a844199c857bb4a66d876/README.md#L3-L13"
   }
 }

@@ -29,5 +29,11 @@
   "scope": {
     "text": "For a known distributed mixed stabilizer state under local Clifford processing and Pauli measurements, minimum copies for one exact Bell pair equal half a constrained alternating matrix rank.",
     "evidence": "https://github.com/GoGoKo699/Stabilizer-Bell-Copy-Cost/blob/0b127733b38b53f03de4746bca06ba8383be4cc7/README.md#L3-L8"
+  },
+  "summary": {
+    "question": "How many copies of a distributed stabilizer state recover one exact Bell pair?",
+    "answer": "The minimum is half the least binary rank of an alternating matrix meeting the terminal commutation constraints. Every feasible instance has a deterministic protocol.",
+    "limits": "Stations process a known mixed stabilizer state with local Clifford gates, Pauli measurements and classical communication.",
+    "evidence": "https://github.com/GoGoKo699/Stabilizer-Bell-Copy-Cost/blob/0b127733b38b53f03de4746bca06ba8383be4cc7/README.md#L3-L11"
   }
 }

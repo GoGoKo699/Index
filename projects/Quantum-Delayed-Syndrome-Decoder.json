@@ -55,6 +55,15 @@
     "text": "Gives a streaming decoder for pure repetition flags and distinguishes exact optimality from small excess error under phase noise.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L3-L17"
   },
+  "summary": {
+    "question": "How many qubits of error information must survive until the syndrome arrives?",
+    "answer": "A streaming decoder keeping one qubit and a classical index matches the minimum logical error of a collective measurement on all flags.",
+    "limits": "The repetition-code flags are pure and nonorthogonal. In a four-site example, keeping only a classical record loses accuracy.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md#L3-L9"
+  },
+  "routes": [
+    "routes/quantum-memory-lower-bounds.json"
+  ],
   "map": [
     "map/quantum-access.json"
   ]

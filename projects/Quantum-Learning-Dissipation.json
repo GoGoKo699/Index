@@ -34,5 +34,14 @@
   "open_question": {
     "text": "What is the exact optimal work deficit for sequential processing of a fixed pure qubit source below the coherent memory threshold with all records reset?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/blob/8fb43e5cd5a67c9987a40ecd373e771767dbec1c/README.md#L74-L74"
-  }
+  },
+  "summary": {
+    "question": "How much work is lost by measuring each unknown qubit and keeping only classical records?",
+    "answer": "Optimal work deficit grows as squared logarithm of specimen count with classical control. Coherent storage reduces it to logarithmic order.",
+    "limits": "The fixed pure source supplies one copy at a time. All records and controller registers must be restored.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/blob/8fb43e5cd5a67c9987a40ecd373e771767dbec1c/README.md#L3-L5"
+  },
+  "routes": [
+    "routes/memory-and-work.json"
+  ]
 }

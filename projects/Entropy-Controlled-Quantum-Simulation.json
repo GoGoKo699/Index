@@ -27,5 +27,11 @@
   "scope": {
     "text": "For a controlled two-qubit evolution driven by one unknown Hermitian reflection, available entropy removal sets the crossover from square-root to linear query cost.",
     "evidence": "https://github.com/GoGoKo699/Entropy-Controlled-Quantum-Simulation/blob/51f7d4bc586796d9f2de52e2e98770874bec734a/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "How does removing entropy affect the cost of simulating noisy evolution?",
+    "answer": "A bounded entropy-removal budget gives square-root query growth in exposure time. A budget proportional to exposure time gives linear growth.",
+    "limits": "The two-qubit target uses one unknown Hermitian reflection and known intervening controls. Each control is charged by its maximum entropy decrease at fixed simulation accuracy.",
+    "evidence": "https://github.com/GoGoKo699/Entropy-Controlled-Quantum-Simulation/blob/51f7d4bc586796d9f2de52e2e98770874bec734a/README.md#L3-L29"
   }
 }

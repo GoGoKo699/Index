@@ -45,5 +45,11 @@
   "joint_result": {
     "text": "The boundary proof fixes the four equally weighted phase settings and establishes the two-bit communication cost to the system receiver.",
     "evidence": "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold/blob/55e5500757b422eadeb78f8cc86375506bffc47d/README.md#L21-L23"
+  },
+  "summary": {
+    "question": "How much complete dephasing makes every four-path dephasing channel reproducible by classical phase noise?",
+    "answer": "A weight of about 13.40% suffices and is necessary in the worst case. Only a regular tetrahedron of qubit rays attains it up to relabeling and rephasing.",
+    "limits": "The channel preserves path populations and scales coherences. The classical simulator draws jointly distributed phases independently of the input.",
+    "evidence": "https://github.com/GoGoKo699/Tetrahedral-Dephasing-Threshold/blob/55e5500757b422eadeb78f8cc86375506bffc47d/README.md#L3-L5"
   }
 }

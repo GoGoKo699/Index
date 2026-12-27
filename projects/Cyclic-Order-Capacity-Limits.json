@@ -20,5 +20,11 @@
   "open_question": {
     "text": "What is the unassisted quantum capacity of the complete uniform-controller channel above its antidegradability boundary?",
     "evidence": "https://github.com/GoGoKo699/Cyclic-Order-Capacity-Limits/blob/5d17461d61f219dbccfe15cbbb79ed9ede68e985/README.md#L15-L21"
+  },
+  "summary": {
+    "question": "Does faithful transmission on an accepted cyclic-order output imply positive quantum capacity?",
+    "answer": "Accepted outputs can approach perfect transmission even when the complete device has zero quantum and private capacity.",
+    "limits": "The channel coherently arranges independent completely depolarizing channels in cyclic orders. Communication is unassisted.",
+    "evidence": "https://github.com/GoGoKo699/Cyclic-Order-Capacity-Limits/blob/5d17461d61f219dbccfe15cbbb79ed9ede68e985/README.md#L3-L9"
   }
 }

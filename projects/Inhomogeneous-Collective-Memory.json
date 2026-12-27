@@ -45,5 +45,11 @@
   "joint_result": {
     "text": "For two balanced six-spin assignments differing by a swap, shows how adding X noise forces the encoder to distinguish profiles to preserve two exact qubits.",
     "evidence": "https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory/blob/fc6241f2c7e682fac486617b4ce02e75c2f43138/README.md#L11-L11"
+  },
+  "summary": {
+    "question": "How long can collective noise preserve quantum information without an exact noiseless subsystem?",
+    "answer": "Grouping spins with similar couplings and correcting once at the endpoint allows storage time quadratic in register size at an extensive payload.",
+    "limits": "This is an achievable storage law for a specified common field with known couplings.",
+    "evidence": "https://github.com/GoGoKo699/Inhomogeneous-Collective-Memory/blob/fc6241f2c7e682fac486617b4ce02e75c2f43138/README.md#L3-L5"
   }
 }

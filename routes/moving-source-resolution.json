@@ -1,0 +1,23 @@
+{
+  "question": "How many photons must interfere to resolve two moving light sources?",
+  "aliases": [
+    "Brownian motion",
+    "collective optical measurement",
+    "moving point sources",
+    "photon pairs",
+    "superresolution"
+  ],
+  "distinction": "The scaling of resolvable separation and the limiting probability of a correct decision are different targets. Check both the centroid motion and the timing of arrivals.",
+  "cases": [
+    {
+      "project": "projects/Moving-Source-Superresolution.json",
+      "why": "With bounded speed and random uniform arrival times, disjoint pairs attain separation of order N^(−1/2) at fixed error. Adaptive individual measurements attain order N^(−2/5).",
+      "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md#L13-L29"
+    },
+    {
+      "project": "projects/Superresolution-Block-Size.json",
+      "why": "For Brownian motion and equally spaced arrivals, pairs attain the best resolution scaling. Every fixed group cap leaves a gap in limiting success when only classical information persists between groups.",
+      "evidence": "https://github.com/GoGoKo699/Superresolution-Block-Size/blob/fd5088bb5d96d8b5bcd71e1f8cfdd543e76097b7/README.md#L3-L20"
+    }
+  ]
+}

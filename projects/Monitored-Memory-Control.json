@@ -30,5 +30,11 @@
   "scope": {
     "text": "With perfectly resolved rank-one decay events, optimal capacity is attained by waiting or by swapping the two least-damped levels halfway through the hold.",
     "evidence": "https://github.com/GoGoKo699/Monitored-Memory-Control/blob/d0ae340186c8549ee15016703a7197583ccd08d2/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "How should a monitored multilevel quantum memory be driven during storage?",
+    "answer": "Either waiting or swapping the two least-damped levels once halfway through storage achieves optimal capacity, even allowing feedback.",
+    "limits": "Rank-one decay events are perfectly resolved and every trial contributes to the rate.",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Memory-Control/blob/d0ae340186c8549ee15016703a7197583ccd08d2/README.md#L3-L3"
   }
 }

@@ -40,5 +40,14 @@
   "joint_result": {
     "text": "Shows three labels suffice and are necessary on eight sites to preserve four logical qubits and replenish two zeros after any pair of losses.",
     "evidence": "https://github.com/GoGoKo699/Predictive-Erasure-Memory/blob/92c576bd6e8e53c7001a84e7042483070ec0e67d/README.md#L19-L25"
-  }
+  },
+  "summary": {
+    "question": "How much of an erasure history must be remembered to protect one qubit during replay?",
+    "answer": "Every two bits missing from the complete survivor record halve the optimal final concurrence with the Bell reference.",
+    "limits": "The binary survivor string is uniformly random and observed perfectly before replay. Exactly one wire survives each round.",
+    "evidence": "https://github.com/GoGoKo699/Predictive-Erasure-Memory/blob/92c576bd6e8e53c7001a84e7042483070ec0e67d/README.md#L3-L9"
+  },
+  "routes": [
+    "routes/forecasting-erasure.json"
+  ]
 }

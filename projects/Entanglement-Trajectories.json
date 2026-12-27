@@ -24,5 +24,11 @@
   "scope": {
     "text": "Across the tested pure-state dynamics at a fixed bipartition, several entanglement metrics share a dominant mode while differing locally along the same Schmidt-spectrum path.",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Trajectories/blob/f2a2a69dd236efa1f6516b8664d55e5ce70d4e8c/README.md#L14-L16"
+  },
+  "summary": {
+    "question": "Why can different entanglement measures show similar dynamics but disagree locally?",
+    "answer": "They project the same Schmidt-spectrum trajectory. In the tests, a common pattern coexists with local differences in sensitivity to spectral changes.",
+    "limits": "The comparison uses pure states at a fixed bipartition and tests four dynamical families across six system sizes.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Trajectories/blob/f2a2a69dd236efa1f6516b8664d55e5ce70d4e8c/README.md#L14-L16"
   }
 }

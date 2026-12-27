@@ -41,6 +41,12 @@
     "text": "Derives the capacity of the filtered uniform-line channel as a function of installed couplers and independent retention within the selected line.",
     "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/80e01317d45c7bb7538228cab5504939a157ad84/README.md#L64-L72"
   },
+  "summary": {
+    "question": "Can correlations between erasures preserve quantum communication below half survival?",
+    "answer": "With equal survival probability for each qubit, the supremum of unassisted capacity per qubit is the square of that probability. Independent loss attains the lower endpoint.",
+    "limits": "The receiver sees the survivor flags. The input-independent mask is redrawn for each block without feedback or shared entanglement.",
+    "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/80e01317d45c7bb7538228cab5504939a157ad84/README.md#L3-L16"
+  },
   "map": [
     "map/noise-diagnostics.json"
   ]

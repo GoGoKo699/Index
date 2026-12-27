@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "Gives the optimal static design with (q² + q + 1)q/2 installed couplers to extract the qubit on any full line using q/2 CNOTs.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Recovery-Compiler/blob/f3085ffc6ace676b8bdbec51e4cacfa81ced061d/README.md#L23-L23"
+  },
+  "summary": {
+    "question": "How can a compiler minimize the CNOT cost of recovery after known qubit losses?",
+    "answer": "Minimizing a graph parity cost over surviving logical Pauli pairs gives the exact optimum.",
+    "limits": "A stabilizer code encodes one logical qubit and the output site and hardware graph are fixed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Recovery-Compiler/blob/f3085ffc6ace676b8bdbec51e4cacfa81ced061d/README.md#L3-L12"
   }
 }

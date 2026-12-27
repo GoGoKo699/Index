@@ -30,5 +30,11 @@
   "scope": {
     "text": "A local rank test recovers the one-dimensional quantum cellular automaton index with unknown invertible preparation and readout noise, even for an entanglement-breaking measured channel.",
     "evidence": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/58c439e7d83e92612cfbb4ece8150022f787a98b/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can local measurements recover a chiral index despite unknown preparation and readout errors?",
+    "answer": "The rank of a local transfer map determines the index, even if the measured channel breaks entanglement.",
+    "limits": "The one-dimensional automaton has known causal range and the preparation and readout noise is invertible.",
+    "evidence": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/58c439e7d83e92612cfbb4ece8150022f787a98b/README.md#L3-L12"
   }
 }

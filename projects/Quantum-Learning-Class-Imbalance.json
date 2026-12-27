@@ -41,5 +41,11 @@
   "joint_result": {
     "text": "At fixed t and the specified risk targets, classical reference cost grows as q^(−1/t) for rare-class probability q while retained quantum references have constant cost.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Class-Imbalance/blob/3349110fa9ac16fc8c57b9f7e369a10351766db7/README.md#L38-L40"
+  },
+  "summary": {
+    "question": "When is retaining quantum training examples worthwhile for imbalanced classes?",
+    "answer": "Quantum storage strictly improves prediction for every nontrivial unequal prior. Only balanced or deterministic priors allow equal optimal error with classical records.",
+    "limits": "The two pure qubit prototypes are independently Haar distributed and supply equal finite training counts.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Class-Imbalance/blob/3349110fa9ac16fc8c57b9f7e369a10351766db7/README.md#L3-L13"
   }
 }

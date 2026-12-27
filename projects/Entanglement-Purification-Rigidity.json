@@ -27,5 +27,11 @@
   "scope": {
     "text": "No fixed unassisted separable protocol on finitely many pairs can always match the unknown best pair, even arbitrarily close to a known maximally entangled state.",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Purification-Rigidity/blob/e0b2346a7e673249582e563825ce466d989d80c0/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can entanglement purification always match the fidelity of the best unidentified input pair?",
+    "answer": "No nonzero unassisted separable success operation can guarantee that fidelity, even very close to a maximally entangled state.",
+    "limits": "The inputs are a fixed finite number of independent isotropic pairs with unknown fidelity ordering.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Purification-Rigidity/blob/e0b2346a7e673249582e563825ce466d989d80c0/README.md#L3-L12"
   }
 }

@@ -22,5 +22,11 @@
   "scope": {
     "text": "A particle bound to one attractive site of a square lattice can have vanishingly small return probability under a slow quadratic weakening and restoration of the trap.",
     "evidence": "https://github.com/GoGoKo699/Logarithmic-Threshold-Return/blob/abdfc2cac57b5cae8bce1ef69c720e512ee0fa15/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "Does an arbitrarily slow closed trapping cycle guarantee bound-state return?",
+    "answer": "Almost all return can be lost as the cycle slows near the binding threshold.",
+    "limits": "A single attractive site on a two-dimensional square lattice weakens and recovers along the same quadratic schedule.",
+    "evidence": "https://github.com/GoGoKo699/Logarithmic-Threshold-Return/blob/abdfc2cac57b5cae8bce1ef69c720e512ee0fa15/README.md#L3-L7"
   }
 }

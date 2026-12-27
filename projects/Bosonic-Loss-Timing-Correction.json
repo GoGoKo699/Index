@@ -30,5 +30,11 @@
   "scope": {
     "text": "With equal loss and hidden jump time in a two-mode Kerr memory, quartic one-loss suppression requires eight photons with only the count and four with the lost mode identified.",
     "evidence": "https://github.com/GoGoKo699/Bosonic-Loss-Timing-Correction/blob/a4abec5a7376b77a808293c7fb24b9fa6ea6301c/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "How many photons protect a Kerr memory when a loss time is unknown?",
+    "answer": "Quartic suppression of one-loss infidelity requires eight photons with a total count alone. Identifying the lost mode reduces the minimum to four.",
+    "limits": "Two modes have equal Markovian loss and known nonzero self-Kerr. The fixed-photon encoder uses deterministic recovery after the undriven hold.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Loss-Timing-Correction/blob/a4abec5a7376b77a808293c7fb24b9fa6ea6301c/README.md#L3-L12"
   }
 }

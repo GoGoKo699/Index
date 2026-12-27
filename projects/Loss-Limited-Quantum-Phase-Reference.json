@@ -34,6 +34,12 @@
     "text": "For fixed imperfect reference links and a guaranteed signal, the optimal information deficit scales inversely with launched photon count.",
     "evidence": "https://github.com/GoGoKo699/Loss-Limited-Quantum-Phase-Reference/blob/1d2399330ec4dca869ae69a156c12fbdb0ca5cba/README.md#L3-L22"
   },
+  "summary": {
+    "question": "How well can two stations recover single-photon phase information after reference loss?",
+    "answer": "A shaped two-mode reference and local parity readout attain the optimum. The missing fraction of ideal Fisher information falls inversely with launched reference photon count.",
+    "limits": "Link transmissivities are fixed with at least one imperfect link. Loss records are inaccessible and every trial counts.",
+    "evidence": "https://github.com/GoGoKo699/Loss-Limited-Quantum-Phase-Reference/blob/1d2399330ec4dca869ae69a156c12fbdb0ca5cba/README.md#L3-L11"
+  },
   "map": [
     "map/physical-realization.json"
   ]

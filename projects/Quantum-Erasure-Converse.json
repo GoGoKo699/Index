@@ -48,6 +48,19 @@
     "text": "Compares many Bell tests on the same encoded state. The benchmark remains optimal for stabilizer encoders with o(k) extra Pauli rotations and arbitrary decoding.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Converse/blob/1882031e87316637e8fe802f8241d671ae308f0c/README.md#L7-L11"
   },
+  "summary": {
+    "question": "Can a quantum erasure code beat the normal approximation by a growing number of qubits?",
+    "answer": "The gap remains bounded in qubits at every fixed allowed entanglement infidelity strictly between zero and one.",
+    "limits": "Erasures are independent at a fixed rate strictly between zero and one half and the receiver knows the loss locations.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Converse/blob/1882031e87316637e8fe802f8241d671ae308f0c/README.md#L3-L5"
+  },
+  "routes": [
+    "routes/finite-block-fluctuations.json",
+    "routes/forecasting-erasure.json"
+  ],
+  "techniques": [
+    "methods/loss-count-pairing.json"
+  ],
   "map": [
     "map/composition-reuse.json"
   ],

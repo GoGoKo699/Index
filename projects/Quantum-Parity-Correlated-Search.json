@@ -28,5 +28,11 @@
   "scope": {
     "text": "With at most one mark and length-L blocks of half-omission faults, the optimal query law depends on whole-block parity despite independent proper subsets.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Correlated-Search/blob/2f496e9a2c93cc698aa90c1c571628ee98fd0c96/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "Can quantum search retain a speedup when every partial view of the faults looks independent?",
+    "answer": "If block length is fixed and the full-block parity is known, the query cost stays proportional to the square root of search size despite 50 percent omissions.",
+    "limits": "Independent fault blocks contain at least three calls each and the oracle marks zero or one address.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Correlated-Search/blob/2f496e9a2c93cc698aa90c1c571628ee98fd0c96/README.md#L3-L9"
   }
 }

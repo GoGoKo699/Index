@@ -26,5 +26,11 @@
   "scope": {
     "text": "With fresh uniform settings and every trial retained, the weakest CHSH violation among successive observers decays exponentially with their number.",
     "evidence": "https://github.com/GoGoKo699/Sequential-Bell-Limits/blob/bd0319d4c3e07393af8ff98577aa3e2365d6f0e8/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "Can many successive observers maintain strong Bell violations with the same partner?",
+    "answer": "Arbitrarily many observers can each violate CHSH, but the weakest violation must fall exponentially in their number.",
+    "limits": "Alice uses one fixed pair of binary measurements. Settings are fresh, independent and uniform, every trial counts and forward memory is unrestricted.",
+    "evidence": "https://github.com/GoGoKo699/Sequential-Bell-Limits/blob/bd0319d4c3e07393af8ff98577aa3e2365d6f0e8/README.md#L3-L7"
   }
 }

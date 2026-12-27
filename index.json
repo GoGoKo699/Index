@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "open_questions": {
     "algorithms": "questions/algorithms.json",
     "communication": "questions/communication.json",
@@ -91,5 +91,42 @@
     "comparisons/terminal-reference-return.json": "How much charge must a receiver retain if it can restore the phase token at the end of a word?",
     "comparisons/two-oscillator-dephasing.json": "How does a two-use quantum memory compare with the communication capacity of the same dephasing channel?"
   },
-  "sisters": "sisters/index.json"
+  "sisters": "sisters/index.json",
+  "routes": {
+    "routes/borrowed-qubits.json": "When can borrowed qubits replace initialized workspace?",
+    "routes/dark-state-storage.json": "Does a dark state guarantee a reliable quantum memory?",
+    "routes/early-flag-readout.json": "Should a quantum error flag be measured immediately or stored until the syndrome arrives?",
+    "routes/finite-block-fluctuations.json": "Do quantum coding thresholds always have a square-root correction at finite block length?",
+    "routes/forecasting-erasure.json": "How many bits of advance warning about losses can improve a quantum memory?",
+    "routes/ghz-gap-and-mixing.json": "Does a Hamiltonian spectral gap determine the time to prepare a GHZ state by local dissipation?",
+    "routes/hamiltonian-access.json": "What experimental access is enough to learn an unknown Hamiltonian?",
+    "routes/logical-error-estimation.json": "If the syndrome detectors are calibrated, is it easy to estimate the logical error rate?",
+    "routes/lost-pair-labels.json": "What can two laboratories still recover after losing the correspondence between pairs?",
+    "routes/measurement-and-feedback.json": "Can measurement and feedback outperform coherent control?",
+    "routes/memory-and-work.json": "How much extra work can a quantum engine extract by retaining information?",
+    "routes/missing-oracle-outputs.json": "What can parallel quantum queries recover after some oracle outputs are lost?",
+    "routes/moving-source-resolution.json": "How many photons must interfere to resolve two moving light sources?",
+    "routes/photon-mismatch.json": "How should I test photon indistinguishability with lossy detectors?",
+    "routes/quantum-memory-lower-bounds.json": "How can I lower-bound the quantum memory needed to process a stream?",
+    "routes/returning-a-reference.json": "How expensive is it to return a quantum phase reference after a measurement?",
+    "routes/thermometer-calibration.json": "Can I determine absolute temperature without calibrating every coupling?"
+  },
+  "methods": {
+    "methods/absorbing-interval-spectrum.json": "How can the slowest mode of a classical network predict quantum reset time?",
+    "methods/all-record-repetition.json": "How can collective coding transmit qubits when the best single-use coherent information vanishes?",
+    "methods/anonymous-entanglement-bound.json": "Can a noisy hint about every batch outperform occasional exact Bell-pair addresses?",
+    "methods/coherent-collision-extraction.json": "How can I cancel unknown root phases without measuring the surviving label?",
+    "methods/coherent-schur-pointer.json": "How can I estimate a spectrum while preserving entanglement with an untouched reference?",
+    "methods/conclusive-charge-allocation.json": "How much charge range is needed to read a stream without errors and return the phase token at the end?",
+    "methods/detector-cycle-contrast.json": "How can I calibrate a shared detector using only its noisy parity reports?",
+    "methods/gaussian-covariance-bound.json": "How can a correlated phase process be bounded using second moments?",
+    "methods/hidden-label-approximation.json": "How can I use an intact-label memory bound when only some positions are retained?",
+    "methods/hopf-tree-coordinates.json": "How can one circuit describe a state and its gradient directions?",
+    "methods/loss-count-pairing.json": "Can successful decoding on unlikely loss patterns improve the finite-block erasure rate?",
+    "methods/noise-weighted-purity.json": "How should I compare noisy copies of one fixed pure source with a maximally mixed source?",
+    "methods/paired-pauli-readout.json": "How can I read a bit after two unknown Clifford gates when training only shows each gate separately?",
+    "methods/photon-count-reduction.json": "Can I replace an optimization over quantum codes by an optimization over photon-number distributions?",
+    "methods/residual-flag-instrument.json": "Can a receiver improve recovery by keeping both a classical record and a quantum flag until a syndrome arrives?",
+    "methods/stationary-jump-balance.json": "Can a small steady-state error speed up local dissipative GHZ preparation?"
+  }
 }

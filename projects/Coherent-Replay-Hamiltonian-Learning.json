@@ -28,5 +28,14 @@
   "scope": {
     "text": "Replaying coherent prefixes of a finite-range Pauli drive with known interaction pattern and polynomial waveforms enables reconstruction in time proportional to inverse precision.",
     "evidence": "https://github.com/GoGoKo699/Coherent-Replay-Hamiltonian-Learning/blob/d8e24a59685414f264f2f7ca3939da17c108fa75/README.md#L3-L5"
-  }
+  },
+  "summary": {
+    "question": "Can every local interaction be learned throughout a driven quantum pulse?",
+    "answer": "Coherent replay of pulse prefixes recovers all coefficient waveforms in total unknown evolution time proportional to inverse precision up to logarithmic factors.",
+    "limits": "The finite-range Pauli pattern is known, coefficients are fixed-degree polynomials, and a compiled inverse of the current model is available.",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Replay-Hamiltonian-Learning/blob/d8e24a59685414f264f2f7ca3939da17c108fa75/README.md#L3-L20"
+  },
+  "routes": [
+    "routes/hamiltonian-access.json"
+  ]
 }

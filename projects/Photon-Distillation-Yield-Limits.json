@@ -26,5 +26,11 @@
   "scope": {
     "text": "Bounds the photon cost of suppressing distinguishability error when fixed passive optics, vacuum inputs and ideal number-resolving detectors herald one preselected output, counting failed attempts.",
     "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/blob/fe017c578b3f9451195a5acf9d18090539e9a2ae/README.md#L3-L14"
+  },
+  "summary": {
+    "question": "How many input photons does passive distillation consume to reduce distinguishability error?",
+    "answer": "For a large first-order reduction factor R, the optimal mean photon cost approaches 4R including failed trials. Ideal success is asymptotically at most one quarter.",
+    "limits": "The expansion at zero error precedes the large-batch limit. The interferometer is lossless and uses vacuum auxiliaries and ideal photon counting.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/blob/fe017c578b3f9451195a5acf9d18090539e9a2ae/README.md#L3-L32"
   }
 }

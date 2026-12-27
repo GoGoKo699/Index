@@ -41,6 +41,12 @@
     "text": "Estimates fidelity to a signed Majorana matching using one Gaussian link layer even when many target dimers cross.",
     "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md#L35-L39"
   },
+  "summary": {
+    "question": "What limits local Gaussian readout of many fermionic correlations?",
+    "answer": "Up to logarithms, the copy cost is the larger of the maximum Majorana degree and the worst link load divided by its gate budget, times inverse squared precision.",
+    "limits": "The ideal readout model processes one copy at a time on a line. Link budgets count Gaussian gates over all layers.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md#L3-L15"
+  },
   "map": [
     "map/collective-processing.json"
   ]

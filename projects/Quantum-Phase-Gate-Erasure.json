@@ -42,5 +42,11 @@
   ],
   "referenced_by": [
     "projects/Quantum-Parallel-Marked-Set.json"
-  ]
+  ],
+  "summary": {
+    "question": "Can a quantum program retain an unknown phase gate after probe losses?",
+    "answer": "Coherently combining intact probe blocks allows a heralded exact gate on the entire delayed data batch, including entangled inputs.",
+    "limits": "Erased probes are flagged. The default loss pattern is independent of the preparation’s shared random labels.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md#L3-L9"
+  }
 }

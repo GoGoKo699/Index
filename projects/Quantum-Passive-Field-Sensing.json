@@ -30,5 +30,11 @@
   "scope": {
     "text": "For one exposure at fixed aperture, binary stencils cancel lower moments and a Fourier receiver estimates the leading polynomial coefficient under bounded phase errors.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/blob/14255f66a9686c2f47b3535dd8db16c5e1e9a1f1/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "How do calibration errors limit single-exposure sensing of a polynomial coefficient?",
+    "answer": "Mean-square error scales as inverse sensor count times inverse entanglement depth, plus the squared phase uncertainty.",
+    "limits": "The physical aperture and polynomial degree are fixed and the deterministic site phase errors are sufficiently small.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/blob/14255f66a9686c2f47b3535dd8db16c5e1e9a1f1/README.md#L3-L7"
   }
 }

@@ -27,5 +27,11 @@
   "scope": {
     "text": "For a symmetric ensemble releasing excitations into light, coherently combining several modes improves transfer to one oscillator over capture in a single passive mode.",
     "evidence": "https://github.com/GoGoKo699/Collective-Emission-Interface-Limits/blob/e6c138992451c1568aaa91556a806e941cdd69f3/README.md#L3-L8"
+  },
+  "summary": {
+    "question": "Does collecting almost all emitted photons ensure faithful transfer from a symmetric ensemble?",
+    "answer": "No. Coherently combining several captured modes raises the transfer limit of a single passive mode.",
+    "limits": "A receiver chosen in advance must reproduce every excitation amplitude and coherence in one output oscillator.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Emission-Interface-Limits/blob/e6c138992451c1568aaa91556a806e941cdd69f3/README.md#L3-L8"
   }
 }

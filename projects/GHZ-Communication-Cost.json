@@ -35,6 +35,12 @@
     "text": "Bounds exact heralding probability at N leaves by the number of accepted complete transcripts divided by the local target dimension raised to N.",
     "evidence": "https://github.com/GoGoKo699/GHZ-Communication-Cost/blob/944f6d54bbf05036a3006982190067f9f96c6680/README.md#L37-L41"
   },
+  "summary": {
+    "question": "How much classical communication turns independent pairwise links into a multipartite GHZ state?",
+    "answer": "At fixed fidelity above one half, preparing a qubit GHZ state needs classical bits proportional to the number of output parties.",
+    "limits": "Independent pairwise sources may have arbitrary finite dimension. Shared randomness is free and fidelity averages over every execution.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Communication-Cost/blob/944f6d54bbf05036a3006982190067f9f96c6680/README.md#L3-L11"
+  },
   "map": [
     "map/physical-realization.json"
   ]

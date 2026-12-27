@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "The schedule-dependent proof incorporates both noises and a finite calibration budget into the Brownian timing model.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "Do individual photon arrival gaps matter when imaging a moving pair?",
+    "answer": "The quantum resolution limit depends on those gaps. Measuring disjoint adjacent pairs achieves the optimal order even against collective readout.",
+    "limits": "The common centroid follows Brownian motion and the Gaussian point-spread function is known.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Imaging-Timing/blob/fffb5235fbabe42d4787b43aeea2f18040dae1d0/README.md#L3-L3"
   }
 }

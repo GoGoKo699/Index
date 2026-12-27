@@ -36,5 +36,14 @@
       "text": "Uses the earlier counting formula in the analysis of exact attainment.",
       "evidence": "https://github.com/GoGoKo699/Monitored-Loss-Capacity-Plateau/blob/51012e0350d941c5a4960498e8a7087fb6db8cbb/README.md#L33-L33"
     }
+  ],
+  "summary": {
+    "question": "Can finite optical power attain quantum capacity when some lost photons are counted?",
+    "answer": "Finite mean energy suffices, but any finite photon ceiling per mode lowers capacity. The required ceiling grows as the square of the logarithm of inverse rate shortfall.",
+    "limits": "The vacuum splitter sends more light to the receiver than it loses irretrievably, and a detector reports exact counts on a third output.",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Loss-Capacity-Plateau/blob/51012e0350d941c5a4960498e8a7087fb6db8cbb/README.md#L3-L7"
+  },
+  "techniques": [
+    "methods/photon-count-reduction.json"
   ]
 }

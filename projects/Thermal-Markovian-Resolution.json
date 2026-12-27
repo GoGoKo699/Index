@@ -43,6 +43,12 @@
     "text": "Proves the minimax shot law for a one-contact thermal response phase using positive oscillator spectra and a constructive Ramsey estimator.",
     "evidence": "https://github.com/GoGoKo699/Thermal-Markovian-Resolution/blob/4d99fd5f80931b287d87cfd604d3d89f049d4b08/README.md#L30-L41"
   },
+  "summary": {
+    "question": "How many contacts expose bath memory when free dephasing looks exactly Markovian?",
+    "answer": "At high temperature, achieving a sufficiently small fixed discrepancy requires contacts of order temperature divided by dephasing rate. One protected qubit suffices.",
+    "limits": "The stationary Gaussian bosonic bath has longitudinal coupling and exact calibration at all times. The observation horizon is one inverse dephasing rate.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Markovian-Resolution/blob/4d99fd5f80931b287d87cfd604d3d89f049d4b08/README.md#L3-L18"
+  },
   "map": [
     "map/noise-diagnostics.json"
   ]

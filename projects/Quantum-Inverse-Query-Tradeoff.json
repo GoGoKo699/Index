@@ -27,6 +27,12 @@
     "text": "For a fixed unitary with transition amplitude zero or magnitude at least ε, the optimal large-dimension boundary for forward F and inverse R calls has F + R + FR of order 1/ε².",
     "evidence": "https://github.com/GoGoKo699/Quantum-Inverse-Query-Tradeoff/blob/8c1b14f3291758d8b6816632b6e84f93bddce063/README.md#L5-L15"
   },
+  "summary": {
+    "question": "How much forward-query work can a few inverse unitary calls save?",
+    "answer": "At the optimal boundary the sum of forward count, inverse count and their product scales as inverse squared amplitude threshold.",
+    "limits": "Testing distinguishes zero from a promised transition magnitude between known pure states. The matching converse requires sufficiently large dimension.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Inverse-Query-Tradeoff/blob/8c1b14f3291758d8b6816632b6e84f93bddce063/README.md#L3-L22"
+  },
   "map": [
     "map/reversible-access.json"
   ],

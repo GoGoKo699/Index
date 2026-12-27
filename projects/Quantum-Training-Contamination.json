@@ -44,5 +44,11 @@
   "joint_result": {
     "text": "Analyzes recognition from contaminated training and quantifies the quadratic response of balanced recognition cost to weak contamination.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md#L80-L90"
+  },
+  "summary": {
+    "question": "How many contaminated training specimens identify a clean quantum source?",
+    "answer": "At a fixed nonzero contamination fraction below one and sufficiently large dimension, the optimal training count grows as the inverse cube of target risk.",
+    "limits": "Each mixture contains a known fraction of one unknown pure state. The clean test is equally likely to be that state or the maximally mixed background.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md#L3-L25"
   }
 }

@@ -32,6 +32,12 @@
     "text": "One coherent qubit across announced blocks suffices for exact testing of identity against an unknown rank-r reflection fixed within each block.",
     "evidence": "https://github.com/GoGoKo699/Drifting-Quantum-Channel-Certification/blob/55b98a67407eb5d3ab9ab19d549ec17c99de0c98/README.md#L3-L5"
   },
+  "summary": {
+    "question": "Can a single qubit certify a reflection fault whose subspace changes between blocks?",
+    "answer": "Keeping one qubit coherent between blocks achieves zero error at the optimal constant-error query order when each block contains at least two calls.",
+    "limits": "The gate is either identity or a reflection of known rank at most half the dimension. Projector sequences are independent of the tester.",
+    "evidence": "https://github.com/GoGoKo699/Drifting-Quantum-Channel-Certification/blob/55b98a67407eb5d3ab9ab19d549ec17c99de0c98/README.md#L3-L11"
+  },
   "map": [
     "map/reversible-access.json"
   ]

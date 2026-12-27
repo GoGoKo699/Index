@@ -12,5 +12,6 @@
   "scope": {
     "text": "Scope and attribution",
     "evidence": "https://github.com/GoGoKo699/Tensor-FE-Covariance/blob/bfaf2b7bb9a756d597d797d4cca3b75b2e9f72a6/README.md#L68-L72"
-  }
+  },
+  "coverage": "Source pointer only. Consult the published document for claims and assumptions."
 }

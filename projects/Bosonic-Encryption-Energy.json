@@ -11,5 +11,11 @@
   "scope": {
     "text": "Scope",
     "evidence": "https://github.com/GoGoKo699/Bosonic-Encryption-Energy/blob/30d2830b7b44c2343313bab9f67dadbe0254f9f8/README.md#L81-L85"
+  },
+  "summary": {
+    "question": "How does the energy budget of a single oscillator affect the cost of exact recovery after encryption?",
+    "answer": "The required ciphertext energy scales as the input energy bound divided by the allowed secrecy error.",
+    "limits": "The guarantee includes correlations with a reference, exact decryption and small secrecy error at a fixed positive mean input bound.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Encryption-Energy/blob/30d2830b7b44c2343313bab9f67dadbe0254f9f8/README.md#L3-L19"
   }
 }

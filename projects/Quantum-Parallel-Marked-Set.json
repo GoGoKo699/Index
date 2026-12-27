@@ -55,6 +55,15 @@
     "text": "Two protected checksums recover the lost address and response labels without measuring the parity mask, yielding a finite optimization.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md#L11-L11"
   },
+  "summary": {
+    "question": "How many simultaneous phase queries identify four marked items among thirty?",
+    "answer": "Fourteen calls in a single round are necessary and sufficient.",
+    "limits": "The marked count is known, every port reaches the receiver and the complete set must be reported exactly.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md#L3-L17"
+  },
+  "routes": [
+    "routes/missing-oracle-outputs.json"
+  ],
   "map": [
     "map/causal-cuts.json"
   ]

@@ -23,5 +23,11 @@
   "scope": {
     "text": "Checks all target-hit times of a finite-state recurrence against a problem supplied independently of the certificate.",
     "evidence": "https://github.com/GoGoKo699/Algebraic-Loop-Certificates/blob/4384584147e54bec2fe8b46bf5ef9ea320f8db8a/README.md#L5-L13"
+  },
+  "summary": {
+    "question": "Can another checker verify when a finite-state recurrence first hits a target?",
+    "answer": "A certificate accounts for every time the recurrence visits the specified state.",
+    "limits": "The checker receives the problem independently. A target-hit summary alone does not establish general program safety.",
+    "evidence": "https://github.com/GoGoKo699/Algebraic-Loop-Certificates/blob/4384584147e54bec2fe8b46bf5ef9ea320f8db8a/README.md#L5-L16"
   }
 }

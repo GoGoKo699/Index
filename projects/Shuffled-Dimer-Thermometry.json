@@ -34,6 +34,12 @@
     "text": "What is the sharp constant in the logarithmic preparation threshold for the one-bit thermometer with access to k intact pairs?",
     "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/564e4e00c0cbb89d6f2bc22cb207e56d60910245/README.md#L19-L27"
   },
+  "summary": {
+    "question": "How many thermal spin pairs must be inspected before their labels disappear?",
+    "answer": "Inspecting a fixed fraction and saving one bit restores the labeled precision rate. A vanishing fraction cannot do so even with joint readout.",
+    "limits": "The magnetic field is known and exchange energy is unknown. Each preparation undergoes a fresh uniform permutation and the receiver keeps every spin.",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/564e4e00c0cbb89d6f2bc22cb207e56d60910245/README.md#L3-L13"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

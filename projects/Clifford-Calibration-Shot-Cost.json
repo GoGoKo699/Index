@@ -28,6 +28,12 @@
     "text": "Predicting a noisy target expectation with matched Clifford settings can require exponentially many shots in the number of specified faults, even when only one rate is unknown.",
     "evidence": "https://github.com/GoGoKo699/Clifford-Calibration-Shot-Cost/blob/c5ac06c062c2548fda7cd94251c78ce919a4d39b/README.md#L7-L17"
   },
+  "summary": {
+    "question": "How many noisy Clifford calibration shots can one Pauli prediction require?",
+    "answer": "The worst-case execution count grows exponentially with the number of Pauli fault locations, even with just one unknown rate.",
+    "limits": "The target has small fixed additive error and success at least two thirds. Known fault locations count, and collective output measurements are allowed.",
+    "evidence": "https://github.com/GoGoKo699/Clifford-Calibration-Shot-Cost/blob/c5ac06c062c2548fda7cd94251c78ce919a4d39b/README.md#L3-L17"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

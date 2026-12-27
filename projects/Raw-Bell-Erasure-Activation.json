@@ -33,5 +33,11 @@
   "open_question": {
     "text": "For three or more independent unencoded Bell pairs with flagged losses at Bob, what is the unrestricted survival threshold for CHSH violation?",
     "evidence": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation/blob/b820c3dba6e43169172167782232010a94dec4ca/README.md#L29-L29"
+  },
+  "summary": {
+    "question": "Do two raw Bell pairs tolerate more loss in a CHSH test than one?",
+    "answer": "The survival threshold for violation falls from about 70.71% with one pair to 67.19% with two.",
+    "limits": "The pairs are independent, the transmitted halves are unencoded and only Bob learns his loss pattern. Both sides always report a binary result.",
+    "evidence": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation/blob/b820c3dba6e43169172167782232010a94dec4ca/README.md#L3-L16"
   }
 }

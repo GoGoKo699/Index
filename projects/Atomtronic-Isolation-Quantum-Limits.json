@@ -25,5 +25,11 @@
   "scope": {
     "text": "With complete sender access to reflections, a stable pumped matter-wave model achieves a linear-order two-way communication rate near perfect reverse isolation.",
     "evidence": "https://github.com/GoGoKo699/Atomtronic-Isolation-Quantum-Limits/blob/a06f3c5f5f8d87b52654b3b692fc72291ecc3362/README.md#L7-L12"
+  },
+  "summary": {
+    "question": "Can collecting reflected atoms improve communication near perfect reverse isolation?",
+    "answer": "Collecting the entire reflection permits a two-way quantum rate linear in reverse power for a unit-forward-power family. Discarding it gives at most quadratic scaling at fixed positive forward power.",
+    "limits": "The comparison concerns a linear directional matter-wave channel with vacuum auxiliary inputs. The linear bounds differ in their constants.",
+    "evidence": "https://github.com/GoGoKo699/Atomtronic-Isolation-Quantum-Limits/blob/a06f3c5f5f8d87b52654b3b692fc72291ecc3362/README.md#L3-L40"
   }
 }

@@ -43,6 +43,12 @@
     "text": "Given one bit about which of six pairings will be requested, the optimal mean squared fidelity is 5/8 without quantum memory. One qubit attains about 0.711294, optimal for binary projective readout and Pauli corrections.",
     "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/41a0070954c6261619165f65bd70801c59afe155/README.md#L44-L58"
   },
+  "summary": {
+    "question": "How much quantum memory does a network switch need before it learns the requested pairing?",
+    "answer": "The exact minimum in qubits equals the number of users minus twice the component count of the graph formed by all permitted matching edges.",
+    "limits": "An ideal star supplies one Bell link per user and unlimited classical storage. All requested pairs must be delivered in one trial.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/41a0070954c6261619165f65bd70801c59afe155/README.md#L3-L13"
+  },
   "map": [
     "map/causal-cuts.json"
   ]

@@ -49,6 +49,15 @@
     "text": "Shows that the optimal infidelity with N inputs is (1 + o(1))/N exactly when Nλ tends to zero. The receiver amplifies a rotation and damps the memory at the end.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L5-L11"
   },
+  "summary": {
+    "question": "How much streaming memory matches collective purification accuracy?",
+    "answer": "A register of output dimension achieves the optimal leading error. Losing one level raises that error even with unlimited classical memory.",
+    "limits": "Copies have a known fixed full-rank spectrum with simple largest eigenvalue and the receiver must return one system every run.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L3-L5"
+  },
+  "routes": [
+    "routes/quantum-memory-lower-bounds.json"
+  ],
   "map": [
     "map/quantum-access.json"
   ],

@@ -17,5 +17,11 @@
   "scope": {
     "text": "For a Bell projector reporting one bit with fixed flip probability strictly between zero and one half, optimal temporal negativity scales as (k/d)² for Schmidt number bound k and local dimension d.",
     "evidence": "https://github.com/GoGoKo699/Entangled-Causal-Witnesses/blob/ddd1598d9a30ff6f35ee9b7903bfbc16cbe0c9a5/README.md#L5-L18"
+  },
+  "summary": {
+    "question": "How strongly can initial entanglement amplify a temporal witness of causal influence?",
+    "answer": "For a noiseless reported bit, optimal trace-norm negativity scales as the allowed Schmidt number divided by the local dimension.",
+    "limits": "The apparatus tests a maximally entangled projector on two equal-dimensional registers. Bit flips change the dependence on the entanglement budget.",
+    "evidence": "https://github.com/GoGoKo699/Entangled-Causal-Witnesses/blob/ddd1598d9a30ff6f35ee9b7903bfbc16cbe0c9a5/README.md#L3-L11"
   }
 }

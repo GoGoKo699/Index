@@ -39,6 +39,12 @@
     "text": "For bounded Pauli weight under independent depolarization, a finite minimax polynomial gives the optimum, which stays bounded at fixed weight as the register grows.",
     "evidence": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/184e459191aec8f6681ab29c8e096d302a3b3310/README.md#L3-L9"
   },
+  "summary": {
+    "question": "Can one correction undo depolarization for every low-weight Pauli observable?",
+    "answer": "A discrete minimax polynomial gives the exact signed sampling cost. For fixed maximum weight it remains bounded as the register grows.",
+    "limits": "The correction cancels one local depolarizing layer and must work before the downstream observable is known.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/184e459191aec8f6681ab29c8e096d302a3b3310/README.md#L3-L5"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

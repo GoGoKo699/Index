@@ -28,5 +28,11 @@
   "scope": {
     "text": "To steer an exact pure-state 2-design from a maximally entangled pair of fixed total charge, the minimum reference Fisher information is four times dimension times the maximally mixed charge variance.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Design-Steering-Cost/blob/6090952cf498617ef0bbd2166659693079388c26/README.md#L3-L18"
+  },
+  "summary": {
+    "question": "How much phase coherence does charge-conserving steering of an exact state 2-design require?",
+    "answer": "The minimum reference quantum Fisher information equals four times the system dimension times the charge variance in the maximally mixed state.",
+    "limits": "The pair is maximally entangled at fixed total charge, every outcome is retained and the reference can be consumed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Design-Steering-Cost/blob/6090952cf498617ef0bbd2166659693079388c26/README.md#L3-L20"
   }
 }

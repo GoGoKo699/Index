@@ -26,5 +26,11 @@
   "scope": {
     "text": "For squeezed vacuum, an abrupt photon cutoff can give near-perfect fidelity yet divergent predicted noise, while modified upper-level couplings remove the reflection cost.",
     "evidence": "https://github.com/GoGoKo699/Squeezing-Simulation-Cutoffs/blob/749ce3a351292aa9d3a8194e111ea5f0986e4178/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can a high-fidelity squeezing simulation predict the wrong noise?",
+    "answer": "An abrupt photon cutoff can produce diverging noise while state fidelity approaches one. Changing couplings in the upper half of the ladder removes the extra reflection cost.",
+    "limits": "The result covers single-mode squeezed vacuum and the position difference of a two-mode squeezed pair.",
+    "evidence": "https://github.com/GoGoKo699/Squeezing-Simulation-Cutoffs/blob/749ce3a351292aa9d3a8194e111ea5f0986e4178/README.md#L3-L5"
   }
 }

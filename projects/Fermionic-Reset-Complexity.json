@@ -33,5 +33,11 @@
   },
   "referenced_by": [
     "projects/Noise-Assisted-Fermionic-Reset.json"
-  ]
+  ],
+  "summary": {
+    "question": "Can interactions reduce the loss needed to reset an unknown fermionic register?",
+    "answer": "Parity-preserving interactions can use less integrated damping than optimal Gaussian control, even at high precision.",
+    "limits": "A single Markovian vacuum-loss port is available. Every branch obeys the action cap, and half-diamond error tests correlations with an external reference.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Reset-Complexity/blob/6fbc469231d083ecb2c17afd408a81f813f019ab/README.md#L3-L5"
+  }
 }

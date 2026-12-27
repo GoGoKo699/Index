@@ -45,5 +45,11 @@
   "joint_result": {
     "text": "For one exact qubit over all six-spin profiles with couplings 1 and √2, gives minimum message counts of three for Z and eight for X/Z.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Calibration/blob/5ac96ffd0d7a3d5ac96195d9b74f53f022b1a468/README.md#L54-L54"
+  },
+  "summary": {
+    "question": "Can a larger register compensate for uncertain coupling to one common dephasing field?",
+    "answer": "At fixed positive rate and error, the optimal lifetime scales as inverse squared coupling uncertainty and stays bounded as the register grows.",
+    "limits": "Couplings vary independently in a shared interval. All stored quantum systems are noisy and the register is passive during storage.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Calibration/blob/5ac96ffd0d7a3d5ac96195d9b74f53f022b1a468/README.md#L17-L34"
   }
 }

@@ -29,5 +29,11 @@
   "scope": {
     "text": "On a fixed lossy five-site network, a quarter-turn triangle phase enables quantum communication where every allowed real coupling schedule fails.",
     "evidence": "https://github.com/GoGoKo699/Loop-Phase-Quantum-Transfer/blob/6de2156361007008e6424e0f0eda8372ea13e815/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can a loop phase enable quantum transmission through a lossy triangle?",
+    "answer": "A quarter turn around the triangle allows a four-step pulse to cross the capacity threshold. Real couplings fail even with arbitrary local energy shifts.",
+    "limits": "The five-site setup protects both endpoints, caps each edge at unit strength and sets internal loss rates to 0.9.",
+    "evidence": "https://github.com/GoGoKo699/Loop-Phase-Quantum-Transfer/blob/6de2156361007008e6424e0f0eda8372ea13e815/README.md#L3-L9"
   }
 }

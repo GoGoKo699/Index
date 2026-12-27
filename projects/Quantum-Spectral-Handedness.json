@@ -40,5 +40,11 @@
   "joint_result": {
     "text": "For a particular four-level inversion test with an unknown orthogonal basis, the optimal two-call worst-case success rises from about 0.7653 in parallel to 0.8548 with adaptive processing.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Handedness/blob/db230e2bc3693095f89f041cb7d3ef5e0813bdf5/README.md#L27-L29"
+  },
+  "summary": {
+    "question": "Can a known spectrum reveal whether a device implements a unitary or its inverse?",
+    "answer": "For qutrits one call cannot beat guessing. Two causal calls outperform parallel calls when the cube of the special-unitary trace has a nonzero imaginary part.",
+    "limits": "The eigenbasis is hidden and fixed, priors are equal and the spectrum is known up to global phase.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Spectral-Handedness/blob/db230e2bc3693095f89f041cb7d3ef5e0813bdf5/README.md#L3-L21"
   }
 }

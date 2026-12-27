@@ -35,5 +35,11 @@
   "open_question": {
     "text": "How many shared Bell pairs per four-level register pair are asymptotically necessary to return every exchange sign and preserve the projected state with uniformly vanishing error?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Exchange-Measurement-Cost/blob/5c6ca59cdb8132717e614bbf58bed5d90249aa5f/README.md#L5-L13"
+  },
+  "summary": {
+    "question": "Does resolving more exchange signs always increase entanglement cost?",
+    "answer": "The asymptotic cost per pair drops from four Bell pairs for one sign to two for equal square-root-sized blocks, then rises for separate pair signs.",
+    "limits": "Two laboratories hold four-level registers and must preserve the projected state.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exchange-Measurement-Cost/blob/5c6ca59cdb8132717e614bbf58bed5d90249aa5f/README.md#L3-L11"
   }
 }

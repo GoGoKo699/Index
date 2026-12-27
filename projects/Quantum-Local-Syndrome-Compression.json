@@ -32,6 +32,12 @@
     "text": "For sparse toric-code faults and local stabilizer products, randomized screening recovers the logarithmic saving that exact deterministic adaptation loses at two faults.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/blob/89560c843af28ea42e69181b806c7745c12a69c3/README.md#L3-L5"
   },
+  "summary": {
+    "question": "Can sparse toric-code faults reduce the number of local syndrome measurements?",
+    "answer": "Two stages save a logarithmic factor for one fault. Exact deterministic procedures lose that saving for two faults, while randomized screening recovers it at fixed confidence.",
+    "limits": "The target is the full syndrome of sparse Pauli faults on a torus using local stabilizer-product parity measurements.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/blob/89560c843af28ea42e69181b806c7745c12a69c3/README.md#L3-L5"
+  },
   "map": [
     "map/observations-guarantees.json"
   ]

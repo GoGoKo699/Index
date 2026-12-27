@@ -2,6 +2,8 @@
 
 Start with index.json. Paths are relative to this directory. Read only the records needed for the scientific question.
 
+- Natural question → routes in index.json. Each case gives one model and its own evidence. For a technique, use methods to compare prerequisites, consequences, applications and limits. Method examples do not establish a transfer between projects.
+- Read each project summary as a question, answer, limits and source. A summary is distinct from its open question and its contribution to a joint result. A source pointer carries no independent answer.
 - Known project → projects/{exact repository name}.json. Preserve capitalization and omit the owner.
 - Topic → open a subject and its alphabetical pages. For a scientific question follow themes to narrower map files and check the model before applying a result.
 - Related work → aliases give alternative search terms. A card’s references point from the citing work to its sources. Each edge supplies pinned evidence. uses_method records a specific transfer. cites records a mention. For the opposite direction, open referenced_by cards. A link alone establishes neither common results nor sister membership.
@@ -15,9 +17,13 @@ Scope, joint results and open questions are selective. Missing entries mean no c
 
 Use Python 3.9 or newer. No installation or network access is required.
 
+- python3 lookup.py --ask "Does a Hamiltonian gap determine GHZ mixing time?"
+- python3 lookup.py --ask "What does returning a phase reference cost?" --limit 3
 - python3 lookup.py --project Diffusive-Quantum-Storage
 - python3 lookup.py --explain "cat state" "mixing"
 - python3 lookup.py --subject sensing "time bin"
 - python3 lookup.py --open "adjacent"
+
+--ask returns possible leads by word overlap, one example per guide. Open the complete record for alternatives and read the source before inferring an answer. With a subject filter, follow only cases in that subject. Results can miss synonyms and include false matches.
 
 Phrase matching uses whole words, accepts a trailing plural s, and ignores case and punctuation. Try synonyms and shorter queries. With several phrases, a shared record matches only if its shared text and a single eligible member together cover every phrase. --explain separates common terms from member matches. --open returns only projects with a source-stated question, using all their search terms.

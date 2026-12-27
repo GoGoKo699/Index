@@ -27,5 +27,11 @@
   "scope": {
     "text": "For two Haar-random pure templates with independent fair labels, no early outcome can reveal partition information with two or more specimens outstanding while preserving optimal whole-partition accuracy.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Clustering-Early-Readout/blob/d174cf51f450ef2fb074f8668ff40ac10f4da688/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "When can a quantum clustering algorithm reveal information before the final specimen arrives?",
+    "answer": "With two or more specimens outstanding, any early outcome reveals no partition information if final accuracy stays optimal. With one left, a noisy cluster-size statistic is possible.",
+    "limits": "Independent uniform labels select between two unknown Haar-random pure states and the goal is the full partition up to relabeling.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clustering-Early-Readout/blob/d174cf51f450ef2fb074f8668ff40ac10f4da688/README.md#L3-L13"
   }
 }

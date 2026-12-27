@@ -34,5 +34,11 @@
   "open_question": {
     "text": "How does allowing coherent retention of a noisy reference across independent blocks affect the sample cost for detecting an unknown full-order temporal Pauli correlation?",
     "evidence": "https://github.com/GoGoKo699/Temporal-Pauli-Correlations/blob/bac72d6d6d9b2713f0b070dae8d9ec8eb4c96d30/README.md#L14-L20"
+  },
+  "summary": {
+    "question": "Can one reusable reference detect a Pauli correlation visible only across an entire sequence?",
+    "answer": "A single clean reference reduces the required block count from exponential to linear in sequence length at fixed contrast.",
+    "limits": "The unknown Pauli axes stay fixed across independent blocks. The reference can reset after each slot, but the classical scan can still take exponential time.",
+    "evidence": "https://github.com/GoGoKo699/Temporal-Pauli-Correlations/blob/bac72d6d6d9b2713f0b070dae8d9ec8eb4c96d30/README.md#L3-L12"
   }
 }

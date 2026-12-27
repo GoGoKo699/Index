@@ -53,6 +53,18 @@
     "text": "Derives the capacity curve for phase errors with pure flags. In the five-qubit experiment, unlimited classical storage and a residual qubit still cannot improve immediate readout through Bloch shrinkage 17/33.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/0b88319a623bb2f9d6a63e81c23c926480d1dae6/README.md#L3-L34"
   },
+  "summary": {
+    "question": "How much quantum flag memory should a receiver retain until the syndrome arrives?",
+    "answer": "A two-outcome measurement followed by residual compression and syndrome-dependent correction attains the capacity curve at every memory budget.",
+    "limits": "Phase errors are independent with nonorthogonal pure flags, calibrated operations and unlimited classical storage.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/0b88319a623bb2f9d6a63e81c23c926480d1dae6/README.md#L3-L5"
+  },
+  "routes": [
+    "routes/early-flag-readout.json"
+  ],
+  "techniques": [
+    "methods/residual-flag-instrument.json"
+  ],
   "comparisons": [
     "comparisons/noisy-residual-flag.json"
   ]

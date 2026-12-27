@@ -30,5 +30,11 @@
   "scope": {
     "text": "With an unknown common receiver rotation, three unit sensing directions spaced 120 degrees apart give optimal local Fisher information seven against a geometric upper bound of nine.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Frame-Blind-Differential-Sensing/blob/d2b0e9bd10804c6b2abe898fab9d783c0af7a279/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "When does an unknown common rotation reduce sensitivity in a spin array?",
+    "answer": "Opposite pairing after centering can attain the geometric bound. Three directions separated by 120 degrees instead attain seven against a bound of nine.",
+    "limits": "Site generators are known and all returned spins undergo one common unknown rotation.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Frame-Blind-Differential-Sensing/blob/d2b0e9bd10804c6b2abe898fab9d783c0af7a279/README.md#L3-L5"
   }
 }

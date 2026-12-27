@@ -52,6 +52,15 @@
     "text": "Computes the six-photon guarantee of 0.562788 against 0.486 for random pairs. Retaining incomplete detection records is essential to the advantage.",
     "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md#L29-L33"
   },
+  "summary": {
+    "question": "When are photon pairs optimal for detecting a mismatched wave packet?",
+    "answer": "Disjoint balanced beam splitters attain the optimum at transmission up to about 58.58%. Detection probability is half the squared transmission.",
+    "limits": "The batch is even, one random photon may be orthogonal, and fixed passive optics with vacuum auxiliaries must avoid false alarms.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md#L3-L9"
+  },
+  "routes": [
+    "routes/photon-mismatch.json"
+  ],
   "map": [
     "map/observations-guarantees.json"
   ],

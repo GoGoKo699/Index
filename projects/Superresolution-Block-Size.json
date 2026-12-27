@@ -49,6 +49,15 @@
     "text": "Bounds the information from each pair by one useful count channel. Using the singles to choose distant partners cannot improve the limiting success.",
     "evidence": "https://github.com/GoGoKo699/Superresolution-Block-Size/blob/fd5088bb5d96d8b5bcd71e1f8cfdd543e76097b7/README.md#L24-L28"
   },
+  "summary": {
+    "question": "Can pairs of photons distinguish one wandering light source from two moving together?",
+    "answer": "Pair measurements attain the best resolution scaling. Every fixed group size still leaves a gap in decision accuracy.",
+    "limits": "The centroid undergoes Brownian motion. Measurement groups can be chosen adaptively but only classical information passes between groups.",
+    "evidence": "https://github.com/GoGoKo699/Superresolution-Block-Size/blob/fd5088bb5d96d8b5bcd71e1f8cfdd543e76097b7/README.md#L3-L11"
+  },
+  "routes": [
+    "routes/moving-source-resolution.json"
+  ],
   "map": [
     "map/collective-processing.json"
   ],

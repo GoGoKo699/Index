@@ -52,6 +52,15 @@
     "text": "With redesigned dynamics of fixed range at least four and unit per-site strength, attains optimal worst-input mixing time of order n/√ε on long chains.",
     "evidence": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/bb8057aaf31f7c5a1422777d88df507a94f631cc/README.md#L5-L36"
   },
+  "summary": {
+    "question": "How quickly can local dissipation prepare an approximate GHZ state?",
+    "answer": "The optimal worst-input mixing time grows as chain length divided by the square root of stationary GHZ infidelity tolerance.",
+    "limits": "Long even open chains have fixed interaction range of at least four sites and unit per-site strength. Trace-distance tolerance is one quarter and allowed infidelity is positive and at most one eighth.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/bb8057aaf31f7c5a1422777d88df507a94f631cc/README.md#L3-L12"
+  },
+  "routes": [
+    "routes/ghz-gap-and-mixing.json"
+  ],
   "map": [
     "map/local-targets.json"
   ]

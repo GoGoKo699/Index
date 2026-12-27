@@ -33,5 +33,11 @@
   "open_question": {
     "text": "For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md#L30-L42"
+  },
+  "summary": {
+    "question": "Can reference copies identify a missing label despite unknown label phases?",
+    "answer": "Two distinct edges from antisymmetric outcomes intersect at the missing label. At fixed error, a number of copies linear in alphabet size suffices from each source.",
+    "limits": "The signal and full-support reference share each unknown label phase in the matched model.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md#L3-L7"
   }
 }

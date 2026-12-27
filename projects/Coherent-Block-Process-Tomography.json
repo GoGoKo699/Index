@@ -31,5 +31,11 @@
   "open_question": {
     "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
     "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md#L38-L40"
+  },
+  "summary": {
+    "question": "How much can coherent blocks reduce the query cost of quantum process tomography?",
+    "answer": "At fixed dimensions and accuracy the optimal call count decreases as the inverse square root of the block size.",
+    "limits": "Each block uses parallel calls and a fresh reference. Only classical information passes between blocks, and the law covers small diamond error and block size up to the squared output dimension.",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md#L3-L12"
   }
 }
