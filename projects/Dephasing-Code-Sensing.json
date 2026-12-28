@@ -1,0 +1,43 @@
+{
+  "id": "Dephasing-Code-Sensing",
+  "title": "Dephasing Code Sensing",
+  "repository": "https://github.com/GoGoKo699/Dephasing-Code-Sensing",
+  "subjects": [
+    "sensing",
+    "communication",
+    "storage"
+  ],
+  "focus": "Estimating dephasing while decoding",
+  "methods": [
+    "nested span measurements",
+    "normal approximation"
+  ],
+  "platforms": [
+    "phase-flip codes"
+  ],
+  "resources": [
+    "entanglement fidelity",
+    "Fisher information"
+  ],
+  "release": "https://github.com/GoGoKo699/Dephasing-Code-Sensing/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Dephasing-Code-Sensing/blob/0ca2e8431eaa52654f0bd3fbde897b22b2de7b63/README.md",
+  "aliases": [
+    "noise estimation",
+    "phase flip statistics",
+    "second order coding"
+  ],
+  "scope": {
+    "text": "Independent phase flips have fixed probability between zero and one half. The statement concerns capacity-boundary isometric codes attaining limiting entanglement fidelity one half.",
+    "evidence": "https://github.com/GoGoKo699/Dephasing-Code-Sensing/blob/0ca2e8431eaa52654f0bd3fbde897b22b2de7b63/README.md#L3-L33"
+  },
+  "result": {
+    "text": "At the central capacity offset the minimum recoverable fraction of the full flip record’s Fisher information tends to 1/2 + 1/π. A coarse overflow indicator accounts for the second term.",
+    "evidence": "https://github.com/GoGoKo699/Dephasing-Code-Sensing/blob/0ca2e8431eaa52654f0bd3fbde897b22b2de7b63/README.md#L3-L33"
+  },
+  "summary": {
+    "question": "How much of the noise record can a receiver recover while decoding quantum data?",
+    "answer": "At the central capacity offset the minimum recoverable fraction of the full flip record’s Fisher information tends to 1/2 + 1/π. A coarse overflow indicator accounts for the second term.",
+    "limits": "Independent phase flips have fixed probability between zero and one half. The statement concerns capacity-boundary isometric codes attaining limiting entanglement fidelity one half.",
+    "evidence": "https://github.com/GoGoKo699/Dephasing-Code-Sensing/blob/0ca2e8431eaa52654f0bd3fbde897b22b2de7b63/README.md#L3-L33"
+  }
+}

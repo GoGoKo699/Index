@@ -7,7 +7,7 @@
     "control",
     "storage"
   ],
-  "focus": "Objective calls, initialization and storage for one Hopf update",
+  "focus": "Queries, initialization and storage for repeated Hopf updates",
   "methods": [
     "amplitude amplification",
     "block encoding"

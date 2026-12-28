@@ -1,4 +1,12 @@
 {
+  "projects/Quantum-Search-Noise-Clocks.json": "Search with renewal-clock dephasing",
+  "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling",
+  "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath",
+  "projects/Quantum-Single-Sink-Reset.json": "Static and switched reset through a single vacuum sink",
+  "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
+  "projects/Quantum-Thermometry-Locality.json": "Local-access thermometry and information propagation",
+  "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
+  "projects/Quantum-Transport-Precision.json": "Precision and throughput in quantum transport",
   "projects/Quantum-Unraveling-Cost.json": "Shared entanglement needed to simulate a diffusive recorded instrument despite free unread parity dephasing.",
   "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
   "projects/Reciprocal-Lossy-Quantum-Transfer.json": "State transfer through reciprocal chains with lossy intermediate sites",
@@ -7,6 +15,7 @@
   "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
   "projects/Rydberg-GHZ-Loss-Limit.json": "Excitation price of GHZ preparation",
   "projects/Sequential-Bell-Memory.json": "Nonlocality shared by successive observers",
+  "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
   "projects/Spectator-Leakage-Phase-Threshold.json": "Coherent spectator leakage and phase",
   "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion",
   "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget",
@@ -21,7 +30,5 @@
   "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
   "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy",
   "projects/Twist-Averaged-Quantum-Dynamics.json": "Use a small ring with a tunable seam and fixed periodic input to estimate one-site infinite-chain dynamics with controlled finite-size and circuit-step errors.",
-  "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration",
-  "projects/Typical-Bell-Activation.json": "Typical-state Bell activation under local measurement noise",
-  "projects/Vacancy-Chirality-Readout.json": "Readout of many-body spin chirality"
+  "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration"
 }

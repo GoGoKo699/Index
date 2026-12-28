@@ -3,6 +3,7 @@
   "projects/Ballistic-Density-Monitoring.json": "Local density monitoring with a sharp ballistic covariance threshold",
   "projects/Ballistic-Front-Phase-Witness.json": "Depth-limited detection of phase interventions at a ballistic front",
   "projects/Bath-Preserving-Thermometry.json": "Thermometry with sample return",
+  "projects/Bosonic-Sensor-Memory-Limit.json": "Encoding data in a force sensor",
   "projects/Boundary-Calibration-Thermometry.json": "Boundary-calibrated absolute equilibrium thermometry",
   "projects/Boundary-Population-Hamiltonian-Learning.json": "Endpoint-only reconstruction of a chain Hamiltonian",
   "projects/Calibrated-Quantum-Readout.json": "Optimal calibrated single-copy Fisher-information fraction",
@@ -11,6 +12,7 @@
   "projects/Collective-Homodyne-Metrology.json": "Frequency sensing with one collective homodyne current",
   "projects/Collective-Spin-Repair-Cost.json": "What local repair strength can replenish collective-phase probe QFI under persistent independent depolarization despite unrestricted sector-preserving control?",
   "projects/Collisional-Thermometer-Calibration.json": "Timing calibration of temperature with unknown bath and probe couplings",
+  "projects/Dephasing-Code-Sensing.json": "Estimating dephasing while decoding",
   "projects/Dispersive-Readout-Reset-Frontier.json": "Optimal dispersive readout pulse under a terminal reset cap",
   "projects/Dissipative-Topology-Readout.json": "Inferring a winding transition from first-loss records",
   "projects/Finite-Cadence-Quantum-Metrology.json": "When can exact noisy sensing retain global Heisenberg mean-square precision with one positive correction interval independent of the sensing horizon?",
@@ -28,7 +30,5 @@
   "projects/Lossy-Oscillator-Readout.json": "Detector settings after bosonic attenuation",
   "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
   "projects/Markovian-Resolution-Limit.json": "Operational resolution of Markovian dynamics",
-  "projects/Monitored-Sensing-Communication.json": "Communicating the timing of monitored flips",
-  "projects/Moving-Source-Superresolution.json": "Resolution with bounded centroid motion",
-  "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM"
+  "projects/Monitored-Phase-Estimation.json": "Global angle estimation with a bounded monitor"
 }

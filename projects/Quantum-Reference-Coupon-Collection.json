@@ -7,7 +7,7 @@
     "algorithms",
     "mathematics"
   ],
-  "focus": "Missing labels with imperfect phase alignment",
+  "focus": "Growing sets of missing labels with imperfect phase alignment",
   "methods": [
     "antisymmetric receiver",
     "conditional square-root measurement",

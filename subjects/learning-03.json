@@ -1,4 +1,9 @@
 {
+  "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
+  "projects/Quantum-Conditional-Learning.json": "Conditional prediction from quantum examples",
+  "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded",
+  "projects/Quantum-Counting-Time-Arrow.json": "Time reversal and information in pooled counts",
+  "projects/Quantum-Dark-Direction-Receiver.json": "Minimax missing-ray estimation and the finite-copy measurement hierarchy",
   "projects/Quantum-Delayed-Syndrome-Decoder.json": "Streaming quantum flags across delayed syndrome",
   "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations",
   "projects/Quantum-Detector-Memory.json": "Simultaneous detector calibration with delayed settings and bounded memory",
@@ -11,6 +16,7 @@
   "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",
   "projects/Quantum-Gibbs-Testing.json": "Optimal two-source testing of local high-temperature Gibbs states",
   "projects/Quantum-Gyroscope-Backaction.json": "Conserving directional readout with quartic reference backaction",
+  "projects/Quantum-Heat-Current-Reconstruction.json": "Steady currents inferred from sampled thermal channels",
   "projects/Quantum-Heavy-Tail-Debiasing.json": "Unbiased heavy-tail mean estimation",
   "projects/Quantum-Hidden-Source-Pairing.json": "Latent network topology learning with joint access or cut-limited classical communication",
   "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime",
@@ -20,15 +26,9 @@
   "projects/Quantum-Interface-Cost.json": "Compressed memory for delayed measurements",
   "projects/Quantum-Label-Parity-Memory.json": "Quantum training memory for late label-parity prediction",
   "projects/Quantum-Learning-Anisotropy.json": "Quantum classifier trainability",
-  "projects/Quantum-Learning-Batch-Threshold.json": "Learning Pauli contrasts with classical and quantum markers",
+  "projects/Quantum-Learning-Batch-Threshold.json": "Spatial and interspecimen limits in learning signed Pauli contrasts",
   "projects/Quantum-Learning-Class-Imbalance.json": "When does deployment class imbalance make retaining native quantum training examples strictly better than any classical training record?",
   "projects/Quantum-Learning-Correspondence.json": "Does erasing input-output correspondence destroy learnability of native quantum demonstrations even with unlimited joint readout?",
   "projects/Quantum-Learning-Dissipation.json": "Causal state learning and work extraction",
-  "projects/Quantum-Learning-Label-Noise.json": "Learning with corrupted labels",
-  "projects/Quantum-Learning-Privacy.json": "Whether locally private quantum training reports preserve a learning advantage over arbitrary private classical reports from the same native examples.",
-  "projects/Quantum-Learning-Readout.json": "Precision loss from measuring supplied unknown-unitary demonstrations within registers/pairs instead of retaining cross-example coherence.",
-  "projects/Quantum-Learning-Repeatability.json": "How nonlinear conditional training risk makes passive same-context repetitions necessary as accuracy increases.",
-  "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
-  "projects/Quantum-Learning-Without-Resets.json": "Purity-limited channel detection",
-  "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches"
+  "projects/Quantum-Learning-Label-Noise.json": "Learning with corrupted labels"
 }

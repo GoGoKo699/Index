@@ -1,0 +1,42 @@
+{
+  "id": "Catalytic-Engine-Work",
+  "title": "Catalytic engine work",
+  "repository": "https://github.com/GoGoKo699/Catalytic-Engine-Work",
+  "subjects": [
+    "thermodynamics",
+    "control"
+  ],
+  "focus": "Work near a shared efficiency ceiling",
+  "methods": [
+    "balanced cycles",
+    "population swaps"
+  ],
+  "platforms": [
+    "thermal qubit pairs"
+  ],
+  "resources": [
+    "catalyst dimension",
+    "work per stroke"
+  ],
+  "release": "https://github.com/GoGoKo699/Catalytic-Engine-Work/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Catalytic-Engine-Work/blob/bcfb86058db0fb3c6b5873fc8bb2534b0f3026c5/README.md",
+  "aliases": [
+    "Carnot efficiency",
+    "quantum heat engine",
+    "thermal catalysis"
+  ],
+  "scope": {
+    "text": "This comparison uses unit gaps, a specified golden-ratio temperature setting and efficiency within 8/d² of Carnot. The catalyst may return correlated. Work per stroke does not fix power.",
+    "evidence": "https://github.com/GoGoKo699/Catalytic-Engine-Work/blob/bcfb86058db0fb3c6b5873fc8bb2534b0f3026c5/README.md#L3-L28"
+  },
+  "result": {
+    "text": "With a d-level catalyst the attainable mean work scales as d⁻². A collective stroke on d fresh pairs gives exponentially little work in the same near-Carnot regime.",
+    "evidence": "https://github.com/GoGoKo699/Catalytic-Engine-Work/blob/bcfb86058db0fb3c6b5873fc8bb2534b0f3026c5/README.md#L3-L28"
+  },
+  "summary": {
+    "question": "Can two engines with the same efficiency limit deliver different amounts of work near that limit?",
+    "answer": "With a d-level catalyst the attainable mean work scales as d⁻². A collective stroke on d fresh pairs gives exponentially little work in the same near-Carnot regime.",
+    "limits": "This comparison uses unit gaps, a specified golden-ratio temperature setting and efficiency within 8/d² of Carnot. The catalyst may return correlated. Work per stroke does not fix power.",
+    "evidence": "https://github.com/GoGoKo699/Catalytic-Engine-Work/blob/bcfb86058db0fb3c6b5873fc8bb2534b0f3026c5/README.md#L3-L28"
+  }
+}

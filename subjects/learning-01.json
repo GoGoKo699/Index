@@ -27,8 +27,8 @@
   "projects/Fixed-Alphabet-Quantum-Metrology.json": "Global phase risk at fixed detector rank across repetition budgets",
   "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning",
   "projects/Forward-Only-Quantum-Discrimination.json": "Forward-only oracle discrimination",
+  "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
   "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates",
   "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
-  "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations",
-  "projects/Hidden-Vacancy-Spectroscopy.json": "Inference from hidden vacancies"
+  "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations"
 }

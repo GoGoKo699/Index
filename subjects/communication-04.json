@@ -1,4 +1,11 @@
 {
+  "projects/Quantum-Illumination-Feedback.json": "Can one classical phase update yield quantum illumination advantage after all calibration signals count?",
+  "projects/Quantum-Illumination-Noise-Tails.json": "Illumination under uncertain brightness",
+  "projects/Quantum-Learning-Batch-Threshold.json": "Spatial and interspecimen limits in learning signed Pauli contrasts",
+  "projects/Quantum-Learning-Class-Imbalance.json": "When does deployment class imbalance make retaining native quantum training examples strictly better than any classical training record?",
+  "projects/Quantum-Learning-Correspondence.json": "Does erasing input-output correspondence destroy learnability of native quantum demonstrations even with unlimited joint readout?",
+  "projects/Quantum-Learning-Privacy.json": "Whether locally private quantum training reports preserve a learning advantage over arbitrary private classical reports from the same native examples.",
+  "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
   "projects/Quantum-Memory-Record-Capacity.json": "Quantum storage with delayed records and previews",
   "projects/Quantum-Monitoring-Thresholds.json": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?",
   "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return",
@@ -7,8 +14,8 @@
   "projects/Quantum-Order-Distillation.json": "Channel recovery through coherent order",
   "projects/Quantum-Order-Entanglement.json": "Entanglement from coherent channel order",
   "projects/Quantum-Permutation-Noise-Limits.json": "Communication without positional labels",
-  "projects/Quantum-Phase-Drift-Capacity.json": "Selected-channel diagnostics and capacity limits for matched phase laws",
-  "projects/Quantum-Phase-Reference-Lifetime.json": "Lifetime of a phase reference",
+  "projects/Quantum-Phase-Drift-Capacity.json": "Capacity limits and weak-signal diagnostics for matched phase laws",
+  "projects/Quantum-Phase-Reference-Lifetime.json": "Charge span and tolerated errors in repeated phase readout",
   "projects/Quantum-Phase-Reference-Routing.json": "Routing without a shared node phase",
   "projects/Quantum-Polarization-Loss-Coding.json": "Orientation-independent coding under polarization-selective loss",
   "projects/Quantum-Repeater-Cut-Law.json": "Heralded entanglement and conditional fidelity with a helper",
@@ -23,12 +30,5 @@
   "projects/Quantum-Thermal-Correlation-Cost.json": "Thermal reservoir correlation cost for quantum communication",
   "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
   "projects/Quantum-Tree-Phase-Compilation.json": "Native modular-tree synthesis of collective and addressed phases",
-  "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags",
-  "projects/Quantum-Unraveling-Cost.json": "Shared entanglement needed to simulate a diffusive recorded instrument despite free unread parity dephasing.",
-  "projects/Qutrit-Environment-Memory.json": "Exact recovery using sequential qutrit environment memory",
-  "projects/Random-Matching-Bilocality.json": "Finite-sample swapping certification without preloaded-source independence",
-  "projects/Raw-Bell-Erasure-Activation.json": "Encoder-free CHSH activation under flagged erasure",
-  "projects/Reciprocal-Lossy-Quantum-Transfer.json": "State transfer through reciprocal chains with lossy intermediate sites",
-  "projects/Reference-Free-Erasure-Coding.json": "Frame-independent quantum communication through flagged erasures",
-  "projects/Remote-Entanglement-Delay-Limits.json": "Receiver-universal stationary entanglement frontier under propagation delay"
+  "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags"
 }

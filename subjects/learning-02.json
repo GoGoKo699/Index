@@ -1,7 +1,9 @@
 {
+  "projects/Hidden-Vacancy-Spectroscopy.json": "Inference from hidden vacancies",
   "projects/Interaction-Free-Discrimination-Rates.json": "Can a fixed pair of known lossy devices be discriminated with exponentially falling absorption, and what safe-input/output geometry controls inverse-query bounds?",
   "projects/Inverse-Query-Tradeoffs.json": "Forward and inverse oracle query tradeoffs",
   "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory",
+  "projects/Lindblad-Probe-Complexity.json": "Identifying a generator with limited preparations",
   "projects/Local-Correlation-Topology.json": "Topology identification from parent-range ground-state correlations",
   "projects/Logical-Error-Calibration-Threshold.json": "Logical error estimation",
   "projects/Loss-Aware-Optical-Reading.json": "Loss-aware optical reading",
@@ -13,6 +15,7 @@
   "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM",
   "projects/Noisy-Local-Certification.json": "Certification through noisy local reports",
   "projects/NOON-Threshold-Readout.json": "Passive threshold-detector NOON sign sensitivity and cycle-score comparison",
+  "projects/One-Qubit-Spectrum-Sampling.json": "Streaming spectrum counts and total spin",
   "projects/Online-Quantum-Readout.json": "Online observable estimation",
   "projects/Pauli-Learning-Memory-Thresholds.json": "Memory thresholds for Pauli-channel learning",
   "projects/Photon-Indistinguishability-Certification.json": "Certifying multiphoton symmetry under loss",
@@ -24,11 +27,8 @@
   "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
   "projects/Quantum-Bandit-Certification.json": "Can arbitrary collective tests certify a known state against every state with reward at least r more efficiently?",
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
+  "projects/Quantum-Channel-Moment-Cost.json": "Cost of predicting repeated channel outputs",
   "projects/Quantum-Chirality-Receiver.json": "Staged chirality discrimination with only first-gap quantum memory",
   "projects/Quantum-Classification-Rank-Limits.json": "Classification from clean and contaminated flat-rank quantum training",
-  "projects/Quantum-Clustering-Early-Readout.json": "What classical partition information can be released before all native quantum data arrive without reducing optimal final clustering?",
-  "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
-  "projects/Quantum-Conditional-Learning.json": "Conditional prediction from quantum examples",
-  "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded",
-  "projects/Quantum-Dark-Direction-Receiver.json": "Minimax missing-ray estimation and the finite-copy measurement hierarchy"
+  "projects/Quantum-Clustering-Early-Readout.json": "What classical partition information can be released before all native quantum data arrive without reducing optimal final clustering?"
 }

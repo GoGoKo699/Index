@@ -1,4 +1,6 @@
 {
+  "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
+  "projects/QAOA-Disorder-Relaxation.json": "Disorder-limited QAOA relaxation",
   "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
   "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates",
   "projects/Quantum-Blind-Entanglement-Purification.json": "Blind same-target LOCC purification with heterogeneous inputs",
@@ -11,8 +13,10 @@
   "projects/Quantum-Coherent-Collisions.json": "Copy-based nonlinear state transformation",
   "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process",
   "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources",
+  "projects/Quantum-Conjugation-Hierarchy.json": "Preparing states from ordered unitary words",
   "projects/Quantum-Control-Coherence.json": "Coherence resources for conserving gates",
   "projects/Quantum-Cooling-Geometry.json": "Register reset with distributed cooling contacts",
+  "projects/Quantum-Current-Speed-Limit.json": "Sustained current across a single bond",
   "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
   "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation",
   "projects/Quantum-Dirty-Bus-Phase-Compilation.json": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return",
@@ -26,9 +30,5 @@
   "projects/Quantum-Feedback-Work.json": "Maximize mean work from a known pure battery-controller source using a hard finite classical message alphabet, with optional isolated reset of the classical record.",
   "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness",
   "projects/Quantum-First-Detection-Cadence.json": "Detector footprint and time-resolved first detection on an anisotropic torus",
-  "projects/Quantum-First-Return-Search.json": "Clean bounded first-return oracle",
-  "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks",
-  "projects/Quantum-Frame-Blind-Differential-Sensing.json": "Differential sensing under a shared unknown receiver rotation",
-  "projects/Quantum-Gain-Robust-Speed-Limits.json": "Time-optimal correction of common gain",
-  "projects/Quantum-Gate-Battery-Return.json": "Energy-conserving gates"
+  "projects/Quantum-First-Return-Search.json": "Clean bounded first-return oracle"
 }

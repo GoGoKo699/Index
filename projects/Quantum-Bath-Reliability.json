@@ -1,0 +1,42 @@
+{
+  "id": "Quantum-Bath-Reliability",
+  "title": "Quantum bath reliability",
+  "repository": "https://github.com/GoGoKo699/Quantum-Bath-Reliability",
+  "subjects": [
+    "algorithms",
+    "dynamics",
+    "storage"
+  ],
+  "focus": "Simulating independent channel calls without resets",
+  "methods": [
+    "first-exit recording"
+  ],
+  "platforms": [
+    "closed repeated unitary"
+  ],
+  "resources": [
+    "bath width",
+    "number of calls"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/3ca892fce304c011f7a3ff66ae286e36155f8489/README.md",
+  "aliases": [
+    "channel simulation",
+    "entropy variance",
+    "environment dimension"
+  ],
+  "scope": {
+    "text": "The channel is known and fixed. One repeated unitary operates with a pure initial bath. Its clock and workspace count toward memory.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/3ca892fce304c011f7a3ff66ae286e36155f8489/README.md#L3-L32"
+  },
+  "result": {
+    "text": "At fixed error the logarithm of bath dimension has a leading entropy term and a Gaussian correction governed by a maximizing complementary output. Above that entropy rate, a Rényi optimization gives the decay exponent up to the log Kraus rank.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/3ca892fce304c011f7a3ff66ae286e36155f8489/README.md#L3-L32"
+  },
+  "summary": {
+    "question": "What bath size simulates repeated independent uses of a quantum channel against adaptive tests?",
+    "answer": "At fixed error the logarithm of bath dimension has a leading entropy term and a Gaussian correction governed by a maximizing complementary output. Above that entropy rate, a Rényi optimization gives the decay exponent up to the log Kraus rank.",
+    "limits": "The channel is known and fixed. One repeated unitary operates with a pure initial bath. Its clock and workspace count toward memory.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/3ca892fce304c011f7a3ff66ae286e36155f8489/README.md#L3-L32"
+  }
+}

@@ -6,13 +6,13 @@
     "map/fixed-readouts.json"
   ],
   "projects": {
-    "projects/Collective-Work-Thresholds.json": "Two sharp collective-work thresholds on energy lattices",
     "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
     "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
     "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
     "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
     "projects/Moving-Source-Superresolution.json": "Resolution with bounded centroid motion",
     "projects/Optical-Detector-Capacity.json": "Environment-assisted optical capacity",
+    "projects/Quantum-Hidden-Source-Pairing.json": "Latent network topology learning with joint access or cut-limited classical communication",
     "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime",
     "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
     "projects/Quantum-Purity-Noise-Budget.json": "Noisy quantum property testing",

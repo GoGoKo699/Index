@@ -3,21 +3,21 @@
   "pages": [
     {
       "first": "Anonymous-Bell-Distillation",
-      "last": "Locally-Thermal-Correlation-Cooling",
+      "last": "Hamiltonian-Quantum-Memory",
       "file": "subjects/storage-01.json"
     },
     {
-      "first": "Locally-Thermal-Memory",
-      "last": "Quantum-Erasure-Recovery-Compiler",
+      "first": "Hopf-Coherent-Updates",
+      "last": "Quantum-Dual-Rail-Erasure-Control",
       "file": "subjects/storage-02.json"
     },
     {
-      "first": "Quantum-Flag-Memory-Capacity",
-      "last": "Quantum-Trine-Flag-Capacity",
+      "first": "Quantum-Echo-Memory-Cost",
+      "last": "Quantum-Spectral-Memory",
       "file": "subjects/storage-03.json"
     },
     {
-      "first": "Quantum-Weak-Swap-Purification",
+      "first": "Quantum-Streaming-Memory",
       "last": "Werner-Parity-Readout",
       "file": "subjects/storage-04.json"
     }

@@ -1,0 +1,47 @@
+{
+  "id": "Entanglement-Survival-Threshold",
+  "title": "Entanglement survival under local noise",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold",
+  "subjects": [
+    "communication",
+    "dynamics",
+    "storage"
+  ],
+  "focus": "Survival of entanglement under local depolarization",
+  "methods": [
+    "separability bounds",
+    "syndrome filtering"
+  ],
+  "platforms": [
+    "two noisy qubit registers"
+  ],
+  "resources": [
+    "arm sizes",
+    "recovery probability"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/68e58fca1ed2c34afeeb9e0b9cb85cbf4c51ac8a/README.md",
+  "aliases": [
+    "depolarizing noise",
+    "entanglement annihilation",
+    "entanglement breaking"
+  ],
+  "scope": {
+    "text": "All sites have independent unflagged noise. Survival alone allows an arbitrarily small success probability.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/68e58fca1ed2c34afeeb9e0b9cb85cbf4c51ac8a/README.md#L3-L32"
+  },
+  "result": {
+    "text": "At visibility 1/3 + δ, equal arms need order 1/δ qubits each. With one qubit on the first arm, the second needs order ln(1/δ)/δ.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/68e58fca1ed2c34afeeb9e0b9cb85cbf4c51ac8a/README.md#L3-L32"
+  },
+  "open_question": {
+    "text": "How many qubits suffice for recovery with probability bounded away from zero near the depolarizing threshold?",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/68e58fca1ed2c34afeeb9e0b9cb85cbf4c51ac8a/README.md#L14-L32"
+  },
+  "summary": {
+    "question": "How many noisy qubits allow any entanglement to survive just above the depolarizing threshold?",
+    "answer": "At visibility 1/3 + δ, equal arms need order 1/δ qubits each. With one qubit on the first arm, the second needs order ln(1/δ)/δ.",
+    "limits": "All sites have independent unflagged noise. Survival alone allows an arbitrarily small success probability.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/68e58fca1ed2c34afeeb9e0b9cb85cbf4c51ac8a/README.md#L3-L32"
+  }
+}

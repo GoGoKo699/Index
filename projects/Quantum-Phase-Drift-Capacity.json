@@ -7,7 +7,7 @@
     "dynamics",
     "sensing"
   ],
-  "focus": "Selected-channel diagnostics and capacity limits for matched phase laws",
+  "focus": "Capacity limits and weak-signal diagnostics for matched phase laws",
   "methods": [
     "Brownian bridge converse",
     "charge twirl",
@@ -22,39 +22,56 @@
     "phase-noise memory",
     "selected carrier slots"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md",
   "aliases": [
     "Brownian drift",
+    "phase channel redundancy",
     "phase diffusion",
     "phase resets",
     "random phase drift"
   ],
+  "scope": {
+    "text": "Two phase laws can agree on every selection of a prescribed number of carriers but have very different communication losses over a long train.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L3-L11"
+  },
+  "result": {
+    "text": "For diffusion versus resets, prescribed qubits of Bloch length √κ need order 1/κ slots at fixed error even with joint reception. Freely chosen product inputs need order 1/√κ.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L49-L62"
+  },
   "open_question": {
-    "text": "How large a block of carriers is needed to estimate phase-drift redundancy 1 − Q to prescribed relative accuracy for stationary independent increments?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md#L13-L19"
+    "text": "How many carriers are needed to estimate phase-drift redundancy to prescribed relative accuracy for stationary independent increments?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L13-L19"
   },
   "references": [
     {
       "kind": "cites",
+      "project": "projects/Quantum-Phase-Noise-Readout.json",
+      "text": "The full readout comparison uses overlapping quartets to show a strict gap at cubic order for supplied weak carriers.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L58-L62"
+    },
+    {
+      "kind": "cites",
       "project": "projects/Quantum-Timestamped-Entanglement.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md#L23-L23"
+      "text": "Connects the matched harmonic construction to the different distillation losses on a Poisson clock.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L21-L23"
     }
   ],
   "referenced_by": [
     "projects/Laser-von-Neumann-Entropy.json",
+    "projects/Quantum-Phase-Noise-Readout.json",
     "projects/Quantum-Timestamped-Entanglement.json"
   ],
   "sisters": "sisters/phase-drift-timestamped-entanglement.json",
   "joint_result": {
-    "text": "Constructs smooth phase laws identical on any 2r + 1 selected carriers whose first distinguishable harmonic appears with 2r + 2 carriers.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md#L7-L11"
+    "text": "Constructs matched phase processes and bounds the cost of diagnosing diffusion versus resets with prescribed weak inputs at order 1/κ slots.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L7-L62"
   },
   "summary": {
     "question": "Can a few carriers reveal the communication cost of phase drift?",
     "answer": "Brownian drift and random resets can produce identical few-carrier channels yet different long-train capacity losses.",
     "limits": "The phase process is stationary and unknown. Ambiguity can persist even as the diagnostic window grows with decreasing noise.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L3-L9"
   },
   "techniques": [
     "methods/gaussian-covariance-bound.json"

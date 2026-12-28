@@ -24,7 +24,7 @@
     "projects/Quantum-Learning-Correspondence.json": "Does erasing input-output correspondence destroy learnability of native quantum demonstrations even with unlimited joint readout?",
     "projects/Quantum-Local-Syndrome-Compression.json": "Local syndrome extraction and sparse-report compression",
     "projects/Quantum-Logical-Y-Readout.json": "Terminal logical Y computation with a fixed-fold report-noise threshold",
-    "projects/Quantum-Parity-Under-Erasure.json": "Shallow parity readout with imperfect erasure records",
+    "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
     "projects/Quantum-Training-Robustness.json": "Channel certification from training probes",
     "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
     "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels"

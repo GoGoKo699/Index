@@ -16,7 +16,7 @@
     {
       "project": "projects/Schur-Sampling-Memory.json",
       "why": "For total spin on two balanced batches of n qubits, tolerance w reduces the required number of coherent levels to order n/(w+1)², with a minimum of one.",
-      "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L3-L7"
+      "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L3-L7"
     },
     {
       "project": "projects/Quantum-Purification-Memory.json",

@@ -61,5 +61,8 @@
   },
   "routes": [
     "routes/borrowed-qubits.json"
+  ],
+  "map": [
+    "map/returned-resources.json"
   ]
 }

@@ -1,0 +1,6 @@
+{
+  "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
+  "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration",
+  "projects/Vacancy-Chirality-Readout.json": "Readout of many-body spin chirality",
+  "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot"
+}

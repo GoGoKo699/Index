@@ -1,4 +1,13 @@
 {
+  "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
+  "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
+  "projects/Quantum-Tracking-Latency.json": "One-tick tracking and the predictive work tradeoff",
+  "projects/Quantum-Training-Contamination.json": "Prediction and reflection ambiguity from contaminated quantum training",
+  "projects/Quantum-Training-Robustness.json": "Channel certification from training probes",
+  "projects/Quantum-Trajectory-Cloning-Cost.json": "Labeled trajectory replication and copy complexity",
+  "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
+  "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
+  "projects/Random-Matching-Bilocality.json": "Finite-sample swapping certification without preloaded-source independence",
   "projects/Raw-Bell-Erasure-Activation.json": "Encoder-free CHSH activation under flagged erasure",
   "projects/Sequential-Bell-Limits.json": "Sequential nonlocality and evidence",
   "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",

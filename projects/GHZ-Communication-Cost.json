@@ -40,8 +40,5 @@
     "answer": "At fixed fidelity above one half, preparing a qubit GHZ state needs classical bits proportional to the number of output parties.",
     "limits": "Independent pairwise sources may have arbitrary finite dimension. Shared randomness is free and fidelity averages over every execution.",
     "evidence": "https://github.com/GoGoKo699/GHZ-Communication-Cost/blob/944f6d54bbf05036a3006982190067f9f96c6680/README.md#L3-L11"
-  },
-  "map": [
-    "map/physical-realization.json"
-  ]
+  }
 }

@@ -1,0 +1,67 @@
+{
+  "id": "Quantum-Phase-Noise-Readout",
+  "title": "Reading phase noise from weak qubits",
+  "repository": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout",
+  "subjects": [
+    "learning",
+    "dynamics",
+    "sensing"
+  ],
+  "focus": "Distinguishing weak streams with matched phase noise",
+  "methods": [
+    "balanced coherences",
+    "block likelihood tests"
+  ],
+  "platforms": [
+    "phase-modulated qubit train"
+  ],
+  "resources": [
+    "measurement delay",
+    "sample count"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md",
+  "aliases": [
+    "adaptive individual measurements",
+    "phase diffusion versus resets",
+    "quartet coherence",
+    "weak qubit readout"
+  ],
+  "scope": {
+    "text": "Drift and resets can agree on every three supplied qubits. The receiver either measures all carriers jointly or measures each on arrival with classical feedback.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L3-L21"
+  },
+  "result": {
+    "text": "For fixed matched laws, joint readout needs one eighth as many weak samples at leading order. If the visibility falls with drift strength, joint readout still has a strict cubic advantage at short rescaled times.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L3-L11"
+  },
+  "open_question": {
+    "text": "What success probability can a receiver achieve by buffering qubits and measuring them individually after later arrivals?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L13-L17"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Quantum-Phase-Drift-Capacity.json",
+      "text": "Uses the supplied-state expansion for matched drift and reset processes to compare the contributions of overlapping quartets.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L7-L11"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Phase-Drift-Capacity.json"
+  ],
+  "sisters": "sisters/phase-drift-timestamped-entanglement.json",
+  "joint_result": {
+    "text": "For visibility √κ and length ⌊T/κ⌋, shows a strict advantage of joint measurements at cubic order in T as κ tends to zero first.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L7-L11"
+  },
+  "summary": {
+    "question": "Does joint measurement help distinguish slow phase diffusion from rare resets in weak qubit streams?",
+    "answer": "Yes. For visibility √κ and a train of length ⌊T/κ⌋, the gain over guessing is cubic in T. The joint coefficient is at least 1/(112π). Every immediate adaptive receiver has coefficient at most 1/(128√10).",
+    "limits": "The Brownian step variance is κ and each step resets with probability 1−exp(−κ/2) under the alternative. Take κ to zero at fixed T before reducing T.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L3-L16"
+  },
+  "map": [
+    "map/noise-diagnostics.json"
+  ]
+}

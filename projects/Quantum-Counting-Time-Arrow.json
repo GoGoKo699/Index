@@ -1,0 +1,59 @@
+{
+  "id": "Quantum-Counting-Time-Arrow",
+  "title": "How many counts reveal the arrow of time?",
+  "repository": "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow",
+  "subjects": [
+    "dynamics",
+    "learning"
+  ],
+  "focus": "Time reversal and information in pooled counts",
+  "methods": [
+    "linear span bounds",
+    "tilted generators"
+  ],
+  "platforms": [
+    "stationary counting processes"
+  ],
+  "resources": [
+    "source dimension",
+    "window count"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow/blob/fdc6b0196611eaf0f7d133d3013724d7f5dc9596/README.md",
+  "aliases": [
+    "arrow of time",
+    "point process irreversibility",
+    "stationary jump counts",
+    "time reversal in click records"
+  ],
+  "scope": {
+    "text": "A detector pools observed jumps from a stationary source. Each trial returns a total for each consecutive window. Widths can be chosen freely.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow/blob/fdc6b0196611eaf0f7d133d3013724d7f5dc9596/README.md#L3-L31"
+  },
+  "result": {
+    "text": "A three-level quantum source can conceal time reversal through five windows. Six always suffice for an irreversible qutrit record. Two windows suffice to compare arbitrary stationary four-state counters.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow/blob/fdc6b0196611eaf0f7d133d3013724d7f5dc9596/README.md#L3-L35"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Heat-Current-Reconstruction.json",
+      "text": "Uses a thermal collision to show what observing unmarked energy changes adds to a sampled channel.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow/blob/fdc6b0196611eaf0f7d133d3013724d7f5dc9596/README.md#L33-L37"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Heat-Current-Reconstruction.json"
+  ],
+  "sisters": "sisters/pooled-count-heat-reconstruction.json",
+  "joint_result": {
+    "text": "Shows that two adjacent windows suffice to compare four-state counters. One window suffices when the triple and singleton multiplicities are known.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow/blob/fdc6b0196611eaf0f7d133d3013724d7f5dc9596/README.md#L33-L37"
+  },
+  "summary": {
+    "question": "How many adjacent count windows can a three-level quantum source need to reveal the direction of time?",
+    "answer": "Six can be necessary and always suffice if the record is irreversible. Some records need only two windows yet require more trials when detection is inefficient.",
+    "limits": "The detector pools observed jumps in stationarity. The criterion compares full joint count laws over all choices of positive widths.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow/blob/fdc6b0196611eaf0f7d133d3013724d7f5dc9596/README.md#L3-L31"
+  }
+}

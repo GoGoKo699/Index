@@ -8,21 +8,21 @@
     },
     {
       "first": "Hamiltonian-Compression-Locality",
-      "last": "Quantum-Coherent-Collisions",
+      "last": "Quantum-Channel-Coherentization",
       "file": "subjects/algorithms-02.json"
     },
     {
-      "first": "Quantum-Complement-Phase-Persistence",
-      "last": "Quantum-Learning-Repeatability",
+      "first": "Quantum-Classification-Rank-Limits",
+      "last": "Quantum-Holonomy-Sampling",
       "file": "subjects/algorithms-03.json"
     },
     {
-      "first": "Quantum-Learning-Without-Resets",
-      "last": "Quantum-Spectral-Shift-Counting",
+      "first": "Quantum-Impurity-Feedback",
+      "last": "Quantum-Simplex-Estimation",
       "file": "subjects/algorithms-04.json"
     },
     {
-      "first": "Quantum-Star-GHZ-Heralding",
+      "first": "Quantum-Spanning-Tree-Preparation",
       "last": "Twist-Averaged-Quantum-Dynamics",
       "file": "subjects/algorithms-05.json"
     }

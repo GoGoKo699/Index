@@ -51,8 +51,5 @@
     "answer": "Local excitation counting preserves interference between routes, allowing an encoded Bell pair with fixed excitation number at each endpoint.",
     "limits": "All modes at a node share one phase. The exact success law uses internally disjoint routes in one batch.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Routing/blob/e06a13a688ccee0faa5425c2a9f60dc62075fe84/README.md#L3-L13"
-  },
-  "map": [
-    "map/symmetry-information.json"
-  ]
+  }
 }

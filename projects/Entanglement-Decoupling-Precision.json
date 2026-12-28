@@ -1,0 +1,42 @@
+{
+  "id": "Entanglement-Decoupling-Precision",
+  "title": "Entanglement decoupling precision",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Decoupling-Precision",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Decoupling a reference while preserving both laboratories",
+  "methods": [
+    "conditional resampling",
+    "Schmidt conversion"
+  ],
+  "platforms": [
+    "locally flagged entangled states"
+  ],
+  "resources": [
+    "Bell pairs",
+    "marginal precision"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Decoupling-Precision/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Decoupling-Precision/blob/084d338008b3d889fba651d25184152d69460871/README.md",
+  "aliases": [
+    "Bell pair budget",
+    "decoupling",
+    "entanglement fluctuations"
+  ],
+  "scope": {
+    "text": "The locally flagged pure states have equal entanglement entropy and unequal information variances. The exponent a lies strictly between zero and one. Global decoupling error must vanish.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Decoupling-Precision/blob/084d338008b3d889fba651d25184152d69460871/README.md#L3-L26"
+  },
+  "result": {
+    "text": "For marginal error at most exp(−nᵃ), the extra Bell-pair budget divided by n^(a/2) must diverge, and any such divergence suffices.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Decoupling-Precision/blob/084d338008b3d889fba651d25184152d69460871/README.md#L3-L26"
+  },
+  "summary": {
+    "question": "How many extra Bell pairs remove correlations with a source while preserving the shared state?",
+    "answer": "For marginal error at most exp(−nᵃ), the extra Bell-pair budget divided by n^(a/2) must diverge, and any such divergence suffices.",
+    "limits": "The locally flagged pure states have equal entanglement entropy and unequal information variances. The exponent a lies strictly between zero and one. Global decoupling error must vanish.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Decoupling-Precision/blob/084d338008b3d889fba651d25184152d69460871/README.md#L3-L26"
+  }
+}

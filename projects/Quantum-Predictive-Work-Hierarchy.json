@@ -7,7 +7,7 @@
     "learning",
     "storage"
   ],
-  "focus": "Predictive work extraction",
+  "focus": "Predictive work with finite memory and causal reporting deadlines",
   "methods": [
     "Predictive work extraction",
     "quantum sufficiency"
@@ -19,24 +19,47 @@
     "coherent memory",
     "mean free energy"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/0d92c06bf16bcc88acedd13a377eee5a634c1cde/README.md",
   "aliases": [
-    "predictive memory"
+    "predictive memory",
+    "predictive work",
+    "quantum transducer",
+    "work with reporting deadlines"
   ],
   "scope": {
-    "text": "For noncommuting signals emitted by a randomly switching, temporally correlated bit, each additional memory qubit strictly improves optimal long-run mean work.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L3-L7"
+    "text": "A fair, randomly switching bit emits one of two known qubit states. The engine can retain a quantum register and arbitrarily many finite classical records.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/0d92c06bf16bcc88acedd13a377eee5a634c1cde/README.md#L3-L13"
+  },
+  "result": {
+    "text": "With noncommuting signals and nonzero temporal correlation, every doubling of coherent dimension strictly increases optimal long-run mean work. Adding a reporting deadline places a separate restriction on prediction.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/0d92c06bf16bcc88acedd13a377eee5a634c1cde/README.md#L5-L25"
   },
   "open_question": {
-    "text": "For noncommuting signals with a randomly switching, temporally correlated source bit, how large is the gain in optimal mean work from doubling coherent memory dimension?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L5-L21"
+    "text": "How much does doubling coherent memory dimension raise optimal mean work for noncommuting signals from a randomly switching, temporally correlated source bit?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/0d92c06bf16bcc88acedd13a377eee5a634c1cde/README.md#L5-L21"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Quantum-Tracking-Latency.json",
+      "text": "Evaluates the one-tick tracking receiver against the delayed benchmark in the same pure-state stream.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/0d92c06bf16bcc88acedd13a377eee5a634c1cde/README.md#L23-L25"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Tracking-Latency.json"
+  ],
+  "sisters": "sisters/tracking-predictive-work.json",
+  "joint_result": {
+    "text": "Shows that one qubit attains the unavoidable work loss of about 0.195865 nats per expected flip compared with a delayed test.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/0d92c06bf16bcc88acedd13a377eee5a634c1cde/README.md#L23-L25"
   },
   "summary": {
     "question": "How much memory extracts all the work available from a correlated qubit stream?",
     "answer": "No finite quantum register suffices. Adding one qubit strictly raises the best long-run mean work even with arbitrarily large finite classical records.",
     "limits": "A hidden bit switches randomly with nonzero temporal correlation and emits one of two noncommuting qubit states.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/0d92c06bf16bcc88acedd13a377eee5a634c1cde/README.md#L3-L7"
   },
   "routes": [
     "routes/memory-and-work.json"

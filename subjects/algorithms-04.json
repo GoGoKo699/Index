@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Impurity-Feedback.json": "Can a scalar self-consistent impurity response retain conditional quantum computational advantage after all costs and classical shortcuts are counted?",
+  "projects/Quantum-Inverse-Query-Tradeoff.json": "Forward/inverse query complexity",
+  "projects/Quantum-Learning-Label-Noise.json": "Learning with corrupted labels",
+  "projects/Quantum-Learning-Repeatability.json": "How nonlinear conditional training risk makes passive same-context repetitions necessary as accuracy increases.",
   "projects/Quantum-Learning-Without-Resets.json": "Purity-limited channel detection",
   "projects/Quantum-Local-Correlation-Energy.json": "What full scalar-energy cost follows from constant-normalized procedural LCCSD access, and can a matched classical residual calculation already meet the target?",
   "projects/Quantum-Local-Syndrome-Compression.json": "Local syndrome extraction and sparse-report compression",
@@ -19,16 +23,12 @@
   "projects/Quantum-Precision-Limits.json": "Computable multiparameter precision certificates",
   "projects/Quantum-Program-Composition.json": "Computational composition of unknown Choi programs with heralded exact return",
   "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
-  "projects/Quantum-Reference-Coupon-Collection.json": "Missing labels with imperfect phase alignment",
+  "projects/Quantum-Reference-Coupon-Collection.json": "Growing sets of missing labels with imperfect phase alignment",
   "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
   "projects/Quantum-Sample-Index-Erasure.json": "Fidelity from coherent injection examples across all range sizes",
   "projects/Quantum-Search-Memory-Laws.json": "Search under temporally correlated faults",
   "projects/Quantum-Search-Noise-Clocks.json": "Search with renewal-clock dephasing",
   "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling",
   "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout",
-  "projects/Quantum-Simplex-Estimation.json": "Whether quantum probability variance reduction can preserve positivity, normalization and exact unbiasedness on every output.",
-  "projects/Quantum-Spanning-Tree-Preparation.json": "Clean positive coherent preparation of a graph's uniform spanning-tree state from implicit local graph access.",
-  "projects/Quantum-Spectral-Handedness.json": "Inverse unitary query invariants and exact causal gain in an unknown real frame",
-  "projects/Quantum-Spectral-Readout.json": "Copy-only spectral approximation",
-  "projects/Quantum-Spectral-Shift-Counting.json": "Low-rank quantum spectral-shift counting"
+  "projects/Quantum-Simplex-Estimation.json": "Whether quantum probability variance reduction can preserve positivity, normalization and exact unbiasedness on every output."
 }

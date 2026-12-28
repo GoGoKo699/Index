@@ -74,7 +74,7 @@
     "map/reversible-access.json": "Reversal and replay as inference resources"
   },
   "comparisons": {
-    "comparisons/causal-spectrum-memory.json": "Can recording the memory level preserve the estimate while damaging the returned state?",
+    "comparisons/causal-spectrum-memory.json": "How much coherent memory preserves spectrum information if the detector must return the qubits or may consume them?",
     "comparisons/common-path-pair-budget.json": "When does a limit on group size leave a gap in optical discrimination?",
     "comparisons/dark-memory-loss-crossover.json": "If collective emission vanishes on the code, what can still limit dark memory?",
     "comparisons/growing-message-erasure-window.json": "How does the near-half-survival Bell test change when the message grows?",

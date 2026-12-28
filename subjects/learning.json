@@ -3,26 +3,26 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Hidden-Vacancy-Spectroscopy",
+      "last": "Hidden-Entropy-Production",
       "file": "subjects/learning-01.json"
     },
     {
-      "first": "Interaction-Free-Discrimination-Rates",
-      "last": "Quantum-Dark-Direction-Receiver",
+      "first": "Hidden-Vacancy-Spectroscopy",
+      "last": "Quantum-Clustering-Early-Readout",
       "file": "subjects/learning-02.json"
     },
     {
-      "first": "Quantum-Delayed-Syndrome-Decoder",
-      "last": "Quantum-Magic-Batch-Fidelity",
+      "first": "Quantum-Complement-Phase-Persistence",
+      "last": "Quantum-Learning-Label-Noise",
       "file": "subjects/learning-03.json"
     },
     {
-      "first": "Quantum-Mean-Replay",
-      "last": "Random-Matching-Bilocality",
+      "first": "Quantum-Learning-Privacy",
+      "last": "Quantum-Syndrome-Memory",
       "file": "subjects/learning-04.json"
     },
     {
-      "first": "Raw-Bell-Erasure-Activation",
+      "first": "Quantum-Temporal-Readout",
       "last": "Werner-Parity-Readout",
       "file": "subjects/learning-05.json"
     }

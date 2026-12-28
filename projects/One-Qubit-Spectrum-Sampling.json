@@ -1,0 +1,62 @@
+{
+  "id": "One-Qubit-Spectrum-Sampling",
+  "title": "One-qubit spectrum sampling",
+  "repository": "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling",
+  "subjects": [
+    "learning",
+    "algorithms"
+  ],
+  "focus": "Streaming spectrum counts and total spin",
+  "methods": [
+    "coherent contrasts",
+    "pilot tomography"
+  ],
+  "platforms": [
+    "independent identical qubits"
+  ],
+  "resources": [
+    "copy count",
+    "persistent dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/blob/68e45bb332b57533a728fad08146ba5a46a105a6/README.md",
+  "aliases": [
+    "minority eigenvalue",
+    "single-qubit memory",
+    "streaming spectrum sampling",
+    "weak Schur sampling"
+  ],
+  "scope": {
+    "text": "An unknown qubit state arrives as independent copies with a common eigenbasis. A detector carries one qubit between arrivals and may adapt to classical outcomes.",
+    "evidence": "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/blob/68e45bb332b57533a728fad08146ba5a46a105a6/README.md#L3-L27"
+  },
+  "result": {
+    "text": "One retained qubit attains 63.21% limiting detection probability for minority weight 1/n against zero with no false alarms. Uniform simulation of the ordered count requires the minimum eigenvalue gap times √n to diverge.",
+    "evidence": "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/blob/68e45bb332b57533a728fad08146ba5a46a105a6/README.md#L3-L27"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Schur-Sampling-Memory.json",
+      "text": "The common-axis radial test excludes uniform simulation of the total-spin law with a fixed quantum dimension.",
+      "evidence": "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/blob/68e45bb332b57533a728fad08146ba5a46a105a6/README.md#L31-L35"
+    }
+  ],
+  "referenced_by": [
+    "projects/Schur-Sampling-Memory.json"
+  ],
+  "sisters": "sisters/causal-spectrum-memory.json",
+  "joint_result": {
+    "text": "Constructs a sampler using growing spin blocks near equal eigenvalues and a one-qubit count sampler farther away. Any diverging coherent dimension suffices for consumed copies.",
+    "evidence": "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/blob/68e45bb332b57533a728fad08146ba5a46a105a6/README.md#L29-L35"
+  },
+  "summary": {
+    "question": "Can a one-qubit memory detect a rare minority eigenvalue without knowing the eigenbasis?",
+    "answer": "Yes. At minority probability 1/n the detector attains the collective limiting detection probability of 63.21%. Disjoint pairs with classical feedback reach only 39.35%.",
+    "limits": "The source supplies n independent copies with a common eigenbasis. False alarms on pure inputs must vanish uniformly.",
+    "evidence": "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/blob/68e45bb332b57533a728fad08146ba5a46a105a6/README.md#L3-L17"
+  },
+  "comparisons": [
+    "comparisons/causal-spectrum-memory.json"
+  ]
+}

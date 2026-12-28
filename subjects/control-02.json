@@ -1,4 +1,5 @@
 {
+  "projects/Dissipative-Gate-Return-Cost.json": "Dissipative gate action and approximate qubit-controller return",
   "projects/Dissipative-Locality-Accuracy.json": "Reservoir support and stationary target fidelity",
   "projects/Driven-Mechanical-Response-Limits.json": "Driven nonreciprocal mechanical response",
   "projects/Echo-Limited-Quantum-Transfer.json": "Transfer with coherent echoes",
@@ -20,15 +21,14 @@
   "projects/Fock-Coherence-Readout.json": "Fock coherence under loss",
   "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
   "projects/Forward-Only-Trace-Estimation.json": "Estimating trace magnitude with forward access",
+  "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
   "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
   "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
   "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?",
   "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
   "projects/Heralded-Gate-Battery.json": "Exact heralded gates with finite coherent batteries",
   "projects/Hopf-ansatz.json": "Geometric state-preparation ansatz",
-  "projects/Hopf-Coherent-Updates.json": "Objective calls, initialization and storage for one Hopf update",
+  "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",
   "projects/Hopf-Frame-Compilation.json": "Compilation of prescribed differential frames",
-  "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records",
-  "projects/Hot-Quantum-Bus-Speed-Limit.json": "Hot mediator return",
-  "projects/Imaginary-Time-Filter-Locality.json": "Success and conditional accuracy of local imaginary-time filters"
+  "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records"
 }

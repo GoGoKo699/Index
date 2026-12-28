@@ -1,0 +1,64 @@
+{
+  "id": "Quantum-Heat-Current-Reconstruction",
+  "title": "Quantum heat current reconstruction",
+  "repository": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction",
+  "subjects": [
+    "thermodynamics",
+    "dynamics",
+    "learning"
+  ],
+  "focus": "Steady currents inferred from sampled thermal channels",
+  "methods": [
+    "spectral reconstruction",
+    "thermal pairing"
+  ],
+  "platforms": [
+    "Davies dynamics"
+  ],
+  "resources": [
+    "jump counts",
+    "sampling interval"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/README.md",
+  "aliases": [
+    "Davies generator reconstruction",
+    "steady heat current",
+    "stroboscopic tomography",
+    "thermal resonance"
+  ],
+  "scope": {
+    "text": "A primitive Davies device has known energies, coherent dynamics, temperatures and one assigned bath per positive transition frequency. The sampling lag is fixed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/README.md#L3-L16"
+  },
+  "result": {
+    "text": "One lag always determines the steady currents in at most three levels. Four levels can hide a current. Counting unmarked energy changes in a separate experiment resolves the displayed calibration.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/README.md#L11-L28"
+  },
+  "open_question": {
+    "text": "Can two thermal generators with three equal exit rates and one exceptional exit share the sampled channel and all count laws yet have different hot currents?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/science/triple.md#L172-L186"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Quantum-Counting-Time-Arrow.json",
+      "text": "Uses the two-window comparison for stationary counters to test what pooled jumps reveal beyond channel tomography.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/README.md#L24-L28"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Counting-Time-Arrow.json"
+  ],
+  "sisters": "sisters/pooled-count-heat-reconstruction.json",
+  "joint_result": {
+    "text": "Separates the four-level collision by no-click probabilities 0.074616 and 0.076485 and establishes recovery across its calibration.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/README.md#L22-L28"
+  },
+  "summary": {
+    "question": "Can a sampled quantum channel conceal a steady heat current?",
+    "answer": "Yes. Two four-level devices can have different currents and identical channels at one resonant lag. Distinct sampled modes determine the current, as does every positive lag in at most three levels.",
+    "limits": "The generator is time independent. Temperatures and bath assignments are known. The four-level collision permits adjustable diagonal dephasing.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/README.md#L3-L16"
+  }
+}

@@ -1,18 +1,24 @@
 {
-  "topic": "Matched phase laws and timestamped entanglement",
-  "shared": "Can timing information reveal the difference between phase laws that agree on small sets of carriers or heralds?",
-  "boundary": "Unassisted communication at fixed cadence measures redundancy per carrier. Timestamped distillation uses genuine Poisson heralds and ideal memories to measure loss per unit time.",
+  "topic": "Phase diagnostics with weak carriers and timestamped links",
+  "shared": "Phase processes can agree on every three carriers yet give different long-stream losses and different fourth-order coherences.",
+  "boundary": "Clean bipartite heralds arrive on a Poisson clock. A separate readout experiment supplies weak single-party qubits at fixed cadence with no choice of probe.",
   "members": {
-    "projects/Quantum-Phase-Drift-Capacity.json": "Constructs smooth phase laws identical on any 2r + 1 selected carriers whose first distinguishable harmonic appears with 2r + 2 carriers.",
+    "projects/Quantum-Phase-Drift-Capacity.json": "Constructs matched phase processes and bounds the cost of diagnosing diffusion versus resets with prescribed weak inputs at order 1/κ slots.",
+    "projects/Quantum-Phase-Noise-Readout.json": "For visibility √κ and length ⌊T/κ⌋, shows a strict advantage of joint measurements at cubic order in T as κ tends to zero first.",
     "projects/Quantum-Timestamped-Entanglement.json": "For the matched three-herald example, shows that four heralds reveal different clocks and derives distinct long-stream distillation losses."
   },
   "evidence": {
-    "projects/Quantum-Phase-Drift-Capacity.json": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md#L7-L11",
+    "projects/Quantum-Phase-Drift-Capacity.json": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L7-L62",
+    "projects/Quantum-Phase-Noise-Readout.json": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L7-L11",
     "projects/Quantum-Timestamped-Entanglement.json": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md#L37-L41"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md": [
+      "projects/Quantum-Phase-Noise-Readout.json",
       "projects/Quantum-Timestamped-Entanglement.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md": [
+      "projects/Quantum-Phase-Drift-Capacity.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md": [
       "projects/Quantum-Phase-Drift-Capacity.json"

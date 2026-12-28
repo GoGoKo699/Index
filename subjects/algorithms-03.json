@@ -1,7 +1,10 @@
 {
+  "projects/Quantum-Classification-Rank-Limits.json": "Classification from clean and contaminated flat-rank quantum training",
+  "projects/Quantum-Coherent-Collisions.json": "Copy-based nonlinear state transformation",
   "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
   "projects/Quantum-Compression-Fluctuations.json": "Fluctuations in entanglement-preserving compression",
   "projects/Quantum-Conditional-Learning.json": "Conditional prediction from quantum examples",
+  "projects/Quantum-Conjugation-Hierarchy.json": "Preparing states from ordered unitary words",
   "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded",
   "projects/Quantum-Current-without-Equilibration.json": "Steady-current estimation without equilibration",
   "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
@@ -12,6 +15,7 @@
   "projects/Quantum-Distributed-Addressed-Phases.json": "Coherent tree compilation sharing addressed and collective table phases",
   "projects/Quantum-Echo-Memory-Cost.json": "Memory and confidence for detecting intermittent inverse pairs",
   "projects/Quantum-Environment-Fast-Forwarding.json": "Simulation of coherent environmental outputs",
+  "projects/Quantum-Environment-Reconstruction.json": "Simulation of a channel’s complementary output",
   "projects/Quantum-Example-Entropy.json": "Coherent learning examples with noisy labels",
   "projects/Quantum-Exchange-Measurement-Cost.json": "Distributed coherent routing for nondestructive exchange measurement",
   "projects/Quantum-Exponential-Update-Cost.json": "Can a small known exponential tilt of an unknown state be produced from few existing specimens?",
@@ -23,12 +27,8 @@
   "projects/Quantum-Gauge-Reconstruction.json": "How can temporary Gauss reconstruction preserve local simulation gates while reducing permanent gauge-register width?",
   "projects/Quantum-Group-Escape.json": "How do known algebraic cancellations control optimal calls to unknown unitary generators for random-unitary simulation?",
   "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations",
-  "projects/Quantum-Hamming-Weight-Query-Depth.json": "Parallel exact counting after flagged query losses",
+  "projects/Quantum-Hamming-Weight-Query-Depth.json": "Weight and string recovery from parallel queries after two flagged port losses",
   "projects/Quantum-Heavy-Tail-Debiasing.json": "Unbiased heavy-tail mean estimation",
   "projects/Quantum-Hidden-Cycle-Filters.json": "Query complexity and coherent synthesis of hidden-cycle walk filters",
-  "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime",
-  "projects/Quantum-Impurity-Feedback.json": "Can a scalar self-consistent impurity response retain conditional quantum computational advantage after all costs and classical shortcuts are counted?",
-  "projects/Quantum-Inverse-Query-Tradeoff.json": "Forward/inverse query complexity",
-  "projects/Quantum-Learning-Label-Noise.json": "Learning with corrupted labels",
-  "projects/Quantum-Learning-Repeatability.json": "How nonlinear conditional training risk makes passive same-context repetitions necessary as accuracy increases."
+  "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime"
 }

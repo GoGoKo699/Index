@@ -4,6 +4,7 @@
   "projects/Dissipative-Topology-Readout.json": "Inferring a winding transition from first-loss records",
   "projects/Driven-Mechanical-Response-Limits.json": "Driven nonreciprocal mechanical response",
   "projects/Entangled-Causal-Witnesses.json": "How much initial entanglement produces a dimension-independent strong temporal negativity witness under a noisy reported bit?",
+  "projects/Entanglement-Survival-Threshold.json": "Survival of entanglement under local depolarization",
   "projects/Entanglement-Trajectories.json": "Entanglement trajectories and spectral geometry",
   "projects/Entanglement-Valence-Threshold.json": "What graph valence sustains extensive color-cut entanglement after complete independent node-number dephasing of single-excitation Bell links?",
   "projects/Entropy-Controlled-Quantum-Simulation.json": "Entropy resources for noisy-oracle simulation",
@@ -13,6 +14,7 @@
   "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
   "projects/Fermionic-Nonunitarity-Thresholds.json": "How does the unknown pure-Slater promise change success of approximate non-Hermitian many-fermion propagation?",
   "projects/Fermionic-Reset-Complexity.json": "Dissipative action for fermionic reset",
+  "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
   "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates",
   "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
   "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
@@ -26,9 +28,7 @@
   "projects/Ising-Annealing-Control-Threshold.json": "Inhomogeneous annealing",
   "projects/Laser-von-Neumann-Entropy.json": "Laser entropy rates at equal optical spectra",
   "projects/Leakage-Limited-Gate-Speed.json": "Gate time under peak leakage and bandwidth constraints",
+  "projects/Lindblad-Probe-Complexity.json": "Identifying a generator with limited preparations",
   "projects/Lindblad-Program-Cost.json": "Program-copy cost of dissipative simulation",
-  "projects/Local-Correlation-Topology.json": "Topology identification from parent-range ground-state correlations",
-  "projects/Local-GHZ-Stabilization.json": "Autonomous local GHZ preparation",
-  "projects/Logarithmic-Threshold-Return.json": "Adiabatic return at a continuum threshold",
-  "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer"
+  "projects/Local-Correlation-Topology.json": "Topology identification from parent-range ground-state correlations"
 }

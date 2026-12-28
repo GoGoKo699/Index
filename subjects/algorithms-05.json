@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Spanning-Tree-Preparation.json": "Clean positive coherent preparation of a graph's uniform spanning-tree state from implicit local graph access.",
+  "projects/Quantum-Spectral-Handedness.json": "Inverse unitary query invariants and exact causal gain in an unknown real frame",
+  "projects/Quantum-Spectral-Readout.json": "Copy-only spectral approximation",
+  "projects/Quantum-Spectral-Shift-Counting.json": "Low-rank quantum spectral-shift counting",
   "projects/Quantum-Star-GHZ-Heralding.json": "GHZ heralding with limited broadcast or correlated dephasing",
   "projects/Quantum-Stream-Flattening.json": "Compile a coherent Boolean oracle from uneven IID classical stream without learning address frequencies.",
   "projects/Quantum-Trajectory-Cloning-Cost.json": "Labeled trajectory replication and copy complexity",
@@ -8,7 +12,7 @@
   "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
   "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
   "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
-  "projects/Schur-Sampling-Memory.json": "Memory for approximate Schur labels",
+  "projects/Schur-Sampling-Memory.json": "Memory for Schur labels on arbitrary and identical inputs",
   "projects/Sparse-Weil-Reconstruction.json": "Reconstruction of Weil polynomials",
   "projects/Squeezing-Simulation-Cutoffs.json": "Finite Fock cutoffs for squeezing",
   "projects/Stabilizer-Bell-Copy-Cost.json": "Exact distributed stabilizer Bell localization and copy compiler",

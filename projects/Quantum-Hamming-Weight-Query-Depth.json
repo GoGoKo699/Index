@@ -6,7 +6,7 @@
     "algorithms",
     "mathematics"
   ],
-  "focus": "Parallel exact counting after flagged query losses",
+  "focus": "Weight and string recovery from parallel queries after two flagged port losses",
   "methods": [
     "Fourier masks",
     "symmetric ensembles"

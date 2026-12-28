@@ -3,26 +3,26 @@
   "pages": [
     {
       "first": "Anonymous-Bell-Distillation",
-      "last": "Entanglement-Charge-Cost",
+      "last": "Entanglement-Assisted-Swap-Test",
       "file": "subjects/communication-01.json"
     },
     {
-      "first": "Entanglement-Depth-Under-Erasure",
-      "last": "Photon-Indistinguishability-Certification",
+      "first": "Entanglement-Breaking-Query-Threshold",
+      "last": "Nonclassical-Quantum-Access",
       "file": "subjects/communication-02.json"
     },
     {
-      "first": "Photonic-Swapping-Fidelity",
-      "last": "Quantum-Learning-Under-Drift",
+      "first": "Nonlinear-Diffusion-Entanglement",
+      "last": "Quantum-Hidden-Source-Pairing",
       "file": "subjects/communication-03.json"
     },
     {
-      "first": "Quantum-Memory-Record-Capacity",
-      "last": "Remote-Entanglement-Delay-Limits",
+      "first": "Quantum-Illumination-Feedback",
+      "last": "Quantum-Trine-Flag-Capacity",
       "file": "subjects/communication-04.json"
     },
     {
-      "first": "Remote-Gate-Entanglement-Cost",
+      "first": "Quantum-Unraveling-Cost",
       "last": "Werner-Parity-Readout",
       "file": "subjects/communication-05.json"
     }

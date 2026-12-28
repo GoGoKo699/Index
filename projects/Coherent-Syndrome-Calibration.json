@@ -53,8 +53,5 @@
     "answer": "The pulse sites must contain a logical Z support. A shortest logical Z string suffices, using exactly as many sites as the code distance.",
     "limits": "This count applies to odd-distance rotated planar surface codes with trusted signed Z pulses.",
     "evidence": "https://github.com/GoGoKo699/Coherent-Syndrome-Calibration/blob/851fa857d6655d0f87fa5383bca511705d231ec6/README.md#L3-L11"
-  },
-  "map": [
-    "map/noise-diagnostics.json"
-  ]
+  }
 }

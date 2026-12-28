@@ -1,0 +1,46 @@
+{
+  "id": "Quantum-Environment-Reconstruction",
+  "title": "Quantum environment reconstruction",
+  "repository": "https://github.com/GoGoKo699/Quantum-Environment-Reconstruction",
+  "subjects": [
+    "communication",
+    "algorithms"
+  ],
+  "focus": "Simulation of a channel’s complementary output",
+  "methods": [
+    "Kraus alignment",
+    "positive block completion"
+  ],
+  "platforms": [
+    "finite-dimensional noisy channel"
+  ],
+  "resources": [
+    "diamond error",
+    "noise strength"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Environment-Reconstruction/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Environment-Reconstruction/blob/2ec0dc04b72d9e1e56462da976c9d8f0d5405cb6/README.md",
+  "aliases": [
+    "approximate degradability",
+    "complementary channel",
+    "diamond norm"
+  ],
+  "scope": {
+    "text": "The receiver knows the channel. Both errors use the full diamond norm and the channel acts on the same finite dimension at input and output.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Environment-Reconstruction/blob/2ec0dc04b72d9e1e56462da976c9d8f0d5405cb6/README.md#L3-L24"
+  },
+  "result": {
+    "text": "At distance ε from the identity, the worst reconstruction error is asymptotic to 2ε² as ε vanishes, uniformly over dimension. The ratio to ε² can exceed two at finite noise, but never exceeds 2.423.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Environment-Reconstruction/blob/2ec0dc04b72d9e1e56462da976c9d8f0d5405cb6/README.md#L3-L24"
+  },
+  "open_question": {
+    "text": "What is the best coefficient valid at all noise strengths for recovering the environment from the channel output?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Environment-Reconstruction/blob/2ec0dc04b72d9e1e56462da976c9d8f0d5405cb6/README.md#L9-L14"
+  },
+  "summary": {
+    "question": "How accurately can a receiver reconstruct the lost environment output near the identity channel?",
+    "answer": "At distance ε from the identity, the worst reconstruction error is asymptotic to 2ε² as ε vanishes, uniformly over dimension. The ratio to ε² can exceed two at finite noise, but never exceeds 2.423.",
+    "limits": "The receiver knows the channel. Both errors use the full diamond norm and the channel acts on the same finite dimension at input and output.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Environment-Reconstruction/blob/2ec0dc04b72d9e1e56462da976c9d8f0d5405cb6/README.md#L3-L24"
+  }
+}

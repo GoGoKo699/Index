@@ -91,6 +91,10 @@
     "text": "What is the exact optimum for detecting a fresh inverse pair when the retained dimension lies strictly between the gate dimension and its square?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L74-L74"
   },
+  "projects/Quantum-Environment-Reconstruction.json": {
+    "text": "What is the best coefficient valid at all noise strengths for recovering the environment from the channel output?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Environment-Reconstruction/blob/2ec0dc04b72d9e1e56462da976c9d8f0d5405cb6/README.md#L9-L14"
+  },
   "projects/Quantum-Exchange-Measurement-Cost.json": {
     "text": "How many shared Bell pairs per four-level register pair are asymptotically necessary to return every exchange sign and preserve the projected state with uniformly vanishing error?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Exchange-Measurement-Cost/blob/5c6ca59cdb8132717e614bbf58bed5d90249aa5f/README.md#L5-L13"
@@ -160,8 +164,8 @@
     "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md#L10-L10"
   },
   "projects/Schur-Sampling-Memory.json": {
-    "text": "How many coherent levels are necessary and sufficient for site-by-site Schur sampling at a growing intermediate tolerance?",
-    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L26-L32"
+    "text": "How many coherent levels does site-by-site Schur sampling need for arbitrary joint inputs at growing intermediate tolerance?",
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L33-L40"
   },
   "projects/Temporal-Pauli-Correlations.json": {
     "text": "How does allowing coherent retention of a noisy reference across independent blocks affect the sample cost for detecting an unknown full-order temporal Pauli correlation?",
