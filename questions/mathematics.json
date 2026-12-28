@@ -25,7 +25,7 @@
   },
   "projects/Quantum-Hamming-Weight-Query-Depth.json": {
     "text": "For one intact layer of simultaneous queries, what is the optimal coefficient of the √n excess over n/2 calls for exact Hamming weight at fixed success above one half?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L30-L41"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/58c18b3deeeb76359817b6adcbc5a7a3cfa01499/README.md#L36-L47"
   },
   "projects/Quantum-Heralded-Phase-Reference.json": {
     "text": "When the batch and reference sizes both equal n, what is the limiting ratio of optimal failure probabilities with exact return versus disposable use of separately optimized tokens?",
@@ -45,7 +45,7 @@
   },
   "projects/Quantum-Reference-Coupon-Collection.json": {
     "text": "For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md#L30-L42"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/65f91db1ae9ce487fd7c41a6674de5fc4454b433/README.md#L38-L50"
   },
   "projects/Quantum-Singleton-Metadata-Cost.json": {
     "text": "At Bloch shrinkage 36/(5(1+3√5)), can redesigned messages and an early instrument with classical memory and a noisy residual qubit beat fidelity 41/80 for uniform pair replacement?",

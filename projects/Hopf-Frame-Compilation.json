@@ -18,40 +18,40 @@
     "dirty workspace",
     "T count"
   ],
-  "release": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md",
+  "release": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/releases/tag/v1.5.0",
+  "readme": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/fbcb5ce97487e41ba5966712a9d3174be178b7ff/README.md",
   "aliases": [
     "Hopf tree",
     "tangent frame"
   ],
   "result": {
     "text": "With exact borrowed return and no initialized helpers, universal phase-dressed frames at operator error below 2⁻ᴸ are feasible exactly when n + min(B,3) ≥ L + 2, where L is an integer at least six and B counts borrowed wires.",
-    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L161-L179"
+    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/fbcb5ce97487e41ba5966712a9d3174be178b7ff/README.md#L136-L163"
   },
   "open_question": {
     "text": "Can complete Hopf frames be compiled at constant T-depth under all simultaneous resource bounds of Theorem 2?",
-    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L181-L187"
+    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/fbcb5ce97487e41ba5966712a9d3174be178b7ff/README.md#L165-L171"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Borrowed-Qubit-State-Preparation.json",
-      "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L113-L113"
+      "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/fbcb5ce97487e41ba5966712a9d3174be178b7ff/README.md#L86-L86"
     },
     {
       "kind": "cites",
       "project": "projects/Hopf-Coherent-Updates.json",
-      "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L228-L228"
+      "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/fbcb5ce97487e41ba5966712a9d3174be178b7ff/README.md#L208-L208"
     },
     {
       "kind": "cites",
       "project": "projects/Hopf-QBP.json",
-      "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L256-L256"
+      "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/fbcb5ce97487e41ba5966712a9d3174be178b7ff/README.md#L233-L233"
     },
     {
       "kind": "cites",
       "project": "projects/Hopf-ansatz.json",
-      "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L255-L255"
+      "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/fbcb5ce97487e41ba5966712a9d3174be178b7ff/README.md#L232-L232"
     }
   ],
   "referenced_by": [
@@ -60,19 +60,16 @@
   ],
   "sisters": "sisters/hopf-geometry-records-compilation.json",
   "joint_result": {
-    "text": "Compiles entire real or phase-dressed complex magnitude frames at operator error 1/64 with sublogarithmic T-depth and no measurements.",
-    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L7-L16"
+    "text": "Compiles every column at joint error 1/64 in T-depth 2^O(1+log* n) with no initialized helpers. Borrowed work return is included in the error.",
+    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/fbcb5ce97487e41ba5966712a9d3174be178b7ff/README.md#L7-L31"
   },
   "summary": {
-    "question": "Can a complete Hopf frame be compiled in sublogarithmic T-depth?",
-    "answer": "A measurement-free Clifford+T circuit attains sublogarithmic T-depth and optimal worst-case T-count and total gate count together.",
-    "limits": "The real or phase-dressed complex magnitude frame allows operator error 1/64 and borrowed qubits, with no initialized ancillas.",
-    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L7-L24"
+    "question": "How many T layers suffice to compile every column of a prescribed Hopf frame?",
+    "answer": "At joint operator error 1/64, every real or phase-dressed complex magnitude frame admits T-depth 2^O(1+log* n) with no initialized helpers. For N=2ⁿ this uses O(√N) borrowed qubits and T gates and O(N/n) elementary gates in total.",
+    "limits": "The joint error includes the return of borrowed work. Exact factorization of the work register has a separate depth bound. Seven layers are sometimes necessary for large n with at most one clean helper. Constant depth remains open.",
+    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/fbcb5ce97487e41ba5966712a9d3174be178b7ff/README.md#L7-L171"
   },
   "routes": [
     "routes/borrowed-qubits.json"
-  ],
-  "map": [
-    "map/returned-resources.json"
   ]
 }

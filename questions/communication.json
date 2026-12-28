@@ -17,7 +17,7 @@
   },
   "projects/Delayed-Entanglement-Routing.json": {
     "text": "For six equally likely matching requests, one early bit and one retained qubit, what is the maximum mean whole-product squared fidelity with arbitrary late measurements and individual local unitary corrections?",
-    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/41a0070954c6261619165f65bd70801c59afe155/README.md#L44-L58"
+    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L59-L71"
   },
   "projects/Delayed-Erasure-Feedback.json": {
     "text": "What is the best average decoding success over all quantum protocols with five qubit slots, feedback delay four and erasure probability one half?",
@@ -29,7 +29,7 @@
   },
   "projects/Discrete-Phase-Loss-Capacity.json": {
     "text": "What is the exact two-way capacity at finite energy for an exact cyclic phase alphabet and fixed positive loss?",
-    "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md#L105-L107"
+    "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/d742edf769e067ec8e61e4c698a772c532caf79f/README.md#L118-L122"
   },
   "projects/Early-Quantum-Readout.json": {
     "text": "For two copies with four addresses per bank and one leading bit disclosed, how many coherent levels are necessary and sufficient at joint total variation 0.06 for XOR and field-affine queries?",
@@ -113,11 +113,11 @@
   },
   "projects/Quantum-Hidden-Source-Pairing.json": {
     "text": "How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/5eeca0be91334f73e80f2a2332ab905562d3ee3b/README.md#L12-L14"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/a8b4822a4fb10d182da91665dceff0176aaff471/README.md#L12-L15"
   },
   "projects/Quantum-Learning-Batch-Threshold.json": {
-    "text": "What is the minimum storage required for preplanned block measurements of marked payloads encoding signed Pauli contrast?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md#L85-L85"
+    "text": "Where is the transition for unrestricted one-specimen measurements when the smaller marker population lies between about 0.07636 and 1/6?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/e261d7dce36cea64d005718c4638ed858b275337/README.md#L104-L104"
   },
   "projects/Quantum-Learning-Class-Imbalance.json": {
     "text": "For fixed interior class imbalance and Haar qubit prototypes, what is the exact leading coefficient of the order 1/n prediction risk gap between classical and retained quantum training records?",
@@ -149,7 +149,7 @@
   },
   "projects/Quantum-Timestamped-Entanglement.json": {
     "text": "For a genuine herald probability of 0.8 and the specified phase drift, what is the maximum success probability with one stored qubit per node at Bell fidelity at least (1+exp(−0.1))/2?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/d5f33cc20b9e74f85641489830b40c5d382d5170/README.md#L3-L12"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md#L3-L14"
   },
   "projects/Quantum-Trine-Flag-Capacity.json": {
     "text": "What is the capacity with arbitrary encoded inputs for trine error flags when the retained quantum memory lies strictly between zero and one flag qubit per use?",
@@ -193,6 +193,6 @@
   },
   "projects/Werner-Parity-Readout.json": {
     "text": "At what exact depolarizing retention does a carried qubit first allow a strict parity advantage for fair qutrit sector labels?",
-    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L29-L37"
+    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/96dd88c6b35ac9e3510cada17d3ed56ccf964546/README.md#L29-L37"
   }
 }

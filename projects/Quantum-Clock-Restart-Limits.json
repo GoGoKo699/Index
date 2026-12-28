@@ -23,8 +23,8 @@
     "tick-precision",
     "timing-diffusion"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/9c1a573c0c867a7436d192a8e192cc6e517a5b20/README.md",
   "aliases": [
     "clock resets"
   ],
@@ -32,7 +32,7 @@
     {
       "kind": "cites",
       "project": "projects/Quantum-Clock-Entropy-Limits.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md#L42-L42"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/9c1a573c0c867a7436d192a8e192cc6e517a5b20/README.md#L53-L53"
     }
   ],
   "referenced_by": [
@@ -41,12 +41,12 @@
   "sisters": "sisters/signed-clock-precision-hidden-restarts.json",
   "joint_result": {
     "text": "The signed restart transform retains elapsed time and reverse ticks from interrupted attempts for an independent renewal calculation.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md#L40-L42"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/9c1a573c0c867a7436d192a8e192cc6e517a5b20/README.md#L51-L53"
   },
   "summary": {
-    "question": "How do undetected restarts limit autonomous clock precision?",
-    "answer": "As the ratio of intrinsic strength to restart rate grows, optimal precision has exponent two thirds for quantum clocks and one half for classical Markov clocks.",
-    "limits": "Each independent fault resets the whole clock without a tick. Precision uses the full time between observed ticks, including failed attempts.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md#L3-L21"
+    "question": "How do internal dimension and hidden restarts limit an autonomous quantum clock?",
+    "answer": "For strength-to-fault ratio R≥1 and dimension d, set m=min(d,R^(1/3)). One clock family attains optimal precision Θ(m²) and optimal calibrated timing diffusion Θ(1/m) in units of inverse strength.",
+    "limits": "Each unobserved fault and each normal tick resets the entire clockwork. Every interrupted attempt counts. The diffusion law takes long observation time first. Quantum prefactors remain open.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/9c1a573c0c867a7436d192a8e192cc6e517a5b20/README.md#L11-L43"
   }
 }

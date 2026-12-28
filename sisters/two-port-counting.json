@@ -7,11 +7,11 @@
     "projects/Quantum-Parallel-Marked-Set.json": "Two protected checksums recover the lost address and response labels without measuring the parity mask, yielding a finite optimization."
   },
   "evidence": {
-    "projects/Quantum-Hamming-Weight-Query-Depth.json": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L28-L28",
+    "projects/Quantum-Hamming-Weight-Query-Depth.json": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/58c18b3deeeb76359817b6adcbc5a7a3cfa01499/README.md#L28-L28",
     "projects/Quantum-Parallel-Marked-Set.json": "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md#L11-L11"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/58c18b3deeeb76359817b6adcbc5a7a3cfa01499/README.md": [
       "projects/Quantum-Parallel-Marked-Set.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Parallel-Marked-Set/blob/43f8d9a8b2b87102b98a7d341db0b746bcf5ac07/README.md": [

@@ -11,7 +11,6 @@
     "projects/Partial-Shuffle-Entanglement.json": "Entanglement distribution with hidden routing",
     "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number",
     "projects/Quantum-Group-Memory-Laws.json": "Symmetry memory and physical-erasure capacity",
-    "projects/Quantum-Phase-Reference-Lifetime.json": "Lifetime of a phase reference",
     "projects/Quantum-Phase-Reference-Routing.json": "Routing without a shared node phase",
     "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
     "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout"

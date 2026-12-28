@@ -23,20 +23,20 @@
     "phase-alphabet-size",
     "two-way-capacity"
   ],
-  "release": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md",
+  "release": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/releases/tag/v1.5.0",
+  "readme": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/d742edf769e067ec8e61e4c698a772c532caf79f/README.md",
   "aliases": [
     "bosonic displacement noise"
   ],
   "open_question": {
     "text": "What is the exact two-way capacity at finite energy for an exact cyclic phase alphabet and fixed positive loss?",
-    "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md#L105-L107"
+    "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/d742edf769e067ec8e61e4c698a772c532caf79f/README.md#L118-L122"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Bosonic-Noise-Dimension.json",
-      "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md#L59-L59"
+      "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/d742edf769e067ec8e61e4c698a772c532caf79f/README.md#L71-L71"
     }
   ],
   "referenced_by": [
@@ -45,13 +45,13 @@
   "sisters": "sisters/critical-bosonic-displacement-capacity.json",
   "joint_result": {
     "text": "Derives a limiting capacity with displacement variance of order 1/J that accounts for information retained within each net shift.",
-    "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md#L55-L59"
+    "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/d742edf769e067ec8e61e4c698a772c532caf79f/README.md#L67-L70"
   },
   "summary": {
-    "question": "How much light does two-way entanglement distribution need under cyclic phase noise?",
-    "answer": "Fixed partial loss raises the photon cost from linear to quadratic in the number of equally likely phase shifts.",
-    "limits": "The phase is redrawn independently. The positive target rate stays below the pure-loss two-way capacity, and the mean budget includes failed trials.",
-    "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md#L3-L19"
+    "question": "When does a rare pulse beat a bright packet for quantum communication through cyclic phase noise?",
+    "answer": "For J phases with fixed transmission η strictly between one half and one, put q=1−η and e=E/(qJ²). Unassisted capacity is asymptotic to e times the larger of the best bright-packet efficiency and qJη^J log₂(1/e).",
+    "limits": "The alphabet grows while the scaled mean photon budget e vanishes. A fixed positive mean energy favors occasional bright packets. Vacuum and the J-photon level can win at much smaller budgets.",
+    "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/d742edf769e067ec8e61e4c698a772c532caf79f/README.md#L57-L65"
   },
   "map": [
     "map/observations-guarantees.json"

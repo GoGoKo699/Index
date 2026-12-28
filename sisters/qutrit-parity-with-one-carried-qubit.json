@@ -8,13 +8,13 @@
   },
   "evidence": {
     "projects/Quantum-Label-Parity-Memory.json": "https://github.com/GoGoKo699/Quantum-Label-Parity-Memory/blob/ca490394d8680dd7ad8438d48970cabb5536a06d/README.md#L15-L17",
-    "projects/Werner-Parity-Readout.json": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L25-L27"
+    "projects/Werner-Parity-Readout.json": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/96dd88c6b35ac9e3510cada17d3ed56ccf964546/README.md#L25-L27"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Label-Parity-Memory/blob/ca490394d8680dd7ad8438d48970cabb5536a06d/README.md": [
       "projects/Werner-Parity-Readout.json"
     ],
-    "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md": [
+    "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/96dd88c6b35ac9e3510cada17d3ed56ccf964546/README.md": [
       "projects/Quantum-Label-Parity-Memory.json"
     ]
   }

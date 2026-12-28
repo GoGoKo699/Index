@@ -7,11 +7,11 @@
     "projects/Quantum-Spectral-Handedness.json": "For a particular four-level inversion test with an unknown orthogonal basis, the optimal two-call worst-case success rises from about 0.7653 in parallel to 0.8548 with adaptive processing."
   },
   "evidence": {
-    "projects/Quantum-Orientation-Test.json": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/3606fa8f45d02a8800339a2ed3e214a0f3ae680a/README.md#L3-L22",
+    "projects/Quantum-Orientation-Test.json": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/635845a5cd61040cf4416f0996e8f5cec109779b/README.md#L3-L34",
     "projects/Quantum-Spectral-Handedness.json": "https://github.com/GoGoKo699/Quantum-Spectral-Handedness/blob/db230e2bc3693095f89f041cb7d3ef5e0813bdf5/README.md#L27-L29"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/3606fa8f45d02a8800339a2ed3e214a0f3ae680a/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/635845a5cd61040cf4416f0996e8f5cec109779b/README.md": [
       "projects/Quantum-Spectral-Handedness.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Spectral-Handedness/blob/db230e2bc3693095f89f041cb7d3ef5e0813bdf5/README.md": [

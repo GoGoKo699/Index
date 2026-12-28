@@ -21,8 +21,8 @@
     "paid sensor calls",
     "phase reference"
   ],
-  "release": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/6565a994495baed7942901f606ed9f4a8cb7aa13/README.md",
+  "release": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/abd629dff1c4b8705e7816c9dd8871bf9777389d/README.md",
   "aliases": [
     "finite phase standard"
   ],
@@ -30,7 +30,7 @@
     {
       "kind": "cites",
       "project": "projects/Streaming-Phase-Reference-Readout.json",
-      "evidence": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/6565a994495baed7942901f606ed9f4a8cb7aa13/README.md#L25-L25"
+      "evidence": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/abd629dff1c4b8705e7816c9dd8871bf9777389d/README.md#L36-L36"
     }
   ],
   "referenced_by": [
@@ -38,13 +38,13 @@
   ],
   "sisters": "sisters/equal-span-phase-return.json",
   "joint_result": {
-    "text": "For two calls and a fixed two-qubit GHZ probe, the optimal full-record Fisher information is about 2.208451840839 at width one and exactly 500/219 at width two.",
-    "evidence": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/6565a994495baed7942901f606ed9f4a8cb7aa13/README.md#L23-L25"
+    "text": "With two maximally mixed baths, half exchange probability, a fixed GHZ probe and a qubit token, optimal full-record Fisher information is about 2.2084518408 at interarrival span one and 500/219 at span two.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/abd629dff1c4b8705e7816c9dd8871bf9777389d/science/finite-detector-token.md#L3-L58"
   },
   "summary": {
-    "question": "Can monitoring a thermal bath recover noiseless phase sensitivity?",
-    "answer": "Equatorial readout of each outgoing bath qubit followed by conditioned sensor measurements recovers the full quadratic Fisher information, even for mixed thermal inputs.",
-    "limits": "The phase is encoded before pure exchange. The protocol uses a GHZ probe, a calibrated phase reference and one fresh bath qubit per use.",
-    "evidence": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/6565a994495baed7942901f606ed9f4a8cb7aa13/README.md#L3-L13"
+    "question": "How much phase reference must a bath detector bring to recover quadratic sensitivity?",
+    "answer": "For N uses and initial detector charge span L, the optimal local Fisher information scales as the smaller of N² and N+L². A span proportional to N suffices for quadratic sensitivity.",
+    "limits": "Phase encoding precedes pure exchange with fresh full-rank thermal baths at fixed nondegenerate parameters. The sensor has a calibrated reference. The covariant detector may retain incoming charge and sends classical records.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/abd629dff1c4b8705e7816c9dd8871bf9777389d/README.md#L3-L13"
   }
 }

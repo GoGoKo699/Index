@@ -5,7 +5,7 @@
   },
   "projects/Borrowed-Qubit-State-Preparation.json": {
     "text": "At error 1/64, can every n-qubit target be prepared at constant T-depth with O(√N) borrowed wires, O(√N) T gates and O(N/n) total gates for N = 2ⁿ?",
-    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L26-L28"
+    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/8157f9a654e6f04ac380710700f1b6ce9f7a2ec3/README.md#L26-L28"
   },
   "projects/Coherent-Block-Process-Tomography.json": {
     "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
@@ -33,11 +33,11 @@
   },
   "projects/Hopf-Coherent-Updates.json": {
     "text": "With few initialized helpers, how far below the full-frame tolerance threshold can a live circuit go at the threshold call order?",
-    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L42-L52"
+    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/92b8b35313170c5780d10b21a18c1641ef65ffd4/README.md#L36-L46"
   },
   "projects/Hopf-Frame-Compilation.json": {
     "text": "Can complete Hopf frames be compiled at constant T-depth under all simultaneous resource bounds of Theorem 2?",
-    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L181-L187"
+    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/fbcb5ce97487e41ba5966712a9d3174be178b7ff/README.md#L165-L171"
   },
   "projects/Imaginary-Time-Filter-Locality.json": {
     "text": "How much of the approximate imaginary-time filtering success penalty persists when the support of a complete measured step grows with system size?",
@@ -57,7 +57,7 @@
   },
   "projects/Photonic-Cycle-Phase-Cost.json": {
     "text": "At fixed nonzero neighbor overlap, what is the optimal shot cost of reading the cycle phase with general non-flat passive networks acting separately on each photon batch?",
-    "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/README.md#L24-L24"
+    "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/d116cd207feccf818ebc79ae6ba23f77a0032a33/README.md#L28-L28"
   },
   "projects/QAOA-Disorder-Relaxation.json": {
     "text": "What is the optimal global first-moment mixing upper bound for random standard QAOA layers on the weighted star?",
@@ -88,8 +88,8 @@
     "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L34-L34"
   },
   "projects/Quantum-Echo-Memory-Cost.json": {
-    "text": "What is the exact finite-dimensional sequential memory frontier for inverse-versus-independent echo detection when classical Bell flags are allowed?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L70-L70"
+    "text": "What is the exact optimum for detecting a fresh inverse pair when the retained dimension lies strictly between the gate dimension and its square?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L74-L74"
   },
   "projects/Quantum-Exchange-Measurement-Cost.json": {
     "text": "How many shared Bell pairs per four-level register pair are asymptotically necessary to return every exchange sign and preserve the projected state with uniformly vanishing error?",
@@ -105,7 +105,7 @@
   },
   "projects/Quantum-Hamming-Weight-Query-Depth.json": {
     "text": "For one intact layer of simultaneous queries, what is the optimal coefficient of the √n excess over n/2 calls for exact Hamming weight at fixed success above one half?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L30-L41"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/58c18b3deeeb76359817b6adcbc5a7a3cfa01499/README.md#L36-L47"
   },
   "projects/Quantum-Heavy-Tail-Debiasing.json": {
     "text": "Is there a matching quantum query lower bound for convex stochastic optimization under the heavy-tail sampling assumptions?",
@@ -137,7 +137,7 @@
   },
   "projects/Quantum-Reference-Coupon-Collection.json": {
     "text": "For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md#L30-L42"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/65f91db1ae9ce487fd7c41a6674de5fc4454b433/README.md#L38-L50"
   },
   "projects/Quantum-Sample-Index-Erasure.json": {
     "text": "For index erasure from copies of quantum examples of an injection, what is the sharp copy requirement as the allowed error tends to zero?",

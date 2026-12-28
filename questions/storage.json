@@ -9,7 +9,7 @@
   },
   "projects/Delayed-Entanglement-Routing.json": {
     "text": "For six equally likely matching requests, one early bit and one retained qubit, what is the maximum mean whole-product squared fidelity with arbitrary late measurements and individual local unitary corrections?",
-    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/41a0070954c6261619165f65bd70801c59afe155/README.md#L44-L58"
+    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L59-L71"
   },
   "projects/Diffusive-Quantum-Storage.json": {
     "text": "At fixed error, how many logical qubits can be stored optimally at intermediate times under unobserved adjacent random swaps on a path?",
@@ -49,7 +49,7 @@
   },
   "projects/Hopf-Coherent-Updates.json": {
     "text": "With few initialized helpers, how far below the full-frame tolerance threshold can a live circuit go at the threshold call order?",
-    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L42-L52"
+    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/92b8b35313170c5780d10b21a18c1641ef65ffd4/README.md#L36-L46"
   },
   "projects/Measurement-Free-Memory-Cost.json": {
     "text": "With 40% loss per wait and a 50% alarm rate, what detector sensitivity suffices for arbitrarily accurate finite-duration storage using zero internal T gates?",
@@ -88,8 +88,8 @@
     "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L34-L34"
   },
   "projects/Quantum-Echo-Memory-Cost.json": {
-    "text": "What is the exact finite-dimensional sequential memory frontier for inverse-versus-independent echo detection when classical Bell flags are allowed?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L70-L70"
+    "text": "What is the exact optimum for detecting a fresh inverse pair when the retained dimension lies strictly between the gate dimension and its square?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L74-L74"
   },
   "projects/Quantum-Erasure-Converse.json": {
     "text": "Can general encoders beat the 0.308538 limiting benchmark by a constant for even k logical qubits, k² carriers and survival 1/2+1/(4k)?",
@@ -141,7 +141,7 @@
   },
   "projects/Quantum-Timestamped-Entanglement.json": {
     "text": "For a genuine herald probability of 0.8 and the specified phase drift, what is the maximum success probability with one stored qubit per node at Bell fidelity at least (1+exp(−0.1))/2?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/d5f33cc20b9e74f85641489830b40c5d382d5170/README.md#L3-L12"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md#L3-L14"
   },
   "projects/Quantum-Trine-Flag-Capacity.json": {
     "text": "What is the capacity with arbitrary encoded inputs for trine error flags when the retained quantum memory lies strictly between zero and one flag qubit per use?",
@@ -169,6 +169,6 @@
   },
   "projects/Werner-Parity-Readout.json": {
     "text": "At what exact depolarizing retention does a carried qubit first allow a strict parity advantage for fair qutrit sector labels?",
-    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L29-L37"
+    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/96dd88c6b35ac9e3510cada17d3ed56ccf964546/README.md#L29-L37"
   }
 }

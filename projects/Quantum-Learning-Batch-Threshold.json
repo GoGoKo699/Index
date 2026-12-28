@@ -15,24 +15,24 @@
     "batch-size",
     "classical-feedback"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/releases/tag/v1.5.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/e261d7dce36cea64d005718c4638ed858b275337/README.md",
   "aliases": [
     "hidden Pauli string",
     "marker readout"
   ],
   "scope": {
-    "text": "With three distinct finite classical marker laws and fixed accuracy, preplanned blocks need only polynomially many specimens exactly when the per-site omission error is at most of order log(n)/n.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md#L3-L11"
+    "text": "With three distinct finite classical marker laws and fixed accuracy and confidence, polynomial specimen cost is possible exactly when the per-site omission error is at most of order log(n)/n.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/e261d7dce36cea64d005718c4638ed858b275337/README.md#L3-L15"
   },
   "open_question": {
-    "text": "What is the minimum storage required for preplanned block measurements of marked payloads encoding signed Pauli contrast?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md#L85-L85"
+    "text": "Where is the transition for unrestricted one-specimen measurements when the smaller marker population lies between about 0.07636 and 1/6?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/e261d7dce36cea64d005718c4638ed858b275337/README.md#L104-L104"
   },
   "summary": {
-    "question": "When can preplanned quantum learning batches achieve polynomial specimen cost?",
-    "answer": "The sharp condition is that the number of qubits times the worst-case optimal axis-omission probability per site grows at most logarithmically in qubit count.",
-    "limits": "Three distinct finite classical marker laws are given and only within-batch measurements can adapt to records.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md#L3-L11"
+    "question": "How many sites must one measurement couple to learn a hidden Pauli contrast efficiently?",
+    "answer": "The specimen count can be polynomial exactly when the group size cap k is of order n/log n or larger. A streaming receiver carrying one qubit between sites uses logarithmically many specimens.",
+    "limits": "The group bound applies to preplanned effects that are sums of products over groups of at most k sites. The separate streaming result bounds the memory carried between sites. The absolute marker tilt |2t−1| is above 1/√3 and at most 2/3, at fixed accuracy and confidence.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/e261d7dce36cea64d005718c4638ed858b275337/README.md#L23-L49"
   }
 }

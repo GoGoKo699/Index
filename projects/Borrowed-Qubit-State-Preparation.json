@@ -19,34 +19,34 @@
     "elementary gates",
     "T depth"
   ],
-  "release": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md",
+  "release": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/releases/tag/v1.5.0",
+  "readme": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/8157f9a654e6f04ac380710700f1b6ce9f7a2ec3/README.md",
   "aliases": [
     "dirty ancillas",
     "T-depth"
   ],
   "scope": {
     "text": "Borrowed workspace matches initialized workspace in worst-case T count and total gate count up to constants, yet initialization can reduce T-depth by an unbounded factor as precision increases.",
-    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L5-L7"
+    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/8157f9a654e6f04ac380710700f1b6ce9f7a2ec3/README.md#L5-L24"
   },
   "result": {
-    "text": "At error 1/64, almost every homogeneous cubic phase state needs four T layers with exact borrowed return versus one with initialized helpers. Under shared near-minimal gate budgets, the borrowed depth grows linearly.",
-    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L30-L42"
+    "text": "Typical homogeneous cubic phases at trace error 1/64 have minimum depths one, three and four for initialized, mixed and reference-tested helpers. Shared near-minimal gate budgets raise the exact borrowed depth to linear order.",
+    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/8157f9a654e6f04ac380710700f1b6ce9f7a2ec3/README.md#L30-L44"
   },
   "open_question": {
     "text": "At error 1/64, can every n-qubit target be prepared at constant T-depth with O(√N) borrowed wires, O(√N) T gates and O(N/n) total gates for N = 2ⁿ?",
-    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L26-L28"
+    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/8157f9a654e6f04ac380710700f1b6ce9f7a2ec3/README.md#L26-L28"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Hopf-Coherent-Updates.json",
-      "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L86-L86"
+      "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/8157f9a654e6f04ac380710700f1b6ce9f7a2ec3/README.md#L79-L79"
     },
     {
       "kind": "cites",
       "project": "projects/Hopf-Frame-Compilation.json",
-      "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L86-L86"
+      "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/8157f9a654e6f04ac380710700f1b6ce9f7a2ec3/README.md#L79-L79"
     }
   ],
   "referenced_by": [
@@ -54,15 +54,12 @@
     "projects/Hopf-Frame-Compilation.json"
   ],
   "summary": {
-    "question": "Can borrowed qubits match initialized workspace for quantum state preparation?",
-    "answer": "Borrowing matches the optimal worst-case T count and total gate count. Initialized helpers can still reduce T depth by an unbounded factor.",
-    "limits": "The target vector is known and the borrowed register must return exactly intact even if entangled with a reference.",
-    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L5-L24"
+    "question": "Does restoring a mixed register preserve the information it shares with a reference?",
+    "answer": "For almost every homogeneous cubic phase state at trace error 1/64, the minimum T-depth is one with initialized helpers, three with maximally mixed helpers and four when the original Bell pairs must pass a joint test with the output.",
+    "limits": "Helper width is unrestricted and gate counts are uncapped. Three layers can restore the mixed state exactly while disturbing its correlations. The input seen by the circuit is identical in the last two tests.",
+    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/8157f9a654e6f04ac380710700f1b6ce9f7a2ec3/README.md#L30-L42"
   },
   "routes": [
     "routes/borrowed-qubits.json"
-  ],
-  "map": [
-    "map/returned-resources.json"
   ]
 }

@@ -7,11 +7,11 @@
     "projects/Quantum-Feedback-Work.json": "Quantifies the one-bit gain with leading term 0.5521796 n^(1/6) at the tie and a finite limit for populations 0.60, 0.26, 0.14."
   },
   "evidence": {
-    "projects/Collective-Fluctuation-Work.json": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/83ac82848122e3b1235b78524c7c02f269292287/README.md#L95-L97",
+    "projects/Collective-Fluctuation-Work.json": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/30c7890d48cba0034389470be332baa5c4ec7dfd/README.md#L105-L107",
     "projects/Quantum-Feedback-Work.json": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/0e809b8092bfa95ba87825cb357d664294c8a22d/README.md#L13-L13"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/83ac82848122e3b1235b78524c7c02f269292287/README.md": [
+    "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/30c7890d48cba0034389470be332baa5c4ec7dfd/README.md": [
       "projects/Quantum-Feedback-Work.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/0e809b8092bfa95ba87825cb357d664294c8a22d/README.md": [

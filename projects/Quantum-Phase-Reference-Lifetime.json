@@ -19,8 +19,8 @@
     "neutral memory",
     "per-sign error"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/81135a0a7dd1d3ab8f8d5d6273c6c5ad1cd177af/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/d6f620f62f9d4843f2543723fed1686b267a6ef6/README.md",
   "aliases": [
     "charge span",
     "neutral memory",
@@ -29,19 +29,16 @@
   ],
   "scope": {
     "text": "At fixed per-sign error and D charge levels, neutral quantum storage changes stream length from order D⁴ to a stretched exponential in D.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/81135a0a7dd1d3ab8f8d5d6273c6c5ad1cd177af/README.md#L3-L12"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/d6f620f62f9d4843f2543723fed1686b267a6ef6/README.md#L3-L12"
   },
   "result": {
     "text": "With neutral quantum memory, a fixed chance of making at most k mistakes on n signs requires a number of charge levels of order √(n/(k+1)) times log(k+2) to the power 3/2, uniformly up to any fixed error fraction below one half.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/81135a0a7dd1d3ab8f8d5d6273c6c5ad1cd177af/README.md#L25-L34"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/d6f620f62f9d4843f2543723fed1686b267a6ef6/README.md#L25-L34"
   },
   "summary": {
-    "question": "Can memory with no phase of its own extend a finite phase reference’s lifetime?",
-    "answer": "With D consecutive charge levels, lifetime grows as D⁴ with classical records alone. Neutral quantum storage allows stretched exponential growth with exponent 2/3.",
-    "limits": "Each independent sign must be read before the next arrives at fixed per-answer error below one half. Operations respect phase rotations.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/81135a0a7dd1d3ab8f8d5d6273c6c5ad1cd177af/README.md#L3-L12"
-  },
-  "map": [
-    "map/symmetry-information.json"
-  ]
+    "question": "How large a phase reference keeps mistakes below a prescribed allowance in immediate sign readout?",
+    "answer": "For at most k mistakes on n signs, one ladder needs order √n/(k+1)^(1/4) charge levels. With neutral quantum memory the order is √(n/(k+1)) times (log(k+2))^(3/2).",
+    "limits": "One aligned token, phase-covariant operations and fixed passing probability are assumed. The laws are uniform for k up to a fixed fraction below half of n and also hold for every input word.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/d6f620f62f9d4843f2543723fed1686b267a6ef6/README.md#L3-L36"
+  }
 }

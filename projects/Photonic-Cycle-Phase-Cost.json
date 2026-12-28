@@ -22,20 +22,20 @@
     "full survival probability",
     "prepared photon batches"
   ],
-  "release": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/README.md",
+  "release": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/d116cd207feccf818ebc79ae6ba23f77a0032a33/README.md",
   "aliases": [
     "on off detectors"
   ],
   "open_question": {
     "text": "At fixed nonzero neighbor overlap, what is the optimal shot cost of reading the cycle phase with general non-flat passive networks acting separately on each photon batch?",
-    "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/README.md#L24-L24"
+    "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/d116cd207feccf818ebc79ae6ba23f77a0032a33/README.md#L28-L28"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/NOON-Threshold-Readout.json",
-      "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/README.md#L28-L28"
+      "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/d116cd207feccf818ebc79ae6ba23f77a0032a33/README.md#L32-L32"
     }
   ],
   "referenced_by": [
@@ -44,12 +44,12 @@
   "sisters": "sisters/threshold-detector-cycle-fisher.json",
   "joint_result": {
     "text": "With M/n² tending to positive finite α at weak overlap, equal fanout retains the optimal fraction exp(−1/(2α)) of Fourier Fisher information.",
-    "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/d116cd207feccf818ebc79ae6ba23f77a0032a33/README.md#L3-L9"
   },
   "summary": {
-    "question": "How costly is a phase visible only around an entire photon-overlap cycle?",
-    "answer": "Fourier counts match the optimal spatial measurement order. The required batch count scales as the reciprocal of all-photon survival times the reciprocal of the squared cycle overlap.",
-    "limits": "Only neighbors overlap, the candidate phases are zero and π, and photon count times the fourth power of adjacent overlap magnitude stays bounded.",
-    "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/README.md#L3-L8"
+    "question": "When can a passive threshold detector array retain information about a photon-overlap cycle despite dark counts?",
+    "answer": "The Fisher information per prepared batch about the signed cycle coefficient stays bounded away from zero exactly when the system has at least order n² ports, dark probability at most order 1/n² per detector and loss at most order 1/n per photon.",
+    "limits": "The n photons overlap only with neighbors, with n times the fourth power of the overlap amplitude bounded. The network is static and passive. Losses and false clicks are independent.",
+    "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/d116cd207feccf818ebc79ae6ba23f77a0032a33/README.md#L3-L16"
   }
 }

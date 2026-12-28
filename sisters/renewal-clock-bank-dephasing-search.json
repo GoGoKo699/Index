@@ -7,11 +7,11 @@
     "projects/Quantum-Search-Noise-Clocks.json": "At clock parameters α = 3 and β = 4, the joint analysis gives an optimal cost of order N^(27/40) for the specified two bank sizes."
   },
   "evidence": {
-    "projects/Coarse-Dephasing-Quantum-Search.json": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/fe3f3eda654cbc657900373205bd7752f3b77602/README.md#L13-L15",
+    "projects/Coarse-Dephasing-Quantum-Search.json": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/8ad5d0cde27dcf075549d3610844e2540db81e70/README.md#L28-L30",
     "projects/Quantum-Search-Noise-Clocks.json": "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks/blob/a7e2a443458389233f3b7be96e39ec584886a75d/README.md#L41-L41"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/fe3f3eda654cbc657900373205bd7752f3b77602/README.md": [
+    "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/8ad5d0cde27dcf075549d3610844e2540db81e70/README.md": [
       "projects/Quantum-Search-Noise-Clocks.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks/blob/a7e2a443458389233f3b7be96e39ec584886a75d/README.md": [

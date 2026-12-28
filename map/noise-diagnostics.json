@@ -6,10 +6,8 @@
     "map/observations-guarantees.json"
   ],
   "projects": {
-    "projects/Coarse-Dephasing-Quantum-Search.json": "Optimal quantum search under bank-selective and renewal-clock dephasing",
     "projects/Coherent-Syndrome-Calibration.json": "Coherent-error calibration through a code's native syndrome",
     "projects/Collective-Homodyne-Metrology.json": "Frequency sensing with one collective homodyne current",
-    "projects/Correlated-Erasure-Capacity.json": "What quantum-capacity range is compatible with a fixed identical survival probability at every physical qubit when losses within a flagged block may correlate?",
     "projects/Quantum-Phase-Drift-Capacity.json": "Selected-channel diagnostics and capacity limits for matched phase laws",
     "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions"
   }

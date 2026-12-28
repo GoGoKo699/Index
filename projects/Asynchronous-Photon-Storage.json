@@ -20,20 +20,20 @@
     "mode density",
     "total linewidth"
   ],
-  "release": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/f62b9c46726ff5e1a7457e1b1f0b5c4c256a5f67/README.md",
+  "release": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/3d53cc5e6cb308c2a0ad84de17a9d1d757b016bf/README.md",
   "aliases": [
     "arrival time",
     "time bins"
   ],
   "scope": {
     "text": "With four pulse durations of arrival uncertainty, a two-path receiver achieves over 93% entanglement fidelity while two time bins permit at most 57.208%.",
-    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/f62b9c46726ff5e1a7457e1b1f0b5c4c256a5f67/README.md#L9-L16"
+    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/3d53cc5e6cb308c2a0ad84de17a9d1d757b016bf/README.md#L9-L18"
   },
   "summary": {
-    "question": "Can a receiver store a photonic qubit without a timing reference?",
-    "answer": "Two aligned paths achieve entanglement fidelity above 93.112%. Two adjacent time bins cannot exceed 57.208% even with access to the full field.",
-    "limits": "Rectangular pulses can shift by up to four pulse durations. The path receiver uses twenty fixed cavities per path and photon loss counts as erasure.",
-    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/f62b9c46726ff5e1a7457e1b1f0b5c4c256a5f67/README.md#L3-L16"
+    "question": "Can passive photon storage beat measurement and preparation when paths have different arrival times?",
+    "answer": "Every fixed delay bound D leaves a strict advantage on known paths. For a unit box pulse on d paths at mode density d and linewidth 3d, the gain decays as C_d/D with a positive finite coefficient.",
+    "limits": "The long arrival-window limit comes first. The receiver knows the path basis and carrier phases and may decode the stored register freely. Arbitrary phase drift can remove the advantage.",
+    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/3d53cc5e6cb308c2a0ad84de17a9d1d757b016bf/README.md#L3-L47"
   }
 }
