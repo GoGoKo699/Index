@@ -45,8 +45,5 @@
     "answer": "Optimal quantum depth is proportional to one plus the longest stretch of data lacking an initialized ancilla.",
     "limits": "The circuit runs on a nearest-neighbor line and must return both the parity and the projected state, including reference correlations.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Ancilla-Tradeoff/blob/cc4d5ebe1994c5ecb2d14879fee096b13603ee6e/README.md#L3-L10"
-  },
-  "map": [
-    "map/physical-realization.json"
-  ]
+  }
 }

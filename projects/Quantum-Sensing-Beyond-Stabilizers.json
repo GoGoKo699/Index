@@ -1,0 +1,43 @@
+{
+  "id": "Quantum-Sensing-Beyond-Stabilizers",
+  "title": "Quantum sensing beyond stabilizers",
+  "repository": "https://github.com/GoGoKo699/Quantum-Sensing-Beyond-Stabilizers",
+  "subjects": [
+    "sensing",
+    "control",
+    "storage"
+  ],
+  "focus": "Global phase estimation after correlated erasure",
+  "methods": [
+    "address-dependent phase control",
+    "erasure recovery"
+  ],
+  "platforms": [
+    "two sensor layers"
+  ],
+  "resources": [
+    "erasure geometry",
+    "sensor count"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Sensing-Beyond-Stabilizers/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Sensing-Beyond-Stabilizers/blob/6465351650c015e278554ee63421cfd6868dcf8a/README.md",
+  "aliases": [
+    "correlated erasures",
+    "phase sensing",
+    "stabilizer metrology"
+  ],
+  "scope": {
+    "text": "The phase acts once per sensor. The receiver learns which sites were lost. The separation concerns a designed mask family and allows unrestricted connectivity.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Sensing-Beyond-Stabilizers/blob/6465351650c015e278554ee63421cfd6868dcf8a/README.md#L3-L23"
+  },
+  "result": {
+    "text": "For an explicit family of masks, a probe without protected memory achieves inverse-square risk. Locally rotated stabilizer probes lose a power even with protected stabilizer memory.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Sensing-Beyond-Stabilizers/blob/6465351650c015e278554ee63421cfd6868dcf8a/README.md#L3-L23"
+  },
+  "summary": {
+    "question": "Can stabilizer probes attain inverse-square global risk after correlated erasures of half the sensors?",
+    "answer": "For an explicit family of masks, a probe without protected memory achieves inverse-square risk. Locally rotated stabilizer probes lose a power even with protected stabilizer memory.",
+    "limits": "The phase acts once per sensor. The receiver learns which sites were lost. The separation concerns a designed mask family and allows unrestricted connectivity.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Sensing-Beyond-Stabilizers/blob/6465351650c015e278554ee63421cfd6868dcf8a/README.md#L3-L23"
+  }
+}

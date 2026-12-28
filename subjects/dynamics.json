@@ -8,23 +8,28 @@
     },
     {
       "first": "Dissipative-Gate-Return-Cost",
-      "last": "Loop-Phase-Quantum-Transfer",
+      "last": "Local-Correlation-Topology",
       "file": "subjects/dynamics-02.json"
     },
     {
-      "first": "Loss-Limited-Dark-Memory",
-      "last": "Quantum-Fluorescence-Markov-Cost",
+      "first": "Local-GHZ-Stabilization",
+      "last": "Quantum-Endpoint-Drift-Calibration",
       "file": "subjects/dynamics-03.json"
     },
     {
-      "first": "Quantum-Flux-Observability",
-      "last": "Quantum-Transport-Precision",
+      "first": "Quantum-Energy-Teleportation-Limits",
+      "last": "Quantum-Search-Memory-Laws",
       "file": "subjects/dynamics-04.json"
     },
     {
-      "first": "Quantum-Unraveling-Cost",
-      "last": "Vacancy-Chirality-Readout",
+      "first": "Quantum-Search-Noise-Clocks",
+      "last": "Two-Snapshot-Hamiltonian-Learning",
       "file": "subjects/dynamics-05.json"
+    },
+    {
+      "first": "Typical-Bell-Activation",
+      "last": "Vacancy-Chirality-Readout",
+      "file": "subjects/dynamics-06.json"
     }
   ]
 }

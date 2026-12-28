@@ -3,11 +3,11 @@
   "pages": [
     {
       "first": "Bath-Interference-Bound-Entanglement",
-      "last": "Quantum-Detailed-Balance-Readout",
+      "last": "Quantum-Control-Coherence",
       "file": "subjects/thermodynamics-01.json"
     },
     {
-      "first": "Quantum-Energy-Teleportation-Limits",
+      "first": "Quantum-Detailed-Balance-Readout",
       "last": "Weak-Drive-Work-Readout",
       "file": "subjects/thermodynamics-02.json"
     }

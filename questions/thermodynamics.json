@@ -35,13 +35,17 @@
     "text": "For a battery with a thermal energy histogram, what control cost is necessary to extract the work whose presence is detected by the copy test?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/blob/840a6fbd360101fef8b9efdd2bc438e9390ffeb6/README.md#L58-L58"
   },
+  "projects/Quantum-Heat-Current-Reconstruction.json": {
+    "text": "Can two thermal generators with three equal exit rates and one exceptional exit share the sampled channel and all count laws yet have different hot currents?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/science/triple.md#L172-L186"
+  },
   "projects/Quantum-Learning-Dissipation.json": {
     "text": "What is the exact optimal work deficit for sequential processing of a fixed pure qubit source below the coherent memory threshold with all records reset?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/blob/8fb43e5cd5a67c9987a40ecd373e771767dbec1c/README.md#L74-L74"
   },
   "projects/Quantum-Predictive-Work-Hierarchy.json": {
-    "text": "For noncommuting signals with a randomly switching, temporally correlated source bit, how large is the gain in optimal mean work from doubling coherent memory dimension?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L5-L21"
+    "text": "How much does doubling coherent memory dimension raise optimal mean work for noncommuting signals from a randomly switching, temporally correlated source bit?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/0d92c06bf16bcc88acedd13a377eee5a634c1cde/README.md#L5-L21"
   },
   "projects/Quantum-Single-Sink-Reset.json": {
     "text": "What are the exact order-N time offsets for fixed-error reset through one lossy endpoint when the coupling cap is at or below one quarter of the loss rate?",
@@ -54,6 +58,10 @@
   "projects/Quantum-Thermometry-Locality.json": {
     "text": "What are the exact minimax coefficients for estimating the initial temperature of a one-dimensional finite-bandwidth bath with fixed spatial access?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L78-L82"
+  },
+  "projects/Quantum-Tracking-Latency.json": {
+    "text": "What is the exact optimal error per rare flip when a one-tick delay is allowed but only classical memory survives?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/a1766c948969fec79309fbae47894bbdfbefa0f8/README.md#L7-L13"
   },
   "projects/Shuffled-Dimer-Thermometry.json": {
     "text": "What is the sharp constant in the logarithmic preparation threshold for the one-bit thermometer with access to k intact pairs?",

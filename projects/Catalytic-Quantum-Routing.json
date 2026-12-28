@@ -32,8 +32,5 @@
     "answer": "With no initialized workspace the depth grows linearly even with arbitrary borrowed work. Optimally placed initialized qubits reduce depth inversely with their number down to constant depth.",
     "limits": "The gates are nearest-neighbor unitaries. Borrowed work must preserve all reference correlations, and initialized work must return to its specified state.",
     "evidence": "https://github.com/GoGoKo699/Catalytic-Quantum-Routing/blob/20a9c612f62e3d87905e378eae5032c3337f6075/README.md#L3-L27"
-  },
-  "map": [
-    "map/returned-resources.json"
-  ]
+  }
 }

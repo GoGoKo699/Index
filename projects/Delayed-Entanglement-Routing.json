@@ -48,5 +48,8 @@
     "answer": "For 2t users and a stored fraction ρ below one, the leading fixed-length cost is (1−ρ)t log₂ t bits. Charging mutual information multiplies the leading cost by the required mean fidelity.",
     "limits": "The ideal star supplies one Bell link per user. Requests are uniform bipartite permutations or uniform perfect matchings. The required fidelity to the whole Bell product is fixed and positive.",
     "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L3-L18"
-  }
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ]
 }

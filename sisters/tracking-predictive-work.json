@@ -1,0 +1,21 @@
+{
+  "topic": "The predictive price of a tracking deadline",
+  "shared": "A fair switching sign emits one of two nonorthogonal pure qubits. One receiver must predict the next arrival and report the preceding sign every tick.",
+  "boundary": "The sharp endpoint concerns long-run averages followed by rare switches. The work score does not include a separate charge for publishing labels.",
+  "members": {
+    "projects/Quantum-Predictive-Work-Hierarchy.json": "Shows that one qubit attains the unavoidable work loss of about 0.195865 nats per expected flip compared with a delayed test.",
+    "projects/Quantum-Tracking-Latency.json": "Bounds the predictive cost for every causal instrument that attains the sharp error of about 0.718438 per flip."
+  },
+  "evidence": {
+    "projects/Quantum-Predictive-Work-Hierarchy.json": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/0d92c06bf16bcc88acedd13a377eee5a634c1cde/README.md#L23-L25",
+    "projects/Quantum-Tracking-Latency.json": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/a1766c948969fec79309fbae47894bbdfbefa0f8/README.md#L9-L21"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/0d92c06bf16bcc88acedd13a377eee5a634c1cde/README.md": [
+      "projects/Quantum-Tracking-Latency.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/a1766c948969fec79309fbae47894bbdfbefa0f8/README.md": [
+      "projects/Quantum-Predictive-Work-Hierarchy.json"
+    ]
+  }
+}

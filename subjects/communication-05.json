@@ -1,4 +1,11 @@
 {
+  "projects/Quantum-Unraveling-Cost.json": "Shared entanglement needed to simulate a diffusive recorded instrument despite free unread parity dephasing.",
+  "projects/Qutrit-Environment-Memory.json": "Exact recovery using sequential qutrit environment memory",
+  "projects/Random-Matching-Bilocality.json": "Finite-sample swapping certification without preloaded-source independence",
+  "projects/Raw-Bell-Erasure-Activation.json": "Encoder-free CHSH activation under flagged erasure",
+  "projects/Reciprocal-Lossy-Quantum-Transfer.json": "State transfer through reciprocal chains with lossy intermediate sites",
+  "projects/Reference-Free-Erasure-Coding.json": "Frame-independent quantum communication through flagged erasures",
+  "projects/Remote-Entanglement-Delay-Limits.json": "Receiver-universal stationary entanglement frontier under propagation delay",
   "projects/Remote-Gate-Entanglement-Cost.json": "Distributed quantum-gate implementation",
   "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
   "projects/Sequential-Bell-Limits.json": "Sequential nonlocality and evidence",

@@ -1,0 +1,43 @@
+{
+  "id": "Four-Interval-Noise-Witness",
+  "title": "Four intervals expose hidden bath dynamics",
+  "repository": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness",
+  "subjects": [
+    "learning",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Distinguishing a quantum bath from classical histories",
+  "methods": [
+    "pulse reversal",
+    "randomized depolarization"
+  ],
+  "platforms": [
+    "finite probe and bath"
+  ],
+  "resources": [
+    "control pulses",
+    "free intervals"
+  ],
+  "release": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/c6725ba208aec7af8a70dc501d0b29ae832b4d51/README.md",
+  "aliases": [
+    "bath memory",
+    "classical noise simulation",
+    "process tensor"
+  ],
+  "scope": {
+    "text": "The system and maximally mixed bath are finite. The Hamiltonian is time independent and the classical history cannot depend on the pulses.",
+    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/c6725ba208aec7af8a70dc501d0b29ae832b4d51/README.md#L3-L22"
+  },
+  "result": {
+    "text": "Four equal intervals at a suitable duration suffice unless a single bath basis reduces the evolution to random system Hamiltonians. A qubit example can hide the difference for every three-interval experiment on a fixed grid.",
+    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/c6725ba208aec7af8a70dc501d0b29ae832b4d51/README.md#L3-L22"
+  },
+  "summary": {
+    "question": "How many pulse intervals can expose bath dynamics that no preselected classical trajectory can reproduce?",
+    "answer": "Four equal intervals at a suitable duration suffice unless a single bath basis reduces the evolution to random system Hamiltonians. A qubit example can hide the difference for every three-interval experiment on a fixed grid.",
+    "limits": "The system and maximally mixed bath are finite. The Hamiltonian is time independent and the classical history cannot depend on the pulses.",
+    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/c6725ba208aec7af8a70dc501d0b29ae832b4d51/README.md#L3-L22"
+  }
+}

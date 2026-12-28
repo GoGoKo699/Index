@@ -1,19 +1,25 @@
 {
-  "question": "Can recording the memory level preserve the estimate while damaging the returned state?",
-  "common_model": "Two batches of identical qubits must be returned in sequence. The larger eigenvalue lies between 0.6 and 0.8. Compare joint purification fidelity at scaled risk 33/32 + o(1).",
+  "question": "How much coherent memory preserves spectrum information if the detector must return the qubits or may consume them?",
+  "common_model": "A stream of independent, identical qubits has an unknown spectrum and eigenbasis. The detector keeps classical records. Count the coherent levels it retains between arrivals.",
   "cases": [
     {
       "project": "projects/Gentle-Spectrum-Estimation.json",
-      "setting": "Only a classical record or a single coherent Gaussian pointer passes between batches.",
-      "finding": "The classical ceiling is 0.145762. A coherent Gaussian pointer attains 1/√17, about 0.242536.",
+      "setting": "The first batch must go back before the second arrives. The larger eigenvalue lies between 0.6 and 0.8. Compare joint purification fidelity at scaled risk 33/32 + o(1).",
+      "finding": "Classical records alone give fidelity at most 0.145762. A single coherent Gaussian pointer attains 1/√17, about 0.242536.",
       "evidence": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md#L7-L20"
     },
     {
       "project": "projects/Schur-Sampling-Memory.json",
-      "setting": "A ten-level detector keeps the memory coherent or records which level was used.",
+      "setting": "At the same risk for returned samples, a ten-level detector keeps the memory coherent or records which level it used.",
       "finding": "Keeping coherence gives fidelity above 0.197283. Recording the level preserves the estimate and lowers this detector’s fidelity below 0.039.",
-      "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L9-L13"
+      "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L17-L21"
+    },
+    {
+      "project": "projects/One-Qubit-Spectrum-Sampling.json",
+      "setting": "Each qubit may be consumed on arrival. Reproduce the full total-spin distribution with vanishing total variation error uniformly over spectra and axes.",
+      "finding": "The coherent dimension must diverge, however slowly. Growing spin blocks near equal eigenvalues and a one-qubit counter elsewhere suffice.",
+      "evidence": "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/blob/68e45bb332b57533a728fad08146ba5a46a105a6/README.md#L29-L35"
     }
   ],
-  "boundary": "The ten-level value is a construction. The classical ceiling applies to all classical records. Sampling only the symmetry label without returning the sample has a different objective."
+  "boundary": "The ten-level value is a construction for the return task. Agreement with a total-spin distribution alone gives no guarantee about the fidelity of a returned sample."
 }

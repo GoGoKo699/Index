@@ -1,0 +1,42 @@
+{
+  "id": "Quantum-Conjugation-Hierarchy",
+  "title": "Quantum Conjugation Hierarchy",
+  "repository": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy",
+  "subjects": [
+    "algorithms",
+    "control"
+  ],
+  "focus": "Preparing states from ordered unitary words",
+  "methods": [
+    "amplitude amplification",
+    "symmetric transfer"
+  ],
+  "platforms": [
+    "unitary queries"
+  ],
+  "resources": [
+    "output copies",
+    "query count"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/fd66326e0a3b76413b2add3d08003919caff8281/README.md",
+  "aliases": [
+    "known input transformation",
+    "quantum query complexity",
+    "unitary conjugation"
+  ],
+  "scope": {
+    "text": "The same Haar unitary recurs. The input is known and the algorithm may call the unitary or its adjoint, with no oracle for its conjugate.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/fd66326e0a3b76413b2add3d08003919caff8281/README.md#L3-L47"
+  },
+  "result": {
+    "text": "For fixed word length the number of runs and the last applied letter control the query exponent in the optimal joint fidelity law. One qutrit query already separates the two mixed orders.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/fd66326e0a3b76413b2add3d08003919caff8281/README.md#L3-L47"
+  },
+  "summary": {
+    "question": "How does the order of ordinary and conjugated gates change the cost of preparing many outputs?",
+    "answer": "For fixed word length the number of runs and the last applied letter control the query exponent in the optimal joint fidelity law. One qutrit query already separates the two mixed orders.",
+    "limits": "The same Haar unitary recurs. The input is known and the algorithm may call the unitary or its adjoint, with no oracle for its conjugate.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/fd66326e0a3b76413b2add3d08003919caff8281/README.md#L3-L47"
+  }
+}

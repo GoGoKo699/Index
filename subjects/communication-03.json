@@ -1,4 +1,9 @@
 {
+  "projects/Nonlinear-Diffusion-Entanglement.json": "Entanglement loss under nonlinear diffusion",
+  "projects/Optical-Detector-Capacity.json": "Environment-assisted optical capacity",
+  "projects/Partial-Monitoring-Capacity.json": "Capacity with partial environment monitoring",
+  "projects/Partial-Shuffle-Entanglement.json": "Entanglement distribution with hidden routing",
+  "projects/Photon-Indistinguishability-Certification.json": "Certifying multiphoton symmetry under loss",
   "projects/Photonic-Swapping-Fidelity.json": "Resource-resolved hidden-mode-blind swapping and qutrit relay restriction",
   "projects/Planar-GHZ-Bell-Amplification.json": "Multipartite Bell nonlocality",
   "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
@@ -9,6 +14,7 @@
   "projects/Quantum-Capture-Limits.json": "Quantum capture interfaces",
   "projects/Quantum-Channel-Classical-Cost.json": "Classical message cost of qubit-channel simulation",
   "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel",
+  "projects/Quantum-Channel-Moment-Cost.json": "Cost of predicting repeated channel outputs",
   "projects/Quantum-Clustering-Early-Readout.json": "What classical partition information can be released before all native quantum data arrive without reducing optimal final clustering?",
   "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
   "projects/Quantum-Compression-Fluctuations.json": "Fluctuations in entanglement-preserving compression",
@@ -16,6 +22,7 @@
   "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation",
   "projects/Quantum-Detuning-Coding.json": "Quantum coding against polynomial phase drift",
   "projects/Quantum-Distributed-Addressed-Phases.json": "Coherent tree compilation sharing addressed and collective table phases",
+  "projects/Quantum-Environment-Reconstruction.json": "Simulation of a channel’s complementary output",
   "projects/Quantum-Erasure-Converse.json": "Finite-block erasure coding",
   "projects/Quantum-Erasure-Crossover.json": "Erasure at the cloning boundary",
   "projects/Quantum-Erasure-Flag-Compression.json": "Quantum flags for exact correlated-erasure recovery",
@@ -23,12 +30,5 @@
   "projects/Quantum-Flag-Memory-Capacity.json": "Capacity with compressed quantum error flags",
   "projects/Quantum-Group-Memory-Laws.json": "Symmetry memory and physical-erasure capacity",
   "projects/Quantum-Heralded-Phase-Reference.json": "Unambiguous phase decisions with exact reference return",
-  "projects/Quantum-Hidden-Source-Pairing.json": "Latent network topology learning with joint access or cut-limited classical communication",
-  "projects/Quantum-Illumination-Feedback.json": "Can one classical phase update yield quantum illumination advantage after all calibration signals count?",
-  "projects/Quantum-Illumination-Noise-Tails.json": "Illumination under uncertain brightness",
-  "projects/Quantum-Learning-Batch-Threshold.json": "Learning Pauli contrasts with classical and quantum markers",
-  "projects/Quantum-Learning-Class-Imbalance.json": "When does deployment class imbalance make retaining native quantum training examples strictly better than any classical training record?",
-  "projects/Quantum-Learning-Correspondence.json": "Does erasing input-output correspondence destroy learnability of native quantum demonstrations even with unlimited joint readout?",
-  "projects/Quantum-Learning-Privacy.json": "Whether locally private quantum training reports preserve a learning advantage over arbitrary private classical reports from the same native examples.",
-  "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair"
+  "projects/Quantum-Hidden-Source-Pairing.json": "Latent network topology learning with joint access or cut-limited classical communication"
 }

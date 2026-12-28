@@ -15,6 +15,10 @@
     "text": "With three identical calls, a fixed absolutely continuous target-phase prior and independent linear phase uniform on a known-center interval, what is the optimal estimation rate as the interval shrinks?",
     "evidence": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md#L80-L80"
   },
+  "projects/Monitored-Phase-Estimation.json": {
+    "text": "Can nonlinear processing of measured flip flags match the message cost of a joint environment measurement?",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Phase-Estimation/blob/9a127b2ada9e2877d4d546149c839c570d0bb108/README.md#L22-L24"
+  },
   "projects/Noisy-Readout-Depth.json": {
     "text": "With ideal two-qubit gates and independent terminal bit flips, what is the leading coefficient of the log log N all-to-all readout depth needed for Heisenberg precision?",
     "evidence": "https://github.com/GoGoKo699/Noisy-Readout-Depth/blob/3de17f2f6900ab5cefe9c4ed8475d2415781e1d8/README.md#L18-L18"
@@ -44,8 +48,12 @@
     "evidence": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md#L17-L25"
   },
   "projects/Quantum-Phase-Drift-Capacity.json": {
-    "text": "How large a block of carriers is needed to estimate phase-drift redundancy 1 − Q to prescribed relative accuracy for stationary independent increments?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md#L13-L19"
+    "text": "How many carriers are needed to estimate phase-drift redundancy to prescribed relative accuracy for stationary independent increments?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L13-L19"
+  },
+  "projects/Quantum-Phase-Noise-Readout.json": {
+    "text": "What success probability can a receiver achieve by buffering qubits and measuring them individually after later arrivals?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L13-L17"
   },
   "projects/Quantum-Superresolution-Memory.json": {
     "text": "In the 4-to-1 telescope experiment, what is the exact limiting success probability with only classical information retained between the two exposure halves?",

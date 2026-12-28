@@ -1,0 +1,46 @@
+{
+  "id": "Quantum-Channel-Moment-Cost",
+  "title": "Quantum channel moment cost",
+  "repository": "https://github.com/GoGoKo699/Quantum-Channel-Moment-Cost",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "Cost of predicting repeated channel outputs",
+  "methods": [
+    "moment matching",
+    "multiport teleportation"
+  ],
+  "platforms": [
+    "batched Choi states"
+  ],
+  "resources": [
+    "batches",
+    "program copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Channel-Moment-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Channel-Moment-Cost/blob/12e8f45879823b6894cfd161386e7fa6b68828d9/README.md",
+  "aliases": [
+    "channel moments",
+    "Choi state samples",
+    "device drift"
+  ],
+  "scope": {
+    "text": "Each batch contains normalized Choi states of one draw. Different batches are independent. The target observable is bounded.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Moment-Cost/blob/12e8f45879823b6894cfd161386e7fa6b68828d9/README.md#L3-L35"
+  },
+  "result": {
+    "text": "With N calibration states per draw, a bounded number of batches suffices through order √N uses at fixed accuracy. At N uses the worst cost lies between order 2ᴺ and order (N+1)2ᴺ. Above N uses the target can be unidentifiable.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Moment-Cost/blob/12e8f45879823b6894cfd161386e7fa6b68828d9/README.md#L3-L35"
+  },
+  "open_question": {
+    "text": "What polynomial factor multiplies the exponential sample cost at N parallel uses?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Moment-Cost/blob/12e8f45879823b6894cfd161386e7fa6b68828d9/README.md#L7-L33"
+  },
+  "summary": {
+    "question": "How many batches predict an observable after many parallel uses of a fluctuating qubit channel?",
+    "answer": "With N calibration states per draw, a bounded number of batches suffices through order √N uses at fixed accuracy. At N uses the worst cost lies between order 2ᴺ and order (N+1)2ᴺ. Above N uses the target can be unidentifiable.",
+    "limits": "Each batch contains normalized Choi states of one draw. Different batches are independent. The target observable is bounded.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Moment-Cost/blob/12e8f45879823b6894cfd161386e7fa6b68828d9/README.md#L3-L35"
+  }
+}

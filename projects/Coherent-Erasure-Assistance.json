@@ -1,0 +1,63 @@
+{
+  "id": "Coherent-Erasure-Assistance",
+  "title": "Coherent erasure assistance",
+  "repository": "https://github.com/GoGoKo699/Coherent-Erasure-Assistance",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Quantum transmission with a recorded loss pattern",
+  "methods": [
+    "coherent syndrome recovery",
+    "teleportation"
+  ],
+  "platforms": [
+    "flagged qubit losses"
+  ],
+  "resources": [
+    "helper bits",
+    "logged positions"
+  ],
+  "release": "https://github.com/GoGoKo699/Coherent-Erasure-Assistance/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Coherent-Erasure-Assistance/blob/43dbe3b30691967f564618b2a8c57f84118cb580/README.md",
+  "aliases": [
+    "coherent erasure flags",
+    "environment-assisted erasure",
+    "Fano line helper",
+    "loss records"
+  ],
+  "scope": {
+    "text": "The receiver sees surviving qubits. A helper can jointly measure lost outputs and send a limited classical report. A permanent record may reveal some or all of the erasure mask.",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Erasure-Assistance/blob/43dbe3b30691967f564618b2a8c57f84118cb580/README.md#L3-L23"
+  },
+  "result": {
+    "text": "At 75% loss and half a report bit per qubit, logging just the loss count in each pair allows 2/5 logical qubit per input. Logging every lost position allows 1/4.",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Erasure-Assistance/blob/43dbe3b30691967f564618b2a8c57f84118cb580/README.md#L3-L13"
+  },
+  "open_question": {
+    "text": "What is the unrestricted transmission rate for independent Fano lines with one helper bit per block in aggregate?",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Erasure-Assistance/blob/43dbe3b30691967f564618b2a8c57f84118cb580/science/fano.md#L9-L17"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Correlated-Erasure-Capacity.json",
+      "text": "Uses the projective-line construction to extract Bell pairs while recovering Steane blocks, then teleports missing inputs from a separate block.",
+      "evidence": "https://github.com/GoGoKo699/Coherent-Erasure-Assistance/blob/43dbe3b30691967f564618b2a8c57f84118cb580/README.md#L27-L29"
+    }
+  ],
+  "referenced_by": [
+    "projects/Correlated-Erasure-Capacity.json"
+  ],
+  "sisters": "sisters/projective-line-erasure-recovery.json",
+  "joint_result": {
+    "text": "Uses Bell pairs left by coherent Steane recovery to transmit 14 logical qubits exactly on eight seven-qubit blocks with eight report bits.",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Erasure-Assistance/blob/43dbe3b30691967f564618b2a8c57f84118cb580/README.md#L27-L29"
+  },
+  "summary": {
+    "question": "How does permanently recording the loss positions change quantum capacity with a helper?",
+    "answer": "At 75% loss and half a report bit per input, recording counts per pair preserves capacity 2/5. A record of every missing position reduces it to 1/4.",
+    "limits": "Independent losses, joint measurement by the helper and no preshared entanglement. The receiver already knows which slots are empty.",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Erasure-Assistance/blob/43dbe3b30691967f564618b2a8c57f84118cb580/README.md#L3-L23"
+  }
+}

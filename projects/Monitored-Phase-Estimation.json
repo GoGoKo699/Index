@@ -1,0 +1,46 @@
+{
+  "id": "Monitored-Phase-Estimation",
+  "title": "How much must a phase monitor report?",
+  "repository": "https://github.com/GoGoKo699/Monitored-Phase-Estimation",
+  "subjects": [
+    "sensing",
+    "communication"
+  ],
+  "focus": "Global angle estimation with a bounded monitor",
+  "methods": [
+    "frequency windows",
+    "parity checks"
+  ],
+  "platforms": [
+    "dephased qubit array"
+  ],
+  "resources": [
+    "environment messages",
+    "phase exposures"
+  ],
+  "release": "https://github.com/GoGoKo699/Monitored-Phase-Estimation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Monitored-Phase-Estimation/blob/9a127b2ada9e2877d4d546149c839c570d0bb108/README.md",
+  "aliases": [
+    "environment monitoring",
+    "global phase estimation",
+    "quantum metrology"
+  ],
+  "scope": {
+    "text": "Each probe experiences the phase once and flips independently at the same known probability. Every run counts. The resource is the message alphabet.",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Phase-Estimation/blob/9a127b2ada9e2877d4d546149c839c570d0bb108/README.md#L3-L24"
+  },
+  "result": {
+    "text": "A joint measurement of the environments needs order √n possible messages. Fixed binary parities of observed flips need order √(n log n).",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Phase-Estimation/blob/9a127b2ada9e2877d4d546149c839c570d0bb108/README.md#L3-L24"
+  },
+  "open_question": {
+    "text": "Can nonlinear processing of measured flip flags match the message cost of a joint environment measurement?",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Phase-Estimation/blob/9a127b2ada9e2877d4d546149c839c570d0bb108/README.md#L22-L24"
+  },
+  "summary": {
+    "question": "How large a report restores inverse-square angular risk on a full circle?",
+    "answer": "A joint measurement of the environments needs order √n possible messages. Fixed binary parities of observed flips need order √(n log n).",
+    "limits": "Each probe experiences the phase once and flips independently at the same known probability. Every run counts. The resource is the message alphabet.",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Phase-Estimation/blob/9a127b2ada9e2877d4d546149c839c570d0bb108/README.md#L3-L24"
+  }
+}

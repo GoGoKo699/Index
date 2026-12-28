@@ -1,0 +1,43 @@
+{
+  "id": "Lindblad-Probe-Complexity",
+  "title": "Lindblad probe complexity",
+  "repository": "https://github.com/GoGoKo699/Lindblad-Probe-Complexity",
+  "subjects": [
+    "learning",
+    "dynamics"
+  ],
+  "focus": "Identifying a generator with limited preparations",
+  "methods": [
+    "Gaussian frames",
+    "rank-limited mixtures"
+  ],
+  "platforms": [
+    "open quantum system and reference"
+  ],
+  "resources": [
+    "distinct preparations",
+    "input rank",
+    "reference dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Lindblad-Probe-Complexity/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Lindblad-Probe-Complexity/blob/cc808a18e7e309b89bd74273bab9e5221a0af4cd/README.md",
+  "aliases": [
+    "generator tomography",
+    "initial slopes",
+    "Lindblad identification"
+  ],
+  "scope": {
+    "text": "The preparations are fixed in advance. The count concerns distinct inputs with exact output access. Repetitions and tomography costs are separate.",
+    "evidence": "https://github.com/GoGoKo699/Lindblad-Probe-Complexity/blob/cc808a18e7e309b89bd74273bab9e5221a0af4cd/README.md#L3-L31"
+  },
+  "result": {
+    "text": "Even with complete time traces the probe count scales as the largest of 1, d/(as) and d min(r,d)/a², as for initial slopes. Here d and a are system and reference dimensions, s bounds input rank and r bounds the number of noise operators.",
+    "evidence": "https://github.com/GoGoKo699/Lindblad-Probe-Complexity/blob/cc808a18e7e309b89bd74273bab9e5221a0af4cd/README.md#L3-L31"
+  },
+  "summary": {
+    "question": "Can full time traces replace distinct initial probes in identifying Lindblad generators?",
+    "answer": "Even with complete time traces the probe count scales as the largest of 1, d/(as) and d min(r,d)/a², as for initial slopes. Here d and a are system and reference dimensions, s bounds input rank and r bounds the number of noise operators.",
+    "limits": "The preparations are fixed in advance. The count concerns distinct inputs with exact output access. Repetitions and tomography costs are separate.",
+    "evidence": "https://github.com/GoGoKo699/Lindblad-Probe-Complexity/blob/cc808a18e7e309b89bd74273bab9e5221a0af4cd/README.md#L3-L31"
+  }
+}

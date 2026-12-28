@@ -7,9 +7,17 @@
     "text": "What is the best dimension-uniform lower bound on the full diamond distance from the ring channel to exactly degradable channels on the same spaces?",
     "evidence": "https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/README.md#L51-L51"
   },
+  "projects/Coherent-Erasure-Assistance.json": {
+    "text": "What is the unrestricted transmission rate for independent Fano lines with one helper bit per block in aggregate?",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Erasure-Assistance/blob/43dbe3b30691967f564618b2a8c57f84118cb580/science/fano.md#L9-L17"
+  },
   "projects/Collective-Input-Blind-Extraction.json": {
     "text": "What is the exact regularized success base for the ternary example of collective input-blind extraction?",
     "evidence": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction/blob/52c67f36620656e1874d0c88e9be3cbadbda59a9/README.md#L61-L63"
+  },
+  "projects/Correlated-Erasure-Capacity.json": {
+    "text": "Can a general code exceed 7/4 logical qubits per block with independently delivered Fano lines and one classical report bit per block?",
+    "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/7634fce7b7d41386bb070af4cee099f6d575c454/science/fano-assistance.md#L5-L17"
   },
   "projects/Cyclic-Order-Capacity-Limits.json": {
     "text": "What is the unassisted quantum capacity of the complete uniform-controller channel above its antidegradability boundary?",
@@ -51,6 +59,10 @@
     "text": "When a pairing persists across repeated deliveries, what distillation gain is possible with general interactive assistance under the same total message budget?",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md#L40-L51"
   },
+  "projects/Entanglement-Survival-Threshold.json": {
+    "text": "How many qubits suffice for recovery with probability bounded away from zero near the depolarizing threshold?",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/68e58fca1ed2c34afeeb9e0b9cb85cbf4c51ac8a/README.md#L14-L32"
+  },
   "projects/Exact-Heralded-Loss-Capacity.json": {
     "text": "Is the achievable Gaussian term optimal for exact heralded loss coding with independent channel uses and every trial counted?",
     "evidence": "https://github.com/GoGoKo699/Exact-Heralded-Loss-Capacity/blob/bee26836bc7a65f27e90f8d6fe2cf91ed95e2543/README.md#L46-L48"
@@ -66,6 +78,10 @@
   "projects/Mixed-Bath-Feedback-Recovery.json": {
     "text": "For the qubit partial-SWAP collision with hidden report replacement, what is the optimum entanglement fidelity attainable with separable effects on the bath and purifier?",
     "evidence": "https://github.com/GoGoKo699/Mixed-Bath-Feedback-Recovery/blob/f41281b0f8e25fe1c307d37701a36d2343113c2b/README.md#L88-L99"
+  },
+  "projects/Monitored-Phase-Estimation.json": {
+    "text": "Can nonlinear processing of measured flip flags match the message cost of a joint environment measurement?",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Phase-Estimation/blob/9a127b2ada9e2877d4d546149c839c570d0bb108/README.md#L22-L24"
   },
   "projects/Noisy-Environment-Feedback.json": {
     "text": "What is the exact optimum with a separable detector in the biased four-error partial-SWAP example with hidden replacement?",
@@ -83,6 +99,10 @@
     "text": "How does the optimal ordinary-channel query count for coherent Liouville evolution of an unknown unital channel depend jointly on dimension, time and diamond error?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization/blob/3d31c13979eb52055afa052f1f8c0f70c9077e71/README.md#L23-L29"
   },
+  "projects/Quantum-Channel-Moment-Cost.json": {
+    "text": "What polynomial factor multiplies the exponential sample cost at N parallel uses?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Moment-Cost/blob/12e8f45879823b6894cfd161386e7fa6b68828d9/README.md#L7-L33"
+  },
   "projects/Quantum-Compression-Fluctuations.json": {
     "text": "What is the exact optimal block success probability at a fixed positive offset on the cube-root scale?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Compression-Fluctuations/blob/a633d1e2ae4845ea13f36c1cdc841809fc21df31/README.md#L11-L19"
@@ -94,6 +114,10 @@
   "projects/Quantum-Detuning-Coding.json": {
     "text": "For affine Gaussian detuning of scale a n^(−3/2), what is the asymptotic dimension relative to the middle-weight dimension at fidelities above Λ(a)?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L34-L34"
+  },
+  "projects/Quantum-Environment-Reconstruction.json": {
+    "text": "What is the best coefficient valid at all noise strengths for recovering the environment from the channel output?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Environment-Reconstruction/blob/2ec0dc04b72d9e1e56462da976c9d8f0d5405cb6/README.md#L9-L14"
   },
   "projects/Quantum-Erasure-Converse.json": {
     "text": "Can general encoders beat the 0.308538 limiting benchmark by a constant for even k logical qubits, k² carriers and survival 1/2+1/(4k)?",
@@ -132,8 +156,8 @@
     "evidence": "https://github.com/GoGoKo699/Quantum-Multicopy-Teleportation/blob/873718a2d4d01aba1af6f952b7d9110b142bd686/README.md#L75-L77"
   },
   "projects/Quantum-Phase-Drift-Capacity.json": {
-    "text": "How large a block of carriers is needed to estimate phase-drift redundancy 1 − Q to prescribed relative accuracy for stationary independent increments?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md#L13-L19"
+    "text": "How many carriers are needed to estimate phase-drift redundancy to prescribed relative accuracy for stationary independent increments?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L13-L19"
   },
   "projects/Quantum-Phase-Reference-Routing.json": {
     "text": "For two distinct same-color terminals on random simple four-regular bipartite graphs, does the optimal Bell extraction probability stay bounded away from zero?",

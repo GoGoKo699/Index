@@ -7,6 +7,14 @@
     "text": "For one oscillator subjected to an unobserved random phase, what is the optimal register fidelity for an arbitrary multimodal phase density?",
     "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md#L113-L117"
   },
+  "projects/Coherent-Erasure-Assistance.json": {
+    "text": "What is the unrestricted transmission rate for independent Fano lines with one helper bit per block in aggregate?",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Erasure-Assistance/blob/43dbe3b30691967f564618b2a8c57f84118cb580/science/fano.md#L9-L17"
+  },
+  "projects/Correlated-Erasure-Capacity.json": {
+    "text": "Can a general code exceed 7/4 logical qubits per block with independently delivered Fano lines and one classical report bit per block?",
+    "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/7634fce7b7d41386bb070af4cee099f6d575c454/science/fano-assistance.md#L5-L17"
+  },
   "projects/Delayed-Entanglement-Routing.json": {
     "text": "For six equally likely matching requests, one early bit and one retained qubit, what is the maximum mean whole-product squared fidelity with arbitrary late measurements and individual local unitary corrections?",
     "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L59-L71"
@@ -22,6 +30,10 @@
   "projects/Entanglement-Matching-Metadata.json": {
     "text": "When a pairing persists across repeated deliveries, what distillation gain is possible with general interactive assistance under the same total message budget?",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md#L40-L51"
+  },
+  "projects/Entanglement-Survival-Threshold.json": {
+    "text": "How many qubits suffice for recovery with probability bounded away from zero near the depolarizing threshold?",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/68e58fca1ed2c34afeeb9e0b9cb85cbf4c51ac8a/README.md#L14-L32"
   },
   "projects/Error-Transparent-Locality.json": {
     "text": "Can a code of distance d attain native interaction order d + t for error transparency through t faults when t exceeds one?",
@@ -116,8 +128,8 @@
     "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md#L88-L90"
   },
   "projects/Quantum-Predictive-Work-Hierarchy.json": {
-    "text": "For noncommuting signals with a randomly switching, temporally correlated source bit, how large is the gain in optimal mean work from doubling coherent memory dimension?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L5-L21"
+    "text": "How much does doubling coherent memory dimension raise optimal mean work for noncommuting signals from a randomly switching, temporally correlated source bit?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/0d92c06bf16bcc88acedd13a377eee5a634c1cde/README.md#L5-L21"
   },
   "projects/Quantum-Purification-Memory.json": {
     "text": "For the three-level example with populations 0.6, 0.3 and 0.1, what are the exact streaming coefficients with one or two levels at every cut?",
@@ -152,8 +164,8 @@
     "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md#L43-L43"
   },
   "projects/Schur-Sampling-Memory.json": {
-    "text": "How many coherent levels are necessary and sufficient for site-by-site Schur sampling at a growing intermediate tolerance?",
-    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L26-L32"
+    "text": "How many coherent levels does site-by-site Schur sampling need for arbitrary joint inputs at growing intermediate tolerance?",
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L33-L40"
   },
   "projects/Shuffled-Qubit-Purity-Threshold.json": {
     "text": "What is the exact positive distillation rate above the clean-qubit threshold with phase-flip probability 1/8 and unflagged replacement probability 1/5?",

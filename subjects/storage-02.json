@@ -1,4 +1,9 @@
 {
+  "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",
+  "projects/Inhomogeneous-Collective-Memory.json": "Passive common-field storage with class-wise rotations and endpoint recovery",
+  "projects/Lattice-Logical-Decoding.json": "Lattice Logical Decoding",
+  "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory",
+  "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
   "projects/Locally-Thermal-Memory.json": "Information hidden from local tests",
   "projects/Logical-Error-Calibration-Threshold.json": "Logical error estimation",
   "projects/Loss-Limited-Dark-Memory.json": "What finite-local-loss capacity penalty survives restricting storage to common collective dark inputs?",
@@ -15,6 +20,7 @@
   "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
   "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
+  "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
   "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates",
   "projects/Quantum-Burst-Erasure-Exponents.json": "Geometry-dependent modular codes for correlated spatial erasures",
   "projects/Quantum-Chirality-Receiver.json": "Staged chirality discrimination with only first-gap quantum memory",
@@ -24,11 +30,5 @@
   "projects/Quantum-Delayed-Syndrome-Decoder.json": "Streaming quantum flags across delayed syndrome",
   "projects/Quantum-Deletion-Capacity.json": "Quantum communication through deletions with limited shared entanglement",
   "projects/Quantum-Detuning-Coding.json": "Quantum coding against polynomial phase drift",
-  "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss",
-  "projects/Quantum-Echo-Memory-Cost.json": "Memory and confidence for detecting intermittent inverse pairs",
-  "projects/Quantum-Erasure-Budget-Metrology.json": "Compatibility of local sensitivity and global phase estimation after erasure",
-  "projects/Quantum-Erasure-Converse.json": "Finite-block erasure coding",
-  "projects/Quantum-Erasure-Crossover.json": "Erasure at the cloning boundary",
-  "projects/Quantum-Erasure-Flag-Compression.json": "Quantum flags for exact correlated-erasure recovery",
-  "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure"
+  "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss"
 }

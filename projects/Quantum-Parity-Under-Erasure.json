@@ -7,7 +7,7 @@
     "learning",
     "storage"
   ],
-  "focus": "Shallow parity readout with imperfect erasure records",
+  "focus": "Parity readout with noisy erasure records and limited quantum memory",
   "methods": [
     "backward light-cone cover",
     "CNOT parity sweeps",

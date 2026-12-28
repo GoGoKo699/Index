@@ -1,6 +1,6 @@
 {
   "projects/Ancilla-Free-Damping-Localization.json": "Locating a damping fault with fractional protected memory",
-  "projects/Asynchronous-Photon-Storage.json": "Passive photon capture",
+  "projects/Asynchronous-Photon-Storage.json": "Passive photon capture with unknown path delays",
   "projects/Autonomous-Entanglement-Noise-Floor.json": "Autonomous stabilization under a jump-locality budget",
   "projects/Autonomous-Markovian-Noise.json": "How much encoded memory, interaction strength and bath spectrum does a closed autonomous finite environment need to imitate dephasing under interventions?",
   "projects/Ballistic-Density-Monitoring.json": "Local density monitoring with a sharp ballistic covariance threshold",
@@ -11,6 +11,7 @@
   "projects/Bosonic-Loss-Timing-Correction.json": "Error correction for unobserved loss times in a Kerr memory",
   "projects/Boundary-Memory-Erasure.json": "Reservoir control of protected-memory erasure",
   "projects/Calibration-Free-Entanglement-Wire.json": "Bell localization through a wire with uncalibrated bond angles",
+  "projects/Catalytic-Engine-Work.json": "Work near a shared efficiency ceiling",
   "projects/Catalytic-Quantum-Routing.json": "Local quantum-data routing with returned helpers",
   "projects/Catalytic-Work-Depth.json": "Exact depth and returned-memory tradeoff in catalytic work extraction",
   "projects/Causal-Threshold-Backaction.json": "Causal measurement backaction",
@@ -19,7 +20,7 @@
   "projects/Clifford-Gradient-Alignment.json": "Choosing a Clifford preconditioner",
   "projects/Coherent-Syndrome-Calibration.json": "Coherent-error calibration through a code's native syndrome",
   "projects/Collective-Emission-Interface-Limits.json": "Collective-emission quantum interfaces",
-  "projects/Collective-Fluctuation-Work.json": "Symmetric work near population ties and the uniform state",
+  "projects/Collective-Fluctuation-Work.json": "Work under symmetry constraints and the role of purity",
   "projects/Collective-Homodyne-Metrology.json": "Frequency sensing with one collective homodyne current",
   "projects/Collective-Photon-Fidelity.json": "Single-mode photon-state preparation",
   "projects/Collective-Quantum-Programming.json": "Reflection programming from clean and contaminated specimens",
@@ -29,6 +30,5 @@
   "projects/Delayed-Erasure-Feedback.json": "Classical message transmission over delayed-feedback erasures",
   "projects/Dephasing-Control-Geometry.json": "Optimal population transfer under dephasing",
   "projects/Directional-Quantum-Relay-Limits.json": "Passive directional relay transfer frontier",
-  "projects/Dispersive-Readout-Reset-Frontier.json": "Optimal dispersive readout pulse under a terminal reset cap",
-  "projects/Dissipative-Gate-Return-Cost.json": "Dissipative gate action and approximate qubit-controller return"
+  "projects/Dispersive-Readout-Reset-Frontier.json": "Optimal dispersive readout pulse under a terminal reset cap"
 }

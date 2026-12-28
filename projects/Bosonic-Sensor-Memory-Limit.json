@@ -1,0 +1,42 @@
+{
+  "id": "Bosonic-Sensor-Memory-Limit",
+  "title": "How much can a force sensor remember?",
+  "repository": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit",
+  "subjects": [
+    "sensing",
+    "storage"
+  ],
+  "focus": "Encoding data in a force sensor",
+  "methods": [
+    "angular separation",
+    "modular displacement readout"
+  ],
+  "platforms": [
+    "one lossy oscillator"
+  ],
+  "resources": [
+    "logical dimension",
+    "mean photon count"
+  ],
+  "release": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/a8987b4a3c0f178866097aa311ad7137dd41807c/README.md",
+  "aliases": [
+    "force sensing",
+    "oscillator displacement",
+    "quantum error correction"
+  ],
+  "scope": {
+    "text": "The vacuum loss fraction is c/N for fixed positive c. The displacement follows loss and no separate memory survives the exposure.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/a8987b4a3c0f178866097aa311ad7137dd41807c/README.md#L3-L23"
+  },
+  "result": {
+    "text": "With mean photon budget N, reliable memory is possible precisely for a number of levels growing more slowly than √N. The sensor can attain its leading displacement precision at the same time.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/a8987b4a3c0f178866097aa311ad7137dd41807c/README.md#L3-L23"
+  },
+  "summary": {
+    "question": "How much data can a single lossy oscillator keep while sensing a displacement at optimal leading precision?",
+    "answer": "With mean photon budget N, reliable memory is possible precisely for a number of levels growing more slowly than √N. The sensor can attain its leading displacement precision at the same time.",
+    "limits": "The vacuum loss fraction is c/N for fixed positive c. The displacement follows loss and no separate memory survives the exposure.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/a8987b4a3c0f178866097aa311ad7137dd41807c/README.md#L3-L23"
+  }
+}

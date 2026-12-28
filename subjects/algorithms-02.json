@@ -1,7 +1,7 @@
 {
   "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
   "projects/Hopf-ansatz.json": "Geometric state-preparation ansatz",
-  "projects/Hopf-Coherent-Updates.json": "Objective calls, initialization and storage for one Hopf update",
+  "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",
   "projects/Hopf-Frame-Compilation.json": "Compilation of prescribed differential frames",
   "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records",
   "projects/Imaginary-Time-Filter-Locality.json": "Success and conditional accuracy of local imaginary-time filters",
@@ -15,6 +15,7 @@
   "projects/Non-Clifford-Work-Extraction.json": "Reversible majority and T cost of parity-to-work conversion",
   "projects/Objective-Revision-Memory.json": "Summary memory for delayed archive queries",
   "projects/Odd-Cycle-Trotter-Processing.json": "Exact native pulse count for processed second-order simulation",
+  "projects/One-Qubit-Spectrum-Sampling.json": "Streaming spectrum counts and total spin",
   "projects/Online-Quantum-Readout.json": "Online observable estimation",
   "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number",
   "projects/Pauli-Learning-Memory-Thresholds.json": "Memory thresholds for Pauli-channel learning",
@@ -27,8 +28,7 @@
   "projects/Quantum-Adaptivity-Frontier.json": "How do receiver dimension and simulation precision jointly bound the communication saved by message-adaptive quantum measurement?",
   "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
+  "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
   "projects/Quantum-Bernoulli-Stopping-Cost.json": "Stopping costs of fractional-power Bernoulli factories",
-  "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel",
-  "projects/Quantum-Classification-Rank-Limits.json": "Classification from clean and contaminated flat-rank quantum training",
-  "projects/Quantum-Coherent-Collisions.json": "Copy-based nonlinear state transformation"
+  "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel"
 }

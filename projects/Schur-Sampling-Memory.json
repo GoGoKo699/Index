@@ -6,7 +6,7 @@
     "algorithms",
     "storage"
   ],
-  "focus": "Memory for approximate Schur labels",
+  "focus": "Memory for Schur labels on arbitrary and identical inputs",
   "methods": [
     "frame filtering"
   ],
@@ -17,39 +17,54 @@
     "coherent dimension",
     "tolerance"
   ],
-  "release": "https://github.com/GoGoKo699/Schur-Sampling-Memory/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md",
+  "release": "https://github.com/GoGoKo699/Schur-Sampling-Memory/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md",
   "aliases": [
+    "quantum memory dimension",
+    "streaming Schur sampling",
+    "symmetry labels",
     "total spin"
   ],
   "scope": {
-    "text": "For n qubits arriving in two balanced batches, total-spin tolerance w reduces required coherent levels to order n/(w+1)² with a floor of one.",
-    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L3-L7"
+    "text": "For arbitrary qubits arriving in two balanced batches, a tolerance w reduces the required number of coherent levels to order n/(w+1)² with a floor of one.",
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L3-L7"
+  },
+  "result": {
+    "text": "For consumed identical independent qubits, vanishing uniform total variation error requires the memory dimension to tend to infinity. Arbitrarily slow growth suffices.",
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L9-L15"
   },
   "open_question": {
-    "text": "How many coherent levels are necessary and sufficient for site-by-site Schur sampling at a growing intermediate tolerance?",
-    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L26-L32"
+    "text": "How many coherent levels does site-by-site Schur sampling need for arbitrary joint inputs at growing intermediate tolerance?",
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L33-L40"
   },
   "references": [
     {
-      "kind": "cites",
+      "kind": "uses_method",
       "project": "projects/Gentle-Spectrum-Estimation.json",
-      "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L11-L11"
+      "text": "Uses the collective benchmark and coherent pointer to assess how closely a detector with bounded memory can preserve the returned sample.",
+      "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L17-L21"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/One-Qubit-Spectrum-Sampling.json",
+      "text": "Combines the fixed-dimension obstruction with a sampler using one-qubit counts and growing spin blocks in different spectral regimes.",
+      "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L11-L15"
     }
   ],
   "referenced_by": [
-    "projects/Gentle-Spectrum-Estimation.json"
+    "projects/Gentle-Spectrum-Estimation.json",
+    "projects/One-Qubit-Spectrum-Sampling.json"
   ],
   "sisters": "sisters/causal-spectrum-memory.json",
   "joint_result": {
-    "text": "Shows why a fixed memory falls short of the collective optimum and constructs a ten-level detector with fidelity above 0.197283 at scaled risk 33/32 + o(1).",
-    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L9-L13"
+    "text": "Proves a strict gap for every fixed dimension in a total-spin test. For returned samples a ten-level detector preserves fidelity above 0.197283 at scaled risk 33/32 + o(1).",
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L9-L21"
   },
   "summary": {
     "question": "How much coherent memory does total-spin measurement across two batches need?",
     "answer": "Exact measurement needs levels linear in qubit count. Classical storage suffices if tolerated error is a sufficiently large multiple of the square root of that count.",
     "limits": "The batches are nearly equal and may be entangled. Only coherent dimension between arrivals counts, and classical records are unlimited.",
-    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L3-L7"
   },
   "routes": [
     "routes/quantum-memory-lower-bounds.json"

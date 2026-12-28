@@ -27,6 +27,10 @@
     "text": "At fixed nonzero neighbor overlap, what is the optimal shot cost of reading the cycle phase with general non-flat passive networks acting separately on each photon batch?",
     "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/d116cd207feccf818ebc79ae6ba23f77a0032a33/README.md#L28-L28"
   },
+  "projects/Quantum-Channel-Moment-Cost.json": {
+    "text": "What polynomial factor multiplies the exponential sample cost at N parallel uses?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Moment-Cost/blob/12e8f45879823b6894cfd161386e7fa6b68828d9/README.md#L7-L33"
+  },
   "projects/Quantum-Context-Reuse.json": {
     "text": "For the learned cubic query, how many classical bits suffice and are necessary at intermediate answer counts with mean conditional total variation at most 1/64 on the whole batch?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/ee530c461b70e0aad6cda84280b1d151f9809a7d/README.md#L15-L17"
@@ -54,6 +58,10 @@
   "projects/Quantum-Fluid-Flux-Readout.json": {
     "text": "Can measurements on separate copies achieve the collective copy complexity throughout the high-precision regime for instantaneous flux estimation?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Fluid-Flux-Readout/blob/6fbca1b70a7c820d4fc409ffcb1eeb24caab1f5a/README.md#L23-L31"
+  },
+  "projects/Quantum-Heat-Current-Reconstruction.json": {
+    "text": "Can two thermal generators with three equal exit rates and one exceptional exit share the sampled channel and all count laws yet have different hot currents?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/science/triple.md#L172-L186"
   },
   "projects/Quantum-Heavy-Tail-Debiasing.json": {
     "text": "Is there a matching quantum query lower bound for convex stochastic optimization under the heavy-tail sampling assumptions?",
@@ -87,9 +95,13 @@
     "text": "What is the exact leading constant in the required initial purity for weight-one Pauli detection at retained coefficient 1/2 without resets?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/blob/f814f1e2df0b8e4a83df3b97bc1b50a0e1cd89b1/README.md#L40-L57"
   },
+  "projects/Quantum-Phase-Noise-Readout.json": {
+    "text": "What success probability can a receiver achieve by buffering qubits and measuring them individually after later arrivals?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L13-L17"
+  },
   "projects/Quantum-Predictive-Work-Hierarchy.json": {
-    "text": "For noncommuting signals with a randomly switching, temporally correlated source bit, how large is the gain in optimal mean work from doubling coherent memory dimension?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/8657208e729a3c46d73066f60d55e36a39032979/README.md#L5-L21"
+    "text": "How much does doubling coherent memory dimension raise optimal mean work for noncommuting signals from a randomly switching, temporally correlated source bit?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/0d92c06bf16bcc88acedd13a377eee5a634c1cde/README.md#L5-L21"
   },
   "projects/Quantum-Purification-Memory.json": {
     "text": "For the three-level example with populations 0.6, 0.3 and 0.1, what are the exact streaming coefficients with one or two levels at every cut?",
@@ -114,6 +126,10 @@
   "projects/Quantum-Superresolution-Memory.json": {
     "text": "In the 4-to-1 telescope experiment, what is the exact limiting success probability with only classical information retained between the two exposure halves?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Superresolution-Memory/blob/86bb6b5ff003d04b2659218c6d0e7f0fd32edbca/README.md#L9-L19"
+  },
+  "projects/Quantum-Tracking-Latency.json": {
+    "text": "What is the exact optimal error per rare flip when a one-tick delay is allowed but only classical memory survives?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/a1766c948969fec79309fbae47894bbdfbefa0f8/README.md#L7-L13"
   },
   "projects/Quantum-Trajectory-Cloning-Cost.json": {
     "text": "Can a linear versus square-root copy separation be proved for reproducing two conditional trajectory outputs when the assignment of probabilities to labels is hidden versus known?",

@@ -7,7 +7,7 @@
     "communication",
     "control"
   ],
-  "focus": "Passive photon capture",
+  "focus": "Passive photon capture with unknown path delays",
   "methods": [
     "Passive photon capture",
     "spectral allocation"

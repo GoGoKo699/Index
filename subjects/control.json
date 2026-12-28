@@ -3,36 +3,36 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Dissipative-Gate-Return-Cost",
+      "last": "Dispersive-Readout-Reset-Frontier",
       "file": "subjects/control-01.json"
     },
     {
-      "first": "Dissipative-Locality-Accuracy",
-      "last": "Imaginary-Time-Filter-Locality",
+      "first": "Dissipative-Gate-Return-Cost",
+      "last": "Hopf-QBP",
       "file": "subjects/control-02.json"
     },
     {
-      "first": "Interaction-Free-Discrimination-Rates",
-      "last": "QAOA-Disorder-Relaxation",
+      "first": "Hot-Quantum-Bus-Speed-Limit",
+      "last": "Photonic-Swapping-Fidelity",
       "file": "subjects/control-03.json"
     },
     {
-      "first": "Quantum-Backpropagation-Frames",
-      "last": "Quantum-Gate-Battery-Return",
+      "first": "Predictive-Erasure-Memory",
+      "last": "Quantum-First-Return-Search",
       "file": "subjects/control-04.json"
     },
     {
-      "first": "Quantum-Gauge-Reconstruction",
-      "last": "Quantum-Repeater-Cut-Law",
+      "first": "Quantum-Flux-Observability",
+      "last": "Quantum-Purification-Memory",
       "file": "subjects/control-05.json"
     },
     {
-      "first": "Quantum-Routing-Bandwidth",
-      "last": "Syndrome-Readout-Self-Calibration",
+      "first": "Quantum-Recurrence-Clock-Correlations",
+      "last": "Spectator-Leakage-Phase-Threshold",
       "file": "subjects/control-06.json"
     },
     {
-      "first": "Syndrome-Reversibility-Distance",
+      "first": "Spin-Gradient-Error-Correction",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/control-07.json"
     }

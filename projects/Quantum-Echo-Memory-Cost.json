@@ -48,5 +48,8 @@
     "answer": "For gate dimension d≥2 and retained dimension 1≤r≤d, the maximum acceptance gap is (dr−1)/(d(d+1)), except for a qubit with only classical storage. Comparing two Bell measurement labels gives the optimum 1/4 there.",
     "limits": "The receiver compares an inverse pair with two independent gates under hidden Haar draws. Classical records are free and every coherent system carried across the gap counts toward r.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L3-L19"
-  }
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ]
 }

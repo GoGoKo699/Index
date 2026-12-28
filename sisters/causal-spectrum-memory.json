@@ -1,21 +1,27 @@
 {
-  "topic": "Coherent memory for spectrum estimation with immediate return",
-  "shared": "Estimate the spectrum of identical qubits, returning the first batch before the second arrives. Evaluate the joint purification after the detector forgets its record.",
-  "boundary": "Every fixed number of coherent memory levels leaves a strict fidelity gap to the collective optimum. Arbitrarily slow growth in that number suffices. The resource is the memory between batches.",
+  "topic": "Coherent memory for consumed and returned spin samples",
+  "shared": "How much quantum memory must survive between arrivals to preserve spectral information from independent copies?",
+  "boundary": "A sampler may consume each qubit to reproduce the total-spin law. The fidelity experiment must instead return a first batch before the second arrives and preserve a purification.",
   "members": {
     "projects/Gentle-Spectrum-Estimation.json": "Uses one pointer across both batches. For larger eigenvalue between 0.6 and 0.8 and scaled risk at most 33/32 + o(1), classical records alone give limiting fidelity at most 0.145762.",
-    "projects/Schur-Sampling-Memory.json": "Shows why a fixed memory falls short of the collective optimum and constructs a ten-level detector with fidelity above 0.197283 at scaled risk 33/32 + o(1)."
+    "projects/One-Qubit-Spectrum-Sampling.json": "Constructs a sampler using growing spin blocks near equal eigenvalues and a one-qubit count sampler farther away. Any diverging coherent dimension suffices for consumed copies.",
+    "projects/Schur-Sampling-Memory.json": "Proves a strict gap for every fixed dimension in a total-spin test. For returned samples a ten-level detector preserves fidelity above 0.197283 at scaled risk 33/32 + o(1)."
   },
   "evidence": {
     "projects/Gentle-Spectrum-Estimation.json": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md#L7-L20",
-    "projects/Schur-Sampling-Memory.json": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md#L9-L13"
+    "projects/One-Qubit-Spectrum-Sampling.json": "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/blob/68e45bb332b57533a728fad08146ba5a46a105a6/README.md#L29-L35",
+    "projects/Schur-Sampling-Memory.json": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L9-L21"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md": [
       "projects/Schur-Sampling-Memory.json"
     ],
-    "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/README.md": [
-      "projects/Gentle-Spectrum-Estimation.json"
+    "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/blob/68e45bb332b57533a728fad08146ba5a46a105a6/README.md": [
+      "projects/Schur-Sampling-Memory.json"
+    ],
+    "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md": [
+      "projects/Gentle-Spectrum-Estimation.json",
+      "projects/One-Qubit-Spectrum-Sampling.json"
     ]
   },
   "comparison": "comparisons/causal-spectrum-memory.json"

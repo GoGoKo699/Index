@@ -1,0 +1,42 @@
+{
+  "id": "Quantum-Current-Speed-Limit",
+  "title": "Quantum Current Speed Limit",
+  "repository": "https://github.com/GoGoKo699/Quantum-Current-Speed-Limit",
+  "subjects": [
+    "dynamics",
+    "control"
+  ],
+  "focus": "Sustained current across a single bond",
+  "methods": [
+    "exponential tilting",
+    "mirror chains"
+  ],
+  "platforms": [
+    "hard-core particle chain"
+  ],
+  "resources": [
+    "exchange strength",
+    "transfer time"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Current-Speed-Limit/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Current-Speed-Limit/blob/e4f22dba756a32bbdc936405973a1a19e13d627d/README.md",
+  "aliases": [
+    "many body transport",
+    "particle current",
+    "quantum speed limit"
+  ],
+  "scope": {
+    "text": "The open chain begins full on the left and empty on the right. A nearest-neighbor particle and vacancy can exchange with amplitude at most J. The bound concerns the net transferred count.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Current-Speed-Limit/blob/e4f22dba756a32bbdc936405973a1a19e13d627d/README.md#L3-L47"
+  },
+  "result": {
+    "text": "The sharp sustained current is 2J/π. A mirror transfers q particles in time πq/(2J). Finishing a fixed fraction earlier makes the optimal success probability exponentially small in q².",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Current-Speed-Limit/blob/e4f22dba756a32bbdc936405973a1a19e13d627d/README.md#L3-L47"
+  },
+  "summary": {
+    "question": "How rapidly can a packed chain transport particles through a single bond?",
+    "answer": "The sharp sustained current is 2J/π. A mirror transfers q particles in time πq/(2J). Finishing a fixed fraction earlier makes the optimal success probability exponentially small in q².",
+    "limits": "The open chain begins full on the left and empty on the right. A nearest-neighbor particle and vacancy can exchange with amplitude at most J. The bound concerns the net transferred count.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Current-Speed-Limit/blob/e4f22dba756a32bbdc936405973a1a19e13d627d/README.md#L3-L47"
+  }
+}

@@ -13,7 +13,7 @@
     {
       "project": "projects/Quantum-Phase-Drift-Capacity.json",
       "use": "Bounds the Brownian environment entropy for an achievable communication rate. A separate bridge argument gives the converse.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/3860b81d41bcd3fba95311e9a54c26d10156a725/README.md#L82-L86"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L88-L92"
     },
     {
       "project": "projects/Laser-von-Neumann-Entropy.json",

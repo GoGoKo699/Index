@@ -1,17 +1,23 @@
 {
-  "topic": "Projective-line recovery and filtered erasure capacity",
-  "shared": "A projective-plane code with q a power of two retains a full line and chooses a surviving output site after the erasure flag.",
-  "boundary": "Installed couplers are a hardware budget. The capacity calculation filters incomplete and unsupported lines into flagged erasures.",
+  "topic": "Projective-line recovery with a decoder or a helper",
+  "shared": "How does access to erased sites change recovery when the surviving qubits lie on a projective line?",
+  "boundary": "One experiment restricts the couplers available on the surviving line. The other gives missing qubits to a helper and caps the classical report over independently drawn Fano lines.",
   "members": {
-    "projects/Correlated-Erasure-Capacity.json": "Derives the capacity of the filtered uniform-line channel as a function of installed couplers and independent retention within the selected line.",
+    "projects/Coherent-Erasure-Assistance.json": "Uses Bell pairs left by coherent Steane recovery to transmit 14 logical qubits exactly on eight seven-qubit blocks with eight report bits.",
+    "projects/Correlated-Erasure-Capacity.json": "Derives the unassisted capacity after filtering by installed couplers. With a helper, proves a 9/5 upper bound per Fano block and an exact 7/4 rate for CSS code spaces.",
     "projects/Quantum-Erasure-Recovery-Compiler.json": "Gives the optimal static design with (q² + q + 1)q/2 installed couplers to extract the qubit on any full line using q/2 CNOTs."
   },
   "evidence": {
-    "projects/Correlated-Erasure-Capacity.json": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/9cc985be46cdae755ef06df77a0c37b568a7bbc6/README.md#L78-L88",
+    "projects/Coherent-Erasure-Assistance.json": "https://github.com/GoGoKo699/Coherent-Erasure-Assistance/blob/43dbe3b30691967f564618b2a8c57f84118cb580/README.md#L27-L29",
+    "projects/Correlated-Erasure-Capacity.json": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/7634fce7b7d41386bb070af4cee099f6d575c454/README.md#L78-L92",
     "projects/Quantum-Erasure-Recovery-Compiler.json": "https://github.com/GoGoKo699/Quantum-Erasure-Recovery-Compiler/blob/f3085ffc6ace676b8bdbec51e4cacfa81ced061d/README.md#L23-L23"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/9cc985be46cdae755ef06df77a0c37b568a7bbc6/README.md": [
+    "https://github.com/GoGoKo699/Coherent-Erasure-Assistance/blob/43dbe3b30691967f564618b2a8c57f84118cb580/README.md": [
+      "projects/Correlated-Erasure-Capacity.json"
+    ],
+    "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/7634fce7b7d41386bb070af4cee099f6d575c454/README.md": [
+      "projects/Coherent-Erasure-Assistance.json",
       "projects/Quantum-Erasure-Recovery-Compiler.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Erasure-Recovery-Compiler/blob/f3085ffc6ace676b8bdbec51e4cacfa81ced061d/README.md": [

@@ -59,5 +59,8 @@
     "answer": "At 80% genuine heralds the optimal full-storage success is 69.12% for four and 77.44% for five. When n grows with nq² tending to zero, one retained qubit per node attains the leading success nq²/4.",
     "limits": "Each herald independently supplies a balanced single-excitation link with probability q or vacuum otherwise. The unknown uniform phase is shared across the block. Drifting phases pose a separate problem.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md#L3-L14"
-  }
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
 }

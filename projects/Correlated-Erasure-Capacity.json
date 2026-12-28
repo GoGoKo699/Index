@@ -6,7 +6,7 @@
     "communication",
     "storage"
   ],
-  "focus": "What quantum-capacity range is compatible with a fixed identical survival probability at every physical qubit when losses within a flagged block may correlate?",
+  "focus": "Capacity limits under restricted mask entropy and helper messages",
   "methods": [
     "entropy-inequalities",
     "optimal-transport",
@@ -21,30 +21,56 @@
     "survival-probability",
     "unassisted-quantum-capacity"
   ],
-  "release": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/9cc985be46cdae755ef06df77a0c37b568a7bbc6/README.md",
+  "release": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/7634fce7b7d41386bb070af4cee099f6d575c454/README.md",
   "aliases": [
-    "correlated loss"
+    "correlated loss",
+    "CSS erasure capacity",
+    "erasure mask entropy",
+    "Fano plane"
   ],
+  "scope": {
+    "text": "Each physical qubit has the same survival probability. The set of survivors is sampled independently per block from a known law and reported to the receiver.",
+    "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/7634fce7b7d41386bb070af4cee099f6d575c454/README.md#L3-L16"
+  },
+  "result": {
+    "text": "With a separate helper holding the complement of a uniform Fano line, one classical bit per block permits 7/4 logical qubits. This is exact for CSS code spaces. The unrestricted ceiling is 9/5.",
+    "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/7634fce7b7d41386bb070af4cee099f6d575c454/README.md#L90-L92"
+  },
+  "open_question": {
+    "text": "Can a general code exceed 7/4 logical qubits per block with independently delivered Fano lines and one classical report bit per block?",
+    "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/7634fce7b7d41386bb070af4cee099f6d575c454/science/fano-assistance.md#L5-L17"
+  },
   "references": [
     {
-      "kind": "cites",
+      "kind": "uses_method",
+      "project": "projects/Coherent-Erasure-Assistance.json",
+      "text": "Combines the helper message bound with the line geometry to bound collective transmission for independent Fano masks.",
+      "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/7634fce7b7d41386bb070af4cee099f6d575c454/README.md#L90-L92"
+    },
+    {
+      "kind": "uses_method",
       "project": "projects/Quantum-Erasure-Recovery-Compiler.json",
-      "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/9cc985be46cdae755ef06df77a0c37b568a7bbc6/README.md#L88-L88"
+      "text": "Relates a limit on installed couplers to the capacity of the channel that rejects unsupported lines.",
+      "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/7634fce7b7d41386bb070af4cee099f6d575c454/README.md#L78-L88"
     }
   ],
   "referenced_by": [
+    "projects/Coherent-Erasure-Assistance.json",
     "projects/Quantum-Erasure-Recovery-Compiler.json"
   ],
   "sisters": "sisters/projective-line-erasure-recovery.json",
   "joint_result": {
-    "text": "Derives the capacity of the filtered uniform-line channel as a function of installed couplers and independent retention within the selected line.",
-    "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/9cc985be46cdae755ef06df77a0c37b568a7bbc6/README.md#L78-L88"
+    "text": "Derives the unassisted capacity after filtering by installed couplers. With a helper, proves a 9/5 upper bound per Fano block and an exact 7/4 rate for CSS code spaces.",
+    "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/7634fce7b7d41386bb070af4cee099f6d575c454/README.md#L78-L92"
   },
   "summary": {
     "question": "How much randomness must a correlated erasure mask have to support quantum communication?",
     "answer": "At small survival α, the infimum mask entropy for positive capacity is L/2+1+O(αL) bits per block for L=log₂(1/α). A budget of 3L/4 asymptotically retains eight ninths of the best unrestricted rate α².",
     "limits": "Each site survives with the same probability. Input-independent masks are redrawn across blocks and visible to the receiver. The sender has no mask, feedback or preshared entanglement.",
-    "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/9cc985be46cdae755ef06df77a0c37b568a7bbc6/README.md#L3-L32"
-  }
+    "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/7634fce7b7d41386bb070af4cee099f6d575c454/README.md#L3-L32"
+  },
+  "map": [
+    "map/noise-diagnostics.json"
+  ]
 }

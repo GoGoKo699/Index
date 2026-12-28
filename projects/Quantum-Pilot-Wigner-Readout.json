@@ -1,0 +1,42 @@
+{
+  "id": "Quantum-Pilot-Wigner-Readout",
+  "title": "How much reference light reveals a negative Wigner value?",
+  "repository": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout",
+  "subjects": [
+    "learning",
+    "sensing"
+  ],
+  "focus": "Estimating optical parity through fluctuating loss",
+  "methods": [
+    "adjacent count differences",
+    "pilot factorial moments"
+  ],
+  "platforms": [
+    "photonic signal and reference"
+  ],
+  "resources": [
+    "pilot energy",
+    "shots"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/1cfe250e996376eda772a4d54319a24ec353d4e0/README.md",
+  "aliases": [
+    "optical pilot",
+    "parity measurement",
+    "Wigner negativity"
+  ],
+  "scope": {
+    "text": "A signal with at most one photon on average and its pilot share a fresh hidden transmission uniform on the unit interval.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/1cfe250e996376eda772a4d54319a24ec353d4e0/README.md#L3-L30"
+  },
+  "result": {
+    "text": "At parity error ε, general pilots need order 1/ε mean photons per shot. Classically chosen coherent pulses need order 1/ε². Separate photon counting achieves the rates.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/1cfe250e996376eda772a4d54319a24ec353d4e0/README.md#L3-L30"
+  },
+  "summary": {
+    "question": "How much reference light restores the usual inverse-square sample cost of estimating parity before loss?",
+    "answer": "At parity error ε, general pilots need order 1/ε mean photons per shot. Classically chosen coherent pulses need order 1/ε². Separate photon counting achieves the rates.",
+    "limits": "A signal with at most one photon on average and its pilot share a fresh hidden transmission uniform on the unit interval.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/1cfe250e996376eda772a4d54319a24ec353d4e0/README.md#L3-L30"
+  }
+}

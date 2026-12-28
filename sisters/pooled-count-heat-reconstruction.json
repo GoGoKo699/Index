@@ -1,0 +1,21 @@
+{
+  "topic": "Heat currents under pooled jump counting",
+  "shared": "Does pooling stationary counts of all energy-changing jumps distinguish thermal devices that share one sampled channel?",
+  "boundary": "The channel and counts are measured separately. The rates of silent diagonal dephasing are excluded from the counts. The general case of three equal exit rates and one distinct rate remains unresolved.",
+  "members": {
+    "projects/Quantum-Counting-Time-Arrow.json": "Shows that two adjacent windows suffice to compare four-state counters. One window suffices when the triple and singleton multiplicities are known.",
+    "projects/Quantum-Heat-Current-Reconstruction.json": "Separates the four-level collision by no-click probabilities 0.074616 and 0.076485 and establishes recovery across its calibration."
+  },
+  "evidence": {
+    "projects/Quantum-Counting-Time-Arrow.json": "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow/blob/fdc6b0196611eaf0f7d133d3013724d7f5dc9596/README.md#L33-L37",
+    "projects/Quantum-Heat-Current-Reconstruction.json": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/README.md#L22-L28"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow/blob/fdc6b0196611eaf0f7d133d3013724d7f5dc9596/README.md": [
+      "projects/Quantum-Heat-Current-Reconstruction.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/README.md": [
+      "projects/Quantum-Counting-Time-Arrow.json"
+    ]
+  }
+}
