@@ -7,11 +7,11 @@
     "projects/Thermal-Bath-Branching-Cost.json": "Compares optimized thermal log dimension of order 1/ε with the order 1/ε² required by independent spins."
   },
   "evidence": {
-    "projects/Noncommuting-Charge-Cooling.json": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md#L45-L58",
+    "projects/Noncommuting-Charge-Cooling.json": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/ad66bbe577f0d2072d6c02088af5936a4cb249a7/README.md#L56-L71",
     "projects/Thermal-Bath-Branching-Cost.json": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md#L44-L53"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md": [
+    "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/ad66bbe577f0d2072d6c02088af5936a4cb249a7/README.md": [
       "projects/Thermal-Bath-Branching-Cost.json"
     ],
     "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md": [

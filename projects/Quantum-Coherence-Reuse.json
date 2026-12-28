@@ -18,8 +18,8 @@
     "joint-product-return",
     "mean-energy"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/blob/be82b4eff9176ebd94f12721189d629b9aa9bfec/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/blob/9243c0a5794076870ca5c4789bfd9dcf4da8de70/README.md",
   "aliases": [
     "catalytic coherence",
     "coherent qubits",
@@ -27,13 +27,13 @@
     "product return"
   ],
   "scope": {
-    "text": "Preparing N coherent qubits with the phase reference returned in a joint product state up to half trace distance δ requires initial mean energy of order √(N/δ) for even N and δ at most 1/8.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/blob/be82b4eff9176ebd94f12721189d629b9aa9bfec/README.md#L3-L15"
+    "text": "Preparing N coherent qubits with the phase reference returned in a joint product state up to half trace distance δ requires initial mean energy of order √(N/δ) for even N and positive δ at most 1/8.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/blob/9243c0a5794076870ca5c4789bfd9dcf4da8de70/README.md#L3-L15"
   },
   "summary": {
-    "question": "How much energy must a reusable phase reference carry to prepare many coherent qubits?",
-    "answer": "Minimum initial mean energy in qubit-gap units scales as the square root of the output count divided by the square root of allowed error.",
-    "limits": "The same conserving processor acts on successive qubit pairs. Trace distance is measured on all outputs and the returned reference together.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/blob/be82b4eff9176ebd94f12721189d629b9aa9bfec/README.md#L3-L21"
+    "question": "How much initial energy does a phase reference need to supply exact coherent qubits and return unchanged on success?",
+    "answer": "For even N and success probability p strictly between zero and one, the minimum mean reference energy is Np divided by 2(1−p) in qubit gaps. Every feasible reference has unbounded energy support.",
+    "limits": "A global covariant instrument starts with one excitation per input pair. Failure may consume the reference. Allowing a small change in the reference on success permits a finite energy span.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Coherence-Reuse/blob/9243c0a5794076870ca5c4789bfd9dcf4da8de70/README.md#L3-L42"
   }
 }

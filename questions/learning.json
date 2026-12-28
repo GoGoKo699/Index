@@ -25,7 +25,7 @@
   },
   "projects/Photonic-Cycle-Phase-Cost.json": {
     "text": "At fixed nonzero neighbor overlap, what is the optimal shot cost of reading the cycle phase with general non-flat passive networks acting separately on each photon batch?",
-    "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/c7acf68ee5ca7040dae024cbd5bb9898a6395233/README.md#L24-L24"
+    "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/d116cd207feccf818ebc79ae6ba23f77a0032a33/README.md#L28-L28"
   },
   "projects/Quantum-Context-Reuse.json": {
     "text": "For the learned cubic query, how many classical bits suffice and are necessary at intermediate answer counts with mean conditional total variation at most 1/64 on the whole batch?",
@@ -40,8 +40,8 @@
     "evidence": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/blob/b8bf357b9ead3f5699ee1654c2dc44cf3a33b9a4/README.md#L32-L32"
   },
   "projects/Quantum-Echo-Memory-Cost.json": {
-    "text": "What is the exact finite-dimensional sequential memory frontier for inverse-versus-independent echo detection when classical Bell flags are allowed?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L70-L70"
+    "text": "What is the exact optimum for detecting a fresh inverse pair when the retained dimension lies strictly between the gate dimension and its square?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L74-L74"
   },
   "projects/Quantum-Ergotropy-Copy-Cost.json": {
     "text": "For a battery with a thermal energy histogram, what control cost is necessary to extract the work whose presence is detected by the copy test?",
@@ -61,15 +61,15 @@
   },
   "projects/Quantum-Hidden-Source-Pairing.json": {
     "text": "How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/5eeca0be91334f73e80f2a2332ab905562d3ee3b/README.md#L12-L14"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/a8b4822a4fb10d182da91665dceff0176aaff471/README.md#L12-L15"
   },
   "projects/Quantum-Interface-Cost.json": {
     "text": "What is the optimal common accuracy for delayed local X or Z measurement of five input qubits with two retained qubits and free classical storage?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Interface-Cost/blob/a6b183cc31bbc4b94c271ff3d25766440576aba4/README.md#L131-L134"
   },
   "projects/Quantum-Learning-Batch-Threshold.json": {
-    "text": "What is the minimum storage required for preplanned block measurements of marked payloads encoding signed Pauli contrast?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/d4c34062f0d5996bf39403a08b418541778f7fec/README.md#L85-L85"
+    "text": "Where is the transition for unrestricted one-specimen measurements when the smaller marker population lies between about 0.07636 and 1/6?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Batch-Threshold/blob/e261d7dce36cea64d005718c4638ed858b275337/README.md#L104-L104"
   },
   "projects/Quantum-Learning-Class-Imbalance.json": {
     "text": "For fixed interior class imbalance and Haar qubit prototypes, what is the exact leading coefficient of the order 1/n prediction risk gap between classical and retained quantum training records?",
@@ -101,7 +101,7 @@
   },
   "projects/Quantum-Reference-Coupon-Collection.json": {
     "text": "For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md#L30-L42"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/65f91db1ae9ce487fd7c41a6674de5fc4454b433/README.md#L38-L50"
   },
   "projects/Quantum-Sample-Index-Erasure.json": {
     "text": "For index erasure from copies of quantum examples of an injection, what is the sharp copy requirement as the allowed error tends to zero?",
@@ -145,6 +145,6 @@
   },
   "projects/Werner-Parity-Readout.json": {
     "text": "At what exact depolarizing retention does a carried qubit first allow a strict parity advantage for fair qutrit sector labels?",
-    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/e07e56ce0eab3188a3a2ba33c48229cb91c1b75a/README.md#L29-L37"
+    "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/96dd88c6b35ac9e3510cada17d3ed56ccf964546/README.md#L29-L37"
   }
 }

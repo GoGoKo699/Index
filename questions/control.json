@@ -9,11 +9,11 @@
   },
   "projects/Borrowed-Qubit-State-Preparation.json": {
     "text": "At error 1/64, can every n-qubit target be prepared at constant T-depth with O(√N) borrowed wires, O(√N) T gates and O(N/n) total gates for N = 2ⁿ?",
-    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/02b1623744974cd9cd20845a877f5bb74fbbe5e9/README.md#L26-L28"
+    "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/8157f9a654e6f04ac380710700f1b6ce9f7a2ec3/README.md#L26-L28"
   },
   "projects/Delayed-Entanglement-Routing.json": {
     "text": "For six equally likely matching requests, one early bit and one retained qubit, what is the maximum mean whole-product squared fidelity with arbitrary late measurements and individual local unitary corrections?",
-    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/41a0070954c6261619165f65bd70801c59afe155/README.md#L44-L58"
+    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L59-L71"
   },
   "projects/Delayed-Erasure-Feedback.json": {
     "text": "What is the best average decoding success over all quantum protocols with five qubit slots, feedback delay four and erasure probability one half?",
@@ -73,11 +73,11 @@
   },
   "projects/Hopf-Coherent-Updates.json": {
     "text": "With few initialized helpers, how far below the full-frame tolerance threshold can a live circuit go at the threshold call order?",
-    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/7d04243c59332020b9163a740257187fa704fce3/README.md#L42-L52"
+    "evidence": "https://github.com/GoGoKo699/Hopf-Coherent-Updates/blob/92b8b35313170c5780d10b21a18c1641ef65ffd4/README.md#L36-L46"
   },
   "projects/Hopf-Frame-Compilation.json": {
     "text": "Can complete Hopf frames be compiled at constant T-depth under all simultaneous resource bounds of Theorem 2?",
-    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/f5bdfef1f4074dc8576f18f511bf632a9da801fa/README.md#L181-L187"
+    "evidence": "https://github.com/GoGoKo699/Hopf-Frame-Compilation/blob/fbcb5ce97487e41ba5966712a9d3174be178b7ff/README.md#L165-L171"
   },
   "projects/Hot-Quantum-Bus-Speed-Limit.json": {
     "text": "For a lossless bus with finite control switching slopes, what is the optimal gate duration?",

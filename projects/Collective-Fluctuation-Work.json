@@ -8,8 +8,8 @@
     "mathematics"
   ],
   "focus": "Symmetric work near population ties and the uniform state",
-  "release": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/83ac82848122e3b1235b78524c7c02f269292287/README.md",
+  "release": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/releases/tag/v1.5.0",
+  "readme": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/30c7890d48cba0034389470be332baa5c4ec7dfd/README.md",
   "aliases": [
     "one bit feedback"
   ],
@@ -17,7 +17,7 @@
     {
       "kind": "cites",
       "project": "projects/Quantum-Feedback-Work.json",
-      "evidence": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/83ac82848122e3b1235b78524c7c02f269292287/README.md#L97-L97"
+      "evidence": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/30c7890d48cba0034389470be332baa5c4ec7dfd/README.md#L107-L107"
     }
   ],
   "referenced_by": [
@@ -26,12 +26,12 @@
   "sisters": "sisters/one-bit-tied-qutrit-work.json",
   "joint_result": {
     "text": "For populations 0.60, 0.20, 0.20, derives the tied-sector fluctuation law with zero-message work of order √n.",
-    "evidence": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/83ac82848122e3b1235b78524c7c02f269292287/README.md#L95-L97"
+    "evidence": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/30c7890d48cba0034389470be332baa5c4ec7dfd/README.md#L105-L107"
   },
   "summary": {
-    "question": "How much work can permutation-invariant controls extract from many passive copies?",
-    "answer": "Total work stays bounded and approaches a positive limit exactly for a non-Gibbs source.",
-    "limits": "The source is fixed, strictly passive and full rank. Closing a population gap as the copy count grows can change the scaling.",
-    "evidence": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/83ac82848122e3b1235b78524c7c02f269292287/README.md#L3-L9"
+    "question": "When can an engine that treats the two sites in every pair identically extract the full work per copy?",
+    "answer": "The unrestricted limiting work density survives exactly when the fuel and the Gibbs state of equal entropy have equal purity. For groups of three their third moments must also agree.",
+    "limits": "The source is fixed, strictly passive and full rank. A joint unitary can couple different groups but must respect permutations separately within each fixed group.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Fluctuation-Work/blob/30c7890d48cba0034389470be332baa5c4ec7dfd/README.md#L11-L76"
   }
 }

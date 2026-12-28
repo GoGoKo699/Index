@@ -21,8 +21,8 @@
     "no controlled oracle",
     "ordinary forward calls"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Orientation-Test/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/3606fa8f45d02a8800339a2ed3e214a0f3ae680a/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Orientation-Test/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/635845a5cd61040cf4416f0996e8f5cec109779b/README.md",
   "aliases": [
     "orthogonal transformations"
   ],
@@ -30,7 +30,7 @@
     {
       "kind": "cites",
       "project": "projects/Quantum-Spectral-Handedness.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/3606fa8f45d02a8800339a2ed3e214a0f3ae680a/README.md#L22-L22"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/635845a5cd61040cf4416f0996e8f5cec109779b/README.md#L34-L34"
     }
   ],
   "referenced_by": [
@@ -39,12 +39,12 @@
   "sisters": "sisters/real-frame-inverse-gate-adaptivity.json",
   "joint_result": {
     "text": "The Hodge test determines real orientation exactly in d/2 calls for even d. A separate two-call witness addresses inversion.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/3606fa8f45d02a8800339a2ed3e214a0f3ae680a/README.md#L3-L22"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/635845a5cd61040cf4416f0996e8f5cec109779b/README.md#L3-L34"
   },
   "summary": {
-    "question": "Can ordinary calls tell whether an unknown real gate preserves orientation?",
-    "answer": "In even dimension, half as many calls as the dimension determine the sign exactly. Fewer calls leave worst-case success at chance.",
-    "limits": "The gate is real in a known basis and only its forward quantum channel is supplied.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/3606fa8f45d02a8800339a2ed3e214a0f3ae680a/README.md#L3-L9"
+    "question": "How much orientation information survives sequential calls to a real gate with limited quantum memory?",
+    "answer": "For a real gate of dimension 2m tested in m calls with r coherent levels retained, the best worst-case bias β obeys −ln β = m ln(m/r) + O(m) when r grows sublinearly in m.",
+    "limits": "The same ideal gate is called one register at a time. Classical feedback and fresh ancillas are available. Bias equals twice the success probability minus one.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Orientation-Test/blob/635845a5cd61040cf4416f0996e8f5cec109779b/README.md#L3-L25"
   }
 }

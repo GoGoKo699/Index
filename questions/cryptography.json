@@ -1,7 +1,7 @@
 {
   "projects/Discrete-Phase-Loss-Capacity.json": {
     "text": "What is the exact two-way capacity at finite energy for an exact cyclic phase alphabet and fixed positive loss?",
-    "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/4f7dcec51417d463c8ad17aac15328f09c0f0193/README.md#L105-L107"
+    "evidence": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/d742edf769e067ec8e61e4c698a772c532caf79f/README.md#L118-L122"
   },
   "projects/Quantum-Learning-Privacy.json": {
     "text": "For signed Pauli learning under privacy with an intermediate reference dimension k, what is the optimal adaptive training sample count?",

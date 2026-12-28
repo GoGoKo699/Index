@@ -13,7 +13,7 @@
   },
   "evidence": {
     "projects/Anonymous-Bell-Distillation.json": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/fb60ab2ff88f561eb95f4ec44ede81bc4bd73406/README.md#L7-L23",
-    "projects/Delayed-Entanglement-Routing.json": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/41a0070954c6261619165f65bd70801c59afe155/README.md#L44-L58",
+    "projects/Delayed-Entanglement-Routing.json": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L59-L71",
     "projects/Entanglement-Matching-Metadata.json": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md#L34-L55",
     "projects/Locally-Thermal-Correlation-Cooling.json": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/73dc47170d7373546a88a4b646613179a79aefde/README.md#L9-L17",
     "projects/Locally-Thermal-Memory.json": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L15-L25",
@@ -26,7 +26,7 @@
       "projects/Partial-Shuffle-Entanglement.json",
       "projects/Shuffled-Qubit-Purity-Threshold.json"
     ],
-    "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/41a0070954c6261619165f65bd70801c59afe155/README.md": [
+    "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md": [
       "projects/Entanglement-Matching-Metadata.json"
     ],
     "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md": [

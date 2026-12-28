@@ -19,8 +19,8 @@
     "bath spins",
     "diamond error"
   ],
-  "release": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md",
+  "release": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/ad66bbe577f0d2072d6c02088af5936a4cb249a7/README.md",
   "aliases": [
     "angular momentum"
   ],
@@ -28,7 +28,7 @@
     {
       "kind": "cites",
       "project": "projects/Thermal-Bath-Branching-Cost.json",
-      "evidence": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md#L58-L58"
+      "evidence": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/ad66bbe577f0d2072d6c02088af5936a4cb249a7/README.md#L71-L71"
     }
   ],
   "referenced_by": [
@@ -37,13 +37,13 @@
   "sisters": "sisters/critical-spin-one-branching.json",
   "joint_result": {
     "text": "Shows that longitudinal and full spin conservation share the leading error for independent bath spins and separates the two at four spins.",
-    "evidence": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md#L45-L58"
+    "evidence": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/ad66bbe577f0d2072d6c02088af5936a4cb249a7/README.md#L56-L71"
   },
   "summary": {
-    "question": "How does conserving all three spin components affect the bath size for a beta-swap?",
-    "answer": "Conserving only total z-spin requires logarithmically many bath spins in inverse error. Conserving all three components raises the cost to linear in inverse error.",
-    "limits": "One joint unitary acts on a qubit and independently prepared bath spins at fixed nontrivial polarization without an extra reference.",
-    "evidence": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/a0b583a3bb46b54e8b9f176a43fb2fde552a4ac1/README.md#L3-L24"
+    "question": "When can increasingly weak bath spins still implement an accurate qubit beta-swap?",
+    "answer": "Under exact conservation of all three spin components, the optimal channel error vanishes exactly when np² tends to infinity. At p = 1/√n it approaches about 0.275222.",
+    "limits": "The n independent bath spins have common polarization p tending to zero. A single joint unitary acts without an added reference. The error is half the diamond distance.",
+    "evidence": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/ad66bbe577f0d2072d6c02088af5936a4cb249a7/README.md#L3-L54"
   },
   "map": [
     "map/symmetry-information.json"

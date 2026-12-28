@@ -21,23 +21,23 @@
     "shared phase",
     "signal copies"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/65f91db1ae9ce487fd7c41a6674de5fc4454b433/README.md",
   "aliases": [
     "missing labels"
   ],
   "scope": {
     "text": "Under matched unknown label phases, antisymmetric measurements find one missing label with linear copies from each source at fixed error.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/65f91db1ae9ce487fd7c41a6674de5fc4454b433/README.md#L3-L15"
   },
   "open_question": {
     "text": "For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md#L30-L42"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/65f91db1ae9ce487fd7c41a6674de5fc4454b433/README.md#L38-L50"
   },
   "summary": {
-    "question": "Can reference copies identify a missing label despite unknown label phases?",
-    "answer": "Two distinct edges from antisymmetric outcomes intersect at the missing label. At fixed error, a number of copies linear in alphabet size suffices from each source.",
-    "limits": "The signal and full-support reference share each unknown label phase in the matched model.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/4d771ab552b4c35d030fcb0e41d1d64b8ca1f5b4/README.md#L3-L7"
+    "question": "When should a receiver stop buying references to identify a growing set of missing labels?",
+    "answer": "For ⌊nˢ⌋ missing labels, the sharp total-copy threshold is min(4s,1)n ln n. Equal signal and reference budgets work below s=1/4. Above it, measuring signals alone achieves the optimal transition curve.",
+    "limits": "The exponent s is fixed between zero and one. Signal and full-support reference share unknown label phases. Copies cost the same and the entire missing set must be recovered.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Coupon-Collection/blob/65f91db1ae9ce487fd7c41a6674de5fc4454b433/README.md#L3-L13"
   }
 }

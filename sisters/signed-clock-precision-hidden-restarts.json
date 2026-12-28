@@ -8,13 +8,13 @@
   },
   "evidence": {
     "projects/Quantum-Clock-Entropy-Limits.json": "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits/blob/09bda3c1e999cde0f9785e5f76230bfecaa8a005/README.md#L60-L62",
-    "projects/Quantum-Clock-Restart-Limits.json": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md#L40-L42"
+    "projects/Quantum-Clock-Restart-Limits.json": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/9c1a573c0c867a7436d192a8e192cc6e517a5b20/README.md#L51-L53"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Clock-Entropy-Limits/blob/09bda3c1e999cde0f9785e5f76230bfecaa8a005/README.md": [
       "projects/Quantum-Clock-Restart-Limits.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/496d51a7f1b46b4f73cbb85e0eaf7638d9d1a79e/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/9c1a573c0c867a7436d192a8e192cc6e517a5b20/README.md": [
       "projects/Quantum-Clock-Entropy-Limits.json"
     ]
   }

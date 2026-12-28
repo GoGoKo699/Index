@@ -18,20 +18,20 @@
     "query count",
     "query depth"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/58c18b3deeeb76359817b6adcbc5a7a3cfa01499/README.md",
   "aliases": [
     "marked set size"
   ],
   "open_question": {
     "text": "For one intact layer of simultaneous queries, what is the optimal coefficient of the √n excess over n/2 calls for exact Hamming weight at fixed success above one half?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L30-L41"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/58c18b3deeeb76359817b6adcbc5a7a3cfa01499/README.md#L36-L47"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Parallel-Marked-Set.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L28-L28"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/58c18b3deeeb76359817b6adcbc5a7a3cfa01499/README.md#L28-L28"
     }
   ],
   "referenced_by": [
@@ -40,13 +40,13 @@
   "sisters": "sisters/two-port-counting.json",
   "joint_result": {
     "text": "Optimal worst-case success tends to 0.771137464 for Hamming weight and 0.761566885 for the full string.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L28-L28"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/58c18b3deeeb76359817b6adcbc5a7a3cfa01499/README.md#L28-L28"
   },
   "summary": {
-    "question": "Does one simultaneous query layer preserve the sequential savings for Hamming-weight recovery?",
-    "answer": "Above half the string length, one layer needs square-root excess queries while sequential access needs cube-root excess.",
-    "limits": "The ordinary bit oracle must yield the integer weight at sufficiently small fixed error. Entangled probes and collective measurements are allowed.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L3-L12"
+    "question": "Does counting after two flagged query losses need protected quantum storage?",
+    "answer": "With ⌊3n/5⌋ simultaneous calls, storing checksums in the cyclic order of triples attains the optimal limiting success 0.771137464 for weight and 0.761566885 for the string. No protected register crosses the layer.",
+    "limits": "Any two complete ports vanish before decoding. The receiver learns their positions. The guarantee concerns worst-case oracle success and leaves coherent preparation, routing and decoding costs separate.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/58c18b3deeeb76359817b6adcbc5a7a3cfa01499/README.md#L28-L34"
   },
   "routes": [
     "routes/missing-oracle-outputs.json"

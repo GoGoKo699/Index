@@ -19,20 +19,20 @@
     "coherent gap dimension",
     "pair count"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md",
   "aliases": [
     "unitary recurrence"
   ],
   "open_question": {
-    "text": "What is the exact finite-dimensional sequential memory frontier for inverse-versus-independent echo detection when classical Bell flags are allowed?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L70-L70"
+    "text": "What is the exact optimum for detecting a fresh inverse pair when the retained dimension lies strictly between the gate dimension and its square?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L74-L74"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Recurrence-Query-Depth.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L74-L74"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L78-L78"
     }
   ],
   "referenced_by": [
@@ -41,15 +41,12 @@
   "sisters": "sisters/forward-recurrence-memory.json",
   "joint_result": {
     "text": "Supplies the charged memory cut and block compression method transferred from echo detection to forward recurrence.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L72-L80"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L76-L84"
   },
   "summary": {
-    "question": "How much quantum memory must survive between two unknown gates to detect an echo?",
-    "answer": "The optimal total variation distance is asymptotically the ratio of retained dimension to gate dimension.",
-    "limits": "One pair of hidden random calls is used. Retained dimension does not exceed gate dimension and classical records are free.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/90f3dd4e69e62a23efe44e40ed360fb4fd105af4/README.md#L3-L20"
-  },
-  "map": [
-    "map/causal-cuts.json"
-  ]
+    "question": "How well can two sequential gate calls detect an inverse pair when coherent memory is limited?",
+    "answer": "For gate dimension d≥2 and retained dimension 1≤r≤d, the maximum acceptance gap is (dr−1)/(d(d+1)), except for a qubit with only classical storage. Comparing two Bell measurement labels gives the optimum 1/4 there.",
+    "limits": "The receiver compares an inverse pair with two independent gates under hidden Haar draws. Classical records are free and every coherent system carried across the gap counts toward r.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L3-L19"
+  }
 }

@@ -16,8 +16,8 @@
     },
     {
       "project": "projects/Quantum-Hamming-Weight-Query-Depth.json",
-      "why": "With floor(3n/5) simultaneous bit queries and two lost ports, the optimal worst-case success tends to about 0.771137 for the count and 0.761567 for the entire string.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/aaa338a1c3a759f0dcde03d20ee86523c1a26c28/README.md#L28-L28"
+      "why": "At floor(3n/5) simultaneous bit queries and two flagged losses, optimal worst-case success tends to 0.771137 for the weight and 0.761567 for the entire string. Encoding checksums in the port order needs no protected memory.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/58c18b3deeeb76359817b6adcbc5a7a3cfa01499/README.md#L28-L34"
     }
   ]
 }

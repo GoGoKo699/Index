@@ -6,13 +6,13 @@
     "projects/Finite-Phase-Reference-Tradeoff.json": "When the number of copies and the charge span both equal n, bounds disposable failure for every token and identifies a profile attaining the optimal order for even and odd n.",
     "projects/Quantum-Heralded-Phase-Reference.json": "Matches disposable failure in order when signal count and token span grow together. For three copies per sign, derives the allowed conclusive charge weights and the final pairing that restores the token.",
     "projects/Streaming-Phase-Reference-Readout.json": "Proves the cube-root span threshold with abstention and terminal return. For two thermal calls the width-one full record already beats the width-two sign benchmark.",
-    "projects/Thermal-Output-Phase-Recovery.json": "For two calls and a fixed two-qubit GHZ probe, the optimal full-record Fisher information is about 2.208451840839 at width one and exactly 500/219 at width two."
+    "projects/Thermal-Output-Phase-Recovery.json": "With two maximally mixed baths, half exchange probability, a fixed GHZ probe and a qubit token, optimal full-record Fisher information is about 2.2084518408 at interarrival span one and 500/219 at span two."
   },
   "evidence": {
     "projects/Finite-Phase-Reference-Tradeoff.json": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/46451e44f7ed03b2d82b65be36e00e3a4fa01884/README.md#L35-L45",
     "projects/Quantum-Heralded-Phase-Reference.json": "https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/13c2b2ee2036b22b4b60c1f6b17378c95f306554/README.md#L17-L33",
     "projects/Streaming-Phase-Reference-Readout.json": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/README.md#L34-L54",
-    "projects/Thermal-Output-Phase-Recovery.json": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/6565a994495baed7942901f606ed9f4a8cb7aa13/README.md#L23-L25"
+    "projects/Thermal-Output-Phase-Recovery.json": "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/abd629dff1c4b8705e7816c9dd8871bf9777389d/science/finite-detector-token.md#L3-L58"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/46451e44f7ed03b2d82b65be36e00e3a4fa01884/README.md": [
@@ -26,7 +26,7 @@
       "projects/Quantum-Heralded-Phase-Reference.json",
       "projects/Thermal-Output-Phase-Recovery.json"
     ],
-    "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/6565a994495baed7942901f606ed9f4a8cb7aa13/README.md": [
+    "https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery/blob/abd629dff1c4b8705e7816c9dd8871bf9777389d/README.md": [
       "projects/Streaming-Phase-Reference-Readout.json"
     ]
   }

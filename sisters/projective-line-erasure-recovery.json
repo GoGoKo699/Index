@@ -7,11 +7,11 @@
     "projects/Quantum-Erasure-Recovery-Compiler.json": "Gives the optimal static design with (q² + q + 1)q/2 installed couplers to extract the qubit on any full line using q/2 CNOTs."
   },
   "evidence": {
-    "projects/Correlated-Erasure-Capacity.json": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/80e01317d45c7bb7538228cab5504939a157ad84/README.md#L64-L72",
+    "projects/Correlated-Erasure-Capacity.json": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/9cc985be46cdae755ef06df77a0c37b568a7bbc6/README.md#L78-L88",
     "projects/Quantum-Erasure-Recovery-Compiler.json": "https://github.com/GoGoKo699/Quantum-Erasure-Recovery-Compiler/blob/f3085ffc6ace676b8bdbec51e4cacfa81ced061d/README.md#L23-L23"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/80e01317d45c7bb7538228cab5504939a157ad84/README.md": [
+    "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/9cc985be46cdae755ef06df77a0c37b568a7bbc6/README.md": [
       "projects/Quantum-Erasure-Recovery-Compiler.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Erasure-Recovery-Compiler/blob/f3085ffc6ace676b8bdbec51e4cacfa81ced061d/README.md": [
