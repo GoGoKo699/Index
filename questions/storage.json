@@ -125,7 +125,7 @@
   },
   "projects/Quantum-Phase-Gate-Erasure.json": {
     "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md#L88-L90"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/ef0052a5acd69f8e5df60afda345038725f7cf6c/README.md#L106-L106"
   },
   "projects/Quantum-Predictive-Work-Hierarchy.json": {
     "text": "How much does doubling coherent memory dimension raise optimal mean work for noncommuting signals from a randomly switching, temporally correlated source bit?",
@@ -157,7 +157,7 @@
   },
   "projects/Quantum-Trine-Flag-Capacity.json": {
     "text": "What is the capacity with arbitrary encoded inputs for trine error flags when the retained quantum memory lies strictly between zero and one flag qubit per use?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L14-L18"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md#L20-L24"
   },
   "projects/Reference-Free-Erasure-Coding.json": {
     "text": "With a common unknown rotation per block and flagged erasures, what is the optimal coding overhead as the loss rate tends to zero?",

@@ -64,8 +64,8 @@
     "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Feedback/blob/6e1753171c1a235449fc7e7a60650cf5011849fb/README.md#L55-L59"
   },
   "projects/Quantum-Thermometry-Locality.json": {
-    "text": "What are the exact minimax coefficients for estimating the initial temperature of a one-dimensional finite-bandwidth bath with fixed spatial access?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L78-L82"
+    "text": "At a quadratic band edge, can a single sensor spin attain the low-temperature law? How does the precision change when the field approaches the edge with temperature?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/10f1f2e8ab0b43929b540667a0a6185115d95ef3/README.md#L90-L94"
   },
   "projects/Ramsey-Pattern-Readout.json": {
     "text": "Are the two-exposure upper bounds attainable for sites partitioned into groups of bounded size?",

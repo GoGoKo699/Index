@@ -18,8 +18,6 @@
     "projects/Quantum-Parallel-Marked-Set.json": "Exact parallel search under flagged port losses",
     "projects/Quantum-Probe-Design.json": "Coherent specimen-to-probe conversion for one detector use",
     "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
-    "projects/Quantum-Tracking-Latency.json": "One-tick tracking and the predictive work tradeoff",
-    "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags",
     "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime"
   }
 }

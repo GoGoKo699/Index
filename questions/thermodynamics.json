@@ -1,7 +1,7 @@
 {
   "projects/Classical-Cost-of-Quantum-Clicks.json": {
     "text": "At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?",
-    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/82deada890ddf65f4a7d2a98a2e98c72db6aeba6/README.md#L9-L22"
+    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/35118d5069fb2a503d9ca0c5d7ea0be58a92fde3/README.md#L21-L34"
   },
   "projects/Dephased-Spin-Transport.json": {
     "text": "What are the dynamical scaling limit and exact transport coefficient of the interacting spin system at fixed positive dephasing rate?",
@@ -56,12 +56,12 @@
     "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Feedback/blob/6e1753171c1a235449fc7e7a60650cf5011849fb/README.md#L55-L59"
   },
   "projects/Quantum-Thermometry-Locality.json": {
-    "text": "What are the exact minimax coefficients for estimating the initial temperature of a one-dimensional finite-bandwidth bath with fixed spatial access?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L78-L82"
+    "text": "At a quadratic band edge, can a single sensor spin attain the low-temperature law? How does the precision change when the field approaches the edge with temperature?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/10f1f2e8ab0b43929b540667a0a6185115d95ef3/README.md#L90-L94"
   },
   "projects/Quantum-Tracking-Latency.json": {
     "text": "What is the exact optimal error per rare flip when a one-tick delay is allowed but only classical memory survives?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/a1766c948969fec79309fbae47894bbdfbefa0f8/README.md#L7-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L7-L13"
   },
   "projects/Shuffled-Dimer-Thermometry.json": {
     "text": "What is the sharp constant in the logarithmic preparation threshold for the one-bit thermometer with access to k intact pairs?",

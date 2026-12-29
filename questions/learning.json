@@ -1,7 +1,7 @@
 {
   "projects/Classical-Cost-of-Quantum-Clicks.json": {
     "text": "At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?",
-    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/82deada890ddf65f4a7d2a98a2e98c72db6aeba6/README.md#L9-L22"
+    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/35118d5069fb2a503d9ca0c5d7ea0be58a92fde3/README.md#L21-L34"
   },
   "projects/Coherent-Block-Process-Tomography.json": {
     "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
@@ -129,7 +129,7 @@
   },
   "projects/Quantum-Tracking-Latency.json": {
     "text": "What is the exact optimal error per rare flip when a one-tick delay is allowed but only classical memory survives?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/a1766c948969fec79309fbae47894bbdfbefa0f8/README.md#L7-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L7-L13"
   },
   "projects/Quantum-Trajectory-Cloning-Cost.json": {
     "text": "Can a linear versus square-root copy separation be proved for reproducing two conditional trajectory outputs when the assignment of probabilities to labels is hidden versus known?",

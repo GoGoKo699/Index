@@ -20,24 +20,30 @@
     "delayed quantum data",
     "flagged probe loss"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/releases/tag/v1.7.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/releases/tag/v1.8.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/ef0052a5acd69f8e5df60afda345038725f7cf6c/README.md",
   "aliases": [
-    "gate retrieval"
+    "gate retrieval",
+    "Gaussian success curve",
+    "square-root batches"
   ],
   "scope": {
     "text": "After flagged probe loss, intact blocks can herald the exact stored phase gate on a later data batch entangled with a reference.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/ef0052a5acd69f8e5df60afda345038725f7cf6c/README.md#L3-L5"
+  },
+  "result": {
+    "text": "With N probes, one quarter lost and a delayed batch of about √N gates, exact success tends to 56.4% versus 24.8% with optimal product probes. The construction can require exponential control cost.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/ef0052a5acd69f8e5df60afda345038725f7cf6c/README.md#L20-L30"
   },
   "open_question": {
     "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md#L88-L90"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/ef0052a5acd69f8e5df60afda345038725f7cf6c/README.md#L106-L106"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Parallel-Marked-Set.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md#L90-L90"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/ef0052a5acd69f8e5df60afda345038725f7cf6c/README.md#L106-L106"
     }
   ],
   "referenced_by": [
@@ -47,6 +53,6 @@
     "question": "Can a quantum program retain an unknown phase gate after probe losses?",
     "answer": "Coherently combining intact probe blocks allows a heralded exact gate on the entire delayed data batch, including entangled inputs.",
     "limits": "Erased probes are flagged. The default loss pattern is independent of the preparation’s shared random labels.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/ef0052a5acd69f8e5df60afda345038725f7cf6c/README.md#L3-L9"
   }
 }

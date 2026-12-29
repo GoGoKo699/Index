@@ -177,7 +177,7 @@
   },
   "projects/Quantum-Trine-Flag-Capacity.json": {
     "text": "What is the capacity with arbitrary encoded inputs for trine error flags when the retained quantum memory lies strictly between zero and one flag qubit per use?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L14-L18"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md#L20-L24"
   },
   "projects/Raw-Bell-Erasure-Activation.json": {
     "text": "For three or more independent unencoded Bell pairs with flagged losses at Bob, what is the unrestricted survival threshold for CHSH violation?",

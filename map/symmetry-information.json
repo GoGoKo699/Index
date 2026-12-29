@@ -4,7 +4,6 @@
   "check": "Identify the symmetry action and the available reference frame. Check whether coherence between sectors can be used or recovered.",
   "projects": {
     "projects/Anonymous-Bell-Distillation.json": "Anonymous noisy Bell pairs",
-    "projects/Charge-Conserving-Communication.json": "Entanglement transfer with conserved charge",
     "projects/Entanglement-Matching-Metadata.json": "Matching advice for repeated pure links and fresh noisy Bell pairs",
     "projects/Locally-Thermal-Memory.json": "Information hidden from local tests",
     "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",

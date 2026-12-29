@@ -18,7 +18,7 @@
     {
       "project": "projects/Laser-von-Neumann-Entropy.json",
       "use": "Adapts the covariance method from a discrete carrier train to continuous photon counts and identifies the extra steps needed for a matching lower bound.",
-      "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/7069e0bbff0098487df4a2c897ac3d0ca185c0b1/references/RELATED_WORK.md#L9-L13"
+      "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/cdb7b5971290ad8192f5c8d962e1ece74fa89807/references/RELATED_WORK.md#L9-L13"
     }
   ]
 }

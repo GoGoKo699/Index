@@ -12,7 +12,7 @@
     {
       "project": "projects/Quantum-Feedback-Work.json",
       "why": "For n supplied Bell pairs, one classical feedback bit earns extra gross mean work proportional to √n at fixed battery gap. Resetting the uniform bit in isolation has a separate cost.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/0e809b8092bfa95ba87825cb357d664294c8a22d/README.md#L3-L11"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/4eeddfe04b00095bc69c5be1adc2b965c5551226/README.md#L9-L17"
     },
     {
       "project": "projects/Quantum-Learning-Dissipation.json",

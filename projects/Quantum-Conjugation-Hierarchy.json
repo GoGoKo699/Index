@@ -18,25 +18,31 @@
     "output copies",
     "query count"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/fd66326e0a3b76413b2add3d08003919caff8281/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/0e070dabc8a6aca0acec9fadd98fd8434f6675c0/README.md",
   "aliases": [
+    "conjugated copies",
     "known input transformation",
+    "mixed output batches",
     "quantum query complexity",
     "unitary conjugation"
   ],
   "scope": {
     "text": "The same Haar unitary recurs. The input is known and the algorithm may call the unitary or its adjoint, with no oracle for its conjugate.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/fd66326e0a3b76413b2add3d08003919caff8281/README.md#L3-L47"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/0e070dabc8a6aca0acec9fadd98fd8434f6675c0/README.md#L3-L15"
   },
   "result": {
-    "text": "For fixed word length the number of runs and the last applied letter control the query exponent in the optimal joint fidelity law. One qutrit query already separates the two mixed orders.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/fd66326e0a3b76413b2add3d08003919caff8281/README.md#L3-L47"
+    "text": "With fixed-length words containing conjugation and at most D outputs, the number of runs and final applied letter determine the query exponent in the joint fidelity bound. Two words with the same exponent can still have different sharp thresholds.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/0e070dabc8a6aca0acec9fadd98fd8434f6675c0/README.md#L68-L81"
+  },
+  "open_question": {
+    "text": "For delayed batches with many more outputs than dimensions, what joint score is attainable at the limiting quantum memory threshold?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/0e070dabc8a6aca0acec9fadd98fd8434f6675c0/README.md#L39-L51"
   },
   "summary": {
-    "question": "How does the order of ordinary and conjugated gates change the cost of preparing many outputs?",
-    "answer": "For fixed word length the number of runs and the last applied letter control the query exponent in the optimal joint fidelity law. One qutrit query already separates the two mixed orders.",
-    "limits": "The same Haar unitary recurs. The input is known and the algorithm may call the unitary or its adjoint, with no oracle for its conjugate.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/fd66326e0a3b76413b2add3d08003919caff8281/README.md#L3-L47"
+    "question": "How many queries prepare a batch of conjugated copies of a unitary column?",
+    "answer": "For k copies in dimension D the sharp leading cost is 2√(Dk) calls. The same leading cost gives k direct and k conjugate copies together.",
+    "limits": "The processor may call a Haar unitary or its adjoint. Both D and k grow at arbitrary relative rates. The score tests the entire batch at a fixed joint fidelity strictly between zero and one.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/0e070dabc8a6aca0acec9fadd98fd8434f6675c0/README.md#L3-L15"
   }
 }

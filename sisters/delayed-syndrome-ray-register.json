@@ -14,7 +14,7 @@
     "projects/Quantum-Erasure-Flag-Compression.json": "https://github.com/GoGoKo699/Quantum-Erasure-Flag-Compression/blob/ce6ab9f2d6e57967d8e6175a6cd6e7d3abad3417/README.md#L21-L25",
     "projects/Quantum-Flag-Memory-Capacity.json": "https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity/blob/0b88319a623bb2f9d6a63e81c23c926480d1dae6/README.md#L3-L34",
     "projects/Quantum-Singleton-Metadata-Cost.json": "https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/28378844fc8a9f0610f38a08dcc8c625bcb36cc2/README.md#L35-L56",
-    "projects/Quantum-Trine-Flag-Capacity.json": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L3-L18"
+    "projects/Quantum-Trine-Flag-Capacity.json": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md#L3-L24"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder/blob/5d7d21f5b54628a9df9f1ea59066d14395204722/README.md": [
@@ -34,7 +34,7 @@
       "projects/Quantum-Erasure-Flag-Compression.json",
       "projects/Quantum-Flag-Memory-Capacity.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md": [
       "projects/Quantum-Flag-Memory-Capacity.json"
     ]
   }

@@ -21,20 +21,26 @@
     "syndrome bits",
     "unassisted capacity"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md",
   "aliases": [
+    "mixed flags",
+    "superadditive coherent information",
     "trine states"
   ],
+  "result": {
+    "text": "At 83% flag visibility the maximum one-use coherent information is zero, but a five-use repetition code with joint decoding and outer coding exceeds 0.000194208 qubits per use. The optimal joint rate remains open.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md#L14-L18"
+  },
   "open_question": {
     "text": "What is the capacity with arbitrary encoded inputs for trine error flags when the retained quantum memory lies strictly between zero and one flag qubit per use?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L14-L18"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md#L20-L24"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Flag-Memory-Capacity.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L18-L18"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md#L24-L24"
     }
   ],
   "referenced_by": [
@@ -43,15 +49,12 @@
   "sisters": "sisters/delayed-syndrome-ray-register.json",
   "joint_result": {
     "text": "For three equally likely Pauli errors with trine flags, raw error-string hashing reaches exactly q log₂(4/3) for q retained flag qubits per use between zero and one. Capacity at intermediate memory remains open.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L3-L18"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md#L3-L24"
   },
   "summary": {
     "question": "Does measuring quantum error flags before the syndrome destroy transmission capacity?",
     "answer": "Early collective flag measurement gives zero capacity. Reading the syndrome first permits about 0.415 logical qubits per use, the full capacity.",
     "limits": "The data undergo three equally likely Pauli errors labeled by nonorthogonal equatorial trine states.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/73c53ed525529ed38f054c84957ed55afc5cadcd/README.md#L3-L10"
-  },
-  "map": [
-    "map/causal-cuts.json"
-  ]
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md#L3-L10"
+  }
 }

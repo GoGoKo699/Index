@@ -18,23 +18,26 @@
     "carrier crossings",
     "excitations"
   ],
-  "release": "https://github.com/GoGoKo699/Charge-Conserving-Communication/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/33023edae58fa4a9accd7bbe06255353ee64e138/README.md",
+  "release": "https://github.com/GoGoKo699/Charge-Conserving-Communication/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/dc9b72cde1bc07fc79a2020d219d262560814e08/README.md",
   "aliases": [
+    "charge allocation",
     "entanglement distribution",
-    "excitation budget"
+    "excitation budget",
+    "Schmidt rank"
   ],
   "scope": {
     "text": "For a fixed local-charge target sector and no shared entanglement, raising the total excitations from two to three reduces transmission cost from linear to logarithmic in Schmidt rank.",
-    "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/33023edae58fa4a9accd7bbe06255353ee64e138/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/dc9b72cde1bc07fc79a2020d219d262560814e08/README.md#L3-L11"
+  },
+  "result": {
+    "text": "With K ≥ 3 excitations and a freely chosen initial allocation, every interior target charge permits the same optimal Schmidt rank. Computing it for q transmissions takes O(Kq) additions.",
+    "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/dc9b72cde1bc07fc79a2020d219d262560814e08/README.md#L17-L21"
   },
   "summary": {
     "question": "How does a third excitation change the cost of distributing entanglement?",
     "answer": "With two excitations, transmissions grow linearly with target Schmidt rank. Three reduce the cost to logarithmic growth.",
-    "limits": "Processors exchange physical occupancy qubits without a charge reservoir or prior entanglement. The target lies in an interior fixed local-charge sector.",
-    "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/33023edae58fa4a9accd7bbe06255353ee64e138/README.md#L3-L11"
-  },
-  "map": [
-    "map/symmetry-information.json"
-  ]
+    "limits": "The target is maximally entangled in an interior sector of fixed local charge. The processors exchange occupancy qubits without a reservoir or prior entanglement, at fixed squared-fidelity error below one.",
+    "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/dc9b72cde1bc07fc79a2020d219d262560814e08/README.md#L3-L11"
+  }
 }

@@ -7,11 +7,11 @@
     "projects/Quantum-Heat-Current-Reconstruction.json": "Separates the four-level collision by no-click probabilities 0.074616 and 0.076485 and establishes recovery across its calibration."
   },
   "evidence": {
-    "projects/Quantum-Counting-Time-Arrow.json": "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow/blob/fdc6b0196611eaf0f7d133d3013724d7f5dc9596/README.md#L33-L37",
+    "projects/Quantum-Counting-Time-Arrow.json": "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow/blob/9da8ce8c2af803ddbd76966e4b6819b00783f872/README.md#L39-L43",
     "projects/Quantum-Heat-Current-Reconstruction.json": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/README.md#L22-L28"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow/blob/fdc6b0196611eaf0f7d133d3013724d7f5dc9596/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Counting-Time-Arrow/blob/9da8ce8c2af803ddbd76966e4b6819b00783f872/README.md": [
       "projects/Quantum-Heat-Current-Reconstruction.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/README.md": [
