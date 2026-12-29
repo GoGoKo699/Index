@@ -4,16 +4,18 @@
   "projects/Boundary-Population-Hamiltonian-Learning.json": "Endpoint-only reconstruction of a chain Hamiltonian",
   "projects/Bounded-Unbiased-Amplitude-Estimation.json": "Bounded unbiased amplitude estimation",
   "projects/Chiral-Index-Under-Noise.json": "Local chiral-index reconstruction from noisy transfer measurements",
-  "projects/Classical-Cost-of-Quantum-Clicks.json": "Entropy production from waiting times",
+  "projects/Classical-Cost-of-Quantum-Clicks.json": "Entropy production for simulating an inefficient photon counter",
   "projects/Clifford-Calibration-Shot-Cost.json": "Cost of predicting noisy circuit outputs",
   "projects/Coherent-Block-Process-Tomography.json": "Process tomography in coherent blocks",
   "projects/Coherent-Replay-Hamiltonian-Learning.json": "Learning time-dependent local Hamiltonians",
   "projects/Coherent-Syndrome-Calibration.json": "Coherent-error calibration through a code's native syndrome",
+  "projects/Collective-CHSH-Limit.json": "Collective Bell tests on maximally correlated states",
   "projects/Collective-Purity-Advantage.json": "For a fixed Haar-random pure source versus maximally mixed input, how much does collective measurement improve copy complexity after known local depolarization?",
   "projects/Compositional-Quantum-Readout.json": "Learning the signed Pauli action of composed gates from separate specimens",
   "projects/Correlated-Quantum-Mixedness-Testing.json": "Mixedness with grouped dependence",
   "projects/DCP-challenge.json": "Collective-measurement capability certification",
   "projects/Dissipative-Topology-Readout.json": "Inferring a winding transition from first-loss records",
+  "projects/Distributed-SWAP-Search.json": "Entanglement cost of searching for an antisymmetric pair",
   "projects/Drifting-Quantum-Channel-Certification.json": "Coherent certification of block-drifting reflection faults",
   "projects/early-gradient-spectra-lora.json": "Spectral rank allocation for model adaptation",
   "projects/Entangled-Causal-Witnesses.json": "How much initial entanglement produces a dimension-independent strong temporal negativity witness under a noisy reported bit?",
@@ -28,7 +30,5 @@
   "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning",
   "projects/Forward-Only-Quantum-Discrimination.json": "Forward-only oracle discrimination",
   "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
-  "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates",
-  "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
-  "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations"
+  "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates"
 }

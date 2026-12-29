@@ -8,8 +8,9 @@
   "projects/Entanglement-Trajectories.json": "Entanglement trajectories and spectral geometry",
   "projects/Entanglement-Valence-Threshold.json": "What graph valence sustains extensive color-cut entanglement after complete independent node-number dephasing of single-excitation Bell links?",
   "projects/Entropy-Controlled-Quantum-Simulation.json": "Entropy resources for noisy-oracle simulation",
-  "projects/Fermi-Sea-Preparation-Time.json": "Optimal radius and finite preparation time for autonomous Fermi-sea reservoirs",
+  "projects/Fermi-Sea-Preparation-Time.json": "Fermi-sea preparation with autonomous reservoirs or scheduled controls",
   "projects/Fermi-Sea-Reservoir-Locality.json": "Jump-only range for stationary Fermi-sea preparation",
+  "projects/Fermionic-Clock-Precision.json": "Timing variance of the nth fermionic detection",
   "projects/Fermionic-Configuration-Limits.json": "Representation complexity of fermionic states",
   "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
   "projects/Fermionic-Nonunitarity-Thresholds.json": "How does the unknown pure-Slater promise change success of approximate non-Hermitian many-fermion propagation?",
@@ -26,9 +27,8 @@
   "projects/Inhomogeneous-Collective-Memory.json": "Passive common-field storage with class-wise rotations and endpoint recovery",
   "projects/Intervention-Reuse-Limits.json": "Effective models reused under interventions",
   "projects/Ising-Annealing-Control-Threshold.json": "Inhomogeneous annealing",
-  "projects/Laser-von-Neumann-Entropy.json": "Laser entropy rates at equal optical spectra",
+  "projects/Ising-Ground-State-Accuracy.json": "Spectral gap versus accuracy of a coherent Ising ground state",
+  "projects/Laser-von-Neumann-Entropy.json": "Laser entropy rates at matched optical correlations",
   "projects/Leakage-Limited-Gate-Speed.json": "Gate time under peak leakage and bandwidth constraints",
-  "projects/Lindblad-Probe-Complexity.json": "Identifying a generator with limited preparations",
-  "projects/Lindblad-Program-Cost.json": "Program-copy cost of dissipative simulation",
-  "projects/Local-Correlation-Topology.json": "Topology identification from parent-range ground-state correlations"
+  "projects/Lindblad-Probe-Complexity.json": "Identifying a generator with limited preparations"
 }

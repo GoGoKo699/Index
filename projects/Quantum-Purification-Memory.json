@@ -7,7 +7,7 @@
     "learning",
     "storage"
   ],
-  "focus": "Purifying a stream with finite memory",
+  "focus": "Streaming purification and the cost of storing one quantum system",
   "methods": [
     "gap-weighted exchanges",
     "pilot tomography"
@@ -19,41 +19,49 @@
     "coherent levels",
     "input copies"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Purification-Memory/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Purification-Memory/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/631b6687fb9201118ec6bf3816bff7d08bd2d9eb/README.md",
   "aliases": [
     "leading eigenvector",
     "noisy storage",
-    "streaming purification"
+    "streaming purification",
+    "thermal tilt",
+    "two parity sectors"
   ],
   "result": {
     "text": "For a known full-rank spectrum with a simple leading eigenvalue and unknown basis, a memory as large as one output attains the optimal leading infidelity. Fewer levels raise it.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/631b6687fb9201118ec6bf3816bff7d08bd2d9eb/README.md#L3-L11"
   },
   "open_question": {
     "text": "For the three-level example with populations 0.6, 0.3 and 0.1, what are the exact streaming coefficients with one or two levels at every cut?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L15-L25"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/631b6687fb9201118ec6bf3816bff7d08bd2d9eb/README.md#L17-L29"
   },
   "references": [
     {
       "kind": "cites",
+      "project": "projects/Quantum-Mpemba-Readout.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/631b6687fb9201118ec6bf3816bff7d08bd2d9eb/README.md#L15-L15"
+    },
+    {
+      "kind": "cites",
       "project": "projects/Quantum-Weak-Swap-Purification.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L11-L11"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/631b6687fb9201118ec6bf3816bff7d08bd2d9eb/README.md#L11-L11"
     }
   ],
   "referenced_by": [
+    "projects/Quantum-Mpemba-Readout.json",
     "projects/Quantum-Weak-Swap-Purification.json"
   ],
   "sisters": "sisters/one-qubit-purification-noise.json",
   "joint_result": {
-    "text": "Shows that the optimal infidelity with N inputs is (1 + o(1))/N exactly when Nλ tends to zero. The receiver amplifies a rotation and damps the memory at the end.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L5-L11"
+    "text": "Amplifies and damps a noisy memory to reach leading error 1/N at replacement probability N⁻³ᐟ². For a known pair of inputs it uses two parity rotations to accumulate a binary signal.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/631b6687fb9201118ec6bf3816bff7d08bd2d9eb/README.md#L7-L15"
   },
   "summary": {
     "question": "How much streaming memory matches collective purification accuracy?",
     "answer": "A register of output dimension achieves the optimal leading error. Losing one level raises that error even with unlimited classical memory.",
     "limits": "Copies have a known fixed full-rank spectrum with simple largest eigenvalue and the receiver must return one system every run.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/631b6687fb9201118ec6bf3816bff7d08bd2d9eb/README.md#L3-L5"
   },
   "routes": [
     "routes/quantum-memory-lower-bounds.json"

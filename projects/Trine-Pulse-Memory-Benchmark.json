@@ -1,0 +1,64 @@
+{
+  "id": "Trine-Pulse-Memory-Benchmark",
+  "title": "A classical memory for trine light pulses",
+  "repository": "https://github.com/GoGoKo699/Trine-Pulse-Memory-Benchmark",
+  "subjects": [
+    "learning",
+    "dynamics",
+    "storage"
+  ],
+  "focus": "Classical storage benchmark for trine light pulses",
+  "methods": [
+    "collective discrimination",
+    "conditional state preparation"
+  ],
+  "platforms": [
+    "weak coherent pulse trains"
+  ],
+  "resources": [
+    "accepted slots",
+    "optical brightness",
+    "phase stability"
+  ],
+  "release": "https://github.com/GoGoKo699/Trine-Pulse-Memory-Benchmark/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Trine-Pulse-Memory-Benchmark/blob/9f697fad6d4a3c8076516cfaf7a12b34295b9120/README.md",
+  "aliases": [
+    "classical memory benchmark",
+    "coherent light",
+    "phase diffusion",
+    "Poisson phase flips",
+    "trine pulses"
+  ],
+  "scope": {
+    "text": "A classical device measures a sufficiently long train of independent trine labels. Mean infidelity among returns vanishes as brightness goes to zero. Pilots count. The Wiener variance per slot is κ and the half-turn rate is κ/4.",
+    "evidence": "https://github.com/GoGoKo699/Trine-Pulse-Memory-Benchmark/blob/9f697fad6d4a3c8076516cfaf7a12b34295b9120/README.md#L3-L21"
+  },
+  "result": {
+    "text": "For either Wiener drift or random half turns, a positive yield proportional to brightness μ is possible exactly when κ is of smaller order than μ². At κ=cμ² for fixed positive c every positive yield of smaller order than μ is possible.",
+    "evidence": "https://github.com/GoGoKo699/Trine-Pulse-Memory-Benchmark/blob/9f697fad6d4a3c8076516cfaf7a12b34295b9120/README.md#L3-L21"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Laser-von-Neumann-Entropy.json",
+      "evidence": "https://github.com/GoGoKo699/Trine-Pulse-Memory-Benchmark/blob/9f697fad6d4a3c8076516cfaf7a12b34295b9120/README.md#L17-L17"
+    }
+  ],
+  "referenced_by": [
+    "projects/Laser-von-Neumann-Entropy.json"
+  ],
+  "sisters": "sisters/trine-laser-memory.json",
+  "joint_result": {
+    "text": "Shows that linear yield requires and suffices that the phase variance scale be smaller in order than the brightness squared. At a fixed positive multiple of that scale only sublinear yields are possible.",
+    "evidence": "https://github.com/GoGoKo699/Trine-Pulse-Memory-Benchmark/blob/9f697fad6d4a3c8076516cfaf7a12b34295b9120/README.md#L15-L21"
+  },
+  "summary": {
+    "question": "How slowly must the optical phase move to retain a linear yield of accurate trine returns?",
+    "answer": "For either Wiener drift or random half turns, a positive yield proportional to brightness μ is possible exactly when κ is of smaller order than μ². At κ=cμ² for fixed positive c every positive yield of smaller order than μ is possible.",
+    "limits": "A classical device measures a sufficiently long train of independent trine labels. Mean infidelity among returns vanishes as brightness goes to zero. Pilots count. The Wiener variance per slot is κ and the half-turn rate is κ/4.",
+    "evidence": "https://github.com/GoGoKo699/Trine-Pulse-Memory-Benchmark/blob/9f697fad6d4a3c8076516cfaf7a12b34295b9120/README.md#L3-L21"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

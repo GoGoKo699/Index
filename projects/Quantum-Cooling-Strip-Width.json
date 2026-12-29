@@ -1,0 +1,44 @@
+{
+  "id": "Quantum-Cooling-Strip-Width",
+  "title": "Quantum cooling on a narrow strip",
+  "repository": "https://github.com/GoGoKo699/Quantum-Cooling-Strip-Width",
+  "subjects": [
+    "thermodynamics",
+    "control",
+    "dynamics"
+  ],
+  "focus": "Thermal bath width for accurate cooling",
+  "methods": [
+    "energy-conserving control",
+    "thermal sector matching"
+  ],
+  "platforms": [
+    "local spin strips"
+  ],
+  "resources": [
+    "bath volume",
+    "bath width"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Cooling-Strip-Width/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Cooling-Strip-Width/blob/46c54e312994a377036201567520deda90c0676b/README.md",
+  "aliases": [
+    "bath geometry",
+    "energy conserving cooling",
+    "Gibbs bath",
+    "thermal strip"
+  ],
+  "scope": {
+    "text": "The ground and excited sectors have equal Gibbs probability. The bath has bounded nearest-neighbor interactions. The energy-conserving operation itself can be global.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Cooling-Strip-Width/blob/46c54e312994a377036201567520deda90c0676b/README.md#L3-L13"
+  },
+  "result": {
+    "text": "A strip of logarithmic width is necessary and sufficient for error of order 1/N with N spins. Any fixed width has optimal error of order 1/√N.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Cooling-Strip-Width/blob/46c54e312994a377036201567520deda90c0676b/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "How wide must an equilibrium bath be to reach inverse-size cooling error?",
+    "answer": "A strip of logarithmic width is necessary and sufficient for error of order 1/N with N spins. Any fixed width has optimal error of order 1/√N.",
+    "limits": "The ground and excited sectors have equal Gibbs probability. The bath has bounded nearest-neighbor interactions. The energy-conserving operation itself can be global.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Cooling-Strip-Width/blob/46c54e312994a377036201567520deda90c0676b/README.md#L3-L13"
+  }
+}

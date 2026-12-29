@@ -3,17 +3,18 @@
   "projects/Dissipative-Locality-Accuracy.json": "Reservoir support and stationary target fidelity",
   "projects/Driven-Mechanical-Response-Limits.json": "Driven nonreciprocal mechanical response",
   "projects/Echo-Limited-Quantum-Transfer.json": "Transfer with coherent echoes",
+  "projects/Entanglement-Distillation-Feedback.json": "Reverse communication for distilling one Bell pair",
   "projects/Entanglement-Swapping-Horizon.json": "Entanglement across chains of mixed links",
   "projects/Entropy-Controlled-Quantum-Simulation.json": "Entropy resources for noisy-oracle simulation",
   "projects/Error-Transparent-Locality.json": "Error-transparent protected logical gates",
   "projects/Exchange-Echo-Orthogonality.json": "Optimal frame-word reversal of native Heisenberg exchange",
-  "projects/Fermi-Sea-Preparation-Time.json": "Optimal radius and finite preparation time for autonomous Fermi-sea reservoirs",
+  "projects/Fermi-Sea-Preparation-Time.json": "Fermi-sea preparation with autonomous reservoirs or scheduled controls",
   "projects/Fermi-Sea-Reservoir-Locality.json": "Jump-only range for stationary Fermi-sea preparation",
   "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
   "projects/Fermionic-Nonunitarity-Thresholds.json": "How does the unknown pure-Slater promise change success of approximate non-Hermitian many-fermion propagation?",
   "projects/Fermionic-Reset-Complexity.json": "Dissipative action for fermionic reset",
   "projects/Finite-Bath-Coherence-Frontier.json": "Exact coherence–relaxation frontier under finite bath resources",
-  "projects/Finite-Cadence-Quantum-Metrology.json": "When can exact noisy sensing retain global Heisenberg mean-square precision with one positive correction interval independent of the sensing horizon?",
+  "projects/Finite-Cadence-Quantum-Metrology.json": "Frequency precision with a finite menu of correction schedules",
   "projects/Finite-Clock-Coherence-Testing.json": "Clock alignment, span and mean energy in coherence testing",
   "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning",
   "projects/Flag-Equivariant-Phantom-Codes.json": "Growing-distance CSS codes with logical permutations",
@@ -29,6 +30,5 @@
   "projects/Heralded-Gate-Battery.json": "Exact heralded gates with finite coherent batteries",
   "projects/Hopf-ansatz.json": "Geometric state-preparation ansatz",
   "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",
-  "projects/Hopf-Frame-Compilation.json": "Compilation of prescribed differential frames",
-  "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records"
+  "projects/Hopf-Frame-Compilation.json": "Compilation of prescribed differential frames"
 }

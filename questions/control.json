@@ -177,7 +177,7 @@
   },
   "projects/Quantum-Purification-Memory.json": {
     "text": "For the three-level example with populations 0.6, 0.3 and 0.1, what are the exact streaming coefficients with one or two levels at every cut?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L15-L25"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/631b6687fb9201118ec6bf3816bff7d08bd2d9eb/README.md#L17-L29"
   },
   "projects/Quantum-Single-Sink-Reset.json": {
     "text": "What are the exact order-N time offsets for fixed-error reset through one lossy endpoint when the coupling cap is at or below one quarter of the loss rate?",

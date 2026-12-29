@@ -6,7 +6,7 @@
     "thermodynamics",
     "control"
   ],
-  "focus": "Reversible erasure with bounded thermal gaps",
+  "focus": "Excess heat of erasure with a finite thermal bath",
   "methods": [
     "compression constructions",
     "spectral bounds"

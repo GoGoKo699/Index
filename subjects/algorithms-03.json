@@ -1,10 +1,11 @@
 {
+  "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel",
   "projects/Quantum-Classification-Rank-Limits.json": "Classification from clean and contaminated flat-rank quantum training",
   "projects/Quantum-Coherent-Collisions.json": "Copy-based nonlinear state transformation",
   "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
   "projects/Quantum-Compression-Fluctuations.json": "Fluctuations in entanglement-preserving compression",
   "projects/Quantum-Conditional-Learning.json": "Conditional prediction from quantum examples",
-  "projects/Quantum-Conjugation-Hierarchy.json": "Preparing states from ordered unitary words",
+  "projects/Quantum-Conjugation-Hierarchy.json": "Query and storage costs for delayed direct and conjugate outputs",
   "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded",
   "projects/Quantum-Current-without-Equilibration.json": "Steady-current estimation without equilibration",
   "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
@@ -19,7 +20,7 @@
   "projects/Quantum-Example-Entropy.json": "Coherent learning examples with noisy labels",
   "projects/Quantum-Exchange-Measurement-Cost.json": "Distributed coherent routing for nondestructive exchange measurement",
   "projects/Quantum-Exponential-Update-Cost.json": "Can a small known exponential tilt of an unknown state be produced from few existing specimens?",
-  "projects/Quantum-Feedback-Work.json": "Maximize mean work from a known pure battery-controller source using a hard finite classical message alphabet, with optional isolated reset of the classical record.",
+  "projects/Quantum-Feedback-Work.json": "Work extraction and reset costs for pure and mixed sources",
   "projects/Quantum-Fidelity-Coherence.json": "Fidelity estimation with bounded coherent runs",
   "projects/Quantum-First-Return-Search.json": "Clean bounded first-return oracle",
   "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",
@@ -29,6 +30,5 @@
   "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations",
   "projects/Quantum-Hamming-Weight-Query-Depth.json": "Weight and string recovery from parallel queries after two flagged port losses",
   "projects/Quantum-Heavy-Tail-Debiasing.json": "Unbiased heavy-tail mean estimation",
-  "projects/Quantum-Hidden-Cycle-Filters.json": "Query complexity and coherent synthesis of hidden-cycle walk filters",
-  "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime"
+  "projects/Quantum-Hidden-Cycle-Filters.json": "Query complexity and coherent synthesis of hidden-cycle walk filters"
 }

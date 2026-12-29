@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations",
+  "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss",
+  "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency",
   "projects/Quantum-Energy-Teleportation-Limits.json": "Energy unlocked by remote information",
   "projects/Quantum-Environment-Fast-Forwarding.json": "Simulation of coherent environmental outputs",
   "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget",
@@ -21,14 +24,11 @@
   "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
   "projects/Quantum-Mixing-Depth.json": "Controlled noisy mixing",
   "projects/Quantum-Monitoring-Thresholds.json": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?",
-  "projects/Quantum-Observer-Redundancy.json": "Receiver-dependent observer redundancy",
+  "projects/Quantum-Mpemba-Readout.json": "How the detector changes an ordering of thermal relaxation",
+  "projects/Quantum-Observer-Redundancy.json": "Simultaneous accuracy of isolated observers of a driven source",
   "projects/Quantum-Parity-Correlated-Search.json": "Search under hidden high-order oracle-fault correlations",
   "projects/Quantum-Phase-Drift-Capacity.json": "Capacity limits and weak-signal diagnostics for matched phase laws",
   "projects/Quantum-Phase-Noise-Readout.json": "Distinguishing weak streams with matched phase noise",
   "projects/Quantum-Pump-State-Crossover.json": "Validity of classical pump descriptions",
-  "projects/Quantum-Purity-Noise-Budget.json": "Noisy quantum property testing",
-  "projects/Quantum-Records-Coherence.json": "Environmental records and decoherence",
-  "projects/Quantum-Recurrence-Clock-Correlations.json": "Clock-order and dark-mode leakage in monitored quantum recurrence",
-  "projects/Quantum-Repeater-Memory-Limits.json": "How much can arbitrary causal scheduling, noisy buffering and collective endpoint distillation improve the rate of an unencoded Bell-swap repeater chain?",
-  "projects/Quantum-Search-Memory-Laws.json": "Search under temporally correlated faults"
+  "projects/Quantum-Purity-Noise-Budget.json": "Noisy quantum property testing"
 }

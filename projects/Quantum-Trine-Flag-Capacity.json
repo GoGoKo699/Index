@@ -7,7 +7,7 @@
     "algorithms",
     "storage"
   ],
-  "focus": "Syndrome-first decoding for nonorthogonal quantum error flags",
+  "focus": "Trine error flags, syndrome timing and rates across multiple uses",
   "methods": [
     "conditional square-root measurement",
     "Pauli repetition code",
@@ -56,5 +56,8 @@
     "answer": "Early collective flag measurement gives zero capacity. Reading the syndrome first permits about 0.415 logical qubits per use, the full capacity.",
     "limits": "The data undergo three equally likely Pauli errors labeled by nonorthogonal equatorial trine states.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md#L3-L10"
-  }
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ]
 }

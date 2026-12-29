@@ -1,0 +1,63 @@
+{
+  "id": "Multiphoton-Distillation-Threshold",
+  "title": "Multiphoton distillation threshold",
+  "repository": "https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold",
+  "subjects": [
+    "control",
+    "learning"
+  ],
+  "focus": "Supply and certification of jointly interfering photons",
+  "methods": [
+    "adaptive passive optics",
+    "random sampling"
+  ],
+  "platforms": [
+    "photon counters",
+    "single-photon sources"
+  ],
+  "resources": [
+    "herald probability",
+    "private tags",
+    "raw photons"
+  ],
+  "release": "https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold/blob/ec6402e000581573fd19992bc1250507c1287c7b/README.md",
+  "aliases": [
+    "heralded photons",
+    "internal symmetry",
+    "multiphoton distillation",
+    "private photon tags"
+  ],
+  "scope": {
+    "text": "The errors are independent with fixed probability strictly between zero and one. Each bad photon occupies its own orthogonal mode. Adaptive passive optics use ideal counting, switching and storage.",
+    "evidence": "https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold/blob/ec6402e000581573fd19992bc1250507c1287c7b/README.md#L3-L23"
+  },
+  "result": {
+    "text": "Both failure probability and joint error can vanish exactly when the raw photon count grows faster than m². In the quadratic regime even rare heralding leaves a nonzero conditional error.",
+    "evidence": "https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold/blob/ec6402e000581573fd19992bc1250507c1287c7b/README.md#L3-L23"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Photon-Indistinguishability-Certification.json",
+      "evidence": "https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold/blob/ec6402e000581573fd19992bc1250507c1287c7b/README.md#L27-L27"
+    }
+  ],
+  "referenced_by": [
+    "projects/Photon-Indistinguishability-Certification.json"
+  ],
+  "sisters": "sisters/six-port-photon-mismatch.json",
+  "joint_result": {
+    "text": "Converts the joint risk limit δ into a raw input cost of order (m/δ)² for 90% delivery of m photons when δ is at most one half.",
+    "evidence": "https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold/blob/ec6402e000581573fd19992bc1250507c1287c7b/README.md#L25-L29"
+  },
+  "summary": {
+    "question": "How many imperfect photons suffice to supply m occupied ports with a symmetric internal state?",
+    "answer": "Both failure probability and joint error can vanish exactly when the raw photon count grows faster than m². In the quadratic regime even rare heralding leaves a nonzero conditional error.",
+    "limits": "The errors are independent with fixed probability strictly between zero and one. Each bad photon occupies its own orthogonal mode. Adaptive passive optics use ideal counting, switching and storage.",
+    "evidence": "https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold/blob/ec6402e000581573fd19992bc1250507c1287c7b/README.md#L3-L23"
+  },
+  "comparisons": [
+    "comparisons/six-port-photon-mismatch.json"
+  ]
+}

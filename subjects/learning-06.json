@@ -1,0 +1,10 @@
+{
+  "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
+  "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions",
+  "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses",
+  "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration",
+  "projects/Universal-Entanglement-Readout.json": "Universal entanglement certification",
+  "projects/Universal-Quantum-Work.json": "Universal work extraction from unknown unbounded quantum sources",
+  "projects/Weak-Drive-Work-Readout.json": "Common leading copy cost for work and paired energy readout",
+  "projects/Werner-Parity-Readout.json": "Werner-sector parity decisions under an explicit coherent carry cap"
+}

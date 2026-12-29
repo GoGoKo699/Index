@@ -1,0 +1,5 @@
+{
+  "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing",
+  "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
+  "projects/Transversal-Rotation-Erasure.json": "Heralded erasure recovery under transversal rotations"
+}

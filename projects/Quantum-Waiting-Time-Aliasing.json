@@ -51,8 +51,5 @@
     "answer": "At window width two, rounded waiting times and signs need two classical states, while counts of each sign in fixed windows need twenty.",
     "limits": "Clicks reset the qubit. Click and dephasing rates are both one half and the angular frequency is pi in the chosen units.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Waiting-Time-Aliasing/blob/e26c00b483f778496be1815f2011505a9f0875f8/README.md#L3-L12"
-  },
-  "map": [
-    "map/observations-guarantees.json"
-  ]
+  }
 }

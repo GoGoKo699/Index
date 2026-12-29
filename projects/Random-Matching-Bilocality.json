@@ -7,7 +7,7 @@
     "communication",
     "control"
   ],
-  "focus": "Finite-sample swapping certification without preloaded-source independence",
+  "focus": "Private matching in entanglement-swapping tests",
   "methods": [
     "expander switching",
     "finite-sample martingale",

@@ -8,31 +8,31 @@
     },
     {
       "first": "Dissipative-Gate-Return-Cost",
-      "last": "Hopf-QBP",
+      "last": "Hopf-Frame-Compilation",
       "file": "subjects/control-02.json"
     },
     {
-      "first": "Hot-Quantum-Bus-Speed-Limit",
-      "last": "Photonic-Swapping-Fidelity",
+      "first": "Hopf-QBP",
+      "last": "Particle-Number-Error-Cancellation",
       "file": "subjects/control-03.json"
     },
     {
-      "first": "Predictive-Erasure-Memory",
-      "last": "Quantum-First-Return-Search",
+      "first": "Pauli-Weight-Error-Cancellation",
+      "last": "Quantum-Erasure-Recovery-Compiler",
       "file": "subjects/control-04.json"
     },
     {
-      "first": "Quantum-Flux-Observability",
-      "last": "Quantum-Purification-Memory",
+      "first": "Quantum-Exchange-Measurement-Cost",
+      "last": "Quantum-Phase-Reference-Lifetime",
       "file": "subjects/control-05.json"
     },
     {
-      "first": "Quantum-Recurrence-Clock-Correlations",
-      "last": "Spectator-Leakage-Phase-Threshold",
+      "first": "Quantum-Phase-Reference-Routing",
+      "last": "Reciprocal-Lossy-Quantum-Transfer",
       "file": "subjects/control-06.json"
     },
     {
-      "first": "Spin-Gradient-Error-Correction",
+      "first": "Remote-Entanglement-Delay-Limits",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/control-07.json"
     }

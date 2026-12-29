@@ -1,4 +1,8 @@
 {
+  "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout",
+  "projects/Superresolution-Block-Size.json": "Group size for moving-source discrimination",
+  "projects/Synchronized-Emission-Spectroscopy.json": "Reference-free spectroscopy from common-onset photon contrasts",
+  "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
   "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
   "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration",
   "projects/Vacancy-Chirality-Readout.json": "Readout of many-body spin chirality",

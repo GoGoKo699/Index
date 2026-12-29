@@ -1,0 +1,45 @@
+{
+  "id": "Spin-Bath-Purity-Threshold",
+  "title": "How large a spin bath can unlock the purity of aligned particles?",
+  "repository": "https://github.com/GoGoKo699/Spin-Bath-Purity-Threshold",
+  "subjects": [
+    "thermodynamics",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Bath dimension for a rotation-invariant register reset",
+  "methods": [
+    "invariant unitaries",
+    "spin decomposition"
+  ],
+  "platforms": [
+    "aligned spins",
+    "spinless register"
+  ],
+  "resources": [
+    "bath dimension",
+    "spin multiplicities"
+  ],
+  "release": "https://github.com/GoGoKo699/Spin-Bath-Purity-Threshold/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Spin-Bath-Purity-Threshold/blob/19e50481b7c2e4eb2c7452d387314d2fa416c995/README.md",
+  "aliases": [
+    "angular momentum conservation",
+    "purity extraction",
+    "rotation invariant operations",
+    "spin purity"
+  ],
+  "scope": {
+    "text": "The unknown direction is common. A maximally mixed bath and one rotation-invariant unitary reset a spinless maximally mixed register with floor of 2ⁿ divided by n+1 levels. Arbitrary spin representations are allowed in the dimension bound.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Bath-Purity-Threshold/blob/19e50481b7c2e4eb2c7452d387314d2fa416c995/README.md#L3-L20"
+  },
+  "result": {
+    "text": "For n aligned spin halves, the allowed bath dimension must grow faster than n to the power 3/2, and that suffices. With ordinary maximally mixed spin halves their number must grow faster than n².",
+    "evidence": "https://github.com/GoGoKo699/Spin-Bath-Purity-Threshold/blob/19e50481b7c2e4eb2c7452d387314d2fa416c995/README.md#L3-L20"
+  },
+  "summary": {
+    "question": "How large a spin bath permits reliable reset at the full register size?",
+    "answer": "For n aligned spin halves, the allowed bath dimension must grow faster than n to the power 3/2, and that suffices. With ordinary maximally mixed spin halves their number must grow faster than n².",
+    "limits": "The unknown direction is common. A maximally mixed bath and one rotation-invariant unitary reset a spinless maximally mixed register with floor of 2ⁿ divided by n+1 levels. Arbitrary spin representations are allowed in the dimension bound.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Bath-Purity-Threshold/blob/19e50481b7c2e4eb2c7452d387314d2fa416c995/README.md#L3-L20"
+  }
+}

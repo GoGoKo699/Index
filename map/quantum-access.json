@@ -9,6 +9,7 @@
   ],
   "projects": {
     "projects/Correlated-Quantum-Mixedness-Testing.json": "Mixedness with grouped dependence",
+    "projects/Distributed-SWAP-Search.json": "Entanglement cost of searching for an antisymmetric pair",
     "projects/Entanglement-Assistance-Output-Limits.json": "Entanglement-assisted capacity at bounded output dimension",
     "projects/Exact-Heralded-Loss-Capacity.json": "Exact accepted quantum communication through loss",
     "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
@@ -18,7 +19,7 @@
     "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",
     "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations",
     "projects/Quantum-Measurement-Lifting.json": "Coherent measurement instruments from destructive detector calls",
-    "projects/Quantum-Purification-Memory.json": "Purifying a stream with finite memory",
+    "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system",
     "projects/Quantum-Singleton-Metadata-Cost.json": "Metadata at the quantum Singleton bound",
     "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
     "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
@@ -26,7 +27,7 @@
     "projects/Schur-Sampling-Memory.json": "Memory for Schur labels on arbitrary and identical inputs",
     "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance",
     "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility",
-    "projects/SWAP-Measurement-Feedback.json": "Feedback in distributed SWAP tests",
+    "projects/SWAP-Measurement-Feedback.json": "Reverse communication for distributed SWAP measurements",
     "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records",
     "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot"
   }

@@ -1,4 +1,5 @@
 {
+  "projects/Hamiltonian-Quantum-Memory.json": "Which controlled bath degrees of freedom must remain coherent in a physical emulator under arbitrary interventions?",
   "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",
   "projects/Inhomogeneous-Collective-Memory.json": "Passive common-field storage with class-wise rotations and endpoint recovery",
   "projects/Lattice-Logical-Decoding.json": "Lattice Logical Decoding",
@@ -23,12 +24,11 @@
   "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
   "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates",
   "projects/Quantum-Burst-Erasure-Exponents.json": "Geometry-dependent modular codes for correlated spatial erasures",
-  "projects/Quantum-Chirality-Receiver.json": "Staged chirality discrimination with only first-gap quantum memory",
+  "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals",
   "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources",
   "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded",
   "projects/Quantum-Cooling-Geometry.json": "Register reset with distributed cooling contacts",
   "projects/Quantum-Delayed-Syndrome-Decoder.json": "Streaming quantum flags across delayed syndrome",
   "projects/Quantum-Deletion-Capacity.json": "Quantum communication through deletions with limited shared entanglement",
-  "projects/Quantum-Detuning-Coding.json": "Quantum coding against polynomial phase drift",
-  "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss"
+  "projects/Quantum-Detuning-Coding.json": "Quantum coding against polynomial phase drift"
 }

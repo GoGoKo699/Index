@@ -1,6 +1,6 @@
 {
-  "question": "Does a single orthogonal photon represent the hardest defect for a Fourier receiver?",
-  "common_model": "At 90% transmission with no dark counts, fix the internal state before drawing a random wiring. Compare the conclusive flag probability per unit of nonsymmetric weight.",
+  "question": "How does keeping some photons change a Fourier test for mismatched photons?",
+  "common_model": "At 90% transmission with no dark counts, the sender fixes the internal state before random wiring. Six-port Fourier blocks test all ports or a hidden subset.",
   "cases": [
     {
       "project": "projects/Photon-Mismatch-Under-Loss.json",
@@ -12,8 +12,14 @@
       "project": "projects/Photon-Indistinguishability-Certification.json",
       "setting": "Two or more blocks of six with correlations allowed across blocks.",
       "finding": "One orthogonal photon attains the worst case. The minimum normalized response is 0.5194125 n/(n−1).",
-      "evidence": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/d0095607af4265fb59e0c7d7795cf6cf082370be/README.md#L9-L18"
+      "evidence": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/80aa0b3d2f9eb6704759a5e4b1bcd79e8e4e26f3/README.md#L9-L18"
+    },
+    {
+      "project": "projects/Multiphoton-Distillation-Threshold.json",
+      "setting": "One block of six is tested and six photons are kept.",
+      "finding": "The largest joint risk is 5/11 across arbitrary correlated candidates. For a variable split and fixed independent orthogonal errors, delivering m photons at joint risk δ at most one half costs order (m/δ)² raw photons.",
+      "evidence": "https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold/blob/ec6402e000581573fd19992bc1250507c1287c7b/README.md#L25-L29"
     }
   ],
-  "boundary": "These guarantees apply to randomly wired Fourier blocks. The optimum for a single mismatched photon over all passive networks is a separate problem."
+  "boundary": "Full detection measures conclusive flags per unit of nonsymmetric weight. With unmeasured ports the risk is the joint probability of passing and leaving a nonsymmetric remainder."
 }

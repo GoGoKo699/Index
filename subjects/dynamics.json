@@ -8,26 +8,26 @@
     },
     {
       "first": "Dissipative-Gate-Return-Cost",
-      "last": "Local-Correlation-Topology",
+      "last": "Lindblad-Probe-Complexity",
       "file": "subjects/dynamics-02.json"
     },
     {
-      "first": "Local-GHZ-Stabilization",
-      "last": "Quantum-Endpoint-Drift-Calibration",
+      "first": "Lindblad-Program-Cost",
+      "last": "Quantum-Dephasing-Threshold",
       "file": "subjects/dynamics-03.json"
     },
     {
-      "first": "Quantum-Energy-Teleportation-Limits",
-      "last": "Quantum-Search-Memory-Laws",
+      "first": "Quantum-Detailed-Balance-Readout",
+      "last": "Quantum-Purity-Noise-Budget",
       "file": "subjects/dynamics-04.json"
     },
     {
-      "first": "Quantum-Search-Noise-Clocks",
-      "last": "Two-Snapshot-Hamiltonian-Learning",
+      "first": "Quantum-Records-Coherence",
+      "last": "Thermal-Markovian-Resolution",
       "file": "subjects/dynamics-05.json"
     },
     {
-      "first": "Typical-Bell-Activation",
+      "first": "Thermal-Output-Phase-Recovery",
       "last": "Vacancy-Chirality-Readout",
       "file": "subjects/dynamics-06.json"
     }

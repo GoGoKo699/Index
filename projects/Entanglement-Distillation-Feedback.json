@@ -1,0 +1,43 @@
+{
+  "id": "Entanglement-Distillation-Feedback",
+  "title": "How much feedback does entanglement distillation need?",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Distillation-Feedback",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Reverse communication for distilling one Bell pair",
+  "methods": [
+    "column measurement",
+    "symmetric extensions"
+  ],
+  "platforms": [
+    "two remote laboratories"
+  ],
+  "resources": [
+    "feedback bits",
+    "noisy input pairs"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Distillation-Feedback/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Distillation-Feedback/blob/67a42d71f0d723a6af404f2012fb2e64aecdd4c6/README.md",
+  "aliases": [
+    "Bell pair cost",
+    "DiVincenzo states",
+    "reverse communication",
+    "two-way distillation"
+  ],
+  "scope": {
+    "text": "Independent pairs of local dimension d, unlimited forward classical messages and 90% average Bell fidelity with failures included.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Distillation-Feedback/blob/67a42d71f0d723a6af404f2012fb2e64aecdd4c6/README.md#L3-L12"
+  },
+  "result": {
+    "text": "In the specified region of the DiVincenzo family, order d pairs and order log d bits from Bob suffice together. The feedback lower bound still holds with unlimited pairs.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Distillation-Feedback/blob/67a42d71f0d723a6af404f2012fb2e64aecdd4c6/README.md#L3-L12"
+  },
+  "summary": {
+    "question": "How many noisy pairs and reverse bits does it take to distill one Bell pair?",
+    "answer": "In the specified region of the DiVincenzo family, order d pairs and order log d bits from Bob suffice together. The feedback lower bound still holds with unlimited pairs.",
+    "limits": "Independent pairs of local dimension d, unlimited forward classical messages and 90% average Bell fidelity with failures included.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Distillation-Feedback/blob/67a42d71f0d723a6af404f2012fb2e64aecdd4c6/README.md#L3-L12"
+  }
+}

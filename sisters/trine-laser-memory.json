@@ -1,0 +1,21 @@
+{
+  "topic": "Weak trine returns under two phase laws",
+  "shared": "Independent trine polarizations modulate a weak pulse train. Wiener phase noise and random half turns have the same first harmonic. A classical memory may measure the train jointly and select which slots to return.",
+  "boundary": "All pilot slots count. The equivalence concerns attainable yields at vanishing mean infidelity among returns. The two optical entropy rates can differ.",
+  "members": {
+    "projects/Laser-von-Neumann-Entropy.json": "Compares the likelihood costs of hidden ramps and pairs of half turns. Both can obscure a change at the scale needed to bound postselected returns.",
+    "projects/Trine-Pulse-Memory-Benchmark.json": "Shows that linear yield requires and suffices that the phase variance scale be smaller in order than the brightness squared. At a fixed positive multiple of that scale only sublinear yields are possible."
+  },
+  "evidence": {
+    "projects/Laser-von-Neumann-Entropy.json": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/4f7c3672f3c996c2138657f32dfe2b52ac3d08c7/README.md#L43-L47",
+    "projects/Trine-Pulse-Memory-Benchmark.json": "https://github.com/GoGoKo699/Trine-Pulse-Memory-Benchmark/blob/9f697fad6d4a3c8076516cfaf7a12b34295b9120/README.md#L15-L21"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/4f7c3672f3c996c2138657f32dfe2b52ac3d08c7/README.md": [
+      "projects/Trine-Pulse-Memory-Benchmark.json"
+    ],
+    "https://github.com/GoGoKo699/Trine-Pulse-Memory-Benchmark/blob/9f697fad6d4a3c8076516cfaf7a12b34295b9120/README.md": [
+      "projects/Laser-von-Neumann-Entropy.json"
+    ]
+  }
+}

@@ -1,4 +1,5 @@
 {
+  "projects/Gaussian-Loop-Sampling.json": "Classical simulation of Gaussian photon counts",
   "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
   "projects/Hopf-ansatz.json": "Geometric state-preparation ansatz",
   "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",
@@ -29,6 +30,5 @@
   "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
   "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
-  "projects/Quantum-Bernoulli-Stopping-Cost.json": "Stopping costs of fractional-power Bernoulli factories",
-  "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel"
+  "projects/Quantum-Bernoulli-Stopping-Cost.json": "Stopping costs of fractional-power Bernoulli factories"
 }

@@ -1,11 +1,12 @@
 {
+  "projects/Quantum-Spectral-Memory.json": "Finite-time spectral occupancy, reversible encoders and matched commuting calibration",
   "projects/Quantum-Streaming-Memory.json": "How much coherent receiver storage is forced by delayed erasure acknowledgments at the minimum deterministic quantum streaming deadline?",
   "projects/Quantum-Superresolution-Memory.json": "Optical discrimination with coherent memory",
   "projects/Quantum-Syndrome-Covering-Radius.json": "Sharp logical error from the geometry of partial syndrome measurements",
   "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
   "projects/Quantum-Syndrome-Memory.json": "Retained information under early syndrome advice",
   "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
-  "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags",
+  "projects/Quantum-Trine-Flag-Capacity.json": "Trine error flags, syndrome timing and rates across multiple uses",
   "projects/Quantum-Weak-Swap-Purification.json": "One-register streaming purity amplification",
   "projects/Qutrit-Environment-Memory.json": "Exact recovery using sequential qutrit environment memory",
   "projects/Reference-Free-Erasure-Coding.json": "Frame-independent quantum communication through flagged erasures",
@@ -22,6 +23,8 @@
   "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime",
   "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records",
   "projects/Thermal-Syndrome-Decoding.json": "Quantum syndrome recovery with a finite Gibbs bath",
+  "projects/Transversal-Rotation-Erasure.json": "Heralded erasure recovery under transversal rotations",
+  "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses",
   "projects/Universal-Magic-Noise-Cost.json": "Fault-tolerant magic-state distillation",
   "projects/Werner-Parity-Readout.json": "Werner-sector parity decisions under an explicit coherent carry cap"
 }

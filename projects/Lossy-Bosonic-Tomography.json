@@ -1,0 +1,44 @@
+{
+  "id": "Lossy-Bosonic-Tomography",
+  "title": "What does optical loss cost in state tomography?",
+  "repository": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography",
+  "subjects": [
+    "learning",
+    "sensing"
+  ],
+  "focus": "Recovering an optical state from attenuated copies",
+  "methods": [
+    "homodyne tomography",
+    "minimax testing"
+  ],
+  "platforms": [
+    "single optical mode"
+  ],
+  "resources": [
+    "input copies",
+    "mean energy",
+    "vacuum loss"
+  ],
+  "release": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/blob/5369c94be213e228d92979475187437dad988ed7/README.md",
+  "aliases": [
+    "heterodyne detection",
+    "homodyne tomography",
+    "optical reconstruction",
+    "vacuum attenuation"
+  ],
+  "scope": {
+    "text": "An arbitrary single-mode input has mean photon number at most E. Transmission is fixed strictly between zero and one. The small-error guarantee has confidence two thirds.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/blob/5369c94be213e228d92979475187437dad988ed7/README.md#L3-L21"
+  },
+  "result": {
+    "text": "Homodyne detection attains the optimal leading logarithm of the copy count, E times the loss-to-transmission ratio divided by squared trace-distance tolerance. At half transmission direct heterodyne triples that logarithm.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/blob/5369c94be213e228d92979475187437dad988ed7/README.md#L3-L21"
+  },
+  "summary": {
+    "question": "Can separate quadrature measurements match collective tomography after loss?",
+    "answer": "Homodyne detection attains the optimal leading logarithm of the copy count, E times the loss-to-transmission ratio divided by squared trace-distance tolerance. At half transmission direct heterodyne triples that logarithm.",
+    "limits": "An arbitrary single-mode input has mean photon number at most E. Transmission is fixed strictly between zero and one. The small-error guarantee has confidence two thirds.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/blob/5369c94be213e228d92979475187437dad988ed7/README.md#L3-L21"
+  }
+}

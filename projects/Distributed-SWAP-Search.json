@@ -1,0 +1,64 @@
+{
+  "id": "Distributed-SWAP-Search",
+  "title": "Distributed SWAP search",
+  "repository": "https://github.com/GoGoKo699/Distributed-SWAP-Search",
+  "subjects": [
+    "communication",
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Entanglement cost of searching for an antisymmetric pair",
+  "methods": [
+    "coherent search",
+    "entropy bounds",
+    "partial transpose"
+  ],
+  "platforms": [
+    "distributed qudit registers"
+  ],
+  "resources": [
+    "Bell pairs",
+    "one specimen",
+    "reverse classical bits"
+  ],
+  "release": "https://github.com/GoGoKo699/Distributed-SWAP-Search/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Distributed-SWAP-Search/blob/f823188357db48c172a0f55c83f60250ab215cc1/README.md",
+  "aliases": [
+    "antisymmetric sector",
+    "bounded feedback",
+    "distributed SWAP test",
+    "entanglement cost"
+  ],
+  "scope": {
+    "text": "Each of n pairs has a definite SWAP sign and local dimension d at least n². The laboratories consume one specimen and must succeed at least 90% of the time on every allowed input.",
+    "evidence": "https://github.com/GoGoKo699/Distributed-SWAP-Search/blob/f823188357db48c172a0f55c83f60250ab215cc1/README.md#L3-L15"
+  },
+  "result": {
+    "text": "Any fixed number of reverse bits requires order n log d Bell pairs. Unrestricted interaction reduces the order to √n log d.",
+    "evidence": "https://github.com/GoGoKo699/Distributed-SWAP-Search/blob/f823188357db48c172a0f55c83f60250ab215cc1/README.md#L3-L15"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/SWAP-Measurement-Feedback.json",
+      "evidence": "https://github.com/GoGoKo699/Distributed-SWAP-Search/blob/f823188357db48c172a0f55c83f60250ab215cc1/README.md#L30-L30"
+    }
+  ],
+  "referenced_by": [
+    "projects/SWAP-Measurement-Feedback.json"
+  ],
+  "sisters": "sisters/bounded-feedback-swap-search.json",
+  "joint_result": {
+    "text": "Tracks classical labels to turn a forward test with gap 0.4 into a Bell-pair lower bound of order n log d, which holds for every fixed reverse budget with a budget-dependent constant.",
+    "evidence": "https://github.com/GoGoKo699/Distributed-SWAP-Search/blob/f823188357db48c172a0f55c83f60250ab215cc1/README.md#L5-L30"
+  },
+  "summary": {
+    "question": "Can one reply bit reduce the entanglement cost of detecting an antisymmetric pair?",
+    "answer": "Any fixed number of reverse bits requires order n log d Bell pairs. Unrestricted interaction reduces the order to √n log d.",
+    "limits": "Each of n pairs has a definite SWAP sign and local dimension d at least n². The laboratories consume one specimen and must succeed at least 90% of the time on every allowed input.",
+    "evidence": "https://github.com/GoGoKo699/Distributed-SWAP-Search/blob/f823188357db48c172a0f55c83f60250ab215cc1/README.md#L3-L15"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

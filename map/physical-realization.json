@@ -8,6 +8,8 @@
   ],
   "projects": {
     "projects/Autonomous-Entanglement-Noise-Floor.json": "Autonomous stabilization under a jump-locality budget",
+    "projects/Bosonic-Displacement-Area.json": "Phase-space area for simultaneous displacement sensing and storage",
+    "projects/Bosonic-Sensor-Memory-Limit.json": "Displacement precision with quantum data in the sensing mode",
     "projects/Causal-Threshold-Backaction.json": "Causal measurement backaction",
     "projects/Dephased-Spin-Transport.json": "Transport under dephasing",
     "projects/Echo-Limited-Quantum-Transfer.json": "Transfer with coherent echoes",

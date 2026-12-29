@@ -1,4 +1,6 @@
 {
+  "projects/Lindblad-Program-Cost.json": "Program-copy cost of dissipative simulation",
+  "projects/Local-Correlation-Topology.json": "Topology identification from parent-range ground-state correlations",
   "projects/Local-GHZ-Stabilization.json": "Autonomous local GHZ preparation",
   "projects/Logarithmic-Threshold-Return.json": "Adiabatic return at a continuum threshold",
   "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer",
@@ -23,12 +25,10 @@
   "projects/Quantum-Clock-Thermal-Reset.json": "Does a finite-rate thermal reset preserve useful quantum clock accuracy under a whole-device activity budget?",
   "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process",
   "projects/Quantum-Cooling-Geometry.json": "Register reset with distributed cooling contacts",
-  "projects/Quantum-Counting-Time-Arrow.json": "Time reversal and information in pooled counts",
+  "projects/Quantum-Cooling-Strip-Width.json": "Thermal bath width for accurate cooling",
+  "projects/Quantum-Counting-Time-Arrow.json": "Time reversal in a thinned count record with background events",
   "projects/Quantum-Current-Speed-Limit.json": "Sustained current across a single bond",
   "projects/Quantum-Current-without-Equilibration.json": "Steady-current estimation without equilibration",
   "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
-  "projects/Quantum-Dephasing-Threshold.json": "Oracle complexity of dephasing simulation",
-  "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations",
-  "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss",
-  "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency"
+  "projects/Quantum-Dephasing-Threshold.json": "Oracle complexity of dephasing simulation"
 }

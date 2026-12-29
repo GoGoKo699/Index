@@ -1,0 +1,46 @@
+{
+  "id": "Collective-CHSH-Limit",
+  "title": "Collective CHSH limit",
+  "repository": "https://github.com/GoGoKo699/Collective-CHSH-Limit",
+  "subjects": [
+    "communication",
+    "learning"
+  ],
+  "focus": "Collective Bell tests on maximally correlated states",
+  "methods": [
+    "exchange of label strings",
+    "local projections"
+  ],
+  "platforms": [
+    "two separated laboratories"
+  ],
+  "resources": [
+    "independent copies",
+    "local joint measurements"
+  ],
+  "release": "https://github.com/GoGoKo699/Collective-CHSH-Limit/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/d2038be57149f3c73760b66f425f3835c2c5d27f/README.md",
+  "aliases": [
+    "CHSH score",
+    "collective Bell test",
+    "dephased Bell pair",
+    "maximally correlated states"
+  ],
+  "scope": {
+    "text": "Independent copies of a maximally correlated state, no messages between laboratories and a binary output on every trial. The general limit depends on two normalized coherences.",
+    "evidence": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/d2038be57149f3c73760b66f425f3835c2c5d27f/README.md#L3-L23"
+  },
+  "result": {
+    "text": "A dephased Bell pair with equal populations gains nothing. For two unequal populations p and q, extra copies help exactly when the visibility exceeds twice the square root of pq.",
+    "evidence": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/d2038be57149f3c73760b66f425f3835c2c5d27f/README.md#L3-L23"
+  },
+  "summary": {
+    "question": "Can collective local measurements improve the CHSH score of noisy pairs?",
+    "answer": "A dephased Bell pair with equal populations gains nothing. For two unequal populations p and q, extra copies help exactly when the visibility exceeds twice the square root of pq.",
+    "limits": "Independent copies of a maximally correlated state, no messages between laboratories and a binary output on every trial. The general limit depends on two normalized coherences.",
+    "evidence": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/d2038be57149f3c73760b66f425f3835c2c5d27f/README.md#L3-L23"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

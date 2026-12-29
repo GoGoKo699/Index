@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime",
   "projects/Quantum-Impurity-Feedback.json": "Can a scalar self-consistent impurity response retain conditional quantum computational advantage after all costs and classical shortcuts are counted?",
   "projects/Quantum-Inverse-Query-Tradeoff.json": "Forward/inverse query complexity",
   "projects/Quantum-Learning-Label-Noise.json": "Learning with corrupted labels",
@@ -29,6 +30,5 @@
   "projects/Quantum-Search-Memory-Laws.json": "Search under temporally correlated faults",
   "projects/Quantum-Search-Noise-Clocks.json": "Search with renewal-clock dephasing",
   "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling",
-  "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout",
-  "projects/Quantum-Simplex-Estimation.json": "Whether quantum probability variance reduction can preserve positivity, normalization and exact unbiasedness on every output."
+  "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout"
 }

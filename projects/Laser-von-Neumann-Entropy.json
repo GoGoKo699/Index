@@ -6,7 +6,7 @@
     "dynamics",
     "mathematics"
   ],
-  "focus": "Laser entropy rates at equal optical spectra",
+  "focus": "Laser entropy rates at matched optical correlations",
   "methods": [
     "block conditioning",
     "Gaussian entropy bound",
@@ -20,9 +20,10 @@
     "observation duration",
     "photon flux"
   ],
-  "release": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/cdb7b5971290ad8192f5c8d962e1ece74fa89807/README.md",
+  "release": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/4f7c3672f3c996c2138657f32dfe2b52ac3d08c7/README.md",
   "aliases": [
+    "hidden phase excursion",
     "Lorentzian spectrum",
     "normally ordered moments",
     "optical correlations",
@@ -31,29 +32,43 @@
     "phase flips",
     "photon counting",
     "telegraph noise",
+    "trine pulses",
     "Wiener process"
   ],
   "scope": {
     "text": "Constant-flux coherent beams can have identical Lorentzian spectra and counting statistics yet emit quantum entropy at parametrically different rates.",
-    "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/cdb7b5971290ad8192f5c8d962e1ece74fa89807/README.md#L20-L33"
+    "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/4f7c3672f3c996c2138657f32dfe2b52ac3d08c7/README.md#L20-L33"
   },
   "result": {
     "text": "A phase grid with 2r points allows agreement up to r creations and r annihilations at arbitrary times. The first distinguishing balanced order is r + 1. The separation persists for r growing more slowly than the fourth root of flux.",
-    "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/cdb7b5971290ad8192f5c8d962e1ece74fa89807/README.md#L9-L18"
+    "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/4f7c3672f3c996c2138657f32dfe2b52ac3d08c7/README.md#L9-L18"
   },
   "references": [
     {
       "kind": "uses_method",
       "project": "projects/Quantum-Phase-Drift-Capacity.json",
       "text": "Adapts the covariance diagonalization and Gaussian entropy bound from a discrete carrier train to a continuous photon-count process. Entropy flow and capacity loss have different units.",
-      "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/cdb7b5971290ad8192f5c8d962e1ece74fa89807/references/RELATED_WORK.md#L9-L13"
+      "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/4f7c3672f3c996c2138657f32dfe2b52ac3d08c7/references/RELATED_WORK.md#L9-L13"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Trine-Pulse-Memory-Benchmark.json",
+      "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/4f7c3672f3c996c2138657f32dfe2b52ac3d08c7/README.md#L45-L45"
     }
   ],
+  "referenced_by": [
+    "projects/Trine-Pulse-Memory-Benchmark.json"
+  ],
+  "sisters": "sisters/trine-laser-memory.json",
+  "joint_result": {
+    "text": "Compares the likelihood costs of hidden ramps and pairs of half turns. Both can obscure a change at the scale needed to bound postselected returns.",
+    "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/4f7c3672f3c996c2138657f32dfe2b52ac3d08c7/README.md#L43-L47"
+  },
   "summary": {
     "question": "Can measurements of higher optical correlations determine a laser beam’s entropy rate?",
     "answer": "For every fixed order, two beams can agree on all normally ordered correlations through that order and on photon counts. Their von Neumann entropy rates grow logarithmically and as the square root of flux.",
     "limits": "Each order specifies a pair of constant-flux coherent-state mixtures. Duration tends to infinity before the high-flux limit.",
-    "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/cdb7b5971290ad8192f5c8d962e1ece74fa89807/README.md#L3-L18"
+    "evidence": "https://github.com/GoGoKo699/Laser-von-Neumann-Entropy/blob/4f7c3672f3c996c2138657f32dfe2b52ac3d08c7/README.md#L3-L18"
   },
   "techniques": [
     "methods/gaussian-covariance-bound.json"

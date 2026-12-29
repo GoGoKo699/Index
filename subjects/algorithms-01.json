@@ -16,6 +16,7 @@
   "projects/Compositional-Quantum-Readout.json": "Learning the signed Pauli action of composed gates from separate specimens",
   "projects/Correlated-Quantum-Mixedness-Testing.json": "Mixedness with grouped dependence",
   "projects/DCP-challenge.json": "Collective-measurement capability certification",
+  "projects/Distributed-SWAP-Search.json": "Entanglement cost of searching for an antisymmetric pair",
   "projects/Drifting-Quantum-Channel-Certification.json": "Coherent certification of block-drifting reflection faults",
   "projects/Early-Quantum-Readout.json": "Coherent storage for a matching query after public prefix disclosure",
   "projects/Entanglement-Assisted-Swap-Test.json": "Distributed SWAP statistics and overlap estimation with a finite shared pair",
@@ -29,6 +30,5 @@
   "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning",
   "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
   "projects/Forward-Only-Quantum-Discrimination.json": "Forward-only oracle discrimination",
-  "projects/Forward-Only-Trace-Estimation.json": "Estimating trace magnitude with forward access",
-  "projects/Gaussian-Loop-Sampling.json": "Classical simulation of Gaussian photon counts"
+  "projects/Forward-Only-Trace-Estimation.json": "Estimating trace magnitude with forward access"
 }

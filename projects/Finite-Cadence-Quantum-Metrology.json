@@ -7,7 +7,7 @@
     "control",
     "storage"
   ],
-  "focus": "When can exact noisy sensing retain global Heisenberg mean-square precision with one positive correction interval independent of the sensing horizon?",
+  "focus": "Frequency precision with a finite menu of correction schedules",
   "methods": [
     "adaptive-estimation",
     "channel-information-bounds",

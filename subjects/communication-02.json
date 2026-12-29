@@ -1,8 +1,11 @@
 {
+  "projects/Entanglement-Assistance-Output-Limits.json": "Entanglement-assisted capacity at bounded output dimension",
+  "projects/Entanglement-Assisted-Swap-Test.json": "Distributed SWAP statistics and overlap estimation with a finite shared pair",
   "projects/Entanglement-Breaking-Query-Threshold.json": "Unknown-frame entanglement-breaking channel testing threshold",
   "projects/Entanglement-Charge-Cost.json": "Charge-constrained entanglement borrowing",
   "projects/Entanglement-Decoupling-Precision.json": "Decoupling a reference while preserving both laboratories",
   "projects/Entanglement-Depth-Under-Erasure.json": "Certifying entanglement depth with missing outcomes",
+  "projects/Entanglement-Distillation-Feedback.json": "Reverse communication for distilling one Bell pair",
   "projects/Entanglement-Matching-Metadata.json": "Matching advice for repeated pure links and fresh noisy Bell pairs",
   "projects/Entanglement-Purification-Rigidity.json": "Rigidity of universal entanglement purification",
   "projects/Entanglement-Survival-Threshold.json": "Survival of entanglement under local depolarization",
@@ -27,8 +30,5 @@
   "projects/Mixed-Bath-Feedback-Recovery.json": "Recovery with partial access to a mixed bath",
   "projects/Monitored-Loss-Capacity-Plateau.json": "Energy-constrained quantum capacity",
   "projects/Monitored-Phase-Estimation.json": "Global angle estimation with a bounded monitor",
-  "projects/Monitored-Sensing-Communication.json": "Communicating the timing of monitored flips",
-  "projects/Multirail-Quantum-Transfer.json": "Cyclic lossy-bus transfer of an unknown multirail code",
-  "projects/Noisy-Environment-Feedback.json": "Coherent and classical reporting of environmental errors",
-  "projects/Nonclassical-Quantum-Access.json": "Heralded recovery after correlated erasure"
+  "projects/Monitored-Sensing-Communication.json": "Communicating the timing of monitored flips"
 }

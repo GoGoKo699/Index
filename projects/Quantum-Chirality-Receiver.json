@@ -7,7 +7,7 @@
     "learning",
     "storage"
   ],
-  "focus": "Staged chirality discrimination with only first-gap quantum memory",
+  "focus": "Handedness readout with calibrated memory between arrivals",
   "methods": [
     "Bell readout",
     "instrument optimization",
@@ -22,36 +22,44 @@
     "first-gap memory",
     "independent specimens"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md",
   "aliases": [
     "affine qubit channel",
+    "channel handedness",
+    "first-gap storage",
     "nonunital memory",
     "optical handedness"
   ],
   "result": {
     "text": "For a calibrated first-gap memory with Bloch action r ↦ Tr + c, joint readout beats a classical first record exactly when ‖T‖²_F + ‖c‖² + 2‖Tᵀc‖ exceeds one.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md#L3-L11"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Polarization-Loss-Coding.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md#L39-L39"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md#L39-L39"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Qubit-Channel-Handedness.json",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md#L43-L43"
     }
   ],
   "referenced_by": [
-    "projects/Quantum-Polarization-Loss-Coding.json"
+    "projects/Quantum-Polarization-Loss-Coding.json",
+    "projects/Qubit-Channel-Handedness.json"
   ],
   "sisters": "sisters/chirality-through-polarization-loss.json",
   "joint_result": {
-    "text": "Compares receivers with identical survival masks and shows the advantage of retaining the two-survivor spin tag for deciding handedness.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md#L37-L39"
+    "text": "Compares spin tags at identical survival masks and shows why the handedness measurement for an oriented triple misses the signal from a rotating channel.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md#L37-L43"
   },
   "summary": {
     "question": "When does quantum memory help identify the handedness of three Bloch vectors?",
     "answer": "For calibrated unital memory a strict gain occurs exactly when the Frobenius norm of the Bloch matrix exceeds one. With drift, rotating the drift relative to the contraction axes can switch a gain on or off.",
     "limits": "One specimen of each qubit arrives in order with unknown common orientation and positive absolute triple product. The general test permits filtering before storage and joint readout after the third arrival.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md#L3-L28"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md#L3-L28"
   }
 }

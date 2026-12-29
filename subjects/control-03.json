@@ -1,10 +1,12 @@
 {
+  "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records",
   "projects/Hot-Quantum-Bus-Speed-Limit.json": "Hot mediator return",
   "projects/Imaginary-Time-Filter-Locality.json": "Success and conditional accuracy of local imaginary-time filters",
   "projects/Interaction-Free-Discrimination-Rates.json": "Can a fixed pair of known lossy devices be discriminated with exponentially falling absorption, and what safe-input/output geometry controls inverse-query bounds?",
   "projects/Intervention-Reuse-Limits.json": "Effective models reused under interventions",
   "projects/Ising-Annealing-Control-Threshold.json": "Inhomogeneous annealing",
-  "projects/Landauer-Bath-Threshold.json": "Reversible erasure with bounded thermal gaps",
+  "projects/Ising-Ground-State-Accuracy.json": "Spectral gap versus accuracy of a coherent Ising ground state",
+  "projects/Landauer-Bath-Threshold.json": "Excess heat of erasure with a finite thermal bath",
   "projects/Leakage-Limited-Gate-Speed.json": "Gate time under peak leakage and bandwidth constraints",
   "projects/Local-GHZ-Stabilization.json": "Autonomous local GHZ preparation",
   "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
@@ -15,6 +17,7 @@
   "projects/Mixed-State-Order-Entropy.json": "Local preparation depth and mixed-state fidelity order",
   "projects/Monitored-Memory-Control.json": "Capacity-optimal control of a rank-one monitored memory",
   "projects/Multimode-Dark-Memory.json": "Radiative-rank redundancy and paid encoding for passive vacuum dark memories",
+  "projects/Multiphoton-Distillation-Threshold.json": "Supply and certification of jointly interfering photons",
   "projects/Multirail-Quantum-Transfer.json": "Cyclic lossy-bus transfer of an unknown multirail code",
   "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?",
   "projects/Noise-Limited-Work-Extraction.json": "Work under local noise during extraction",
@@ -24,11 +27,8 @@
   "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
   "projects/NOON-Threshold-Readout.json": "Passive threshold-detector NOON sign sensitivity and cycle-score comparison",
   "projects/Odd-Cycle-Trotter-Processing.json": "Exact native pulse count for processed second-order simulation",
+  "projects/Optical-Bell-Measurement-Error.json": "Minimum error for a passive optical Bell analyzer",
   "projects/Oscillator-Gate-Robustness-Cost.json": "Robust oscillator-mediated entangling gates",
   "projects/Parallel-Rydberg-Phase-Crosstalk.json": "Joint phase from simultaneous Rydberg gates",
-  "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number",
-  "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
-  "projects/Phase-Uncertain-Search-Tradeoff.json": "Directional query costs of phase-uncertain search",
-  "projects/Photon-Distillation-Yield-Limits.json": "Photonic resource-state purification",
-  "projects/Photonic-Swapping-Fidelity.json": "Resource-resolved hidden-mode-blind swapping and qutrit relay restriction"
+  "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number"
 }

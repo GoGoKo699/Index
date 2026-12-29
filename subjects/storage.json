@@ -3,21 +3,21 @@
   "pages": [
     {
       "first": "Anonymous-Bell-Distillation",
-      "last": "Hamiltonian-Quantum-Memory",
+      "last": "Hamiltonian-Compression-Locality",
       "file": "subjects/storage-01.json"
     },
     {
-      "first": "Hopf-Coherent-Updates",
-      "last": "Quantum-Dual-Rail-Erasure-Control",
+      "first": "Hamiltonian-Quantum-Memory",
+      "last": "Quantum-Detuning-Coding",
       "file": "subjects/storage-02.json"
     },
     {
-      "first": "Quantum-Echo-Memory-Cost",
-      "last": "Quantum-Spectral-Memory",
+      "first": "Quantum-Dual-Rail-Erasure-Control",
+      "last": "Quantum-Singleton-Metadata-Cost",
       "file": "subjects/storage-03.json"
     },
     {
-      "first": "Quantum-Streaming-Memory",
+      "first": "Quantum-Spectral-Memory",
       "last": "Werner-Parity-Readout",
       "file": "subjects/storage-04.json"
     }

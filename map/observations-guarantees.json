@@ -17,7 +17,7 @@
     "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records",
     "projects/Lossy-Oscillator-Readout.json": "Detector settings after bosonic attenuation",
     "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
-    "projects/Photon-Indistinguishability-Certification.json": "Certifying multiphoton symmetry under loss",
+    "projects/Photon-Indistinguishability-Certification.json": "Testing photonic symmetry and certifying an untouched remainder",
     "projects/Photon-Mismatch-Under-Loss.json": "Photon distinguishability",
     "projects/Quantum-Fluorescence-Markov-Cost.json": "Classical memory needed to reproduce photon arrival times",
     "projects/Quantum-Illumination-Noise-Tails.json": "Illumination under uncertain brightness",
@@ -26,7 +26,7 @@
     "projects/Quantum-Logical-Y-Readout.json": "Terminal logical Y computation with a fixed-fold report-noise threshold",
     "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
     "projects/Quantum-Training-Robustness.json": "Channel certification from training probes",
-    "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
-    "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels"
+    "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels",
+    "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses"
   }
 }

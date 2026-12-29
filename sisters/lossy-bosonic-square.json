@@ -1,0 +1,21 @@
+{
+  "topic": "Two displacement estimates with one recovered qubit",
+  "shared": "One oscillator with mean photon budget N stores one qubit, suffers vacuum loss of fraction 1/N and then shifts inside the closed unit square. The same receiver estimates both shifts and returns the qubit.",
+  "boundary": "The shift follows attenuation. The result for a growing register concerns a single unknown shift. The rectangle area threshold concerns lossless exposure.",
+  "members": {
+    "projects/Bosonic-Displacement-Area.json": "Constructs a direct modular measurement with leading summed risk 2/N and exponentially small logical error despite contraction of the grid.",
+    "projects/Bosonic-Sensor-Memory-Limit.json": "Bounds the information in a joint estimate and uses known endpoints to obtain the sharp second term of minus 8π²/N² in the summed risk."
+  },
+  "evidence": {
+    "projects/Bosonic-Displacement-Area.json": "https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/06fef311aab8f7773bca4ed30ebe579004941508/README.md#L25-L29",
+    "projects/Bosonic-Sensor-Memory-Limit.json": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/0b2082511d8b4aafb8cdd5d57a7fa822164d0460/README.md#L25-L29"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/06fef311aab8f7773bca4ed30ebe579004941508/README.md": [
+      "projects/Bosonic-Sensor-Memory-Limit.json"
+    ],
+    "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/0b2082511d8b4aafb8cdd5d57a7fa822164d0460/README.md": [
+      "projects/Bosonic-Displacement-Area.json"
+    ]
+  }
+}
