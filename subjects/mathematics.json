@@ -3,13 +3,18 @@
   "pages": [
     {
       "first": "Algebraic-Loop-Certificates",
-      "last": "Quantum-Erasure-Recovery-Compiler",
+      "last": "Quantum-Dirty-Bus-Phase-Compilation",
       "file": "subjects/mathematics-01.json"
     },
     {
-      "first": "Quantum-Ergotropy-Copy-Cost",
-      "last": "Thermal-Bath-Branching-Cost",
+      "first": "Quantum-Erasure-Flag-Compression",
+      "last": "Subset-states",
       "file": "subjects/mathematics-02.json"
+    },
+    {
+      "first": "Tetrahedral-Dephasing-Threshold",
+      "last": "Transversal-Rotation-Erasure",
+      "file": "subjects/mathematics-03.json"
     }
   ]
 }

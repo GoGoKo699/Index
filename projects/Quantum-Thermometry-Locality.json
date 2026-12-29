@@ -7,7 +7,7 @@
     "dynamics",
     "thermodynamics"
   ],
-  "focus": "Local-access thermometry and information propagation",
+  "focus": "Temperature precision from a finite contact along an XX chain",
   "methods": [
     "jump counting",
     "Lieb–Robinson locality",

@@ -1,4 +1,10 @@
 {
+  "projects/Quantum-Phase-Reference-Routing.json": "Routing without a shared node phase",
+  "projects/Quantum-Polynomial-Dilation-Workspace.json": "Workspace for nonnormal polynomial transformations",
+  "projects/Quantum-Postselection-Reflection.json": "Exact controlled reflection about the range of a postselected source",
+  "projects/Quantum-Precision-Heat-Tradeoff.json": "Heat cost of accurate transformations",
+  "projects/Quantum-Probe-Design.json": "Coherent specimen-to-probe conversion for one detector use",
+  "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system",
   "projects/Quantum-Recurrence-Clock-Correlations.json": "Clock-order and dark-mode leakage in monitored quantum recurrence",
   "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout",
   "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
@@ -23,12 +29,6 @@
   "projects/Quantum-Transport-Precision.json": "Precision and throughput in quantum transport",
   "projects/Quantum-Tree-Phase-Compilation.json": "Native modular-tree synthesis of collective and addressed phases",
   "projects/Quantum-Weak-Swap-Purification.json": "One-register streaming purity amplification",
-  "projects/Random-Matching-Bilocality.json": "Finite-sample swapping certification without preloaded-source independence",
-  "projects/Reciprocal-Lossy-Quantum-Transfer.json": "State transfer through reciprocal chains with lossy intermediate sites",
-  "projects/Remote-Entanglement-Delay-Limits.json": "Receiver-universal stationary entanglement frontier under propagation delay",
-  "projects/Remote-Gate-Entanglement-Cost.json": "Distributed quantum-gate implementation",
-  "projects/Rydberg-GHZ-Loss-Limit.json": "Excitation price of GHZ preparation",
-  "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
-  "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
-  "projects/Spectator-Leakage-Phase-Threshold.json": "Coherent spectator leakage and phase"
+  "projects/Random-Matching-Bilocality.json": "Private matching in entanglement-swapping tests",
+  "projects/Reciprocal-Lossy-Quantum-Transfer.json": "State transfer through reciprocal chains with lossy intermediate sites"
 }

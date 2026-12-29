@@ -6,7 +6,7 @@
     "dynamics",
     "control"
   ],
-  "focus": "Optimal radius and finite preparation time for autonomous Fermi-sea reservoirs",
+  "focus": "Fermi-sea preparation with autonomous reservoirs or scheduled controls",
   "methods": [
     "Gaussian Lindblad dynamics",
     "Jensen root potential",

@@ -1,20 +1,26 @@
 {
-  "topic": "Spin-tagged polarization memory for staged chirality detection",
-  "shared": "A four-carrier spin-zero block passes the first qubit of an oriented triad through polarization-dependent loss.",
-  "boundary": "At transmissivities 0.490 and 0.509, a spin tag improves the one-shot decision even though the robust quantum capacity is zero.",
+  "topic": "Noisy first-gap storage for spin and channel handedness",
+  "shared": "A receiver can measure the first qubit or keep it through noise until two more outputs arrive. The inputs can be an oriented triple of states or the outputs of a single hidden channel used three times.",
+  "boundary": "A four-carrier code for polarization loss and a depolarizing memory are separate experiments. Visibility 0.75 can help a rotating mirror triple while only tying the classical first record for the three channel outputs.",
   "members": {
-    "projects/Quantum-Chirality-Receiver.json": "Compares receivers with identical survival masks and shows the advantage of retaining the two-survivor spin tag for deciding handedness.",
-    "projects/Quantum-Polarization-Loss-Coding.json": "Derives the decoded tag and mask effects for a block with unknown loss axes and gives the capacity boundary for repeated communication."
+    "projects/Quantum-Chirality-Receiver.json": "Compares spin tags at identical survival masks and shows why the handedness measurement for an oriented triple misses the signal from a rotating channel.",
+    "projects/Quantum-Polarization-Loss-Coding.json": "Derives the decoded tag and mask effects for a block with unknown loss axes and gives the capacity boundary for repeated communication.",
+    "projects/Qubit-Channel-Handedness.json": "Optimizes fixed product probes and a noisy first gap for the shared-frame example. The visibility threshold for a strict gain is approximately 0.870698568."
   },
   "evidence": {
-    "projects/Quantum-Chirality-Receiver.json": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md#L37-L39",
-    "projects/Quantum-Polarization-Loss-Coding.json": "https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding/blob/70fdb73be3b69d40a67b36748ba27d2b0a7c7d3e/README.md#L3-L30"
+    "projects/Quantum-Chirality-Receiver.json": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md#L37-L43",
+    "projects/Quantum-Polarization-Loss-Coding.json": "https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding/blob/70fdb73be3b69d40a67b36748ba27d2b0a7c7d3e/README.md#L3-L30",
+    "projects/Qubit-Channel-Handedness.json": "https://github.com/GoGoKo699/Qubit-Channel-Handedness/blob/0f12d00d5fa9bc0345227d4b13abc37c286c2b38/README.md#L16-L20"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md": [
-      "projects/Quantum-Polarization-Loss-Coding.json"
+    "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md": [
+      "projects/Quantum-Polarization-Loss-Coding.json",
+      "projects/Qubit-Channel-Handedness.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding/blob/70fdb73be3b69d40a67b36748ba27d2b0a7c7d3e/README.md": [
+      "projects/Quantum-Chirality-Receiver.json"
+    ],
+    "https://github.com/GoGoKo699/Qubit-Channel-Handedness/blob/0f12d00d5fa9bc0345227d4b13abc37c286c2b38/README.md": [
       "projects/Quantum-Chirality-Receiver.json"
     ]
   }

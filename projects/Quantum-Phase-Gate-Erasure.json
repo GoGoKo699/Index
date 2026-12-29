@@ -7,7 +7,7 @@
     "control",
     "mathematics"
   ],
-  "focus": "Delayed phase gates under visible and hidden preparation layouts",
+  "focus": "Exact delayed phase gates after flagged losses",
   "methods": [
     "charge-window matching",
     "coherent filtering",

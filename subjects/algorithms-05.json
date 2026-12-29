@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Simplex-Estimation.json": "Whether quantum probability variance reduction can preserve positivity, normalization and exact unbiasedness on every output.",
   "projects/Quantum-Spanning-Tree-Preparation.json": "Clean positive coherent preparation of a graph's uniform spanning-tree state from implicit local graph access.",
   "projects/Quantum-Spectral-Handedness.json": "Inverse unitary query invariants and exact causal gain in an unknown real frame",
   "projects/Quantum-Spectral-Readout.json": "Copy-only spectral approximation",
@@ -8,7 +9,7 @@
   "projects/Quantum-Trajectory-Cloning-Cost.json": "Labeled trajectory replication and copy complexity",
   "projects/Quantum-Trajectory-Reference-Threshold.json": "Unambiguous unknown-angle location sensing with paid bypass reference",
   "projects/Quantum-Tree-Phase-Compilation.json": "Native modular-tree synthesis of collective and addressed phases",
-  "projects/Quantum-Trine-Flag-Capacity.json": "Syndrome-first decoding for nonorthogonal quantum error flags",
+  "projects/Quantum-Trine-Flag-Capacity.json": "Trine error flags, syndrome timing and rates across multiple uses",
   "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
   "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
   "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
@@ -18,7 +19,7 @@
   "projects/Stabilizer-Bell-Copy-Cost.json": "Exact distributed stabilizer Bell localization and copy compiler",
   "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
   "projects/Sublattice-Disorder-Quantum-Walks.json": "Whether prescribed hidden-graph quantum traversal survives microscopic symmetry-breaking onsite disorder.",
-  "projects/SWAP-Measurement-Feedback.json": "Feedback in distributed SWAP tests",
+  "projects/SWAP-Measurement-Feedback.json": "Reverse communication for distributed SWAP measurements",
   "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime",
   "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
   "projects/Tensor-FE-Covariance.json": "Tensor FE Covariance",

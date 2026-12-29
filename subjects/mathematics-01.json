@@ -13,13 +13,15 @@
   "projects/Entanglement-Trajectories.json": "Entanglement trajectories and spectral geometry",
   "projects/Entanglement-Valence-Threshold.json": "What graph valence sustains extensive color-cut entanglement after complete independent node-number dephasing of single-excitation Bell links?",
   "projects/Exchange-Echo-Orthogonality.json": "Optimal frame-word reversal of native Heisenberg exchange",
+  "projects/Fermionic-Clock-Precision.json": "Timing variance of the nth fermionic detection",
   "projects/Finite-Clock-Coherence-Testing.json": "Clock alignment, span and mean energy in coherence testing",
   "projects/Finite-Phase-Reference-Tradeoff.json": "Binary phase reading with disposable and exactly returned finite references",
   "projects/Flag-Equivariant-Phantom-Codes.json": "Growing-distance CSS codes with logical permutations",
   "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
   "projects/Fourier-Measurement-Compression.json": "Preserving measurement incompatibility",
   "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates",
-  "projects/Laser-von-Neumann-Entropy.json": "Laser entropy rates at equal optical spectra",
+  "projects/Ising-Ground-State-Accuracy.json": "Spectral gap versus accuracy of a coherent Ising ground state",
+  "projects/Laser-von-Neumann-Entropy.json": "Laser entropy rates at matched optical correlations",
   "projects/Local-Correlation-Topology.json": "Topology identification from parent-range ground-state correlations",
   "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference",
   "projects/Monitored-Loss-Capacity-Plateau.json": "Energy-constrained quantum capacity",
@@ -28,7 +30,5 @@
   "projects/Quantum-Burst-Erasure-Exponents.json": "Geometry-dependent modular codes for correlated spatial erasures",
   "projects/Quantum-Channel-Classical-Cost.json": "Classical message cost of qubit-channel simulation",
   "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources",
-  "projects/Quantum-Dirty-Bus-Phase-Compilation.json": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return",
-  "projects/Quantum-Erasure-Flag-Compression.json": "Quantum flags for exact correlated-erasure recovery",
-  "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure"
+  "projects/Quantum-Dirty-Bus-Phase-Compilation.json": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return"
 }

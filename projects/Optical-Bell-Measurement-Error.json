@@ -1,0 +1,44 @@
+{
+  "id": "Optical-Bell-Measurement-Error",
+  "title": "Optical Bell measurement with a guess on every trial",
+  "repository": "https://github.com/GoGoKo699/Optical-Bell-Measurement-Error",
+  "subjects": [
+    "learning",
+    "communication",
+    "control"
+  ],
+  "focus": "Minimum error for a passive optical Bell analyzer",
+  "methods": [
+    "ancillary state preparation",
+    "photon counting"
+  ],
+  "platforms": [
+    "dual-rail photonics"
+  ],
+  "resources": [
+    "auxiliary photons",
+    "fixed passive interferometer"
+  ],
+  "release": "https://github.com/GoGoKo699/Optical-Bell-Measurement-Error/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Optical-Bell-Measurement-Error/blob/57b2f951f4d24e24f606236252ca5610a432a53f/README.md",
+  "aliases": [
+    "ancillary photons",
+    "dual rail qubits",
+    "linear optical Bell analysis",
+    "minimum error discrimination"
+  ],
+  "scope": {
+    "text": "A uniformly random dual-rail Bell state enters a fixed passive interferometer with vacuum ports and ideal photon-number-resolving counters. Every record receives a label.",
+    "evidence": "https://github.com/GoGoKo699/Optical-Bell-Measurement-Error/blob/57b2f951f4d24e24f606236252ca5610a432a53f/README.md#L3-L5"
+  },
+  "result": {
+    "text": "With N auxiliary photons the minimum error scales as the inverse square of N. Independent single-photon auxiliaries force error of at least inverse-linear order.",
+    "evidence": "https://github.com/GoGoKo699/Optical-Bell-Measurement-Error/blob/57b2f951f4d24e24f606236252ca5610a432a53f/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "What average error is unavoidable in an optical Bell measurement that always reports a label?",
+    "answer": "With N auxiliary photons the minimum error scales as the inverse square of N. Independent single-photon auxiliaries force error of at least inverse-linear order.",
+    "limits": "A uniformly random dual-rail Bell state enters a fixed passive interferometer with vacuum ports and ideal photon-number-resolving counters. Every record receives a label.",
+    "evidence": "https://github.com/GoGoKo699/Optical-Bell-Measurement-Error/blob/57b2f951f4d24e24f606236252ca5610a432a53f/README.md#L3-L5"
+  }
+}

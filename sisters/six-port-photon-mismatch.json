@@ -1,17 +1,23 @@
 {
-  "topic": "Fourier six-ports for certifying photon mismatch under loss",
-  "shared": "At 90% transmission and no dark counts, a single batch is randomly wired into balanced pairs or Fourier blocks of six. The internal state is fixed before wiring and may have arbitrary correlations.",
-  "boundary": "The guarantee is the minimum probability of a conclusive flag divided by the nonsymmetric weight. The comparison leaves open the best passive network for one mismatched photon at high transmission.",
+  "topic": "Six-port tests for mismatch and retained photons",
+  "shared": "An occupied photon batch is fixed before a random permutation. Six-port Fourier detectors have 90% transmission and no dark counts. The permutation can cover all ports or leave some unmeasured.",
+  "boundary": "Testing every photon gives a conclusive flag per unit of nonsymmetric weight. Keeping photons instead requires the joint probability of passing with a nonsymmetric remainder. The raw preparation cost assumes independent orthogonal error tags.",
   "members": {
-    "projects/Photon-Indistinguishability-Certification.json": "Extends the six-port response to correlated batches. For multiples of six starting at twelve inputs the sharp guarantee is 0.5194125 n/(n−1) for Fourier blocks and 0.405 n/(n−1) for pairs.",
+    "projects/Multiphoton-Distillation-Threshold.json": "Converts the joint risk limit δ into a raw input cost of order (m/δ)² for 90% delivery of m photons when δ is at most one half.",
+    "projects/Photon-Indistinguishability-Certification.json": "Lifts the six-port response to correlated batches. For a hidden split with at least six retained photons, or at least two tested blocks, the sharp joint risk is (m−1)/(M−1).",
     "projects/Photon-Mismatch-Under-Loss.json": "Computes the six-photon guarantee of 0.562788 against 0.486 for random pairs. Retaining incomplete detection records is essential to the advantage."
   },
   "evidence": {
-    "projects/Photon-Indistinguishability-Certification.json": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/d0095607af4265fb59e0c7d7795cf6cf082370be/README.md#L7-L18",
+    "projects/Multiphoton-Distillation-Threshold.json": "https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold/blob/ec6402e000581573fd19992bc1250507c1287c7b/README.md#L25-L29",
+    "projects/Photon-Indistinguishability-Certification.json": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/80aa0b3d2f9eb6704759a5e4b1bcd79e8e4e26f3/README.md#L9-L24",
     "projects/Photon-Mismatch-Under-Loss.json": "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md#L29-L33"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/d0095607af4265fb59e0c7d7795cf6cf082370be/README.md": [
+    "https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold/blob/ec6402e000581573fd19992bc1250507c1287c7b/README.md": [
+      "projects/Photon-Indistinguishability-Certification.json"
+    ],
+    "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/80aa0b3d2f9eb6704759a5e4b1bcd79e8e4e26f3/README.md": [
+      "projects/Multiphoton-Distillation-Threshold.json",
       "projects/Photon-Mismatch-Under-Loss.json"
     ],
     "https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/4219d9d5c53d5c95d8e6ba80778e4dd44d898d5c/README.md": [

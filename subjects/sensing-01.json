@@ -3,7 +3,8 @@
   "projects/Ballistic-Density-Monitoring.json": "Local density monitoring with a sharp ballistic covariance threshold",
   "projects/Ballistic-Front-Phase-Witness.json": "Depth-limited detection of phase interventions at a ballistic front",
   "projects/Bath-Preserving-Thermometry.json": "Thermometry with sample return",
-  "projects/Bosonic-Sensor-Memory-Limit.json": "Encoding data in a force sensor",
+  "projects/Bosonic-Displacement-Area.json": "Phase-space area for simultaneous displacement sensing and storage",
+  "projects/Bosonic-Sensor-Memory-Limit.json": "Displacement precision with quantum data in the sensing mode",
   "projects/Boundary-Calibration-Thermometry.json": "Boundary-calibrated absolute equilibrium thermometry",
   "projects/Boundary-Population-Hamiltonian-Learning.json": "Endpoint-only reconstruction of a chain Hamiltonian",
   "projects/Calibrated-Quantum-Readout.json": "Optimal calibrated single-copy Fisher-information fraction",
@@ -15,7 +16,8 @@
   "projects/Dephasing-Code-Sensing.json": "Estimating dephasing while decoding",
   "projects/Dispersive-Readout-Reset-Frontier.json": "Optimal dispersive readout pulse under a terminal reset cap",
   "projects/Dissipative-Topology-Readout.json": "Inferring a winding transition from first-loss records",
-  "projects/Finite-Cadence-Quantum-Metrology.json": "When can exact noisy sensing retain global Heisenberg mean-square precision with one positive correction interval independent of the sensing horizon?",
+  "projects/Fermionic-Clock-Precision.json": "Timing variance of the nth fermionic detection",
+  "projects/Finite-Cadence-Quantum-Metrology.json": "Frequency precision with a finite menu of correction schedules",
   "projects/Finite-Phase-Reference-Tradeoff.json": "Binary phase reading with disposable and exactly returned finite references",
   "projects/Fixed-Alphabet-Quantum-Metrology.json": "Global phase risk at fixed detector rank across repetition budgets",
   "projects/Fock-Coherence-Readout.json": "Fock coherence under loss",
@@ -27,8 +29,6 @@
   "projects/Lattice-Hidden-Metrology.json": "Lattice Hidden Metrology",
   "projects/Loss-Aware-Optical-Reading.json": "Loss-aware optical reading",
   "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference",
-  "projects/Lossy-Oscillator-Readout.json": "Detector settings after bosonic attenuation",
-  "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
-  "projects/Markovian-Resolution-Limit.json": "Operational resolution of Markovian dynamics",
-  "projects/Monitored-Phase-Estimation.json": "Global angle estimation with a bounded monitor"
+  "projects/Lossy-Bosonic-Tomography.json": "Recovering an optical state from attenuated copies",
+  "projects/Lossy-Oscillator-Readout.json": "Detector settings after bosonic attenuation"
 }

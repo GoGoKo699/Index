@@ -3,26 +3,26 @@
   "pages": [
     {
       "first": "Anonymous-Bell-Distillation",
-      "last": "Entanglement-Assisted-Swap-Test",
+      "last": "Entangled-Causal-Witnesses",
       "file": "subjects/communication-01.json"
     },
     {
-      "first": "Entanglement-Breaking-Query-Threshold",
-      "last": "Nonclassical-Quantum-Access",
+      "first": "Entanglement-Assistance-Output-Limits",
+      "last": "Monitored-Sensing-Communication",
       "file": "subjects/communication-02.json"
     },
     {
-      "first": "Nonlinear-Diffusion-Entanglement",
-      "last": "Quantum-Hidden-Source-Pairing",
+      "first": "Multirail-Quantum-Transfer",
+      "last": "Quantum-Erasure-Flag-Compression",
       "file": "subjects/communication-03.json"
     },
     {
-      "first": "Quantum-Illumination-Feedback",
-      "last": "Quantum-Trine-Flag-Capacity",
+      "first": "Quantum-Exchange-Measurement-Cost",
+      "last": "Quantum-Telescope-Entanglement-Cost",
       "file": "subjects/communication-04.json"
     },
     {
-      "first": "Quantum-Unraveling-Cost",
+      "first": "Quantum-Temporal-Feedback-Eraser",
       "last": "Werner-Parity-Readout",
       "file": "subjects/communication-05.json"
     }

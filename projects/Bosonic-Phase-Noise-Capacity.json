@@ -6,7 +6,7 @@
     "communication",
     "dynamics"
   ],
-  "focus": "Finite-energy capacity from angular noise entropy",
+  "focus": "Finite-energy capacity for smooth and discontinuous phase noise",
   "methods": [
     "entropy comparison",
     "phase quantization",

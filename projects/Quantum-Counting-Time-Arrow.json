@@ -6,7 +6,7 @@
     "dynamics",
     "learning"
   ],
-  "focus": "Time reversal and information in pooled counts",
+  "focus": "Time reversal in a thinned count record with background events",
   "methods": [
     "linear span bounds",
     "tilted generators"

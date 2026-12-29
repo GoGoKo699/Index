@@ -1,0 +1,21 @@
+{
+  "topic": "A fixed number of replies in distributed SWAP search",
+  "shared": "Two laboratories share n pairs of local dimension d. Using Bell pairs, free forward messages and one specimen, Bob must detect any antisymmetric pair with at least 90% success.",
+  "boundary": "One complete reply bit includes timing and silence. The entanglement order for d at least n² differs from that with unrestricted interaction. Measuring a single SWAP sign with a specified pure resource is a separate task.",
+  "members": {
+    "projects/Distributed-SWAP-Search.json": "Tracks classical labels to turn a forward test with gap 0.4 into a Bell-pair lower bound of order n log d, which holds for every fixed reverse budget with a budget-dependent constant.",
+    "projects/SWAP-Measurement-Feedback.json": "Combines both possible replies to turn 90% success with one bit back into a forward-only test with 70% success."
+  },
+  "evidence": {
+    "projects/Distributed-SWAP-Search.json": "https://github.com/GoGoKo699/Distributed-SWAP-Search/blob/f823188357db48c172a0f55c83f60250ab215cc1/README.md#L5-L30",
+    "projects/SWAP-Measurement-Feedback.json": "https://github.com/GoGoKo699/SWAP-Measurement-Feedback/blob/65d482d7abe7f57ff080ccac902cb3ef9ef7f4b2/README.md#L39-L41"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Distributed-SWAP-Search/blob/f823188357db48c172a0f55c83f60250ab215cc1/README.md": [
+      "projects/SWAP-Measurement-Feedback.json"
+    ],
+    "https://github.com/GoGoKo699/SWAP-Measurement-Feedback/blob/65d482d7abe7f57ff080ccac902cb3ef9ef7f4b2/README.md": [
+      "projects/Distributed-SWAP-Search.json"
+    ]
+  }
+}

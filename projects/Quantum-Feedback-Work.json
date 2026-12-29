@@ -7,7 +7,7 @@
     "algorithms",
     "control"
   ],
-  "focus": "Maximize mean work from a known pure battery-controller source using a hard finite classical message alphabet, with optional isolated reset of the classical record.",
+  "focus": "Work extraction and reset costs for pure and mixed sources",
   "methods": [
     "majorization",
     "Schur–Weyl sector sorting"

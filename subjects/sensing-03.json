@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Illumination-Feedback.json": "Can one classical phase update yield quantum illumination advantage after all calibration signals count?",
+  "projects/Quantum-Illumination-Memory-Calibration.json": "Internal Gaussian illumination calibration",
+  "projects/Quantum-Illumination-Noise-Tails.json": "Illumination under uncertain brightness",
   "projects/Quantum-Imaging-Calibration.json": "Imaging with nuisance calibration",
   "projects/Quantum-Imaging-Timing.json": "Temporal scheduling for imaging resolution",
   "projects/Quantum-Learning-Readout.json": "Precision loss from measuring supplied unknown-unitary demonstrations within registers/pairs instead of retaining cross-example coherence.",
@@ -18,17 +21,14 @@
   "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
   "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
   "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry",
-  "projects/Quantum-Thermometry-Locality.json": "Local-access thermometry and information propagation",
+  "projects/Quantum-Thermometry-Locality.json": "Temperature precision from a finite contact along an XX chain",
   "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
   "projects/Quantum-Trajectory-Reference-Threshold.json": "Unambiguous unknown-angle location sensing with paid bypass reference",
+  "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
   "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
   "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels",
   "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
   "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
   "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": "Hamiltonian testing under a spectral moment promise",
-  "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility",
-  "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout",
-  "projects/Superresolution-Block-Size.json": "Group size for moving-source discrimination",
-  "projects/Synchronized-Emission-Spectroscopy.json": "Reference-free spectroscopy from common-onset photon contrasts",
-  "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information"
+  "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility"
 }

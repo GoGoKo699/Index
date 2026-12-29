@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss",
   "projects/Quantum-Echo-Memory-Cost.json": "Memory and confidence for detecting intermittent inverse pairs",
   "projects/Quantum-Erasure-Budget-Metrology.json": "Compatibility of local sensitivity and global phase estimation after erasure",
   "projects/Quantum-Erasure-Converse.json": "Finite-block erasure coding",
@@ -21,14 +22,13 @@
   "projects/Quantum-Parallel-Marked-Set.json": "Exact parallel search under flagged port losses",
   "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
   "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
-  "projects/Quantum-Phase-Gate-Erasure.json": "Delayed phase gates under visible and hidden preparation layouts",
+  "projects/Quantum-Phase-Gate-Erasure.json": "Exact delayed phase gates after flagged losses",
   "projects/Quantum-Polarization-Loss-Coding.json": "Orientation-independent coding under polarization-selective loss",
   "projects/Quantum-Predictive-Work-Hierarchy.json": "Predictive work with finite memory and causal reporting deadlines",
-  "projects/Quantum-Purification-Memory.json": "Purifying a stream with finite memory",
+  "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system",
   "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
   "projects/Quantum-Repeater-Memory-Limits.json": "How much can arbitrary causal scheduling, noisy buffering and collective endpoint distillation improve the rate of an unencoded Bell-swap repeater chain?",
   "projects/Quantum-Repeater-Purification.json": "Finite-chain purification with phase errors",
   "projects/Quantum-Sensing-Beyond-Stabilizers.json": "Global phase estimation after correlated erasure",
-  "projects/Quantum-Singleton-Metadata-Cost.json": "Metadata at the quantum Singleton bound",
-  "projects/Quantum-Spectral-Memory.json": "Finite-time spectral occupancy, reversible encoders and matched commuting calibration"
+  "projects/Quantum-Singleton-Metadata-Cost.json": "Metadata at the quantum Singleton bound"
 }

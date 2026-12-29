@@ -1,0 +1,47 @@
+{
+  "id": "Transversal-Rotation-Erasure",
+  "title": "What does a change of rotation axis cost after erasure?",
+  "repository": "https://github.com/GoGoKo699/Transversal-Rotation-Erasure",
+  "subjects": [
+    "storage",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Heralded erasure recovery under transversal rotations",
+  "methods": [
+    "covariant codes",
+    "random isometries"
+  ],
+  "platforms": [
+    "qudit registers"
+  ],
+  "resources": [
+    "erased fraction",
+    "protected logical qudits"
+  ],
+  "release": "https://github.com/GoGoKo699/Transversal-Rotation-Erasure/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Transversal-Rotation-Erasure/blob/38d3fafb07f18d3bd60ab639f42e68cb6a786ab8/README.md",
+  "aliases": [
+    "covariant code",
+    "diagonal phases",
+    "heralded erasure correction",
+    "transversal gates"
+  ],
+  "scope": {
+    "text": "The carrier dimension d grows, k is the integer part of its cube root and d²+k carriers encode at rate approaching one half. A known quarter is erased. The transformation acts logically on the first k qudits only.",
+    "evidence": "https://github.com/GoGoKo699/Transversal-Rotation-Erasure/blob/38d3fafb07f18d3bd60ab639f42e68cb6a786ab8/README.md#L3-L18"
+  },
+  "result": {
+    "text": "The optimal worst-case chance of exact recovery tends to one for determinant-one diagonal phases and to zero for all special unitary rotations.",
+    "evidence": "https://github.com/GoGoKo699/Transversal-Rotation-Erasure/blob/38d3fafb07f18d3bd60ab639f42e68cb6a786ab8/README.md#L3-L18"
+  },
+  "summary": {
+    "question": "How does allowing a change of rotation axis affect heralded recovery after erasure?",
+    "answer": "The optimal worst-case chance of exact recovery tends to one for determinant-one diagonal phases and to zero for all special unitary rotations.",
+    "limits": "The carrier dimension d grows, k is the integer part of its cube root and d²+k carriers encode at rate approaching one half. A known quarter is erased. The transformation acts logically on the first k qudits only.",
+    "evidence": "https://github.com/GoGoKo699/Transversal-Rotation-Erasure/blob/38d3fafb07f18d3bd60ab639f42e68cb6a786ab8/README.md#L3-L18"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

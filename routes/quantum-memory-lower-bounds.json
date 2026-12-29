@@ -21,7 +21,7 @@
     {
       "project": "projects/Quantum-Purification-Memory.json",
       "why": "For purification from independent copies with a known full-rank spectrum and simple leading eigenvalue, even one level less than the output dimension increases the leading infidelity.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L3-L5"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/631b6687fb9201118ec6bf3816bff7d08bd2d9eb/README.md#L3-L5"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "question": "Can changing the operation on one stored qubit lower the error beyond the restart floor?",
-  "common_model": "Copies have spectrum (3/4, 1/4). Each gap independently replaces the memory qubit by the maximally mixed state with probability N^(−3/2), without a flag.",
+  "question": "How does one retained qubit help with purification and binary readout?",
+  "common_model": "A receiver interacts with a sequence of fresh qubits and keeps one memory qubit. The purification examples have spectrum (3/4, 1/4) and independent unflagged replacement by the maximally mixed state with probability N^(−3/2). The thermal example instead has ideal memory.",
   "cases": [
     {
       "project": "projects/Quantum-Weak-Swap-Purification.json",
@@ -12,8 +12,14 @@
       "project": "projects/Quantum-Purification-Memory.json",
       "setting": "A general stream using exactly N copies, with amplification followed by damping.",
       "finding": "The optimal leading error coefficient is one, giving infidelity (1 + o(1))/N.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/README.md#L7-L11"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/631b6687fb9201118ec6bf3816bff7d08bd2d9eb/README.md#L7-L11"
+    },
+    {
+      "project": "projects/Quantum-Mpemba-Readout.json",
+      "setting": "One ideal qubit accumulates a centered thermal tilt through two parity rotations.",
+      "finding": "The early tilt bias reaches 0.944888 to six decimals, above the population score. At the later time even an unrestricted detector loses that advantage.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/e499f4fceaabb1b0f60367064916411520319779/README.md#L16-L24"
     }
   ],
-  "boundary": "N sets the storage noise in both cases. Only the general stream has the stated fixed copy budget. The comparison measures output infidelity."
+  "boundary": "N sets the storage noise in both purification experiments. Only the general purification stream has the stated fixed copy budget. The thermal detector makes two decisions about known states and scores discrimination bias instead of output infidelity."
 }

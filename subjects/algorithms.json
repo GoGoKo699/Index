@@ -3,26 +3,26 @@
   "pages": [
     {
       "first": "Algebraic-Loop-Certificates",
-      "last": "Gaussian-Loop-Sampling",
+      "last": "Forward-Only-Trace-Estimation",
       "file": "subjects/algorithms-01.json"
     },
     {
-      "first": "Hamiltonian-Compression-Locality",
-      "last": "Quantum-Channel-Coherentization",
+      "first": "Gaussian-Loop-Sampling",
+      "last": "Quantum-Bernoulli-Stopping-Cost",
       "file": "subjects/algorithms-02.json"
     },
     {
-      "first": "Quantum-Classification-Rank-Limits",
-      "last": "Quantum-Holonomy-Sampling",
+      "first": "Quantum-Channel-Coherentization",
+      "last": "Quantum-Hidden-Cycle-Filters",
       "file": "subjects/algorithms-03.json"
     },
     {
-      "first": "Quantum-Impurity-Feedback",
-      "last": "Quantum-Simplex-Estimation",
+      "first": "Quantum-Holonomy-Sampling",
+      "last": "Quantum-Shallow-Circuit-Certification",
       "file": "subjects/algorithms-04.json"
     },
     {
-      "first": "Quantum-Spanning-Tree-Preparation",
+      "first": "Quantum-Simplex-Estimation",
       "last": "Twist-Averaged-Quantum-Dynamics",
       "file": "subjects/algorithms-05.json"
     }

@@ -1,4 +1,9 @@
 {
+  "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
+  "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy",
+  "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses",
+  "projects/Twist-Averaged-Quantum-Dynamics.json": "Use a small ring with a tunable seam and fixed periodic input to estimate one-site infinite-chain dynamics with controlled finite-size and circuit-step errors.",
+  "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration",
   "projects/Typical-Bell-Activation.json": "Typical-state Bell activation under local measurement noise",
   "projects/Vacancy-Chirality-Readout.json": "Readout of many-body spin chirality"
 }

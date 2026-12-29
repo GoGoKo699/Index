@@ -7,7 +7,7 @@
     "dynamics",
     "learning"
   ],
-  "focus": "Entropy production from waiting times",
+  "focus": "Entropy production for simulating an inefficient photon counter",
   "methods": [
     "Entropy production from waiting times",
     "renewal simulation"

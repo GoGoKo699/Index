@@ -15,7 +15,7 @@
   "projects/Catalytic-Quantum-Routing.json": "Local quantum-data routing with returned helpers",
   "projects/Catalytic-Work-Depth.json": "Exact depth and returned-memory tradeoff in catalytic work extraction",
   "projects/Causal-Threshold-Backaction.json": "Causal measurement backaction",
-  "projects/Charge-Conserving-Communication.json": "Entanglement transfer with conserved charge",
+  "projects/Charge-Conserving-Communication.json": "Entanglement transfer with fixed excitations and a finite number of crossings",
   "projects/Clifford-Calibration-Shot-Cost.json": "Cost of predicting noisy circuit outputs",
   "projects/Clifford-Gradient-Alignment.json": "Choosing a Clifford preconditioner",
   "projects/Coherent-Syndrome-Calibration.json": "Coherent-error calibration through a code's native syndrome",

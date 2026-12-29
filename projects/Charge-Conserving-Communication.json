@@ -6,7 +6,7 @@
     "communication",
     "control"
   ],
-  "focus": "Entanglement transfer with conserved charge",
+  "focus": "Entanglement transfer with fixed excitations and a finite number of crossings",
   "methods": [
     "charge histories",
     "Schmidt truncation"
@@ -39,5 +39,8 @@
     "answer": "With two excitations, transmissions grow linearly with target Schmidt rank. Three reduce the cost to logarithmic growth.",
     "limits": "The target is maximally entangled in an interior sector of fixed local charge. The processors exchange occupancy qubits without a reservoir or prior entanglement, at fixed squared-fidelity error below one.",
     "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/dc9b72cde1bc07fc79a2020d219d262560814e08/README.md#L3-L11"
-  }
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
 }

@@ -6,7 +6,7 @@
     "sensing",
     "storage"
   ],
-  "focus": "Encoding data in a force sensor",
+  "focus": "Displacement precision with quantum data in the sensing mode",
   "methods": [
     "angular separation",
     "modular displacement readout"
@@ -18,25 +18,45 @@
     "logical dimension",
     "mean photon count"
   ],
-  "release": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/a8987b4a3c0f178866097aa311ad7137dd41807c/README.md",
+  "release": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/0b2082511d8b4aafb8cdd5d57a7fa822164d0460/README.md",
   "aliases": [
     "force sensing",
+    "joint displacement estimation",
     "oscillator displacement",
-    "quantum error correction"
+    "quantum error correction",
+    "vacuum loss"
   ],
   "scope": {
-    "text": "The vacuum loss fraction is c/N for fixed positive c. The displacement follows loss and no separate memory survives the exposure.",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/a8987b4a3c0f178866097aa311ad7137dd41807c/README.md#L3-L23"
+    "text": "For a single unknown position shift, the vacuum loss fraction is c/N for fixed positive c. The displacement follows loss and no separate memory survives the exposure.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/0b2082511d8b4aafb8cdd5d57a7fa822164d0460/README.md#L3-L23"
   },
   "result": {
     "text": "With mean photon budget N, reliable memory is possible precisely for a number of levels growing more slowly than √N. The sensor can attain its leading displacement precision at the same time.",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/a8987b4a3c0f178866097aa311ad7137dd41807c/README.md#L3-L23"
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/0b2082511d8b4aafb8cdd5d57a7fa822164d0460/README.md#L3-L23"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Bosonic-Displacement-Area.json",
+      "evidence": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/0b2082511d8b4aafb8cdd5d57a7fa822164d0460/README.md#L29-L29"
+    }
+  ],
+  "referenced_by": [
+    "projects/Bosonic-Displacement-Area.json"
+  ],
+  "sisters": "sisters/lossy-bosonic-square.json",
+  "joint_result": {
+    "text": "Bounds the information in a joint estimate and uses known endpoints to obtain the sharp second term of minus 8π²/N² in the summed risk.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/0b2082511d8b4aafb8cdd5d57a7fa822164d0460/README.md#L25-L29"
   },
   "summary": {
     "question": "How much data can a single lossy oscillator keep while sensing a displacement at optimal leading precision?",
     "answer": "With mean photon budget N, reliable memory is possible precisely for a number of levels growing more slowly than √N. The sensor can attain its leading displacement precision at the same time.",
-    "limits": "The vacuum loss fraction is c/N for fixed positive c. The displacement follows loss and no separate memory survives the exposure.",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/a8987b4a3c0f178866097aa311ad7137dd41807c/README.md#L3-L23"
-  }
+    "limits": "For a single unknown position shift, the vacuum loss fraction is c/N for fixed positive c. The displacement follows loss and no separate memory survives the exposure.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/0b2082511d8b4aafb8cdd5d57a7fa822164d0460/README.md#L3-L23"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
 }

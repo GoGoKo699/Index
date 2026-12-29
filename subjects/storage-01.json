@@ -1,9 +1,10 @@
 {
   "projects/Anonymous-Bell-Distillation.json": "Anonymous noisy Bell pairs",
   "projects/Asynchronous-Photon-Storage.json": "Passive photon capture with unknown path delays",
+  "projects/Bosonic-Displacement-Area.json": "Phase-space area for simultaneous displacement sensing and storage",
   "projects/Bosonic-Loss-Timing-Correction.json": "Error correction for unobserved loss times in a Kerr memory",
   "projects/Bosonic-Phase-Memory.json": "Oscillator memory at finite block length and under singular phase noise",
-  "projects/Bosonic-Sensor-Memory-Limit.json": "Encoding data in a force sensor",
+  "projects/Bosonic-Sensor-Memory-Limit.json": "Displacement precision with quantum data in the sensing mode",
   "projects/Boundary-Memory-Erasure.json": "Reservoir control of protected-memory erasure",
   "projects/Catalytic-Magic-Memory.json": "Persistent resources in catalytic magic factories",
   "projects/Coherent-Erasure-Assistance.json": "Quantum transmission with a recorded loss pattern",
@@ -23,12 +24,11 @@
   "projects/Erasure-Hedged-Quantum-Readout.json": "Haar-state comparison with visible or hidden memory resets",
   "projects/Error-Transparent-Locality.json": "Error-transparent protected logical gates",
   "projects/Exact-Heralded-Loss-Capacity.json": "Exact accepted quantum communication through loss",
-  "projects/Finite-Cadence-Quantum-Metrology.json": "When can exact noisy sensing retain global Heisenberg mean-square precision with one positive correction interval independent of the sensing horizon?",
+  "projects/Finite-Cadence-Quantum-Metrology.json": "Frequency precision with a finite menu of correction schedules",
   "projects/Flag-Equivariant-Phantom-Codes.json": "Growing-distance CSS codes with logical permutations",
   "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
   "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
   "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
   "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
-  "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
-  "projects/Hamiltonian-Quantum-Memory.json": "Which controlled bath degrees of freedom must remain coherent in a physical emulator under arbitrary interventions?"
+  "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits"
 }

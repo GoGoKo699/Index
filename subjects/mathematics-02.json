@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Erasure-Flag-Compression.json": "Quantum flags for exact correlated-erasure recovery",
+  "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure",
   "projects/Quantum-Ergotropy-Copy-Cost.json": "Ergotropy testing with banded energy coherence",
   "projects/Quantum-Fluorescence-Markov-Cost.json": "Classical memory needed to reproduce photon arrival times",
   "projects/Quantum-Gain-Robust-Speed-Limits.json": "Time-optimal correction of common gain",
@@ -11,7 +13,7 @@
   "projects/Quantum-Orientation-Test.json": "Known-real determinant testing and a matched unknown-frame inverse-gate case",
   "projects/Quantum-Parallel-Marked-Set.json": "Exact parallel search under flagged port losses",
   "projects/Quantum-Passive-Field-Sensing.json": "Passive polynomial sensing with finite-aperture calibration uncertainty",
-  "projects/Quantum-Phase-Gate-Erasure.json": "Delayed phase gates under visible and hidden preparation layouts",
+  "projects/Quantum-Phase-Gate-Erasure.json": "Exact delayed phase gates after flagged losses",
   "projects/Quantum-Polynomial-Dilation-Workspace.json": "Workspace for nonnormal polynomial transformations",
   "projects/Quantum-Postselection-Reflection.json": "Exact controlled reflection about the range of a postselected source",
   "projects/Quantum-Recurrence-Clock-Correlations.json": "Clock-order and dark-mode leakage in monitored quantum recurrence",
@@ -23,10 +25,10 @@
   "projects/Quantum-Syndrome-Covering-Radius.json": "Sharp logical error from the geometry of partial syndrome measurements",
   "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
   "projects/Quantum-Work-Activation.json": "Arithmetic and calibration in collective work extraction",
+  "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
   "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
   "projects/Sparse-Weil-Reconstruction.json": "Reconstruction of Weil polynomials",
+  "projects/Spin-Bath-Purity-Threshold.json": "Bath dimension for a rotation-invariant register reset",
   "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
-  "projects/Subset-states.json": "Entanglement of sparse superpositions",
-  "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing",
-  "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling"
+  "projects/Subset-states.json": "Entanglement of sparse superpositions"
 }

@@ -1,4 +1,10 @@
 {
+  "projects/Quantum-Exchange-Measurement-Cost.json": "Distributed coherent routing for nondestructive exchange measurement",
+  "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget",
+  "projects/Quantum-Feedback-Work.json": "Work extraction and reset costs for pure and mixed sources",
+  "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness",
+  "projects/Quantum-First-Detection-Cadence.json": "Detector footprint and time-resolved first detection on an anisotropic torus",
+  "projects/Quantum-First-Return-Search.json": "Clean bounded first-return oracle",
   "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks",
   "projects/Quantum-Frame-Blind-Differential-Sensing.json": "Differential sensing under a shared unknown receiver rotation",
   "projects/Quantum-Gain-Robust-Speed-Limits.json": "Time-optimal correction of common gain",
@@ -23,12 +29,6 @@
   "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
   "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
   "projects/Quantum-Passive-Field-Sensing.json": "Passive polynomial sensing with finite-aperture calibration uncertainty",
-  "projects/Quantum-Phase-Gate-Erasure.json": "Delayed phase gates under visible and hidden preparation layouts",
-  "projects/Quantum-Phase-Reference-Lifetime.json": "Charge span and tolerated errors in repeated phase readout",
-  "projects/Quantum-Phase-Reference-Routing.json": "Routing without a shared node phase",
-  "projects/Quantum-Polynomial-Dilation-Workspace.json": "Workspace for nonnormal polynomial transformations",
-  "projects/Quantum-Postselection-Reflection.json": "Exact controlled reflection about the range of a postselected source",
-  "projects/Quantum-Precision-Heat-Tradeoff.json": "Heat cost of accurate transformations",
-  "projects/Quantum-Probe-Design.json": "Coherent specimen-to-probe conversion for one detector use",
-  "projects/Quantum-Purification-Memory.json": "Purifying a stream with finite memory"
+  "projects/Quantum-Phase-Gate-Erasure.json": "Exact delayed phase gates after flagged losses",
+  "projects/Quantum-Phase-Reference-Lifetime.json": "Charge span and tolerated errors in repeated phase readout"
 }

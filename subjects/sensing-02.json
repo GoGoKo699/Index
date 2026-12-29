@@ -1,4 +1,7 @@
 {
+  "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
+  "projects/Markovian-Resolution-Limit.json": "Operational resolution of Markovian dynamics",
+  "projects/Monitored-Phase-Estimation.json": "Global angle estimation with a bounded monitor",
   "projects/Monitored-Sensing-Communication.json": "Communicating the timing of monitored flips",
   "projects/Moving-Source-Superresolution.json": "Resolution with bounded centroid motion",
   "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM",
@@ -10,7 +13,7 @@
   "projects/Photon-Mismatch-Under-Loss.json": "Photon distinguishability",
   "projects/Photonic-Cycle-Phase-Cost.json": "Cycle-phase Fisher information at optimal static threshold-detector density",
   "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
-  "projects/Quantum-Chirality-Receiver.json": "Staged chirality discrimination with only first-gap quantum memory",
+  "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals",
   "projects/Quantum-Clock-Calibration-Cost.json": "Finite-reference autonomous timing",
   "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults",
   "projects/Quantum-Clock-Restart-Limits.json": "Precision and calibrated timing in autonomous clocks under hidden restart faults",
@@ -27,8 +30,5 @@
   "projects/Quantum-Frame-Blind-Differential-Sensing.json": "Differential sensing under a shared unknown receiver rotation",
   "projects/Quantum-Gyroscope-Backaction.json": "Conserving directional readout with quartic reference backaction",
   "projects/Quantum-Heralded-Phase-Reference.json": "Unambiguous phase decisions with exact reference return",
-  "projects/Quantum-Holonomy-Readout.json": "Photonic readout of non-Abelian loop relations",
-  "projects/Quantum-Illumination-Feedback.json": "Can one classical phase update yield quantum illumination advantage after all calibration signals count?",
-  "projects/Quantum-Illumination-Memory-Calibration.json": "Internal Gaussian illumination calibration",
-  "projects/Quantum-Illumination-Noise-Tails.json": "Illumination under uncertain brightness"
+  "projects/Quantum-Holonomy-Readout.json": "Photonic readout of non-Abelian loop relations"
 }

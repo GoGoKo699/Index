@@ -1,0 +1,44 @@
+{
+  "id": "Fermionic-Clock-Precision",
+  "title": "Fermionic clock precision",
+  "repository": "https://github.com/GoGoKo699/Fermionic-Clock-Precision",
+  "subjects": [
+    "sensing",
+    "dynamics",
+    "mathematics"
+  ],
+  "focus": "Timing variance of the nth fermionic detection",
+  "methods": [
+    "arrival-time analysis",
+    "count variance"
+  ],
+  "platforms": [
+    "stationary Gaussian fermion streams"
+  ],
+  "resources": [
+    "detected channels",
+    "mean spacing"
+  ],
+  "release": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/blob/53128d59e17100b70e59fe9bdb9b02eae0e8109a/README.md",
+  "aliases": [
+    "arrival time variance",
+    "electron clock",
+    "fermion counting",
+    "sine process"
+  ],
+  "scope": {
+    "text": "Count from a typical detection in a stationary number-conserving Gaussian stream with finite positive rate and finitely many observed channels per device.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/blob/53128d59e17100b70e59fe9bdb9b02eae0e8109a/README.md#L3-L11"
+  },
+  "result": {
+    "text": "In units of the mean spacing squared, the minimum variance is asymptotic to ln n divided by π². A filled band gives the sine process.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/blob/53128d59e17100b70e59fe9bdb9b02eae0e8109a/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "How small can the timing variance of the nth detected fermion be?",
+    "answer": "In units of the mean spacing squared, the minimum variance is asymptotic to ln n divided by π². A filled band gives the sine process.",
+    "limits": "Count from a typical detection in a stationary number-conserving Gaussian stream with finite positive rate and finitely many observed channels per device.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/blob/53128d59e17100b70e59fe9bdb9b02eae0e8109a/README.md#L3-L11"
+  }
+}

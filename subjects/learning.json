@@ -3,28 +3,33 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Hidden-Entropy-Production",
+      "last": "Gate-Entanglement-Covariance",
       "file": "subjects/learning-01.json"
     },
     {
-      "first": "Hidden-Vacancy-Spectroscopy",
-      "last": "Quantum-Clustering-Early-Readout",
+      "first": "Gentle-Spectrum-Estimation",
+      "last": "Quantum-Backpropagation-Frames",
       "file": "subjects/learning-02.json"
     },
     {
-      "first": "Quantum-Complement-Phase-Persistence",
-      "last": "Quantum-Learning-Label-Noise",
+      "first": "Quantum-Bandit-Certification",
+      "last": "Quantum-Label-Parity-Memory",
       "file": "subjects/learning-03.json"
     },
     {
-      "first": "Quantum-Learning-Privacy",
-      "last": "Quantum-Syndrome-Memory",
+      "first": "Quantum-Learning-Anisotropy",
+      "last": "Quantum-Shallow-Circuit-Certification",
       "file": "subjects/learning-04.json"
     },
     {
-      "first": "Quantum-Temporal-Readout",
-      "last": "Werner-Parity-Readout",
+      "first": "Quantum-Simplex-Estimation",
+      "last": "Tetrahedral-Dephasing-Threshold",
       "file": "subjects/learning-05.json"
+    },
+    {
+      "first": "Thermal-Fisher-Time-Resolution",
+      "last": "Werner-Parity-Readout",
+      "file": "subjects/learning-06.json"
     }
   ]
 }

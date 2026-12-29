@@ -6,7 +6,7 @@
     "algorithms",
     "control"
   ],
-  "focus": "Preparing states from ordered unitary words",
+  "focus": "Query and storage costs for delayed direct and conjugate outputs",
   "methods": [
     "amplitude amplification",
     "symmetric transfer"
@@ -44,5 +44,8 @@
     "answer": "For k copies in dimension D the sharp leading cost is 2√(Dk) calls. The same leading cost gives k direct and k conjugate copies together.",
     "limits": "The processor may call a Haar unitary or its adjoint. Both D and k grow at arbitrary relative rates. The score tests the entire batch at a fixed joint fidelity strictly between zero and one.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/0e070dabc8a6aca0acec9fadd98fd8434f6675c0/README.md#L3-L15"
-  }
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ]
 }

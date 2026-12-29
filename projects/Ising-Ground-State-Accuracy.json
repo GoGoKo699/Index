@@ -1,0 +1,45 @@
+{
+  "id": "Ising-Ground-State-Accuracy",
+  "title": "Ising ground-state accuracy",
+  "repository": "https://github.com/GoGoKo699/Ising-Ground-State-Accuracy",
+  "subjects": [
+    "dynamics",
+    "control",
+    "mathematics"
+  ],
+  "focus": "Spectral gap versus accuracy of a coherent Ising ground state",
+  "methods": [
+    "interface estimates",
+    "weighted history states"
+  ],
+  "platforms": [
+    "auxiliary qubits",
+    "square Ising lattice"
+  ],
+  "resources": [
+    "five-body support",
+    "incident interaction strength"
+  ],
+  "release": "https://github.com/GoGoKo699/Ising-Ground-State-Accuracy/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Ising-Ground-State-Accuracy/blob/ee657c1a1bd56b2179c779a7f4307ee6098ea5b4/README.md",
+  "aliases": [
+    "coherent Gibbs state",
+    "interface free energy",
+    "Ising parent Hamiltonian",
+    "spectral gap"
+  ],
+  "scope": {
+    "text": "The free square has side L and βJ = ln 2. The ground state is unique. Terms touch at most five qubits with total incident norm at most one per qubit. Arbitrary distances and auxiliary qubits are allowed.",
+    "evidence": "https://github.com/GoGoKo699/Ising-Ground-State-Accuracy/blob/ee657c1a1bd56b2179c779a7f4307ee6098ea5b4/README.md#L3-L14"
+  },
+  "result": {
+    "text": "For squared infidelity at most exp(−aL), the gap decays exponentially in L with rate equal to the smaller of a and ln(12/5).",
+    "evidence": "https://github.com/GoGoKo699/Ising-Ground-State-Accuracy/blob/ee657c1a1bd56b2179c779a7f4307ee6098ea5b4/README.md#L3-L14"
+  },
+  "summary": {
+    "question": "How does an exponentially small ground-state error change the largest Ising parent gap?",
+    "answer": "For squared infidelity at most exp(−aL), the gap decays exponentially in L with rate equal to the smaller of a and ln(12/5).",
+    "limits": "The free square has side L and βJ = ln 2. The ground state is unique. Terms touch at most five qubits with total incident norm at most one per qubit. Arbitrary distances and auxiliary qubits are allowed.",
+    "evidence": "https://github.com/GoGoKo699/Ising-Ground-State-Accuracy/blob/ee657c1a1bd56b2179c779a7f4307ee6098ea5b4/README.md#L3-L14"
+  }
+}

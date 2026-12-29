@@ -1,0 +1,62 @@
+{
+  "id": "Bosonic-Displacement-Area",
+  "title": "How much phase space can one oscillator sense and remember?",
+  "repository": "https://github.com/GoGoKo699/Bosonic-Displacement-Area",
+  "subjects": [
+    "sensing",
+    "storage"
+  ],
+  "focus": "Phase-space area for simultaneous displacement sensing and storage",
+  "methods": [
+    "coherent recovery",
+    "modular readout"
+  ],
+  "platforms": [
+    "single oscillator"
+  ],
+  "resources": [
+    "mean photon number",
+    "protected dimension",
+    "shift area"
+  ],
+  "release": "https://github.com/GoGoKo699/Bosonic-Displacement-Area/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/06fef311aab8f7773bca4ed30ebe579004941508/README.md",
+  "aliases": [
+    "displacement sensing",
+    "oscillator grid code",
+    "phase space area",
+    "quantum storage"
+  ],
+  "scope": {
+    "text": "A single mode undergoes one lossless displacement, with a growing mean photon budget and no bypass. The position and momentum commutator is i.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/06fef311aab8f7773bca4ed30ebe579004941508/README.md#L3-L11"
+  },
+  "result": {
+    "text": "Both errors can vanish exactly when the register dimension times the rectangle area is at most 2π. Equality includes the corners.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/06fef311aab8f7773bca4ed30ebe579004941508/README.md#L3-L11"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Bosonic-Sensor-Memory-Limit.json",
+      "evidence": "https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/06fef311aab8f7773bca4ed30ebe579004941508/README.md#L29-L29"
+    }
+  ],
+  "referenced_by": [
+    "projects/Bosonic-Sensor-Memory-Limit.json"
+  ],
+  "sisters": "sisters/lossy-bosonic-square.json",
+  "joint_result": {
+    "text": "Constructs a direct modular measurement with leading summed risk 2/N and exponentially small logical error despite contraction of the grid.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/06fef311aab8f7773bca4ed30ebe579004941508/README.md#L25-L29"
+  },
+  "summary": {
+    "question": "How large a rectangle of shifts can an oscillator estimate while preserving a quantum register?",
+    "answer": "Both errors can vanish exactly when the register dimension times the rectangle area is at most 2π. Equality includes the corners.",
+    "limits": "A single mode undergoes one lossless displacement, with a growing mean photon budget and no bypass. The position and momentum commutator is i.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Displacement-Area/blob/06fef311aab8f7773bca4ed30ebe579004941508/README.md#L3-L11"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

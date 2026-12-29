@@ -4,6 +4,7 @@
   "check": "Identify the symmetry action and the available reference frame. Check whether coherence between sectors can be used or recovered.",
   "projects": {
     "projects/Anonymous-Bell-Distillation.json": "Anonymous noisy Bell pairs",
+    "projects/Charge-Conserving-Communication.json": "Entanglement transfer with fixed excitations and a finite number of crossings",
     "projects/Entanglement-Matching-Metadata.json": "Matching advice for repeated pure links and fresh noisy Bell pairs",
     "projects/Locally-Thermal-Memory.json": "Information hidden from local tests",
     "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
@@ -11,7 +12,9 @@
     "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number",
     "projects/Quantum-Group-Memory-Laws.json": "Symmetry memory and physical-erasure capacity",
     "projects/Quantum-Phase-Reference-Lifetime.json": "Charge span and tolerated errors in repeated phase readout",
+    "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
     "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
-    "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout"
+    "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout",
+    "projects/Transversal-Rotation-Erasure.json": "Heralded erasure recovery under transversal rotations"
   }
 }

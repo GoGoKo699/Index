@@ -1,0 +1,63 @@
+{
+  "id": "Qubit-Channel-Handedness",
+  "title": "Qubit Channel Handedness",
+  "repository": "https://github.com/GoGoKo699/Qubit-Channel-Handedness",
+  "subjects": [
+    "learning",
+    "mathematics",
+    "sensing"
+  ],
+  "focus": "Handedness tests for a qubit channel in unknown frames",
+  "methods": [
+    "product probes",
+    "rotational invariants"
+  ],
+  "platforms": [
+    "qubit channel"
+  ],
+  "resources": [
+    "calls per frame",
+    "independent blocks",
+    "receiver visibility"
+  ],
+  "release": "https://github.com/GoGoKo699/Qubit-Channel-Handedness/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Qubit-Channel-Handedness/blob/0f12d00d5fa9bc0345227d4b13abc37c286c2b38/README.md",
+  "aliases": [
+    "channel chirality",
+    "complex conjugate channel",
+    "rotation average",
+    "unknown reference frame"
+  ],
+  "scope": {
+    "text": "The channel candidates are known. The hidden axes are redrawn independently between blocks. Below threshold, additional blocks of that same length cannot recover the missing information.",
+    "evidence": "https://github.com/GoGoKo699/Qubit-Channel-Handedness/blob/0f12d00d5fa9bc0345227d4b13abc37c286c2b38/README.md#L3-L14"
+  },
+  "result": {
+    "text": "For distinguishable conjugate channels, a shared input and output frame requires two, three, four or six calls depending on the channel. Independent frames require nine.",
+    "evidence": "https://github.com/GoGoKo699/Qubit-Channel-Handedness/blob/0f12d00d5fa9bc0345227d4b13abc37c286c2b38/README.md#L3-L14"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Chirality-Receiver.json",
+      "evidence": "https://github.com/GoGoKo699/Qubit-Channel-Handedness/blob/0f12d00d5fa9bc0345227d4b13abc37c286c2b38/README.md#L20-L20"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Chirality-Receiver.json"
+  ],
+  "sisters": "sisters/chirality-through-polarization-loss.json",
+  "joint_result": {
+    "text": "Optimizes fixed product probes and a noisy first gap for the shared-frame example. The visibility threshold for a strict gain is approximately 0.870698568.",
+    "evidence": "https://github.com/GoGoKo699/Qubit-Channel-Handedness/blob/0f12d00d5fa9bc0345227d4b13abc37c286c2b38/README.md#L16-L20"
+  },
+  "summary": {
+    "question": "How many uses of a qubit channel in one hidden frame can reveal its handedness?",
+    "answer": "For distinguishable conjugate channels, a shared input and output frame requires two, three, four or six calls depending on the channel. Independent frames require nine.",
+    "limits": "The channel candidates are known. The hidden axes are redrawn independently between blocks. Below threshold, additional blocks of that same length cannot recover the missing information.",
+    "evidence": "https://github.com/GoGoKo699/Qubit-Channel-Handedness/blob/0f12d00d5fa9bc0345227d4b13abc37c286c2b38/README.md#L3-L14"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}
