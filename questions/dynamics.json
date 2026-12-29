@@ -9,7 +9,7 @@
   },
   "projects/Classical-Cost-of-Quantum-Clicks.json": {
     "text": "At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?",
-    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/82deada890ddf65f4a7d2a98a2e98c72db6aeba6/README.md#L9-L22"
+    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/35118d5069fb2a503d9ca0c5d7ea0be58a92fde3/README.md#L21-L34"
   },
   "projects/Collective-Input-Blind-Extraction.json": {
     "text": "What is the exact regularized success base for the ternary example of collective input-blind extraction?",
@@ -120,8 +120,8 @@
     "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L11-L27"
   },
   "projects/Quantum-Thermometry-Locality.json": {
-    "text": "What are the exact minimax coefficients for estimating the initial temperature of a one-dimensional finite-bandwidth bath with fixed spatial access?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L78-L82"
+    "text": "At a quadratic band edge, can a single sensor spin attain the low-temperature law? How does the precision change when the field approaches the edge with temperature?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/10f1f2e8ab0b43929b540667a0a6185115d95ef3/README.md#L90-L94"
   },
   "projects/Quantum-Timestamped-Entanglement.json": {
     "text": "For a genuine herald probability of 0.8 and the specified phase drift, what is the maximum success probability with one stored qubit per node at Bell fidelity at least (1+exp(−0.1))/2?",

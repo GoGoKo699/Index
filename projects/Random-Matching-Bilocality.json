@@ -23,19 +23,25 @@
     "isolated records",
     "private pairing"
   ],
-  "release": "https://github.com/GoGoKo699/Random-Matching-Bilocality/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Random-Matching-Bilocality/blob/09ef2bcd0227799369180f8c641e93cad0419c04/README.md",
+  "release": "https://github.com/GoGoKo699/Random-Matching-Bilocality/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Random-Matching-Bilocality/blob/ff64751ca087c668b59078a7470a51a9594778d6/README.md",
   "aliases": [
-    "entanglement swapping"
+    "entanglement swapping",
+    "matching information",
+    "route leakage"
   ],
   "scope": {
     "text": "Randomly pairing buffered links yields a finite-sample entanglement-swapping test against correlated source schedules when endpoint settings are fresh and records isolated.",
-    "evidence": "https://github.com/GoGoKo699/Random-Matching-Bilocality/blob/09ef2bcd0227799369180f8c641e93cad0419c04/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Random-Matching-Bilocality/blob/ff64751ca087c668b59078a7470a51a9594778d6/README.md#L3-L7"
+  },
+  "result": {
+    "text": "To imitate the full record of perfect swapping, classical devices need asymptotically one bit of information about the uniform matching per pair, even if each wing alone reveals nothing about the matching.",
+    "evidence": "https://github.com/GoGoKo699/Random-Matching-Bilocality/blob/ff64751ca087c668b59078a7470a51a9594778d6/README.md#L24-L32"
   },
   "summary": {
     "question": "Can an entanglement-swapping test tolerate correlated source schedules?",
     "answer": "A fixed pairing admits classical reproduction of the pooled two-setting data. Randomly pairing stored links instead gives a finite-sample test against correlated schedules.",
     "limits": "Endpoints use fresh settings and seal records before learning the pairing. The relay has no access to those settings or outcomes.",
-    "evidence": "https://github.com/GoGoKo699/Random-Matching-Bilocality/blob/09ef2bcd0227799369180f8c641e93cad0419c04/README.md#L3-L12"
+    "evidence": "https://github.com/GoGoKo699/Random-Matching-Bilocality/blob/ff64751ca087c668b59078a7470a51a9594778d6/README.md#L3-L12"
   }
 }

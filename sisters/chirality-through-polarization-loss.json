@@ -7,11 +7,11 @@
     "projects/Quantum-Polarization-Loss-Coding.json": "Derives the decoded tag and mask effects for a block with unknown loss axes and gives the capacity boundary for repeated communication."
   },
   "evidence": {
-    "projects/Quantum-Chirality-Receiver.json": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/b0523de1c73541fcea567529b5f06b1da5678bb1/README.md#L27-L29",
+    "projects/Quantum-Chirality-Receiver.json": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md#L37-L39",
     "projects/Quantum-Polarization-Loss-Coding.json": "https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding/blob/70fdb73be3b69d40a67b36748ba27d2b0a7c7d3e/README.md#L3-L30"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/b0523de1c73541fcea567529b5f06b1da5678bb1/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md": [
       "projects/Quantum-Polarization-Loss-Coding.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding/blob/70fdb73be3b69d40a67b36748ba27d2b0a7c7d3e/README.md": [

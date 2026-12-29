@@ -21,16 +21,22 @@
     "feedback messages",
     "isolated record reset"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Feedback-Work/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/0e809b8092bfa95ba87825cb357d664294c8a22d/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Feedback-Work/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/4eeddfe04b00095bc69c5be1adc2b965c5551226/README.md",
   "aliases": [
-    "one bit feedback"
+    "mixed thermal sources",
+    "one bit feedback",
+    "reset price"
   ],
+  "result": {
+    "text": "For a mixed source with a thermal battery, a binary measurement on a finite block gives positive work after reset below the break-even price. At or above it every alphabet fails. A separable example separates collective from adaptive one-copy readout.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/4eeddfe04b00095bc69c5be1adc2b965c5551226/README.md#L3-L7"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Collective-Fluctuation-Work.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/0e809b8092bfa95ba87825cb357d664294c8a22d/README.md#L13-L13"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/4eeddfe04b00095bc69c5be1adc2b965c5551226/README.md#L19-L19"
     }
   ],
   "referenced_by": [
@@ -39,13 +45,13 @@
   "sisters": "sisters/one-bit-tied-qutrit-work.json",
   "joint_result": {
     "text": "Quantifies the one-bit gain with leading term 0.5521796 n^(1/6) at the tie and a finite limit for populations 0.60, 0.26, 0.14.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/0e809b8092bfa95ba87825cb357d664294c8a22d/README.md#L13-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/4eeddfe04b00095bc69c5be1adc2b965c5551226/README.md#L19-L19"
   },
   "summary": {
     "question": "How much extra work can one feedback bit extract from Bell pairs?",
     "answer": "The optimal extra gross mean work grows as the qubit gap times the square root of the pair count divided by the square root of two pi.",
     "limits": "The supplied battery and controller share Bell pairs. Resetting the uniform feedback bit has a separate cost.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/0e809b8092bfa95ba87825cb357d664294c8a22d/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Work/blob/4eeddfe04b00095bc69c5be1adc2b965c5551226/README.md#L9-L17"
   },
   "routes": [
     "routes/memory-and-work.json"

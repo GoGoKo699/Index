@@ -22,16 +22,22 @@
     "first-gap memory",
     "independent specimens"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/b0523de1c73541fcea567529b5f06b1da5678bb1/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md",
   "aliases": [
+    "affine qubit channel",
+    "nonunital memory",
     "optical handedness"
   ],
+  "result": {
+    "text": "For a calibrated first-gap memory with Bloch action r ↦ Tr + c, joint readout beats a classical first record exactly when ‖T‖²_F + ‖c‖² + 2‖Tᵀc‖ exceeds one.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md#L3-L11"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Polarization-Loss-Coding.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/b0523de1c73541fcea567529b5f06b1da5678bb1/README.md#L29-L29"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md#L39-L39"
     }
   ],
   "referenced_by": [
@@ -40,12 +46,12 @@
   "sisters": "sisters/chirality-through-polarization-loss.json",
   "joint_result": {
     "text": "Compares receivers with identical survival masks and shows the advantage of retaining the two-survivor spin tag for deciding handedness.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/b0523de1c73541fcea567529b5f06b1da5678bb1/README.md#L27-L29"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md#L37-L39"
   },
   "summary": {
     "question": "When does quantum memory help identify the handedness of three Bloch vectors?",
-    "answer": "A depolarizing qubit retained across the first gap improves success above visibility one over the square root of three. Later storage alone cannot improve on a classical first record.",
-    "limits": "One specimen of each qubit arrives in order with unknown common orientation and a positive absolute triple product.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/b0523de1c73541fcea567529b5f06b1da5678bb1/README.md#L3-L17"
+    "answer": "For calibrated unital memory a strict gain occurs exactly when the Frobenius norm of the Bloch matrix exceeds one. With drift, rotating the drift relative to the contraction axes can switch a gain on or off.",
+    "limits": "One specimen of each qubit arrives in order with unknown common orientation and positive absolute triple product. The general test permits filtering before storage and joint readout after the third arrival.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/173c484abc7d04a25fbae59ffa320a340d5380e4/README.md#L3-L28"
   }
 }

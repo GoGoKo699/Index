@@ -12,7 +12,7 @@
       "project": "projects/Bosonic-Phase-Noise-Capacity.json",
       "setting": "Many independent uses with the same hard number cutoff",
       "finding": "The two-use log₂ payload exceeds the asymptotic capacity per use by 3/2 + O(N^(−1/2)) qubits. Normalize by two for a per-use comparison.",
-      "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/646988a752a165261443b94c44f4dfcd4b5e9321/README.md#L42-L52"
+      "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/90b1a1c8a4c5cef5940f7d7841cefaa3114196c3/README.md#L59-L69"
     }
   ],
   "boundary": "Compare the same photon constraints throughout. A mean energy bound allows arbitrarily high number levels."

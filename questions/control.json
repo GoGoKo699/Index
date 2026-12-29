@@ -135,6 +135,10 @@
     "text": "How does the optimal ordinary-channel query count for coherent Liouville evolution of an unknown unital channel depend jointly on dimension, time and diamond error?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Coherentization/blob/3d31c13979eb52055afa052f1f8c0f70c9077e71/README.md#L23-L29"
   },
+  "projects/Quantum-Conjugation-Hierarchy.json": {
+    "text": "For delayed batches with many more outputs than dimensions, what joint score is attainable at the limiting quantum memory threshold?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Conjugation-Hierarchy/blob/0e070dabc8a6aca0acec9fadd98fd8434f6675c0/README.md#L39-L51"
+  },
   "projects/Quantum-Energy-Teleportation-Limits.json": {
     "text": "At what separation does Hotta’s protocol first attain the exact one-site energy-transfer optimum in the critical Ising model?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits/blob/9aefb9de09f7147a367b108c14f7a7e990787ba3/README.md#L74-L76"
@@ -161,7 +165,7 @@
   },
   "projects/Quantum-Phase-Gate-Erasure.json": {
     "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/9555d466a81e6eabdb811fd67358405a1f20c1ef/README.md#L88-L90"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/ef0052a5acd69f8e5df60afda345038725f7cf6c/README.md#L106-L106"
   },
   "projects/Quantum-Phase-Reference-Routing.json": {
     "text": "For two distinct same-color terminals on random simple four-regular bipartite graphs, does the optimal Bell extraction probability stay bounded away from zero?",

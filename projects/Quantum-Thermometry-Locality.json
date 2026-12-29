@@ -22,23 +22,29 @@
     "contact footprint",
     "elapsed time"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/10f1f2e8ab0b43929b540667a0a6185115d95ef3/README.md",
   "aliases": [
+    "cold thermometry",
+    "quadratic band edge",
     "spin thermometer"
   ],
   "scope": {
     "text": "For a semi-infinite XX bath accessed at its first r sites, optimal squared log-temperature risk scales as 1/(r + Jt/ℏ) on a fixed temperature interval.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/10f1f2e8ab0b43929b540667a0a6185115d95ef3/README.md#L3-L13"
+  },
+  "result": {
+    "text": "On a cold inverse-temperature octave from B to 2B in exchange units, a fixed small relative error at a quadratic band edge requires order √B sites with immediate access or order B time at one site.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/10f1f2e8ab0b43929b540667a0a6185115d95ef3/README.md#L17-L38"
   },
   "open_question": {
-    "text": "What are the exact minimax coefficients for estimating the initial temperature of a one-dimensional finite-bandwidth bath with fixed spatial access?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L78-L82"
+    "text": "At a quadratic band edge, can a single sensor spin attain the low-temperature law? How does the precision change when the field approaches the edge with temperature?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/10f1f2e8ab0b43929b540667a0a6185115d95ef3/README.md#L90-L94"
   },
   "summary": {
     "question": "How accurately can a local thermometer infer the initial temperature of an extended bath?",
     "answer": "The optimal squared log-temperature error scales inversely with contact length plus the distance set by the exchange scale and elapsed time.",
     "limits": "A semi-infinite XX chain is prepared once. Access stays within the first sites and inverse temperature lies in a fixed positive compact interval.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/b261bb92fec2f9821582e9135cd40cc501bcd633/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/10f1f2e8ab0b43929b540667a0a6185115d95ef3/README.md#L3-L13"
   }
 }

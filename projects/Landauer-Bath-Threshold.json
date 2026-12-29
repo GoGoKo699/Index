@@ -17,20 +17,26 @@
   "resources": [
     "bath-gap variation"
   ],
-  "release": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/30deafc24a2b464af0991ed59ee86a12103243f1/README.md",
+  "release": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/9cbda1c4fa0acbec84066d0b97dea2d97596c742/README.md",
   "aliases": [
+    "discrete energy shells",
+    "growing memory",
     "memory reset",
     "thermal qubits"
   ],
   "scope": {
     "text": "For bath gaps converging uniformly to a positive nonresonant value, reversible erasure requires and permits a diverging sum of squared deviations from the mean gap.",
-    "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/30deafc24a2b464af0991ed59ee86a12103243f1/README.md#L9-L17"
+    "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/9cbda1c4fa0acbec84066d0b97dea2d97596c742/README.md#L9-L17"
+  },
+  "result": {
+    "text": "With n identical thermal qubits at dimensionless gap ln 2, erasing ⌊c√n⌋ memory qubits at half-diamond error at most n⁻² has limiting excess heat strictly above 9c²/4 in thermal units for fixed c positive.",
+    "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/9cbda1c4fa0acbec84066d0b97dea2d97596c742/README.md#L23-L27"
   },
   "summary": {
     "question": "Which variations in thermal bath gaps allow reversible memory erasure?",
     "answer": "Away from resonance, reversible erasure is possible exactly when the sum of squared gap deviations from the bath mean diverges.",
     "limits": "Independent Gibbs qubit gaps converge uniformly to one positive value. The reset uses one joint unitary and a fixed memory dimension.",
-    "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/30deafc24a2b464af0991ed59ee86a12103243f1/README.md#L3-L17"
+    "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/9cbda1c4fa0acbec84066d0b97dea2d97596c742/README.md#L3-L17"
   }
 }

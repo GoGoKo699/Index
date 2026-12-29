@@ -18,8 +18,8 @@
     "coherent memory",
     "report deadline"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/a1766c948969fec79309fbae47894bbdfbefa0f8/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md",
   "aliases": [
     "delayed quantum decisions",
     "hidden Markov sign",
@@ -28,22 +28,22 @@
   ],
   "scope": {
     "text": "A fair hidden sign switches independently with probability p at each tick. A receiver sees one of two nonorthogonal qubits and must report each sign by a fixed deadline.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/a1766c948969fec79309fbae47894bbdfbefa0f8/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L3-L13"
   },
   "result": {
     "text": "For one tick of delay, the optimal error is about 0.718438 per rare flip. Achieving this costs about 0.195865 nats of predictive work per flip against the delayed benchmark.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/a1766c948969fec79309fbae47894bbdfbefa0f8/README.md#L9-L21"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L9-L23"
   },
   "open_question": {
     "text": "What is the exact optimal error per rare flip when a one-tick delay is allowed but only classical memory survives?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/a1766c948969fec79309fbae47894bbdfbefa0f8/README.md#L7-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L7-L13"
   },
   "references": [
     {
       "kind": "uses_method",
       "project": "projects/Quantum-Predictive-Work-Hierarchy.json",
       "text": "Scores the retained memory before each arrival to quantify the predictive cost of the sharp tracking error.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/a1766c948969fec79309fbae47894bbdfbefa0f8/README.md#L19-L21"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L21-L23"
     }
   ],
   "referenced_by": [
@@ -52,15 +52,12 @@
   "sisters": "sisters/tracking-predictive-work.json",
   "joint_result": {
     "text": "Bounds the predictive cost for every causal instrument that attains the sharp error of about 0.718438 per flip.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/a1766c948969fec79309fbae47894bbdfbefa0f8/README.md#L9-L21"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L9-L23"
   },
   "summary": {
     "question": "How long must a receiver wait for quantum memory to help track a switching sign?",
-    "answer": "An immediate decision needs only a classical bit for the leading optimum. One tick later a qubit and a sign bit attain about 0.718438 errors per flip. Every purely classical record incurs at least 0.94246 in the limit.",
+    "answer": "One tick of delay lets a qubit and sign bit attain about 0.718438 errors per flip. The optimal classical coefficient lies between 0.94246 and 0.946708. Two bits suffice to improve on immediate reporting.",
     "limits": "Each sign emits one of two known pure states with squared overlap one half. Reports are final. Average over time before taking the rare-switch limit.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/a1766c948969fec79309fbae47894bbdfbefa0f8/README.md#L3-L13"
-  },
-  "map": [
-    "map/causal-cuts.json"
-  ]
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L3-L15"
+  }
 }
