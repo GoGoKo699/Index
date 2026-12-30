@@ -97,7 +97,7 @@
   },
   "projects/Quantum-Detuning-Coding.json": {
     "text": "For affine Gaussian detuning of scale a n^(−3/2), what is the asymptotic dimension relative to the middle-weight dimension at fidelities above Λ(a)?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L34-L34"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L40-L40"
   },
   "projects/Quantum-Echo-Memory-Cost.json": {
     "text": "What is the exact optimum for detecting a fresh inverse pair when the retained dimension lies strictly between the gate dimension and its square?",
@@ -160,8 +160,8 @@
     "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md#L20-L24"
   },
   "projects/Reference-Free-Erasure-Coding.json": {
-    "text": "With a common unknown rotation per block and flagged erasures, what is the optimal coding overhead as the loss rate tends to zero?",
-    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md#L43-L43"
+    "text": "What is the optimal overhead when the loss probability vanishes but the expected number of flagged losses diverges?",
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L49-L49"
   },
   "projects/Schur-Sampling-Memory.json": {
     "text": "How many coherent levels does site-by-site Schur sampling need for arbitrary joint inputs at growing intermediate tolerance?",

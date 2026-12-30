@@ -19,25 +19,25 @@
     "control pulses",
     "free intervals"
   ],
-  "release": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/c6725ba208aec7af8a70dc501d0b29ae832b4d51/README.md",
+  "release": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/b09bf74a0a8e2ed52c2fa4d95fc1c0c5d46dcc93/README.md",
   "aliases": [
     "bath memory",
     "classical noise simulation",
     "process tensor"
   ],
   "scope": {
-    "text": "The system and maximally mixed bath are finite. The Hamiltonian is time independent and the classical history cannot depend on the pulses.",
-    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/c6725ba208aec7af8a70dc501d0b29ae832b4d51/README.md#L3-L22"
+    "text": "The dephasing bath is a maximally mixed qubit with noncommuting conditional generators. The experiment uses one suitably chosen timing grid.",
+    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/b09bf74a0a8e2ed52c2fa4d95fc1c0c5d46dcc93/README.md#L3-L9"
   },
   "result": {
-    "text": "Four equal intervals at a suitable duration suffice unless a single bath basis reduces the evolution to random system Hamiltonians. A qubit example can hide the difference for every three-interval experiment on a fixed grid.",
-    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/c6725ba208aec7af8a70dc501d0b29ae832b4d51/README.md#L3-L22"
+    "text": "Unequal conditional rotation speeds need three intervals with an intermediate record. Equal speeds still need four, even with adaptive measurements.",
+    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/b09bf74a0a8e2ed52c2fa4d95fc1c0c5d46dcc93/README.md#L3-L9"
   },
   "summary": {
-    "question": "How many pulse intervals can expose bath dynamics that no preselected classical trajectory can reproduce?",
-    "answer": "Four equal intervals at a suitable duration suffice unless a single bath basis reduces the evolution to random system Hamiltonians. A qubit example can hide the difference for every three-interval experiment on a fixed grid.",
-    "limits": "The system and maximally mixed bath are finite. The Hamiltonian is time independent and the classical history cannot depend on the pulses.",
-    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/c6725ba208aec7af8a70dc501d0b29ae832b4d51/README.md#L3-L22"
+    "question": "When can a measurement record distinguish a quantum bath from a preselected noise history in three intervals?",
+    "answer": "Unequal conditional rotation speeds need three intervals with an intermediate record. Equal speeds still need four, even with adaptive measurements.",
+    "limits": "The dephasing bath is a maximally mixed qubit with noncommuting conditional generators. The experiment uses one suitably chosen timing grid.",
+    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/b09bf74a0a8e2ed52c2fa4d95fc1c0c5d46dcc93/README.md#L3-L9"
   }
 }

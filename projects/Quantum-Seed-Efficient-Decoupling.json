@@ -22,19 +22,23 @@
     "equal-strength slots",
     "hidden seed min-entropy"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/ed32baaa6a2cd6e7e86cf9a1d80de5be3fea9d86/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/d1a931263ec0da43a65879d1786f71888bf7255a/README.md",
   "aliases": [
     "Pauli frame"
   ],
   "scope": {
-    "text": "For n equal-strength slots at fixed total coupling to a bath with memory, log₂ n + O(1) random bits suffice for process error O(1/n).",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/ed32baaa6a2cd6e7e86cf9a1d80de5be3fea9d86/README.md#L3-L5"
+    "text": "A bath with memory interacts over n Pauli control slots at fixed total coupling with a uniform bound per slot.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/d1a931263ec0da43a65879d1786f71888bf7255a/README.md#L3-L9"
+  },
+  "result": {
+    "text": "With no disclosure the optimal process error scales as 1/n. Worst-case disclosure of up to k bits before the run raises the minimax error to order √(k/n) for one through n bits.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/d1a931263ec0da43a65879d1786f71888bf7255a/README.md#L3-L9"
   },
   "summary": {
-    "question": "How many random bits protect a qubit against a bath with memory?",
-    "answer": "A seed logarithmic in the slot count suffices for inverse-linear process error, with a matching entropy lower bound for randomized unitary frames.",
-    "limits": "Total coupling is fixed, slot strengths are equal and the realized Pauli frames stay hidden from the bath.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/ed32baaa6a2cd6e7e86cf9a1d80de5be3fea9d86/README.md#L3-L5"
+    "question": "What does leaking part of a random control schedule cost?",
+    "answer": "With no disclosure the optimal process error scales as 1/n. Worst-case disclosure of up to k bits before the run raises the minimax error to order √(k/n) for one through n bits.",
+    "limits": "A bath with memory interacts over n Pauli control slots at fixed total coupling with a uniform bound per slot.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/d1a931263ec0da43a65879d1786f71888bf7255a/README.md#L3-L9"
   }
 }

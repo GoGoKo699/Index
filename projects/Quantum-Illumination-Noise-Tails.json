@@ -17,23 +17,24 @@
     "energy",
     "tail class"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/460c334da34c45a782ef8d581a03ab2fe07aa93a/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/068cd8f90b72306d26f9cd4834ce360cdc5da23e/README.md",
   "aliases": [
     "background bursts",
     "target detection"
   ],
   "scope": {
-    "text": "In the low photon-density limit with unknown common phase, a total background photon cap preserves exponential reliability while a mean bound alone permits only inverse-energy guarantees.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/460c334da34c45a782ef8d581a03ab2fe07aa93a/README.md#L3-L5"
+    "text": "The same independent background has a positive mean bound. Reflectivity is fixed, phase is unknown and the signal photon count grows sublinearly in the number of modes.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/068cd8f90b72306d26f9cd4834ce360cdc5da23e/README.md#L3-L21"
+  },
+  "result": {
+    "text": "Rare bursts reduce reliability to inverse signal energy. The optimal coherent transmitter incurs between 3.113 and 3.114 times the asymptotic quantum error.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/068cd8f90b72306d26f9cd4834ce360cdc5da23e/README.md#L3-L21"
   },
   "summary": {
-    "question": "How do background photon tails affect target detection?",
-    "answer": "A total photon cap preserves exponential reliability even for entangled modes. A mean bound alone allows worst-case error of inverse-energy order.",
-    "limits": "Signal photon count grows sublinearly in mode count, reflectivity is fixed and the common phase is unknown.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/460c334da34c45a782ef8d581a03ab2fe07aa93a/README.md#L3-L5"
-  },
-  "map": [
-    "map/observations-guarantees.json"
-  ]
+    "question": "What does a mean background bound cost in quantum illumination?",
+    "answer": "Rare bursts reduce reliability to inverse signal energy. The optimal coherent transmitter incurs between 3.113 and 3.114 times the asymptotic quantum error.",
+    "limits": "The same independent background has a positive mean bound. Reflectivity is fixed, phase is unknown and the signal photon count grows sublinearly in the number of modes.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/068cd8f90b72306d26f9cd4834ce360cdc5da23e/README.md#L3-L21"
+  }
 }

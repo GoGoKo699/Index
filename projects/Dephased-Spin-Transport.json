@@ -17,23 +17,31 @@
     "contacts",
     "stationary current"
   ],
-  "release": "https://github.com/GoGoKo699/Dephased-Spin-Transport/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md",
+  "release": "https://github.com/GoGoKo699/Dephased-Spin-Transport/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/b5c9c026db8e1a6cea54894aedebbace54eeb1aa/README.md",
   "aliases": [
     "absorbing boundary",
     "long range transport",
     "lossy end",
     "power law"
   ],
+  "scope": {
+    "text": "The comparison assumes bounded degree, bounded coupling, contact rates and exchange energy changes, fixed positive dephasing and reservoir occupations bounded away from zero and one. It need not determine individual currents.",
+    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/b5c9c026db8e1a6cea54894aedebbace54eeb1aa/README.md#L3-L15"
+  },
+  "result": {
+    "text": "The minimum network energy with reservoir log odds as boundary values bounds total entropy production within constant factors independent of the number of contacts.",
+    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/b5c9c026db8e1a6cea54894aedebbace54eeb1aa/README.md#L3-L15"
+  },
   "open_question": {
     "text": "What are the dynamical scaling limit and exact transport coefficient of the interacting spin system at fixed positive dephasing rate?",
-    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L51-L51"
+    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/b5c9c026db8e1a6cea54894aedebbace54eeb1aa/README.md#L57-L57"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Noise-Assisted-Fermionic-Reset.json",
-      "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L34-L34"
+      "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/b5c9c026db8e1a6cea54894aedebbace54eeb1aa/README.md#L40-L40"
     }
   ],
   "referenced_by": [
@@ -42,13 +50,13 @@
   "sisters": "sisters/critical-interval-reset.json",
   "joint_result": {
     "text": "Derives the lowest rate and its weight in the mean density for the inverse-cube network with a free end opposite the sink.",
-    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L25-L34"
+    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/b5c9c026db8e1a6cea54894aedebbace54eeb1aa/README.md#L31-L40"
   },
   "summary": {
-    "question": "Can a resistor network predict current in interacting quantum spins?",
-    "answer": "Network resistance tracks quantum resistance within size-independent factors when conductances use squared exchange amplitudes and the calculation includes both contacts.",
-    "limits": "The connected system has fixed positive independent dephasing, bounded total coupling per site and bounded energy change per exchange.",
-    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L3-L11"
+    "question": "Can one network predict dissipation when many reservoirs drive interacting spins?",
+    "answer": "The minimum network energy with reservoir log odds as boundary values bounds total entropy production within constant factors independent of the number of contacts.",
+    "limits": "The comparison assumes bounded degree, bounded coupling, contact rates and exchange energy changes, fixed positive dephasing and reservoir occupations bounded away from zero and one. It need not determine individual currents.",
+    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/b5c9c026db8e1a6cea54894aedebbace54eeb1aa/README.md#L3-L15"
   },
   "techniques": [
     "methods/absorbing-interval-spectrum.json"

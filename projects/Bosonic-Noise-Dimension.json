@@ -7,16 +7,24 @@
     "mathematics"
   ],
   "focus": "How does fine-scale displacement-noise geometry determine an oscillator's unassisted quantum rate under a mean-photon budget?",
-  "release": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md",
+  "release": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/ae78d3e229a477015380f9aa25ce769358cd0050/README.md",
   "aliases": [
     "bosonic displacement noise"
   ],
+  "scope": {
+    "text": "The displacements are unobserved, with bounded average second moment. The energy constraint is unconditional and there is no preshared entanglement.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/ae78d3e229a477015380f9aa25ce769358cd0050/README.md#L3-L37"
+  },
+  "result": {
+    "text": "Allowing two-way messages and adaptive inputs after each kick improves the rate by at most a constant per oscillator, uniformly in energy and block length.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/ae78d3e229a477015380f9aa25ce769358cd0050/README.md#L3-L37"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Discrete-Phase-Loss-Capacity.json",
-      "evidence": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md#L59-L59"
+      "evidence": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/ae78d3e229a477015380f9aa25ce769358cd0050/README.md#L65-L65"
     }
   ],
   "referenced_by": [
@@ -25,12 +33,12 @@
   "sisters": "sisters/critical-bosonic-displacement-capacity.json",
   "joint_result": {
     "text": "Provides the logarithmically growing displacement-only baseline against the finite limit with cyclic phase noise.",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md#L57-L59"
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/ae78d3e229a477015380f9aa25ce769358cd0050/README.md#L63-L65"
   },
   "summary": {
-    "question": "How do random displacements limit oscillator communication?",
-    "answer": "Ordinary and two-way-assisted capacities both equal the logarithm in bits of one plus the photon budget minus the noise histogram entropy, up to bounded error.",
-    "limits": "The kicks are independent and unobserved with fixed finite second moment. The inverse bin width is the square root of one plus the mean photon budget.",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md#L3-L14"
+    "question": "Can feedback between correlated displacements change the leading quantum communication rate?",
+    "answer": "Allowing two-way messages and adaptive inputs after each kick improves the rate by at most a constant per oscillator, uniformly in energy and block length.",
+    "limits": "The displacements are unobserved, with bounded average second moment. The energy constraint is unconditional and there is no preshared entanglement.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/ae78d3e229a477015380f9aa25ce769358cd0050/README.md#L3-L37"
   }
 }

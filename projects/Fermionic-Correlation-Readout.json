@@ -21,16 +21,24 @@
     "native state copies",
     "vacuum ports"
   ],
-  "release": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md",
+  "release": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/5097334e34b824f41a12ce05d7b8ed45316249cf/README.md",
   "aliases": [
     "joint fidelity"
   ],
+  "scope": {
+    "text": "The Gaussian circuit acts on a line, one copy at a time. Reports flip independently at a fixed known rate p below one half.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/5097334e34b824f41a12ce05d7b8ed45316249cf/README.md#L3-L21"
+  },
+  "result": {
+    "text": "Weight each requested pair by (1−2p) to the power −2k, with k the larger of one and its distance divided by twice the depth, rounded up. Weighted Majorana and link loads determine copy cost up to logarithms.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/5097334e34b824f41a12ce05d7b8ed45316249cf/README.md#L3-L21"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Magic-Batch-Fidelity.json",
-      "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md#L39-L39"
+      "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/5097334e34b824f41a12ce05d7b8ed45316249cf/README.md#L45-L45"
     }
   ],
   "referenced_by": [
@@ -39,15 +47,12 @@
   "sisters": "sisters/fermionic-magic-terminal-fidelity.json",
   "joint_result": {
     "text": "Estimates fidelity to a signed Majorana matching using one Gaussian link layer even when many target dimers cross.",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md#L35-L39"
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/5097334e34b824f41a12ce05d7b8ed45316249cf/README.md#L41-L45"
   },
   "summary": {
-    "question": "What limits local Gaussian readout of many fermionic correlations?",
-    "answer": "Up to logarithms, the copy cost is the larger of the maximum Majorana degree and the worst link load divided by its gate budget, times inverse squared precision.",
-    "limits": "The ideal readout model processes one copy at a time on a line. Link budgets count Gaussian gates over all layers.",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/27febf0bba5578dca2bdc2489023fbd2f7ff16c7/README.md#L3-L15"
-  },
-  "map": [
-    "map/collective-processing.json"
-  ]
+    "question": "How do noisy occupation reports affect simultaneous readout of fermionic correlations?",
+    "answer": "Weight each requested pair by (1−2p) to the power −2k, with k the larger of one and its distance divided by twice the depth, rounded up. Weighted Majorana and link loads determine copy cost up to logarithms.",
+    "limits": "The Gaussian circuit acts on a line, one copy at a time. Reports flip independently at a fixed known rate p below one half.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/5097334e34b824f41a12ce05d7b8ed45316249cf/README.md#L3-L21"
+  }
 }

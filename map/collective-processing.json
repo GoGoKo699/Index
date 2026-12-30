@@ -7,7 +7,6 @@
   ],
   "projects": {
     "projects/Collective-CHSH-Limit.json": "Collective Bell tests on maximally correlated states",
-    "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
     "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
     "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
     "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",

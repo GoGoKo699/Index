@@ -19,16 +19,24 @@
     "bath dimension",
     "spectral multiplicities"
   ],
-  "release": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md",
+  "release": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/68418716642974fe974f1f8540361355a223f179/README.md",
   "aliases": [
     "angular momentum"
   ],
+  "scope": {
+    "text": "The critical weights sum to one. The bath spectrum can be designed for one energy-conserving interaction with the multilevel system.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/68418716642974fe974f1f8540361355a223f179/README.md#L3-L27"
+  },
+  "result": {
+    "text": "For fixed excitation gaps, even unequal ones, the natural logarithm of the least bath dimension is asymptotic to the entropy in nats of the excitation weights divided by the half-diamond error.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/68418716642974fe974f1f8540361355a223f179/README.md#L3-L27"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Noncommuting-Charge-Cooling.json",
-      "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md#L44-L44"
+      "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/68418716642974fe974f1f8540361355a223f179/README.md#L50-L50"
     }
   ],
   "referenced_by": [
@@ -37,15 +45,12 @@
   "sisters": "sisters/critical-spin-one-branching.json",
   "joint_result": {
     "text": "Compares optimized thermal log dimension of order 1/ε with the order 1/ε² required by independent spins.",
-    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md#L44-L53"
+    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/68418716642974fe974f1f8540361355a223f179/README.md#L50-L59"
   },
   "summary": {
-    "question": "How large must a thermal reservoir be to cool a whole excited subspace?",
-    "answer": "For several excited levels, dimension grows polynomially in inverse error below the critical temperature and exponentially at that temperature. A qubit needs only logarithmic growth.",
-    "limits": "The system has fixed gaps and one ground level. An independent finite Gibbs bath interacts once through an energy-conserving unitary.",
-    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/93aad2d4d0cbc57189c5acfc42aafa163711769e/README.md#L3-L21"
-  },
-  "map": [
-    "map/physical-realization.json"
-  ]
+    "question": "How large must a finite thermal bath be at the critical cooling temperature?",
+    "answer": "For fixed excitation gaps, even unequal ones, the natural logarithm of the least bath dimension is asymptotic to the entropy in nats of the excitation weights divided by the half-diamond error.",
+    "limits": "The critical weights sum to one. The bath spectrum can be designed for one energy-conserving interaction with the multilevel system.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/68418716642974fe974f1f8540361355a223f179/README.md#L3-L27"
+  }
 }

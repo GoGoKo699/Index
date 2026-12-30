@@ -7,14 +7,14 @@
     "projects/Noise-Assisted-Fermionic-Reset.json": "Transfers the mode to fermionic covariance decay and derives a half-diamond vacuum reset cutoff at 2N²/π² with a window of order N²/log N."
   },
   "evidence": {
-    "projects/Dephased-Spin-Transport.json": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L25-L34",
-    "projects/Noise-Assisted-Fermionic-Reset.json": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L24-L34"
+    "projects/Dephased-Spin-Transport.json": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/b5c9c026db8e1a6cea54894aedebbace54eeb1aa/README.md#L31-L40",
+    "projects/Noise-Assisted-Fermionic-Reset.json": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/8ebb8a5afc36c757ee1f657cd692bce001acf378/README.md#L30-L40"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md": [
+    "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/b5c9c026db8e1a6cea54894aedebbace54eeb1aa/README.md": [
       "projects/Noise-Assisted-Fermionic-Reset.json"
     ],
-    "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md": [
+    "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/8ebb8a5afc36c757ee1f657cd692bce001acf378/README.md": [
       "projects/Dephased-Spin-Transport.json"
     ]
   }

@@ -18,19 +18,23 @@
     "gate depth",
     "geometric locality"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/blob/754b965b3d5f340884c4449e73aa4439b787aa8d/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/releases/tag/v1.4.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/blob/819f0ddb601e09e38144ce27b55fd71eb2fe9f5d/README.md",
   "aliases": [
     "depolarization"
   ],
   "scope": {
-    "text": "Determines how many noisy gate rounds suffice to erase arbitrary inputs and all reference correlations at fixed global accuracy while retaining every output qubit.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/blob/754b965b3d5f340884c4449e73aa4439b787aa8d/README.md#L3-L9"
+    "text": "The d-dimensional lattice has n sites. Independent contact probability p vanishes while np diverges. Contact positions are fixed and known to the circuit planner.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/blob/819f0ddb601e09e38144ce27b55fd71eb2fe9f5d/README.md#L3-L38"
+  },
+  "result": {
+    "text": "Typical optimal depth has the larger of two scales, 1/p and the d-th root of ln(np)/p. They measure the cost of injecting enough noise and reaching contacts from empty regions.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/blob/819f0ddb601e09e38144ce27b55fd71eb2fe9f5d/README.md#L3-L38"
   },
   "summary": {
-    "question": "How quickly can local noise erase an entire unknown register with coherent control?",
-    "answer": "Passive depolarization takes logarithmic depth. Optimal depth drops to the square root of that scale on a chain and to doubly logarithmic depth with unrestricted pair gates.",
-    "limits": "Noise and global error are fixed. All outputs are retained and must be decoupled from external references.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/blob/754b965b3d5f340884c4449e73aa4439b787aa8d/README.md#L3-L17"
+    "question": "How fast can a circuit mix a register with increasingly sparse random noise contacts?",
+    "answer": "Typical optimal depth has the larger of two scales, 1/p and the d-th root of ln(np)/p. They measure the cost of injecting enough noise and reaching contacts from empty regions.",
+    "limits": "The d-dimensional lattice has n sites. Independent contact probability p vanishes while np diverges. Contact positions are fixed and known to the circuit planner.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/blob/819f0ddb601e09e38144ce27b55fd71eb2fe9f5d/README.md#L3-L38"
   }
 }

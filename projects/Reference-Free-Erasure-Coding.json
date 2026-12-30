@@ -23,20 +23,28 @@
     "erasure flags",
     "heralded rejection"
   ],
-  "release": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md",
+  "release": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md",
   "aliases": [
     "no shared reference frame"
   ],
+  "scope": {
+    "text": "A single unknown rotation acts across the block. The expected number of independent flagged erasures stays bounded. Entanglement infidelity averaged over flags has a fixed tolerance between zero and one.",
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L3-L24"
+  },
+  "result": {
+    "text": "For fixed carrier dimension d, the optimal deficit in bits is (d−1)(d+2)/4 times log₂ n up to a bounded term. For qubits the coefficient drops from 3/2 in the singlet construction to one.",
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L3-L24"
+  },
   "open_question": {
-    "text": "With a common unknown rotation per block and flagged erasures, what is the optimal coding overhead as the loss rate tends to zero?",
-    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md#L43-L43"
+    "text": "What is the optimal overhead when the loss probability vanishes but the expected number of flagged losses diverges?",
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L49-L49"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Covariant-Erasure-Yield.json",
-      "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md#L26-L26"
+      "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L32-L32"
     }
   ],
   "referenced_by": [
@@ -45,12 +53,12 @@
   "sisters": "sisters/exact-heralded-reference-free-erasure.json",
   "joint_result": {
     "text": "Uses the Gram-matrix criterion and Schur multiplicity filters to attain ordinary erasure capacity and the Gaussian term with exact heralded recovery.",
-    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md#L22-L26"
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L28-L32"
   },
   "summary": {
-    "question": "Does an unknown common rotation reduce quantum capacity under independent erasures?",
-    "answer": "A singlet-sector code removes the rotation exactly and achieves the usual erasure capacity and Gaussian dispersion within a bounded bit deficit from the normal approximation.",
-    "limits": "Carriers are labeled, erasures are flagged, and the loss probability is fixed strictly between zero and one half.",
-    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md#L3-L11"
+    "question": "How many qubits does a missing reference frame cost when the expected loss stays bounded?",
+    "answer": "For fixed carrier dimension d, the optimal deficit in bits is (d−1)(d+2)/4 times log₂ n up to a bounded term. For qubits the coefficient drops from 3/2 in the singlet construction to one.",
+    "limits": "A single unknown rotation acts across the block. The expected number of independent flagged erasures stays bounded. Entanglement infidelity averaged over flags has a fixed tolerance between zero and one.",
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L3-L24"
   }
 }

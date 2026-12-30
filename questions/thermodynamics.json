@@ -5,7 +5,7 @@
   },
   "projects/Dephased-Spin-Transport.json": {
     "text": "What are the dynamical scaling limit and exact transport coefficient of the interacting spin system at fixed positive dephasing rate?",
-    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L51-L51"
+    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/b5c9c026db8e1a6cea54894aedebbace54eeb1aa/README.md#L57-L57"
   },
   "projects/Fermionic-Reset-Complexity.json": {
     "text": "For interacting reset with every mode retained and no pure auxiliary workspace, what is the exact action frontier for three or more modes?",
@@ -20,8 +20,8 @@
     "evidence": "https://github.com/GoGoKo699/Hot-Quantum-Bus-Speed-Limit/blob/113149c02c274a5908f3b189f37458599719aad6/README.md#L29-L29"
   },
   "projects/Noise-Assisted-Fermionic-Reset.json": {
-    "text": "Can dephasing substantially fewer than half the sites of the clean fermion path retain order N log N reset time at fixed global error?",
-    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L58-L68"
+    "text": "What is the minimum number of dephased sites that retains optimal reset time on a clean path?",
+    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/8ebb8a5afc36c757ee1f657cd692bce001acf378/README.md#L26-L26"
   },
   "projects/Quantum-Detailed-Balance-Readout.json": {
     "text": "Can detailed balance at the maximally mixed state be reconstructed efficiently in large dimension with ideal matched-basis experiments and no ancillary system or control during a shot?",

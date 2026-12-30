@@ -21,24 +21,28 @@
     "conditional trace accuracy",
     "per-specimen success"
   ],
-  "release": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md",
+  "release": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/releases/tag/v1.2.0",
+  "readme": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/6ecf22dce317feb343b1cd54e7b6667a7b1a7cde/README.md",
   "aliases": [
     "non-Hermitian evolution",
     "Slater determinant"
   ],
   "scope": {
-    "text": "For one unknown input at fixed filling and ballistic time in a uniform Hatano–Nelson chain, the asymmetry threshold differs for Slater determinants and arbitrary correlated states.",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md#L3-L28"
+    "text": "There is one unknown specimen at fixed filling on an open Hatano–Nelson chain. Evolution ends at the specified ballistic time. Conditional error is fixed strictly between zero and one half.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/6ecf22dce317feb343b1cd54e7b6667a7b1a7cde/README.md#L3-L9"
+  },
+  "result": {
+    "text": "When g grows relative to N to the power −3/2 but remains small compared with 1/N, the negative logarithm of optimal worst-case success has order gN².",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/6ecf22dce317feb343b1cd54e7b6667a7b1a7cde/README.md#L3-L9"
   },
   "open_question": {
-    "text": "At fixed filling and ballistic time, what is the success probability curve for an unknown pure Slater determinant through intermediate asymmetry in the Hatano–Nelson chain?",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md#L18-L28"
+    "text": "What is the sharp coefficient of the intermediate success exponent, and how does success cross over at smaller asymmetry?",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/6ecf22dce317feb343b1cd54e7b6667a7b1a7cde/README.md#L9-L34"
   },
   "summary": {
-    "question": "Does a Slater determinant promise make weak non-Hermitian evolution easier to reproduce?",
-    "answer": "A single Gaussian unitary gives vanishing error for every Slater determinant, while arbitrary correlated inputs force exponentially small worst-case success in the fourth root of chain length.",
-    "limits": "One specimen is supplied at fixed filling on an open Hatano–Nelson chain. Asymmetry is the inverse seven-fourths power of length and evolution time grows linearly.",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md#L3-L14"
+    "question": "How likely is successful nonunitary evolution on an unknown Slater determinant at intermediate asymmetry?",
+    "answer": "When g grows relative to N to the power −3/2 but remains small compared with 1/N, the negative logarithm of optimal worst-case success has order gN².",
+    "limits": "There is one unknown specimen at fixed filling on an open Hatano–Nelson chain. Evolution ends at the specified ballistic time. Conditional error is fixed strictly between zero and one half.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/6ecf22dce317feb343b1cd54e7b6667a7b1a7cde/README.md#L3-L9"
   }
 }

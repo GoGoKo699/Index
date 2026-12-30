@@ -7,11 +7,11 @@
     "projects/Discrete-Phase-Loss-Capacity.json": "Derives a limiting capacity with displacement variance of order 1/J that accounts for information retained within each net shift."
   },
   "evidence": {
-    "projects/Bosonic-Noise-Dimension.json": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md#L57-L59",
+    "projects/Bosonic-Noise-Dimension.json": "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/ae78d3e229a477015380f9aa25ce769358cd0050/README.md#L63-L65",
     "projects/Discrete-Phase-Loss-Capacity.json": "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/d742edf769e067ec8e61e4c698a772c532caf79f/README.md#L67-L70"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/README.md": [
+    "https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/ae78d3e229a477015380f9aa25ce769358cd0050/README.md": [
       "projects/Discrete-Phase-Loss-Capacity.json"
     ],
     "https://github.com/GoGoKo699/Discrete-Phase-Loss-Capacity/blob/d742edf769e067ec8e61e4c698a772c532caf79f/README.md": [
