@@ -1,11 +1,15 @@
 {
+  "projects/Bell-Advantage-Budget.json": {
+    "text": "How large is the total excess for collective sequential CHSH tests on many dephased pairs?",
+    "evidence": "https://github.com/GoGoKo699/Bell-Advantage-Budget/blob/0ffbc242d60f1c662d07471e5877c9f7ee45c75a/README.md#L17-L21"
+  },
   "projects/Classical-Cost-of-Quantum-Clicks.json": {
     "text": "At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?",
     "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/35118d5069fb2a503d9ca0c5d7ea0be58a92fde3/README.md#L21-L34"
   },
   "projects/Coherent-Block-Process-Tomography.json": {
     "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
-    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L38-L40"
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/README.md#L38-L40"
   },
   "projects/Entanglement-Breaking-Query-Threshold.json": {
     "text": "For the promised unital channel pair in dimension 3n, how many calls achieve constant confidence when both bases are arbitrary, fixed and unknown?",
@@ -14,6 +18,10 @@
   "projects/Gaussian-Gain-Parity-Readout.json": {
     "text": "Can the parity sign under hidden uniform loss be read with order ε⁻² copies at gain at most 1/ε without a pilot?",
     "evidence": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/blob/ce43886304efa34ec7309345ad542b5f3390d30d/science/squeezed-uniform-loss.md#L3-L5"
+  },
+  "projects/Moving-Target-Quantum-Search.json": {
+    "text": "What is the optimal success coefficient with a measured bank and an independently moving mark?",
+    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/bf347b7c92a728721324e22b9d3b8bdde0831201/README.md#L19-L23"
   },
   "projects/NOON-Threshold-Readout.json": {
     "text": "What is the optimal NOON sign contrast when detector count divided by N² and dark probability times N² both approach positive finite limits?",
@@ -77,7 +85,7 @@
   },
   "projects/Quantum-Hidden-Source-Pairing.json": {
     "text": "How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/7f647ca0bd495be3d4f9628fad93c9c79bf2488b/README.md#L12-L15"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/2c44b3f2c8d22ce1a03f97dea40cdb7a867395b1/README.md#L12-L15"
   },
   "projects/Quantum-Interface-Cost.json": {
     "text": "What is the optimal common accuracy for delayed local X or Z measurement of five input qubits with two retained qubits and free classical storage?",
@@ -121,7 +129,7 @@
   },
   "projects/Quantum-Recurrence-Query-Depth.json": {
     "text": "In dimension eight, do three retained coherent levels suffice to distinguish the two recurrence promises with two forward calls and worst-case success at least two thirds?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/71470da27ea6055d912417f619f98569275c4f78/README.md#L32-L47"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md#L32-L47"
   },
   "projects/Quantum-Reference-Coupon-Collection.json": {
     "text": "For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?",

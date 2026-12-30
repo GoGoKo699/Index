@@ -3,26 +3,26 @@
   "pages": [
     {
       "first": "Anonymous-Bell-Distillation",
-      "last": "GHZ-Stabilization-Speed-Limit",
+      "last": "Gentle-Spectrum-Estimation",
       "file": "subjects/storage-01.json"
     },
     {
-      "first": "GKP-Heralding-Photon-Cost",
-      "last": "Quantum-Chirality-Receiver",
+      "first": "GHZ-Stabilization-Speed-Limit",
+      "last": "Quantum-Battery-Recoverability",
       "file": "subjects/storage-02.json"
     },
     {
-      "first": "Quantum-Common-Mode-Magic-Distillation",
-      "last": "Quantum-Predictive-Work-Hierarchy",
+      "first": "Quantum-Burst-Erasure-Exponents",
+      "last": "Quantum-Phase-Gate-Erasure",
       "file": "subjects/storage-03.json"
     },
     {
-      "first": "Quantum-Purification-Memory",
-      "last": "Transversal-Phase-Resolution",
+      "first": "Quantum-Polarization-Loss-Coding",
+      "last": "Tetrahedral-Environment-Erasure",
       "file": "subjects/storage-04.json"
     },
     {
-      "first": "Transversal-Rotation-Erasure",
+      "first": "Thermal-Syndrome-Decoding",
       "last": "Werner-Parity-Readout",
       "file": "subjects/storage-05.json"
     }

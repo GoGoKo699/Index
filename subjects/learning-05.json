@@ -1,4 +1,10 @@
 {
+  "projects/Quantum-Pilot-Wigner-Readout.json": "Estimating optical parity through fluctuating loss",
+  "projects/Quantum-Precision-Limits.json": "Computable multiparameter precision certificates",
+  "projects/Quantum-Predictive-Work-Hierarchy.json": "Predictive work with finite memory and causal reporting deadlines",
+  "projects/Quantum-Probe-Design.json": "Coherent specimen-to-probe conversion for one detector use",
+  "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system",
+  "projects/Quantum-Purity-Noise-Budget.json": "Noisy quantum property testing",
   "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
   "projects/Quantum-Reference-Coupon-Collection.json": "Growing sets of missing labels with imperfect phase alignment",
   "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout",
@@ -24,11 +30,5 @@
   "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
   "projects/Random-Matching-Bilocality.json": "Private matching in entanglement-swapping tests",
   "projects/Raw-Bell-Erasure-Activation.json": "Encoder-free CHSH activation under flagged erasure",
-  "projects/Sequential-Bell-Limits.json": "Sequential nonlocality and evidence",
-  "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
-  "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": "Hamiltonian testing under a spectral moment promise",
-  "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
-  "projects/Stabilizer-Purification-Thresholds.json": "What minimum number of noisy copies allows universal fidelity improvement of an unknown pure qubit with stabilizer processing, with and without heralding?",
-  "projects/Superresolution-Block-Size.json": "Group size for moving-source discrimination",
-  "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions."
+  "projects/Sequential-Bell-Limits.json": "Sequential nonlocality and evidence"
 }

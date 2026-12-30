@@ -1,4 +1,6 @@
 {
+  "projects/Spin-Bath-Purity-Threshold.json": "Bath dimension for a rotation-invariant register reset",
+  "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
   "projects/Subset-states.json": "Entanglement of sparse superpositions",
   "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing",
   "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",

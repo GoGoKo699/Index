@@ -21,30 +21,38 @@
     "ordinary XOR calls"
   ],
   "release": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/8ad5d0cde27dcf075549d3610844e2540db81e70/README.md",
+  "release_source": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/tree/8ad5d0cde27dcf075549d3610844e2540db81e70",
+  "readme": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/7bb76b933cf003f769cfc06cc62d84705efd9218/README.md",
   "aliases": [
     "noisy quantum search"
   ],
   "references": [
     {
       "kind": "cites",
+      "project": "projects/Moving-Target-Quantum-Search.json",
+      "text": "When the mark moves but typically survives many bank trials, a weak test of the uniform direction gives coefficient at least 1.47530, above the fixed-restart value 1.44922. The optimal coefficient is open.",
+      "evidence": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/7bb76b933cf003f769cfc06cc62d84705efd9218/README.md#L59-L63"
+    },
+    {
+      "kind": "cites",
       "project": "projects/Quantum-Search-Noise-Clocks.json",
-      "evidence": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/8ad5d0cde27dcf075549d3610844e2540db81e70/README.md#L30-L30"
+      "evidence": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/7bb76b933cf003f769cfc06cc62d84705efd9218/README.md#L30-L30"
     }
   ],
   "referenced_by": [
+    "projects/Moving-Target-Quantum-Search.json",
     "projects/Quantum-Search-Noise-Clocks.json"
   ],
   "sisters": "sisters/renewal-clock-bank-dephasing-search.json",
   "joint_result": {
-    "text": "The joint search strategy parks coherence at risky ages and matches a lower bound that permits adaptive use of all bank outcomes.",
-    "evidence": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/8ad5d0cde27dcf075549d3610844e2540db81e70/README.md#L28-L30"
+    "text": "Weakly testing the uniform direction allows a cheaper exit on an empty bank. The remaining search and final check are charged to the trial.",
+    "evidence": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/7bb76b933cf003f769cfc06cc62d84705efd9218/science/filtered-search.md#L3-L18"
   },
   "summary": {
     "question": "Can two address measurements with identical bank sizes yield different quantum search costs?",
     "answer": "Keeping the finest measurement in a fixed region permits square-root search in an example where relocating it randomly costs order N to the three-quarters power. The resulting factor N to the one-quarter power is maximal for matching cell sizes.",
     "limits": "At most one address is marked. Each call uses the bit oracle and then a fresh independent cut of a known address tree. The lower bound allows the complete classical report after each call.",
-    "evidence": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/8ad5d0cde27dcf075549d3610844e2540db81e70/README.md#L3-L16"
+    "evidence": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/7bb76b933cf003f769cfc06cc62d84705efd9218/README.md#L3-L16"
   },
   "map": [
     "map/noise-diagnostics.json"

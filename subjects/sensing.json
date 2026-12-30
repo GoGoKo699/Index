@@ -3,21 +3,21 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Lattice-Hidden-Metrology",
+      "last": "Interaction-Free-Discrimination-Rates",
       "file": "subjects/sensing-01.json"
     },
     {
-      "first": "Loss-Aware-Optical-Reading",
-      "last": "Quantum-First-Detection-Cadence",
+      "first": "Kerr-Phase-Query-Thresholds",
+      "last": "Quantum-Feedback-Budget-Metrology",
       "file": "subjects/sensing-02.json"
     },
     {
-      "first": "Quantum-Flux-Observability",
-      "last": "Qubit-Channel-Handedness",
+      "first": "Quantum-Field-Chirality-Sensing",
+      "last": "Quantum-Tomography-Disturbance",
       "file": "subjects/sensing-03.json"
     },
     {
-      "first": "Ramsey-Pattern-Readout",
+      "first": "Quantum-Trajectory-Reference-Threshold",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/sensing-04.json"
     }

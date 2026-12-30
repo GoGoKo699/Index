@@ -54,8 +54,5 @@
     "answer": "The required number of levels grows as the ratio of copy count to failure probability raised to the rational rank of the gate’s energy shifts.",
     "limits": "For a fixed gate and small failure probability the joint operation must work on entangled inputs. The battery may be mixed and consumed, and the flag is energy-degenerate.",
     "evidence": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/baa984af6ab1d32935f8fb5d172dd6f064b642f0/README.md#L3-L16"
-  },
-  "map": [
-    "map/physical-realization.json"
-  ]
+  }
 }

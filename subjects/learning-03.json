@@ -1,4 +1,10 @@
 {
+  "projects/Photon-Counting-Moment-Threshold.json": "First moment order witnessing nonclassical light",
+  "projects/Photon-Indistinguishability-Certification.json": "Testing photonic symmetry and certifying an untouched remainder",
+  "projects/Photon-Loss-Certification.json": "Wigner-negativity certification with known or uncertain photon loss",
+  "projects/Photon-Mismatch-Under-Loss.json": "Photon distinguishability",
+  "projects/Photonic-Cycle-Phase-Cost.json": "Cycle-phase Fisher information at optimal static threshold-detector density",
+  "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
   "projects/QBM-Representation-Alignment.json": "Representation alignment in Boltzmann models",
   "projects/Quantum-Atom-Array-Feedback.json": "Atom-array assembly with limited optical feedback",
   "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
@@ -24,11 +30,5 @@
   "projects/Quantum-Exponential-Update-Cost.json": "Can a small known exponential tilt of an unknown state be produced from few existing specimens?",
   "projects/Quantum-Fidelity-Coherence.json": "Fidelity estimation with bounded coherent runs",
   "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",
-  "projects/Quantum-Gibbs-Testing.json": "Optimal two-source testing of local high-temperature Gibbs states",
-  "projects/Quantum-Gyroscope-Backaction.json": "Conserving directional readout with quartic reference backaction",
-  "projects/Quantum-Heat-Current-Reconstruction.json": "Steady currents inferred from sampled thermal channels",
-  "projects/Quantum-Heavy-Tail-Debiasing.json": "Unbiased heavy-tail mean estimation",
-  "projects/Quantum-Hidden-Source-Pairing.json": "Latent network topology learning with joint access or cut-limited classical communication",
-  "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime",
-  "projects/Quantum-Imaging-Calibration.json": "Imaging with nuisance calibration"
+  "projects/Quantum-Gibbs-Testing.json": "Optimal two-source testing of local high-temperature Gibbs states"
 }

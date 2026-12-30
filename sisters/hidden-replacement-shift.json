@@ -1,17 +1,23 @@
 {
-  "topic": "Shift depth with the erasure record hidden",
-  "shared": "A controller sees a mask before implementing a one-site shift on a full qubit ring. Each output becomes maximally mixed with probability 3/4, independently, and the receiver sees no flags.",
-  "boundary": "The noisy transfer still reveals the exact flow invariant. This alone gives no general depth bound for randomized simulation at fixed error.",
+  "topic": "Chiral transport and topological snapshots under noisy readout",
+  "shared": "Under noise, which information about transport or topology can still be inferred from local observations?",
+  "boundary": "One-dimensional transport uses ranks and tests of a shifted state. Two-dimensional occupation data identify the magnitude of a Chern number from all finite laws, with no uniform finite-sample guarantee at low contrast.",
   "members": {
-    "projects/Chiral-Index-Under-Noise.json": "A Bell test on a shifted output and its input reference passes with probability 7/16. Relative to that background the squared clean mass gives the factor 1/7.",
+    "projects/Chern-Number-from-Snapshots.json": "For a gapped two-band insulator with one filled band, independent binary errors of unknown positive contrast preserve the absolute Chern number in the full snapshot laws.",
+    "projects/Chiral-Index-Under-Noise.json": "Detector offsets and contrasts act by an invertible triangular map on occupancy moments. Identifying the two calibrations requires the projection constraint as well.",
     "projects/Quantum-Shift-Erasure-Depth.json": "A moving cut and a randomized schedule give minimum depth ln(n)/ln(7) + O(1) at fixed half-diamond error between zero and one."
   },
   "evidence": {
-    "projects/Chiral-Index-Under-Noise.json": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/c83f86d00e8f809af3d68a8b76ea7703a9563709/science/hidden-replacements.md#L3-L11",
+    "projects/Chern-Number-from-Snapshots.json": "https://github.com/GoGoKo699/Chern-Number-from-Snapshots/blob/4e99f98b7e660d1100c4bb38c097c27e74136f12/science/noisy-snapshots.md#L3-L23",
+    "projects/Chiral-Index-Under-Noise.json": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/d0a601a9843d47f1d0259997a887bd9952bab07d/science/noisy-snapshots.md#L3-L18",
     "projects/Quantum-Shift-Erasure-Depth.json": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/cdfce94615852e56f0720c8c8bbbd68b4ef25841/science/hidden-replacements.md#L3-L5"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/c83f86d00e8f809af3d68a8b76ea7703a9563709/README.md": [
+    "https://github.com/GoGoKo699/Chern-Number-from-Snapshots/blob/4e99f98b7e660d1100c4bb38c097c27e74136f12/README.md": [
+      "projects/Chiral-Index-Under-Noise.json"
+    ],
+    "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/d0a601a9843d47f1d0259997a887bd9952bab07d/README.md": [
+      "projects/Chern-Number-from-Snapshots.json",
       "projects/Quantum-Shift-Erasure-Depth.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/cdfce94615852e56f0720c8c8bbbd68b4ef25841/README.md": [

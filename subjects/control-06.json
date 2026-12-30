@@ -1,4 +1,9 @@
 {
+  "projects/Quantum-Measurement-Lifting.json": "Coherent measurement instruments from destructive detector calls",
+  "projects/Quantum-Memory-Circuit-Cutting.json": "Memory-limited circuit reconstruction",
+  "projects/Quantum-Mixing-Depth.json": "Controlled noisy mixing",
+  "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return",
+  "projects/Quantum-Order-Distillation.json": "Channel recovery through coherent order",
   "projects/Quantum-Order-Entanglement.json": "Entanglement from coherent channel order",
   "projects/Quantum-Paired-Ramsey-Calibration.json": "Native rotation calibration from two shared-fringe Ramsey shots",
   "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
@@ -25,10 +30,5 @@
   "projects/Quantum-Shift-Erasure-Depth.json": "Circuit depth for a lossy shift",
   "projects/Quantum-Single-Sink-Reset.json": "Static and switched reset through a single vacuum sink",
   "projects/Quantum-Spanning-Tree-Preparation.json": "Clean positive coherent preparation of a graph's uniform spanning-tree state from implicit local graph access.",
-  "projects/Quantum-Spectral-Memory.json": "Finite-time spectral occupancy, reversible encoders and matched commuting calibration",
-  "projects/Quantum-Star-GHZ-Heralding.json": "GHZ heralding with limited broadcast or correlated dephasing",
-  "projects/Quantum-Switch-Path-Records.json": "path records in coherent order",
-  "projects/Quantum-Syndrome-Covering-Radius.json": "Sharp logical error from the geometry of partial syndrome measurements",
-  "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
-  "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery"
+  "projects/Quantum-Spectral-Memory.json": "Finite-time spectral occupancy, reversible encoders and matched commuting calibration"
 }

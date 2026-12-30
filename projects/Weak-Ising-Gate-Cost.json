@@ -1,0 +1,59 @@
+{
+  "id": "Weak-Ising-Gate-Cost",
+  "title": "How many Bell pairs buy a layer of weak gates?",
+  "repository": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost",
+  "subjects": [
+    "control",
+    "algorithms",
+    "communication"
+  ],
+  "focus": "Simulation of disjoint weak remote rotations",
+  "methods": [
+    "sampled coherent selection"
+  ],
+  "platforms": [
+    "distributed qubit circuits"
+  ],
+  "resources": [
+    "Bell stock"
+  ],
+  "release": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/tree/8845e455c76a1e270998e4d0ef34f98c05ebb762",
+  "readme": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/blob/89c62989b53479aa9136d970759b747298847041/README.md",
+  "aliases": [
+    "remote ZZ rotations"
+  ],
+  "scope": {
+    "text": "Free local operations and two-way classical communication. The stock bounds every branch, with all outcomes included in the channel. Leading approximate constants remain open.",
+    "evidence": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/blob/89c62989b53479aa9136d970759b747298847041/README.md#L3-L7"
+  },
+  "result": {
+    "text": "Exact simulation costs n Bell pairs. At small whole-channel half-diamond error ε and n≥1/ε the cost is Θ(log(1/ε)). Coherent selection from a sampled list realizes the upper bound.",
+    "evidence": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/blob/89c62989b53479aa9136d970759b747298847041/README.md#L3-L7"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Catalytic-Dense-Coding.json",
+      "text": "A layer of n remote ZZ rotations of angle 1/n has optimal mixed catalyst log dimension of order 1/ε. The bound charges the joint return with the output and its reference.",
+      "evidence": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/blob/89c62989b53479aa9136d970759b747298847041/README.md#L15-L19"
+    }
+  ],
+  "referenced_by": [
+    "projects/Catalytic-Dense-Coding.json"
+  ],
+  "sisters": "sisters/mixed-catalyst-weak-gates.json",
+  "joint_result": {
+    "text": "A compressed supply of corrective rotations achieves log₂ D of order 1/ε. Encoding a fixed logical interaction and repeating it establishes necessity.",
+    "evidence": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/blob/89c62989b53479aa9136d970759b747298847041/science/mixed-catalyst.md#L3-L73"
+  },
+  "summary": {
+    "question": "What Bell-pair stock implements a distributed layer of n disjoint ZZ rotations of strength 1/n?",
+    "answer": "Exact simulation costs n Bell pairs. At small whole-channel half-diamond error ε and n≥1/ε the cost is Θ(log(1/ε)). Coherent selection from a sampled list realizes the upper bound.",
+    "limits": "Free local operations and two-way classical communication. The stock bounds every branch, with all outcomes included in the channel. Leading approximate constants remain open.",
+    "evidence": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/blob/89c62989b53479aa9136d970759b747298847041/README.md#L3-L7"
+  },
+  "map": [
+    "map/returned-resources.json"
+  ]
+}

@@ -1,4 +1,11 @@
 {
+  "projects/Quantum-Bath-Memory-Gap.json": "Physical memory for a compressed bath model",
+  "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
+  "projects/Quantum-Clock-Calibration-Cost.json": "Finite-reference autonomous timing",
+  "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults",
+  "projects/Quantum-Clock-Restart-Limits.json": "Precision and calibrated timing in autonomous clocks under hidden restart faults",
+  "projects/Quantum-Clock-Thermal-Reset.json": "Does a finite-rate thermal reset preserve useful quantum clock accuracy under a whole-device activity budget?",
+  "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process",
   "projects/Quantum-Cooling-Geometry.json": "Register reset with distributed cooling contacts",
   "projects/Quantum-Cooling-Strip-Width.json": "Thermal bath width for accurate cooling",
   "projects/Quantum-Counting-Time-Arrow.json": "Time reversal in a thinned count record with background events",
@@ -23,12 +30,5 @@
   "projects/Quantum-Heat-Current-Reconstruction.json": "Steady currents inferred from sampled thermal channels",
   "projects/Quantum-Hidden-Cycle-Filters.json": "Query complexity and coherent synthesis of hidden-cycle walk filters",
   "projects/Quantum-Impurity-Feedback.json": "Can a scalar self-consistent impurity response retain conditional quantum computational advantage after all costs and classical shortcuts are counted?",
-  "projects/Quantum-Learning-Anisotropy.json": "Quantum classifier trainability",
-  "projects/Quantum-Local-Correlation-Energy.json": "What full scalar-energy cost follows from constant-normalized procedural LCCSD access, and can a matched classical residual calculation already meet the target?",
-  "projects/Quantum-Markov-Rank-Limits.json": "Quantum Markov-length instability with faithful marginals",
-  "projects/Quantum-Markov-Stability.json": "Many-body conditional correlations",
-  "projects/Quantum-Mean-Field-Dynamics.json": "What complete precision cost reconstructs unknown finite-moment feedback and a terminal expectation of an additive-noise diffusion?",
-  "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
-  "projects/Quantum-Mixing-Depth.json": "Controlled noisy mixing",
-  "projects/Quantum-Monitoring-Thresholds.json": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?"
+  "projects/Quantum-Learning-Anisotropy.json": "Quantum classifier trainability"
 }

@@ -1,4 +1,10 @@
 {
+  "projects/Quantum-Channel-Moment-Cost.json": "Cost of predicting repeated channel outputs",
+  "projects/Quantum-Clustering-Early-Readout.json": "What classical partition information can be released before all native quantum data arrive without reducing optimal final clustering?",
+  "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
+  "projects/Quantum-Compression-Fluctuations.json": "Fluctuations in entanglement-preserving compression",
+  "projects/Quantum-Deletion-Capacity.json": "Quantum communication through deletions with limited shared entanglement",
+  "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation",
   "projects/Quantum-Detuning-Coding.json": "Quantum coding against polynomial phase drift",
   "projects/Quantum-Distributed-Addressed-Phases.json": "Coherent tree compilation sharing addressed and collective table phases",
   "projects/Quantum-Environment-Reconstruction.json": "Simulation of a channel’s complementary output",
@@ -24,11 +30,5 @@
   "projects/Quantum-Observer-Redundancy.json": "Simultaneous accuracy of isolated observers of a driven source",
   "projects/Quantum-Order-Distillation.json": "Channel recovery through coherent order",
   "projects/Quantum-Order-Entanglement.json": "Entanglement from coherent channel order",
-  "projects/Quantum-Permutation-Noise-Limits.json": "Communication without positional labels",
-  "projects/Quantum-Phase-Drift-Capacity.json": "Capacity limits and weak-signal diagnostics for matched phase laws",
-  "projects/Quantum-Phase-Reference-Lifetime.json": "Charge span and tolerated errors in repeated phase readout",
-  "projects/Quantum-Phase-Reference-Routing.json": "Routing without a shared node phase",
-  "projects/Quantum-Polarization-Loss-Coding.json": "Orientation-independent coding under polarization-selective loss",
-  "projects/Quantum-Repeater-Cut-Law.json": "Heralded entanglement and conditional fidelity with a helper",
-  "projects/Quantum-Repeater-Memory-Limits.json": "How much can arbitrary causal scheduling, noisy buffering and collective endpoint distillation improve the rate of an unencoded Bell-swap repeater chain?"
+  "projects/Quantum-Permutation-Noise-Limits.json": "Communication without positional labels"
 }

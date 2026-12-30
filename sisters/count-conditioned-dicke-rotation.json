@@ -1,0 +1,21 @@
+{
+  "topic": "Photon counts and single-shot Dicke rotation tests",
+  "shared": "At half emission in a collective Dicke decay, test one transverse rotation of angle 1/√N against no rotation with equal priors.",
+  "boundary": "The efficiency threshold concerns a specified photon count at a given time. It gives no guarantee for how often that count occurs.",
+  "members": {
+    "projects/Dicke-Counting-Entanglement.json": "The conditional population profile gives a strict limiting advantage over all separable probes exactly above detection efficiency 0.8954673….",
+    "projects/Dicke-Rotation-Detection.json": "Resolving the azimuth before averaging the two outcome laws retains information that a count-only test discards."
+  },
+  "evidence": {
+    "projects/Dicke-Counting-Entanglement.json": "https://github.com/GoGoKo699/Dicke-Counting-Entanglement/blob/911481e460136b73d469983800b5c0288f8b8806/science/count-threshold.md#L3-L32",
+    "projects/Dicke-Rotation-Detection.json": "https://github.com/GoGoKo699/Dicke-Rotation-Detection/blob/1ab08a83901d468af0e2ebeb3b61fd806bd18a27/science/count-threshold.md#L3-L24"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Dicke-Counting-Entanglement/blob/911481e460136b73d469983800b5c0288f8b8806/README.md": [
+      "projects/Dicke-Rotation-Detection.json"
+    ],
+    "https://github.com/GoGoKo699/Dicke-Rotation-Detection/blob/1ab08a83901d468af0e2ebeb3b61fd806bd18a27/README.md": [
+      "projects/Dicke-Counting-Entanglement.json"
+    ]
+  }
+}

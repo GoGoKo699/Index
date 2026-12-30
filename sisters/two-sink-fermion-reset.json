@@ -1,0 +1,21 @@
+{
+  "topic": "Complete reset with two fermionic loss sites",
+  "shared": "An open chain of N−1 fermion sites with unit nearest-neighbor coupling has two fixed vacuum losses and one common loss rate.",
+  "boundary": "The optimum concerns complete reset to a fixed half-diamond error. The loss rate and positions may depend on N.",
+  "members": {
+    "projects/Quantum-Single-Sink-Reset.json": "A vacuum dilation controls arbitrary reference correlations. A filled input witnesses the cost of keeping many weakly surviving modes.",
+    "projects/Sparse-Fermion-Cooling.json": "Two adjacent sites near the golden-ratio position with amplitude loss N^(−1/2) make the sum of squared surviving singular values small in time of order N^(5/2)."
+  },
+  "evidence": {
+    "projects/Quantum-Single-Sink-Reset.json": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/623677b5a4f143730bb3ebcb2de024bc4ad25765/science/two-sink-reset.md#L3-L24",
+    "projects/Sparse-Fermion-Cooling.json": "https://github.com/GoGoKo699/Sparse-Fermion-Cooling/blob/c3441f8731b29b16b625fa0e73809eb45b452eb0/science/two-sink-reset.md#L3-L22"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/623677b5a4f143730bb3ebcb2de024bc4ad25765/README.md": [
+      "projects/Sparse-Fermion-Cooling.json"
+    ],
+    "https://github.com/GoGoKo699/Sparse-Fermion-Cooling/blob/c3441f8731b29b16b625fa0e73809eb45b452eb0/README.md": [
+      "projects/Quantum-Single-Sink-Reset.json"
+    ]
+  }
+}

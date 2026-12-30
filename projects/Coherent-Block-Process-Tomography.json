@@ -20,7 +20,7 @@
   ],
   "release": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/tree/e7a7c2ce6d1ec8e87713b142119cd0acdd578510",
-  "readme": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md",
+  "readme": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/README.md",
   "aliases": [
     "adaptive purity test",
     "channel estimation",
@@ -30,33 +30,40 @@
   ],
   "scope": {
     "text": "For a repeatable channel measured in parallel blocks of up to the squared output dimension, worst-case query cost falls as the inverse square root of block size at small diamond error.",
-    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L5-L14"
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/README.md#L5-L14"
   },
   "open_question": {
     "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
-    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L38-L40"
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/README.md#L38-L40"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Kraus-Rank-Testing.json",
       "text": "The covariance of a debiased block estimate lets fresh outputs be measured along a direction learned from earlier blocks. A purity gap separates the completely depolarizing channel from channels of Kraus rank at most d.",
-      "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L44-L46"
+      "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/README.md#L44-L46"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Recurrence-Query-Depth.json",
+      "text": "One forward call per experiment and only classical memory suffice for o(d) calls at additive error 0.1 and confidence two thirds. The optimal sublinear rate remains open.",
+      "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/README.md#L50-L54"
     }
   ],
   "referenced_by": [
-    "projects/Quantum-Kraus-Rank-Testing.json"
+    "projects/Quantum-Kraus-Rank-Testing.json",
+    "projects/Quantum-Recurrence-Query-Depth.json"
   ],
   "sisters": "sisters/block-kraus-purity.json",
   "joint_result": {
-    "text": "A block estimator defines a Hermitian observable for fresh outputs. Its covariance controls the variance even when the estimate has negative eigenvalues.",
-    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/science/adaptive-purity.md#L3-L11"
+    "text": "Classical outcomes choose later single-call probes. Repeated labels of a Gaussian measurement implement a bias toward leading directions without preserving a quantum register.",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/science/return-estimation.md#L3-L34"
   },
   "summary": {
     "question": "How much can coherent blocks reduce the query cost of quantum process tomography?",
     "answer": "At fixed dimensions and accuracy the optimal call count decreases as the inverse square root of the block size.",
     "limits": "Each block uses parallel calls and a fresh reference. Only classical information passes between blocks, and the law covers small diamond error and block size up to the squared output dimension.",
-    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L3-L12"
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/README.md#L3-L12"
   },
   "techniques": [
     "methods/learned-purity-observable.json"

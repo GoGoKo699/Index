@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Heavy-Tail-Debiasing.json": "Unbiased heavy-tail mean estimation",
   "projects/Quantum-Hidden-Cycle-Filters.json": "Query complexity and coherent synthesis of hidden-cycle walk filters",
   "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime",
   "projects/Quantum-Impurity-Feedback.json": "Can a scalar self-consistent impurity response retain conditional quantum computational advantage after all costs and classical shortcuts are counted?",
@@ -29,6 +30,5 @@
   "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
   "projects/Quantum-Reference-Coupon-Collection.json": "Growing sets of missing labels with imperfect phase alignment",
   "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
-  "projects/Quantum-Sample-Index-Erasure.json": "Fidelity from coherent injection examples across all range sizes",
-  "projects/Quantum-Search-Memory-Laws.json": "Search under temporally correlated faults"
+  "projects/Quantum-Sample-Index-Erasure.json": "Fidelity from coherent injection examples across all range sizes"
 }

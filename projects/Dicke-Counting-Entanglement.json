@@ -1,0 +1,59 @@
+{
+  "id": "Dicke-Counting-Entanglement",
+  "title": "When a photon count leaves the atoms entangled",
+  "repository": "https://github.com/GoGoKo699/Dicke-Counting-Entanglement",
+  "subjects": [
+    "dynamics",
+    "communication",
+    "sensing"
+  ],
+  "focus": "Entanglement after a partial photon record",
+  "methods": [
+    "conditional emission statistics"
+  ],
+  "platforms": [
+    "collective atomic decay"
+  ],
+  "resources": [
+    "detection efficiency"
+  ],
+  "release": "https://github.com/GoGoKo699/Dicke-Counting-Entanglement/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Dicke-Counting-Entanglement/tree/6231b75743114993041b944e9e335756dc668e10",
+  "readme": "https://github.com/GoGoKo699/Dicke-Counting-Entanglement/blob/911481e460136b73d469983800b5c0288f8b8806/README.md",
+  "aliases": [
+    "detector efficiency"
+  ],
+  "scope": {
+    "text": "Fully excited initial ensemble, one collective decay channel, independent thinning and fixed burst-window time. Finite entanglement can remain below threshold.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Counting-Entanglement/blob/911481e460136b73d469983800b5c0288f8b8806/README.md#L3-L15"
+  },
+  "result": {
+    "text": "For inferred interior emission fraction x, limiting distance from full separability is positive exactly above efficiency 1/(2−x), giving 2/3 at half emission. It then equals the total variation between posterior and binomial Gaussian limits.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Counting-Entanglement/blob/911481e460136b73d469983800b5c0288f8b8806/README.md#L3-L15"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Dicke-Rotation-Detection.json",
+      "text": "At half emission the limiting single-test advantage over all separable probes starts above efficiency 0.89546731. A joint readout resolves an azimuth that the count alone discards.",
+      "evidence": "https://github.com/GoGoKo699/Dicke-Counting-Entanglement/blob/911481e460136b73d469983800b5c0288f8b8806/README.md#L23-L27"
+    }
+  ],
+  "referenced_by": [
+    "projects/Dicke-Rotation-Detection.json"
+  ],
+  "sisters": "sisters/count-conditioned-dicke-rotation.json",
+  "joint_result": {
+    "text": "The conditional population profile gives a strict limiting advantage over all separable probes exactly above detection efficiency 0.8954673….",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Counting-Entanglement/blob/911481e460136b73d469983800b5c0288f8b8806/science/count-threshold.md#L3-L32"
+  },
+  "summary": {
+    "question": "When does a total photon count leave a Dicke ensemble robustly entangled?",
+    "answer": "For inferred interior emission fraction x, limiting distance from full separability is positive exactly above efficiency 1/(2−x), giving 2/3 at half emission. It then equals the total variation between posterior and binomial Gaussian limits.",
+    "limits": "Fully excited initial ensemble, one collective decay channel, independent thinning and fixed burst-window time. Finite entanglement can remain below threshold.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Counting-Entanglement/blob/911481e460136b73d469983800b5c0288f8b8806/README.md#L3-L15"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

@@ -19,7 +19,8 @@
     "local joint measurements"
   ],
   "release": "https://github.com/GoGoKo699/Collective-CHSH-Limit/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/d2038be57149f3c73760b66f425f3835c2c5d27f/README.md",
+  "release_source": "https://github.com/GoGoKo699/Collective-CHSH-Limit/tree/d2038be57149f3c73760b66f425f3835c2c5d27f",
+  "readme": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/0d8973443d9bd2cf93387ed9677ffd79ccc3c049/README.md",
   "aliases": [
     "CHSH score",
     "collective Bell test",
@@ -28,17 +29,33 @@
   ],
   "scope": {
     "text": "Independent copies of a maximally correlated state, no messages between laboratories and a binary output on every trial. The general limit depends on two normalized coherences.",
-    "evidence": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/d2038be57149f3c73760b66f425f3835c2c5d27f/README.md#L3-L23"
+    "evidence": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/0d8973443d9bd2cf93387ed9677ffd79ccc3c049/README.md#L3-L23"
   },
   "result": {
     "text": "A dephased Bell pair with equal populations gains nothing. For two unequal populations p and q, extra copies help exactly when the visibility exceeds twice the square root of pq.",
-    "evidence": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/d2038be57149f3c73760b66f425f3835c2c5d27f/README.md#L3-L23"
+    "evidence": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/0d8973443d9bd2cf93387ed9677ffd79ccc3c049/README.md#L3-L23"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Bell-Advantage-Budget.json",
+      "text": "One visibility-1/2 pair has total unconditional CHSH excess at most √5 − 2, even with adaptive weak instruments across arbitrarily many rounds. The general collective budget remains open.",
+      "evidence": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/0d8973443d9bd2cf93387ed9677ffd79ccc3c049/README.md#L40-L44"
+    }
+  ],
+  "referenced_by": [
+    "projects/Bell-Advantage-Budget.json"
+  ],
+  "sisters": "sisters/sequential-chsh-budget.json",
+  "joint_result": {
+    "text": "An entropy deficit bounds the sum after a common invertible binary relabelling if each logical stage ends before the next begins.",
+    "evidence": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/0d8973443d9bd2cf93387ed9677ffd79ccc3c049/science/sequential-budget.md#L13-L17"
   },
   "summary": {
     "question": "Can collective local measurements improve the CHSH score of noisy pairs?",
     "answer": "A dephased Bell pair with equal populations gains nothing. For two unequal populations p and q, extra copies help exactly when the visibility exceeds twice the square root of pq.",
     "limits": "Independent copies of a maximally correlated state, no messages between laboratories and a binary output on every trial. The general limit depends on two normalized coherences.",
-    "evidence": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/d2038be57149f3c73760b66f425f3835c2c5d27f/README.md#L3-L23"
+    "evidence": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/0d8973443d9bd2cf93387ed9677ffd79ccc3c049/README.md#L3-L23"
   },
   "map": [
     "map/collective-processing.json"

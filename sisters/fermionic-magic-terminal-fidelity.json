@@ -1,17 +1,23 @@
 {
-  "topic": "Terminal line readout for Majorana and magic fidelity",
-  "shared": "On a line, sample a projector term, pair its support in physical order and use Bell paths for terminal fidelity readout.",
-  "boundary": "The Majorana protocol uses Gaussian operations and occupation measurements. The magic-state protocol uses Clifford gates and Pauli reports. The constant copy guarantees assume ideal readout.",
+  "topic": "Fermionic correlations, local phase readout and fidelity",
+  "shared": "Terminal measurements recover information from separated parts of a line using local basis changes, products of outcomes and, where needed, links across the cut.",
+  "boundary": "The fidelity protocols use entangling links. The phase receiver uses none across the two windows and requires a calibrated pairing phase. It retains a global π ambiguity.",
   "members": {
-    "projects/Fermionic-Correlation-Readout.json": "Estimates fidelity to a signed Majorana matching using one Gaussian link layer even when many target dimers cross.",
+    "projects/Fermi-Sea-Phase-Readout.json": "Selecting opposite sublattices of two separated windows factors the mixed Gaussian state into mode pairs with measurable phase information.",
+    "projects/Fermionic-Correlation-Readout.json": "A terminal fourth moment varies with twice the phase even when every cross-cut bilinear response of the receiver vanishes.",
     "projects/Quantum-Magic-Batch-Fidelity.json": "Uses the Bell-path construction to estimate global magic-product fidelity with one layer of neighboring CNOTs and terminal measurements."
   },
   "evidence": {
-    "projects/Fermionic-Correlation-Readout.json": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/5097334e34b824f41a12ce05d7b8ed45316249cf/README.md#L41-L45",
+    "projects/Fermi-Sea-Phase-Readout.json": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/641b581499130f82fedb640df1f8be786087f323/science/local-pairing.md#L3-L23",
+    "projects/Fermionic-Correlation-Readout.json": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/e2c9c49194b8deca0d805f6a1cefe88ef561fd04/science/local-pairing.md#L3-L23",
     "projects/Quantum-Magic-Batch-Fidelity.json": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md#L7-L18"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/5097334e34b824f41a12ce05d7b8ed45316249cf/README.md": [
+    "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/641b581499130f82fedb640df1f8be786087f323/README.md": [
+      "projects/Fermionic-Correlation-Readout.json"
+    ],
+    "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/e2c9c49194b8deca0d805f6a1cefe88ef561fd04/README.md": [
+      "projects/Fermi-Sea-Phase-Readout.json",
       "projects/Quantum-Magic-Batch-Fidelity.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md": [

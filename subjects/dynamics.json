@@ -3,31 +3,31 @@
   "pages": [
     {
       "first": "Atomtronic-Isolation-Quantum-Limits",
-      "last": "Detector-Dead-Time-Metrology",
+      "last": "Dephasing-Control-Geometry",
       "file": "subjects/dynamics-01.json"
     },
     {
-      "first": "Dicke-Rotation-Detection",
-      "last": "Ising-Ground-State-Accuracy",
+      "first": "Detector-Dead-Time-Metrology",
+      "last": "Hamiltonian-Quantum-Memory",
       "file": "subjects/dynamics-02.json"
     },
     {
-      "first": "Laser-von-Neumann-Entropy",
-      "last": "Quantum-Collision-Memory-Readout",
+      "first": "Histogram-Bell-Nonlocality",
+      "last": "QAOA-Disorder-Relaxation",
       "file": "subjects/dynamics-03.json"
     },
     {
-      "first": "Quantum-Cooling-Geometry",
-      "last": "Quantum-Monitoring-Thresholds",
+      "first": "Quantum-Bath-Memory-Gap",
+      "last": "Quantum-Learning-Anisotropy",
       "file": "subjects/dynamics-04.json"
     },
     {
-      "first": "Quantum-Mpemba-Readout",
-      "last": "Spin-Gradient-Error-Correction",
+      "first": "Quantum-Local-Correlation-Energy",
+      "last": "Resonant-Dimer-Transport",
       "file": "subjects/dynamics-05.json"
     },
     {
-      "first": "Squeezing-Simulation-Cutoffs",
+      "first": "Retarded-Waveguide-Memory",
       "last": "Vacancy-Chirality-Readout",
       "file": "subjects/dynamics-06.json"
     }

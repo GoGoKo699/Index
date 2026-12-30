@@ -1,4 +1,9 @@
 {
+  "projects/Loss-Resilient-Bell-Routing.json": "Bell routing with an absent hub",
+  "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
+  "projects/Lossy-SWAP-Entanglement-Certification.json": "Entanglement certification",
+  "projects/Measurement-Geometry-Superadditivity.json": "Measurement geometry and quantum-capacity superadditivity",
+  "projects/Mixed-Bath-Feedback-Recovery.json": "Recovery with partial access to a mixed bath",
   "projects/Monitored-Loss-Capacity-Plateau.json": "Energy-constrained quantum capacity",
   "projects/Monitored-Phase-Estimation.json": "Global angle estimation with a bounded monitor",
   "projects/Monitored-Sensing-Communication.json": "Communicating the timing of monitored flips",
@@ -12,6 +17,7 @@
   "projects/Optical-Detector-Capacity.json": "Environment-assisted optical capacity",
   "projects/Partial-Monitoring-Capacity.json": "Capacity with partial environment monitoring",
   "projects/Partial-Shuffle-Entanglement.json": "Entanglement distribution with hidden routing",
+  "projects/Pauli-Comparison-Correlation-Cost.json": "Distributed axis comparisons with correlated real sources",
   "projects/Photon-Entanglement-Percolation.json": "Recovering entanglement after vertex phase loss",
   "projects/Photon-Indistinguishability-Certification.json": "Testing photonic symmetry and certifying an untouched remainder",
   "projects/Photonic-Swapping-Fidelity.json": "Resource-resolved hidden-mode-blind swapping and qutrit relay restriction",
@@ -24,11 +30,5 @@
   "projects/Quantum-Blind-Entanglement-Purification.json": "Blind same-target LOCC purification with heterogeneous inputs",
   "projects/Quantum-Capture-Limits.json": "Quantum capture interfaces",
   "projects/Quantum-Channel-Classical-Cost.json": "Classical message cost of qubit-channel simulation",
-  "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel",
-  "projects/Quantum-Channel-Moment-Cost.json": "Cost of predicting repeated channel outputs",
-  "projects/Quantum-Clustering-Early-Readout.json": "What classical partition information can be released before all native quantum data arrive without reducing optimal final clustering?",
-  "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
-  "projects/Quantum-Compression-Fluctuations.json": "Fluctuations in entanglement-preserving compression",
-  "projects/Quantum-Deletion-Capacity.json": "Quantum communication through deletions with limited shared entanglement",
-  "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation"
+  "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel"
 }

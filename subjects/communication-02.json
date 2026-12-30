@@ -1,4 +1,9 @@
 {
+  "projects/Directional-Quantum-Relay-Limits.json": "Passive directional relay transfer frontier",
+  "projects/Discrete-Phase-Loss-Capacity.json": "Assisted and unassisted capacities under cyclic phase noise and loss",
+  "projects/Distributed-SWAP-Search.json": "Entanglement cost of searching for an antisymmetric pair",
+  "projects/Early-Quantum-Readout.json": "Coherent storage for a matching query after public prefix disclosure",
+  "projects/Echo-Limited-Quantum-Transfer.json": "Transfer with coherent echoes",
   "projects/Entangled-Causal-Witnesses.json": "How much initial entanglement produces a dimension-independent strong temporal negativity witness under a noisy reported bit?",
   "projects/Entanglement-Assistance-Output-Limits.json": "Entanglement-assisted capacity at bounded output dimension",
   "projects/Entanglement-Assisted-Swap-Test.json": "Distributed SWAP statistics and overlap estimation with a finite shared pair",
@@ -25,10 +30,5 @@
   "projects/Histogram-Bell-Nonlocality.json": "Bell nonlocality of exact counts",
   "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer",
   "projects/Loss-Limited-Dark-Memory.json": "What finite-local-loss capacity penalty survives restricting storage to common collective dark inputs?",
-  "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference",
-  "projects/Loss-Resilient-Bell-Routing.json": "Bell routing with an absent hub",
-  "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
-  "projects/Lossy-SWAP-Entanglement-Certification.json": "Entanglement certification",
-  "projects/Measurement-Geometry-Superadditivity.json": "Measurement geometry and quantum-capacity superadditivity",
-  "projects/Mixed-Bath-Feedback-Recovery.json": "Recovery with partial access to a mixed bath"
+  "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference"
 }

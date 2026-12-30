@@ -121,7 +121,7 @@
   },
   "projects/Quantum-Single-Sink-Reset.json": {
     "text": "What are the exact order-N time offsets for fixed-error reset through one lossy endpoint when the coupling cap is at or below one quarter of the loss rate?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L11-L27"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/623677b5a4f143730bb3ebcb2de024bc4ad25765/README.md#L11-L27"
   },
   "projects/Quantum-Thermometry-Locality.json": {
     "text": "At a quadratic band edge, can a single sensor spin attain the low-temperature law? How does the precision change when the field approaches the edge with temperature?",

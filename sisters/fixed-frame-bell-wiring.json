@@ -1,0 +1,21 @@
+{
+  "topic": "Bell wiring in fixed unknown frames",
+  "shared": "A fixed permutation connects two banks of qubit ports. Each port applies its own unknown rotation throughout the k shots. The receiver may abstain but an accepted answer must be exact.",
+  "boundary": "The worst-frame acceptance law relies on rotations persisting through the shots. Independently redrawn rotations remove the usable correlations.",
+  "members": {
+    "projects/Bell-Wiring-Reliability.json": "Obtains a product of minimum Gram eigenvalues at fixed spin counts. Matching labels attains it, with acceptance 3/8 for two pairs in two shots.",
+    "projects/Quantum-Hidden-Source-Pairing.json": "Decomposes the k qubits at each port into spin and multiplicity. Optimal acceptance equals the probability that no two links draw the same joint label."
+  },
+  "evidence": {
+    "projects/Bell-Wiring-Reliability.json": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/blob/548f97fd02a8848a50d04e6ae7d92a5612e27b53/science/fixed-frame-wiring.md#L5-L17",
+    "projects/Quantum-Hidden-Source-Pairing.json": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/2c44b3f2c8d22ce1a03f97dea40cdb7a867395b1/science/fixed-frame-wiring.md#L3-L22"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Bell-Wiring-Reliability/blob/548f97fd02a8848a50d04e6ae7d92a5612e27b53/README.md": [
+      "projects/Quantum-Hidden-Source-Pairing.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/2c44b3f2c8d22ce1a03f97dea40cdb7a867395b1/README.md": [
+      "projects/Bell-Wiring-Reliability.json"
+    ]
+  }
+}

@@ -23,7 +23,7 @@
   ],
   "release": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/tree/58c439e7d83e92612cfbb4ece8150022f787a98b",
-  "readme": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/c83f86d00e8f809af3d68a8b76ea7703a9563709/README.md",
+  "readme": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/d0a601a9843d47f1d0259997a887bd9952bab07d/README.md",
   "aliases": [
     "Bell window test",
     "GNVW index",
@@ -33,28 +33,35 @@
   ],
   "scope": {
     "text": "A local rank test recovers the one-dimensional quantum cellular automaton index with unknown invertible preparation and readout noise, even for an entanglement-breaking measured channel.",
-    "evidence": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/c83f86d00e8f809af3d68a8b76ea7703a9563709/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/d0a601a9843d47f1d0259997a887bd9952bab07d/README.md#L3-L5"
   },
   "references": [
     {
       "kind": "cites",
+      "project": "projects/Chern-Number-from-Snapshots.json",
+      "text": "All orbital-resolved finite laws still determine the absolute Chern number of a gapped finite-range two-band model with one filled band. Independent positive-contrast readout may be uncalibrated but must repeat by orbital type.",
+      "evidence": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/d0a601a9843d47f1d0259997a887bd9952bab07d/README.md#L54-L58"
+    },
+    {
+      "kind": "cites",
       "project": "projects/Quantum-Shift-Erasure-Depth.json",
       "text": "The noisy Pauli transfer identifies a Bell statistic for the averaged channel and separates recovery of the exact flow invariant from simulation cost. The moving cut bounds transfer through a clean interval and a reverse SWAP sequence implements short runs.",
-      "evidence": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/c83f86d00e8f809af3d68a8b76ea7703a9563709/README.md#L48-L50"
+      "evidence": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/d0a601a9843d47f1d0259997a887bd9952bab07d/README.md#L48-L50"
     }
   ],
   "referenced_by": [
+    "projects/Chern-Number-from-Snapshots.json",
     "projects/Quantum-Shift-Erasure-Depth.json"
   ],
   "sisters": "sisters/hidden-replacement-shift.json",
   "joint_result": {
-    "text": "A Bell test on a shifted output and its input reference passes with probability 7/16. Relative to that background the squared clean mass gives the factor 1/7.",
-    "evidence": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/c83f86d00e8f809af3d68a8b76ea7703a9563709/science/hidden-replacements.md#L3-L11"
+    "text": "Detector offsets and contrasts act by an invertible triangular map on occupancy moments. Identifying the two calibrations requires the projection constraint as well.",
+    "evidence": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/d0a601a9843d47f1d0259997a887bd9952bab07d/science/noisy-snapshots.md#L3-L18"
   },
   "summary": {
     "question": "Can local measurements recover a chiral index despite unknown preparation and readout errors?",
     "answer": "The rank of a local transfer map determines the index, even if the measured channel breaks entanglement.",
     "limits": "The one-dimensional automaton has known causal range and the preparation and readout noise is invertible.",
-    "evidence": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/c83f86d00e8f809af3d68a8b76ea7703a9563709/README.md#L3-L12"
+    "evidence": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/d0a601a9843d47f1d0259997a887bd9952bab07d/README.md#L3-L12"
   }
 }

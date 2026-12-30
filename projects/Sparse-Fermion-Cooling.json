@@ -1,0 +1,59 @@
+{
+  "id": "Sparse-Fermion-Cooling",
+  "title": "Cooling a chain with a few fixed sinks",
+  "repository": "https://github.com/GoGoKo699/Sparse-Fermion-Cooling",
+  "subjects": [
+    "dynamics",
+    "control",
+    "thermodynamics"
+  ],
+  "focus": "Emptying a chain with fixed losses",
+  "methods": [
+    "absorber placement"
+  ],
+  "platforms": [
+    "fermion chain"
+  ],
+  "resources": [
+    "number of sinks"
+  ],
+  "release": "https://github.com/GoGoKo699/Sparse-Fermion-Cooling/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Sparse-Fermion-Cooling/tree/63fb62849728896dc05eb41f211ae7e80b2f48b7",
+  "readme": "https://github.com/GoGoKo699/Sparse-Fermion-Cooling/blob/c3441f8731b29b16b625fa0e73809eb45b452eb0/README.md",
+  "aliases": [
+    "absorbing quantum walk"
+  ],
+  "scope": {
+    "text": "This time law concerns a single excitation on an open uniform path with fixed losses of equal strength. Resetting all excitations requires a separate argument.",
+    "evidence": "https://github.com/GoGoKo699/Sparse-Fermion-Cooling/blob/c3441f8731b29b16b625fa0e73809eb45b452eb0/README.md#L3-L15"
+  },
+  "result": {
+    "text": "For fixed m≥2 sinks, optimal time at fixed survival tolerance scales as N^(2+1/m). Explicit positions and common amplitude loss N^(−1+1/m) attain it, including adjacent sites for m=2.",
+    "evidence": "https://github.com/GoGoKo699/Sparse-Fermion-Cooling/blob/c3441f8731b29b16b625fa0e73809eb45b452eb0/README.md#L3-L15"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Single-Sink-Reset.json",
+      "text": "Two adjacent vacuum sinks reset every fermionic input, including correlations with a reference, in optimal time of order N^(5/2) at fixed error. Counting large resolvent responses controls all occupied modes together.",
+      "evidence": "https://github.com/GoGoKo699/Sparse-Fermion-Cooling/blob/c3441f8731b29b16b625fa0e73809eb45b452eb0/README.md#L23-L27"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Single-Sink-Reset.json"
+  ],
+  "sisters": "sisters/two-sink-fermion-reset.json",
+  "joint_result": {
+    "text": "Two adjacent sites near the golden-ratio position with amplitude loss N^(−1/2) make the sum of squared surviving singular values small in time of order N^(5/2).",
+    "evidence": "https://github.com/GoGoKo699/Sparse-Fermion-Cooling/blob/c3441f8731b29b16b625fa0e73809eb45b452eb0/science/two-sink-reset.md#L3-L22"
+  },
+  "summary": {
+    "question": "How quickly can a few equal absorbers cool a chain with uniform nearest-neighbor couplings?",
+    "answer": "For fixed m≥2 sinks, optimal time at fixed survival tolerance scales as N^(2+1/m). Explicit positions and common amplitude loss N^(−1+1/m) attain it, including adjacent sites for m=2.",
+    "limits": "This time law concerns a single excitation on an open uniform path with fixed losses of equal strength. Resetting all excitations requires a separate argument.",
+    "evidence": "https://github.com/GoGoKo699/Sparse-Fermion-Cooling/blob/c3441f8731b29b16b625fa0e73809eb45b452eb0/README.md#L3-L15"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

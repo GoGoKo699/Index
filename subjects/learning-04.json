@@ -1,4 +1,10 @@
 {
+  "projects/Quantum-Gyroscope-Backaction.json": "Conserving directional readout with quartic reference backaction",
+  "projects/Quantum-Heat-Current-Reconstruction.json": "Steady currents inferred from sampled thermal channels",
+  "projects/Quantum-Heavy-Tail-Debiasing.json": "Unbiased heavy-tail mean estimation",
+  "projects/Quantum-Hidden-Source-Pairing.json": "Latent network topology learning with joint access or cut-limited classical communication",
+  "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime",
+  "projects/Quantum-Imaging-Calibration.json": "Imaging with nuisance calibration",
   "projects/Quantum-Imaging-Timing.json": "Temporal scheduling for imaging resolution",
   "projects/Quantum-Impurity-Feedback.json": "Can a scalar self-consistent impurity response retain conditional quantum computational advantage after all costs and classical shortcuts are counted?",
   "projects/Quantum-Interface-Cost.json": "Compressed memory for delayed measurements",
@@ -24,11 +30,5 @@
   "projects/Quantum-Orientation-Test.json": "Known-real determinant testing and a matched unknown-frame inverse-gate case",
   "projects/Quantum-Paired-Ramsey-Calibration.json": "Native rotation calibration from two shared-fringe Ramsey shots",
   "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
-  "projects/Quantum-Phase-Noise-Readout.json": "Distinguishing weak streams with matched phase noise",
-  "projects/Quantum-Pilot-Wigner-Readout.json": "Estimating optical parity through fluctuating loss",
-  "projects/Quantum-Precision-Limits.json": "Computable multiparameter precision certificates",
-  "projects/Quantum-Predictive-Work-Hierarchy.json": "Predictive work with finite memory and causal reporting deadlines",
-  "projects/Quantum-Probe-Design.json": "Coherent specimen-to-probe conversion for one detector use",
-  "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system",
-  "projects/Quantum-Purity-Noise-Budget.json": "Noisy quantum property testing"
+  "projects/Quantum-Phase-Noise-Readout.json": "Distinguishing weak streams with matched phase noise"
 }

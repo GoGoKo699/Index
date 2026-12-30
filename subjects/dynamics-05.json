@@ -1,4 +1,11 @@
 {
+  "projects/Quantum-Local-Correlation-Energy.json": "What full scalar-energy cost follows from constant-normalized procedural LCCSD access, and can a matched classical residual calculation already meet the target?",
+  "projects/Quantum-Markov-Rank-Limits.json": "Quantum Markov-length instability with faithful marginals",
+  "projects/Quantum-Markov-Stability.json": "Many-body conditional correlations",
+  "projects/Quantum-Mean-Field-Dynamics.json": "What complete precision cost reconstructs unknown finite-moment feedback and a terminal expectation of an additive-noise diffusion?",
+  "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
+  "projects/Quantum-Mixing-Depth.json": "Controlled noisy mixing",
+  "projects/Quantum-Monitoring-Thresholds.json": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?",
   "projects/Quantum-Mpemba-Readout.json": "How the detector changes an ordering of thermal relaxation",
   "projects/Quantum-Observer-Redundancy.json": "Simultaneous accuracy of isolated observers of a driven source",
   "projects/Quantum-Parity-Correlated-Search.json": "Search under hidden high-order oracle-fault correlations",
@@ -23,12 +30,5 @@
   "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
   "projects/Reciprocal-Lossy-Quantum-Transfer.json": "State transfer through reciprocal chains with lossy intermediate sites",
   "projects/Remote-Entanglement-Delay-Limits.json": "Receiver-universal stationary entanglement frontier under propagation delay",
-  "projects/Resonant-Dimer-Transport.json": "Bound-pair transport on fractional lattices",
-  "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
-  "projects/Rydberg-GHZ-Loss-Limit.json": "Excitation price of GHZ preparation",
-  "projects/Sequential-Bell-Memory.json": "Nonlocality shared by successive observers",
-  "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
-  "projects/Spectator-Leakage-Phase-Threshold.json": "Coherent spectator leakage and phase",
-  "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion",
-  "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget"
+  "projects/Resonant-Dimer-Transport.json": "Bound-pair transport on fractional lattices"
 }

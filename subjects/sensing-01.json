@@ -16,9 +16,11 @@
   "projects/Collisional-Thermometer-Calibration.json": "Timing calibration of temperature with unknown bath and probe couplings",
   "projects/Dephasing-Code-Sensing.json": "Estimating dephasing while decoding",
   "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter",
+  "projects/Dicke-Counting-Entanglement.json": "Entanglement after a partial photon record",
   "projects/Dicke-Rotation-Detection.json": "Repetition cost for lossy Dicke probes",
   "projects/Dispersive-Readout-Reset-Frontier.json": "Optimal dispersive readout pulse under a terminal reset cap",
   "projects/Dissipative-Topology-Readout.json": "Inferring a winding transition from first-loss records",
+  "projects/Fermi-Sea-Phase-Readout.json": "Reading phase across an inaccessible interval",
   "projects/Fermionic-Clock-Precision.json": "Timing variance of the nth fermionic detection",
   "projects/Finite-Cadence-Quantum-Metrology.json": "Frequency precision with a finite menu of correction schedules",
   "projects/Finite-Phase-Reference-Tradeoff.json": "Binary phase reading with disposable and exactly returned finite references",
@@ -28,7 +30,5 @@
   "projects/Gaussian-Gain-Parity-Readout.json": "Amplification before parity readout",
   "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations",
   "projects/Hidden-Vacancy-Spectroscopy.json": "Inference from hidden vacancies",
-  "projects/Interaction-Free-Discrimination-Rates.json": "Can a fixed pair of known lossy devices be discriminated with exponentially falling absorption, and what safe-input/output geometry controls inverse-query bounds?",
-  "projects/Kerr-Phase-Query-Thresholds.json": "Globally consistent nonlinear optical phase estimation",
-  "projects/Lattice-Hidden-Metrology.json": "Lattice Hidden Metrology"
+  "projects/Interaction-Free-Discrimination-Rates.json": "Can a fixed pair of known lossy devices be discriminated with exponentially falling absorption, and what safe-input/output geometry controls inverse-query bounds?"
 }

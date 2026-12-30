@@ -125,7 +125,7 @@
   },
   "projects/Quantum-Phase-Gate-Erasure.json": {
     "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/730a023e0a19501a1ed1fdee2565b53804021aad/README.md#L117-L117"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/c909aea3868f0cc48c4c42e07502532be3d7ba21/README.md#L117-L117"
   },
   "projects/Quantum-Predictive-Work-Hierarchy.json": {
     "text": "How much does doubling coherent memory dimension raise optimal mean work for noncommuting signals from a randomly switching, temporally correlated source bit?",
@@ -137,7 +137,7 @@
   },
   "projects/Quantum-Recurrence-Query-Depth.json": {
     "text": "In dimension eight, do three retained coherent levels suffice to distinguish the two recurrence promises with two forward calls and worst-case success at least two thirds?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/71470da27ea6055d912417f619f98569275c4f78/README.md#L32-L47"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md#L32-L47"
   },
   "projects/Quantum-Repeater-Memory-Limits.json": {
     "text": "For depolarizing memory lifetime growing linearly with chain length, where is the transition out of exponential rate suppression across all allowed repeater scheduling policies?",

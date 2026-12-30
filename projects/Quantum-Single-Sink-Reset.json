@@ -23,29 +23,44 @@
     "one-particle norm"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/tree/a576ada524c963139a4f38b42d6498bc62098954",
+  "readme": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/623677b5a4f143730bb3ebcb2de024bc4ad25765/README.md",
   "aliases": [
     "vacuum reset"
   ],
   "scope": {
     "text": "Switchable nearest-neighbor exchange on an XX chain reaches the passive quadratic speed limit for fixed-error vacuum reset through a single lossy endpoint.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/623677b5a4f143730bb3ebcb2de024bc4ad25765/README.md#L3-L5"
   },
   "open_question": {
     "text": "What are the exact order-N time offsets for fixed-error reset through one lossy endpoint when the coupling cap is at or below one quarter of the loss rate?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L11-L27"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/623677b5a4f143730bb3ebcb2de024bc4ad25765/README.md#L11-L27"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Noise-Assisted-Fermionic-Reset.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L50-L50"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/623677b5a4f143730bb3ebcb2de024bc4ad25765/README.md#L50-L50"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Sparse-Fermion-Cooling.json",
+      "text": "Two adjacent vacuum sinks reset every fermionic input, including correlations with a reference, in optimal time of order N^(5/2) at fixed error. Counting large resolvent responses controls all occupied modes together.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/623677b5a4f143730bb3ebcb2de024bc4ad25765/README.md#L71-L75"
     }
   ],
+  "referenced_by": [
+    "projects/Sparse-Fermion-Cooling.json"
+  ],
+  "sisters": "sisters/two-sink-fermion-reset.json",
+  "joint_result": {
+    "text": "A vacuum dilation controls arbitrary reference correlations. A filled input witnesses the cost of keeping many weakly surviving modes.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/623677b5a4f143730bb3ebcb2de024bc4ad25765/science/two-sink-reset.md#L3-L24"
+  },
   "summary": {
     "question": "How fast can a single lossy endpoint reset an entire spin chain?",
     "answer": "Switched nearest-neighbor exchange attains the optimal time of order chain length times its logarithm. The leading reset rate doubles just above the critical coupling.",
     "limits": "The one-particle norm threshold is one quarter of the endpoint loss rate. Both rates and the allowed half-diamond error stay fixed.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L3-L17"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/623677b5a4f143730bb3ebcb2de024bc4ad25765/README.md#L3-L17"
   }
 }

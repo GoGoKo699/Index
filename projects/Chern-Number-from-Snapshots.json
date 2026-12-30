@@ -1,0 +1,59 @@
+{
+  "id": "Chern-Number-from-Snapshots",
+  "title": "Reading a Chern number from occupation snapshots",
+  "repository": "https://github.com/GoGoKo699/Chern-Number-from-Snapshots",
+  "subjects": [
+    "learning",
+    "dynamics",
+    "mathematics"
+  ],
+  "focus": "Topology from a single measurement basis",
+  "methods": [
+    "principal minors"
+  ],
+  "platforms": [
+    "two-band lattice"
+  ],
+  "resources": [
+    "occupation statistics"
+  ],
+  "release": "https://github.com/GoGoKo699/Chern-Number-from-Snapshots/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Chern-Number-from-Snapshots/tree/c11c10e77cf799b6c08be2d2241423fc6b19a866",
+  "readme": "https://github.com/GoGoKo699/Chern-Number-from-Snapshots/blob/4e99f98b7e660d1100c4bb38c097c27e74136f12/README.md",
+  "aliases": [
+    "occupation probabilities"
+  ],
+  "scope": {
+    "text": "The ideal measurement resolves both orbitals of a periodic two-band insulator. The result uses all finite probability laws and gives no practical sample bound.",
+    "evidence": "https://github.com/GoGoKo699/Chern-Number-from-Snapshots/blob/4e99f98b7e660d1100c4bb38c097c27e74136f12/README.md#L3-L12"
+  },
+  "result": {
+    "text": "All finite occupation probabilities determine the absolute Chern number for one filled band in a gapped two-band lattice. Conjugation hides the sign and stacking can hide the magnitude with four orbitals.",
+    "evidence": "https://github.com/GoGoKo699/Chern-Number-from-Snapshots/blob/4e99f98b7e660d1100c4bb38c097c27e74136f12/README.md#L3-L12"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Chiral-Index-Under-Noise.json",
+      "text": "All orbital-resolved finite laws still determine the absolute Chern number of a gapped finite-range two-band model with one filled band. Independent positive-contrast readout may be uncalibrated but must repeat by orbital type.",
+      "evidence": "https://github.com/GoGoKo699/Chern-Number-from-Snapshots/blob/4e99f98b7e660d1100c4bb38c097c27e74136f12/README.md#L20-L24"
+    }
+  ],
+  "referenced_by": [
+    "projects/Chiral-Index-Under-Noise.json"
+  ],
+  "sisters": "sisters/hidden-replacement-shift.json",
+  "joint_result": {
+    "text": "For a gapped two-band insulator with one filled band, independent binary errors of unknown positive contrast preserve the absolute Chern number in the full snapshot laws.",
+    "evidence": "https://github.com/GoGoKo699/Chern-Number-from-Snapshots/blob/4e99f98b7e660d1100c4bb38c097c27e74136f12/science/noisy-snapshots.md#L3-L23"
+  },
+  "summary": {
+    "question": "Which part of a Chern number can orbital occupation snapshots recover?",
+    "answer": "All finite occupation probabilities determine the absolute Chern number for one filled band in a gapped two-band lattice. Conjugation hides the sign and stacking can hide the magnitude with four orbitals.",
+    "limits": "The ideal measurement resolves both orbitals of a periodic two-band insulator. The result uses all finite probability laws and gives no practical sample bound.",
+    "evidence": "https://github.com/GoGoKo699/Chern-Number-from-Snapshots/blob/4e99f98b7e660d1100c4bb38c097c27e74136f12/README.md#L3-L12"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

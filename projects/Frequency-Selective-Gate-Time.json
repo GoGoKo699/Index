@@ -1,0 +1,58 @@
+{
+  "id": "Frequency-Selective-Gate-Time",
+  "title": "Time to flip one spin without disturbing its neighbors",
+  "repository": "https://github.com/GoGoKo699/Frequency-Selective-Gate-Time",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "A selective spin flip with global spectator accuracy",
+  "methods": [
+    "pulse shaping"
+  ],
+  "platforms": [
+    "equally spaced spins"
+  ],
+  "resources": [
+    "pulse duration"
+  ],
+  "release": "https://github.com/GoGoKo699/Frequency-Selective-Gate-Time/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Frequency-Selective-Gate-Time/tree/7c405c66e8c7b2d2c3b9088da17adc249b5d6fbd",
+  "readme": "https://github.com/GoGoKo699/Frequency-Selective-Gate-Time/blob/a5d9b96efe23c81b78473f11c5cc32b1cce5d972/README.md",
+  "aliases": [
+    "spectator phase errors"
+  ],
+  "scope": {
+    "text": "Independent spins, fixed spacing, bounded drive amplitude and variation per unit time, and one deterministic pulse.",
+    "evidence": "https://github.com/GoGoKo699/Frequency-Selective-Gate-Time/blob/a5d9b96efe23c81b78473f11c5cc32b1cce5d972/README.md#L3-L14"
+  },
+  "result": {
+    "text": "For N equally spaced spectators with spacing Δ and fixed global half-diamond tolerance ε, the exact flip needs time asymptotic to π² ln N/(4Δ arcsin ε). Free individual phase corrections permit constant duration.",
+    "evidence": "https://github.com/GoGoKo699/Frequency-Selective-Gate-Time/blob/a5d9b96efe23c81b78473f11c5cc32b1cce5d972/README.md#L3-L14"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Gain-Robust-Speed-Limits.json",
+      "text": "The leading logarithmic time coefficient for a gain-corrected resonant flip is the squared minimum robust area divided by 4Δ arcsin ε. The gain constraint applies to the resonant propagator.",
+      "evidence": "https://github.com/GoGoKo699/Frequency-Selective-Gate-Time/blob/a5d9b96efe23c81b78473f11c5cc32b1cce5d972/README.md#L22-L26"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Gain-Robust-Speed-Limits.json"
+  ],
+  "sisters": "sisters/gain-robust-selectivity.json",
+  "joint_result": {
+    "text": "The leading coefficient of ln N in minimum time is the squared minimum robust area divided by 4Δ arcsin ε. The tolerance applies to the joint spectator error.",
+    "evidence": "https://github.com/GoGoKo699/Frequency-Selective-Gate-Time/blob/a5d9b96efe23c81b78473f11c5cc32b1cce5d972/science/robust-selectivity.md#L3-L13"
+  },
+  "summary": {
+    "question": "How long must one pulse last to flip a resonant spin while preserving a coherent spectator register?",
+    "answer": "For N equally spaced spectators with spacing Δ and fixed global half-diamond tolerance ε, the exact flip needs time asymptotic to π² ln N/(4Δ arcsin ε). Free individual phase corrections permit constant duration.",
+    "limits": "Independent spins, fixed spacing, bounded drive amplitude and variation per unit time, and one deterministic pulse.",
+    "evidence": "https://github.com/GoGoKo699/Frequency-Selective-Gate-Time/blob/a5d9b96efe23c81b78473f11c5cc32b1cce5d972/README.md#L3-L14"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

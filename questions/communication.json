@@ -7,6 +7,10 @@
     "text": "What is the best dimension-uniform lower bound on the full diamond distance from the ring channel to exactly degradable channels on the same spaces?",
     "evidence": "https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/README.md#L51-L51"
   },
+  "projects/Bell-Advantage-Budget.json": {
+    "text": "How large is the total excess for collective sequential CHSH tests on many dephased pairs?",
+    "evidence": "https://github.com/GoGoKo699/Bell-Advantage-Budget/blob/0ffbc242d60f1c662d07471e5877c9f7ee45c75a/README.md#L17-L21"
+  },
   "projects/Coherent-Erasure-Assistance.json": {
     "text": "What is the unrestricted transmission rate for independent Fano lines with one helper bit per block in aggregate?",
     "evidence": "https://github.com/GoGoKo699/Coherent-Erasure-Assistance/blob/43dbe3b30691967f564618b2a8c57f84118cb580/science/fano.md#L9-L17"
@@ -141,7 +145,7 @@
   },
   "projects/Quantum-Hidden-Source-Pairing.json": {
     "text": "How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/7f647ca0bd495be3d4f9628fad93c9c79bf2488b/README.md#L12-L15"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/2c44b3f2c8d22ce1a03f97dea40cdb7a867395b1/README.md#L12-L15"
   },
   "projects/Quantum-Learning-Batch-Threshold.json": {
     "text": "Where is the transition for unrestricted one-specimen measurements when the smaller marker population lies between about 0.07636 and 1/6?",

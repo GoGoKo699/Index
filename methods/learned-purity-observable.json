@@ -18,7 +18,7 @@
     {
       "project": "projects/Coherent-Block-Process-Tomography.json",
       "use": "A Hermitian estimate with negative eigenvalues can still be measured. Block covariance gives the cost O(d^(3/2)/k^(1/4)) for the rank test with block size k at most d.",
-      "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/science/adaptive-purity.md#L3-L11"
+      "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/science/adaptive-purity.md#L3-L11"
     }
   ]
 }

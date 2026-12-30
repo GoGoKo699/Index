@@ -1,18 +1,24 @@
 {
-  "topic": "Quantum search under renewal bank dephasing",
-  "shared": "Search a partitioned address register under stationary alternating renewal measurements with the initial clock age revealed.",
-  "boundary": "The exponent 27/40 belongs to one heterogeneous partition and clock. Other bank sizes require a partition-dependent threshold.",
+  "topic": "Bank dephasing, moving targets and noise clocks",
+  "shared": "A bank measurement reveals part of the query address. Search costs depend on when the measurement occurs and whether the marked address moves.",
+  "boundary": "The stationary renewal model uses a fixed mark. The moving-target calculation reports the bank after every query and scores one surprise guess. Its optimal coefficient remains open.",
   "members": {
-    "projects/Coarse-Dephasing-Quantum-Search.json": "The joint search strategy parks coherence at risky ages and matches a lower bound that permits adaptive use of all bank outcomes.",
+    "projects/Coarse-Dephasing-Quantum-Search.json": "Weakly testing the uniform direction allows a cheaper exit on an empty bank. The remaining search and final check are charged to the trial.",
+    "projects/Moving-Target-Quantum-Search.json": "When many trials fit in one typical lifetime of a mark, an early filter improves the success coefficient from about 1.44922 to at least 1.47530.",
     "projects/Quantum-Search-Noise-Clocks.json": "At clock parameters α = 3 and β = 4, the joint analysis gives an optimal cost of order N^(27/40) for the specified two bank sizes."
   },
   "evidence": {
-    "projects/Coarse-Dephasing-Quantum-Search.json": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/8ad5d0cde27dcf075549d3610844e2540db81e70/README.md#L28-L30",
+    "projects/Coarse-Dephasing-Quantum-Search.json": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/7bb76b933cf003f769cfc06cc62d84705efd9218/science/filtered-search.md#L3-L18",
+    "projects/Moving-Target-Quantum-Search.json": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/bf347b7c92a728721324e22b9d3b8bdde0831201/science/filtered-search.md#L3-L34",
     "projects/Quantum-Search-Noise-Clocks.json": "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks/blob/a7e2a443458389233f3b7be96e39ec584886a75d/README.md#L41-L41"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/8ad5d0cde27dcf075549d3610844e2540db81e70/README.md": [
+    "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/7bb76b933cf003f769cfc06cc62d84705efd9218/README.md": [
+      "projects/Moving-Target-Quantum-Search.json",
       "projects/Quantum-Search-Noise-Clocks.json"
+    ],
+    "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/bf347b7c92a728721324e22b9d3b8bdde0831201/README.md": [
+      "projects/Coarse-Dephasing-Quantum-Search.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Search-Noise-Clocks/blob/a7e2a443458389233f3b7be96e39ec584886a75d/README.md": [
       "projects/Coarse-Dephasing-Quantum-Search.json"

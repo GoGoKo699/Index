@@ -1,0 +1,62 @@
+{
+  "id": "Bell-Advantage-Budget",
+  "title": "How much Bell advantage can one source supply?",
+  "repository": "https://github.com/GoGoKo699/Bell-Advantage-Budget",
+  "subjects": [
+    "communication",
+    "learning"
+  ],
+  "focus": "Cumulative nonlocality with fresh inputs",
+  "methods": [
+    "entropy loss"
+  ],
+  "platforms": [
+    "bipartite Bell games"
+  ],
+  "resources": [
+    "entanglement of formation"
+  ],
+  "release": "https://github.com/GoGoKo699/Bell-Advantage-Budget/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Bell-Advantage-Budget/tree/15258a76c7f450a2ba426e721bf44e49de1d028c",
+  "readme": "https://github.com/GoGoKo699/Bell-Advantage-Budget/blob/0ffbc242d60f1c662d07471e5877c9f7ee45c75a/README.md",
+  "aliases": [
+    "sequential Bell games"
+  ],
+  "scope": {
+    "text": "Fixed finite game, fresh question pairs, no fresh entanglement and communication only between rounds. The coefficient need not be sharp.",
+    "evidence": "https://github.com/GoGoKo699/Bell-Advantage-Budget/blob/0ffbc242d60f1c662d07471e5877c9f7ee45c75a/README.md#L3-L7"
+  },
+  "result": {
+    "text": "The cumulative positive excess of expected scores is bounded by a game-dependent constant times the entanglement of formation consumed. Entanglement left in the devices receives credit.",
+    "evidence": "https://github.com/GoGoKo699/Bell-Advantage-Budget/blob/0ffbc242d60f1c662d07471e5877c9f7ee45c75a/README.md#L3-L7"
+  },
+  "open_question": {
+    "text": "How large is the total excess for collective sequential CHSH tests on many dephased pairs?",
+    "evidence": "https://github.com/GoGoKo699/Bell-Advantage-Budget/blob/0ffbc242d60f1c662d07471e5877c9f7ee45c75a/README.md#L17-L21"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Collective-CHSH-Limit.json",
+      "text": "One visibility-1/2 pair has total unconditional CHSH excess at most √5 − 2, even with adaptive weak instruments across arbitrarily many rounds. The general collective budget remains open.",
+      "evidence": "https://github.com/GoGoKo699/Bell-Advantage-Budget/blob/0ffbc242d60f1c662d07471e5877c9f7ee45c75a/README.md#L17-L21"
+    }
+  ],
+  "referenced_by": [
+    "projects/Collective-CHSH-Limit.json"
+  ],
+  "sisters": "sisters/sequential-chsh-budget.json",
+  "joint_result": {
+    "text": "One dephased Bell pair at visibility one half has total excess at most √5 − 2 over any number of rounds, including adaptive biased instruments.",
+    "evidence": "https://github.com/GoGoKo699/Bell-Advantage-Budget/blob/0ffbc242d60f1c662d07471e5877c9f7ee45c75a/science/sequential-budget.md#L3-L27"
+  },
+  "summary": {
+    "question": "Can tiny Bell violations accumulate without using up the source?",
+    "answer": "The cumulative positive excess of expected scores is bounded by a game-dependent constant times the entanglement of formation consumed. Entanglement left in the devices receives credit.",
+    "limits": "Fixed finite game, fresh question pairs, no fresh entanglement and communication only between rounds. The coefficient need not be sharp.",
+    "evidence": "https://github.com/GoGoKo699/Bell-Advantage-Budget/blob/0ffbc242d60f1c662d07471e5877c9f7ee45c75a/README.md#L3-L7"
+  },
+  "map": [
+    "map/composition-reuse.json"
+  ]
+}

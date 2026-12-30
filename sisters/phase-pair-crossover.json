@@ -1,21 +1,27 @@
 {
-  "topic": "Which phase pair survives a quarter loss?",
-  "shared": "How can one store a diagonal qutrit gate, lose a quarter of the probes and still supply a phase gate for a pair of levels chosen later?",
-  "boundary": "Only lost positions are known. The request and the data arrive after the loss, with no further query. The accepted operation is exact, while the success formula is asymptotic and assumes unrestricted control costs.",
+  "topic": "Phase-gate retrieval with lost probes and limited memory",
+  "shared": "An exact phase gate must act on data supplied after queries and flagged losses. A late choice of levels and a single-qubit memory limit constrain different parts of retrieval.",
+  "boundary": "The three-level problem loses a quarter of probes and optimizes the later choice of a pair. The two-level memory result loses one probe and flags only its position.",
   "members": {
     "projects/Late-Choice-Phase-Gates.json": "Optimizes one occupation law across all three requests. For a batch of about κ√N qubits the best design changes directly from equal occupations to a uniform choice of one pair at κ ≈ 3.364275.",
-    "projects/Quantum-Phase-Gate-Erasure.json": "Realizes the limiting optimum with one fixed signed probe. A coherent filter using only survivors separates lost words even when their counts agree."
+    "projects/One-Qubit-Phase-Program.json": "The second path eigenvalue penalizes deviations from the optimal lossless charge profile. One missing probe raises the asymptotic failure coefficient above π.",
+    "projects/Quantum-Phase-Gate-Erasure.json": "The two erased-bit branches must come from one charge law. An intact block gives an upper bound of 2π on the one-qubit failure coefficient."
   },
   "evidence": {
     "projects/Late-Choice-Phase-Gates.json": "https://github.com/GoGoKo699/Late-Choice-Phase-Gates/blob/b75c7274ddd60ce4e1d582ea6825d63c9c9b42ac/README.md#L13-L26",
-    "projects/Quantum-Phase-Gate-Erasure.json": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/730a023e0a19501a1ed1fdee2565b53804021aad/README.md#L32-L41"
+    "projects/One-Qubit-Phase-Program.json": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/153078b728f6196dcda35d6de2f2100e7f933979/science/erased-program.md#L3-L42",
+    "projects/Quantum-Phase-Gate-Erasure.json": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/c909aea3868f0cc48c4c42e07502532be3d7ba21/science/erased-program.md#L3-L21"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Late-Choice-Phase-Gates/blob/b75c7274ddd60ce4e1d582ea6825d63c9c9b42ac/README.md": [
       "projects/Quantum-Phase-Gate-Erasure.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/730a023e0a19501a1ed1fdee2565b53804021aad/README.md": [
-      "projects/Late-Choice-Phase-Gates.json"
+    "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/153078b728f6196dcda35d6de2f2100e7f933979/README.md": [
+      "projects/Quantum-Phase-Gate-Erasure.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/c909aea3868f0cc48c4c42e07502532be3d7ba21/README.md": [
+      "projects/Late-Choice-Phase-Gates.json",
+      "projects/One-Qubit-Phase-Program.json"
     ]
   }
 }

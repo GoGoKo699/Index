@@ -3,41 +3,41 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Directional-Quantum-Relay-Limits",
+      "last": "Detector-Dead-Time-Metrology",
       "file": "subjects/control-01.json"
     },
     {
-      "first": "Dispersive-Readout-Reset-Frontier",
-      "last": "Hopf-ansatz",
+      "first": "Dicke-Source-Memory",
+      "last": "Gibbs-Cancellation-Obstruction",
       "file": "subjects/control-02.json"
     },
     {
-      "first": "Hopf-Coherent-Updates",
-      "last": "NOON-Threshold-Readout",
+      "first": "GKP-Heralding-Photon-Cost",
+      "last": "Noisy-Ising-Defect-Floor",
       "file": "subjects/control-03.json"
     },
     {
-      "first": "Odd-Cycle-Trotter-Processing",
-      "last": "Quantum-Decay-Fast-Forwarding",
+      "first": "Noisy-Readout-Depth",
+      "last": "Quantum-Conjugation-Hierarchy",
       "file": "subjects/control-04.json"
     },
     {
-      "first": "Quantum-Design-Steering-Cost",
-      "last": "Quantum-Order-Distillation",
+      "first": "Quantum-Control-Coherence",
+      "last": "Quantum-Magic-Burst-Routing",
       "file": "subjects/control-05.json"
     },
     {
-      "first": "Quantum-Order-Entanglement",
-      "last": "Quantum-Telescope-Entanglement-Cost",
+      "first": "Quantum-Measurement-Lifting",
+      "last": "Quantum-Spectral-Memory",
       "file": "subjects/control-06.json"
     },
     {
-      "first": "Quantum-Temporal-Feedback-Eraser",
-      "last": "Twist-Averaged-Quantum-Dynamics",
+      "first": "Quantum-Star-GHZ-Heralding",
+      "last": "Thermal-Graph-State-Scheduling",
       "file": "subjects/control-07.json"
     },
     {
-      "first": "Upstream-Electron-Preparation",
+      "first": "Thermal-Output-Phase-Recovery",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/control-08.json"
     }

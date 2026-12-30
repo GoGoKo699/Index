@@ -1,4 +1,6 @@
 {
+  "projects/Kerr-Phase-Query-Thresholds.json": "Globally consistent nonlinear optical phase estimation",
+  "projects/Lattice-Hidden-Metrology.json": "Lattice Hidden Metrology",
   "projects/Loss-Aware-Optical-Reading.json": "Loss-aware optical reading",
   "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference",
   "projects/Lossy-Bosonic-Tomography.json": "Recovering an optical state from attenuated copies",
@@ -28,7 +30,5 @@
   "projects/Quantum-Detector-Memory.json": "Simultaneous detector calibration with delayed settings and bounded memory",
   "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency",
   "projects/Quantum-Erasure-Budget-Metrology.json": "Compatibility of local sensitivity and global phase estimation after erasure",
-  "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget",
-  "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness",
-  "projects/Quantum-First-Detection-Cadence.json": "Detector footprint and time-resolved first detection on an anisotropic torus"
+  "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget"
 }

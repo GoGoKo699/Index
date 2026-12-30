@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Trajectory-Reference-Threshold.json": "Unambiguous unknown-angle location sensing with paid bypass reference",
+  "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
   "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
   "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels",
   "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
