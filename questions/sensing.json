@@ -77,7 +77,7 @@
   },
   "projects/Shuffled-Dimer-Thermometry.json": {
     "text": "What is the sharp constant in the logarithmic preparation threshold for the one-bit thermometer with access to k intact pairs?",
-    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/564e4e00c0cbb89d6f2bc22cb207e56d60910245/README.md#L19-L27"
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/d077e5e0c9be6993351ebff6871ad2eac4f6ac66/README.md#L22-L30"
   },
   "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": {
     "text": "For certification with a k-local residual and ideal preparation and readout, what is the optimal exponential base in k for the evolution-time bound?",

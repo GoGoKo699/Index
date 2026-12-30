@@ -24,7 +24,8 @@
     "timing-diffusion"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/9c1a573c0c867a7436d192a8e192cc6e517a5b20/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/tree/9c1a573c0c867a7436d192a8e192cc6e517a5b20",
+  "readme": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/081ed0b2ae0490ebe102fe2aa646ee71d499828c/README.md",
   "aliases": [
     "clock resets"
   ],
@@ -32,7 +33,7 @@
     {
       "kind": "cites",
       "project": "projects/Quantum-Clock-Entropy-Limits.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/9c1a573c0c867a7436d192a8e192cc6e517a5b20/README.md#L53-L53"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/081ed0b2ae0490ebe102fe2aa646ee71d499828c/README.md#L56-L56"
     }
   ],
   "referenced_by": [
@@ -41,12 +42,12 @@
   "sisters": "sisters/signed-clock-precision-hidden-restarts.json",
   "joint_result": {
     "text": "The signed restart transform retains elapsed time and reverse ticks from interrupted attempts for an independent renewal calculation.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/9c1a573c0c867a7436d192a8e192cc6e517a5b20/README.md#L51-L53"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/081ed0b2ae0490ebe102fe2aa646ee71d499828c/README.md#L54-L56"
   },
   "summary": {
     "question": "How do internal dimension and hidden restarts limit an autonomous quantum clock?",
-    "answer": "For strength-to-fault ratio R≥1 and dimension d, set m=min(d,R^(1/3)). One clock family attains optimal precision Θ(m²) and optimal calibrated timing diffusion Θ(1/m) in units of inverse strength.",
+    "answer": "With Poisson faults the quantum tick precision is of order min(d², R^(2/3)) at dimension d and strength-to-fault ratio R ≥ 1. For independent Weibull restarts of shape s and growing dimension, optimal quantum precision scales as R^(2s/(s+2)) and classical precision as R^(s/(s+1)).",
     "limits": "Each unobserved fault and each normal tick resets the entire clockwork. Every interrupted attempt counts. The diffusion law takes long observation time first. Quantum prefactors remain open.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/9c1a573c0c867a7436d192a8e192cc6e517a5b20/README.md#L11-L43"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/081ed0b2ae0490ebe102fe2aa646ee71d499828c/README.md#L3-L46"
   }
 }

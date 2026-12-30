@@ -23,18 +23,19 @@
     "phase or coordinate tolerance"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/blob/14255f66a9686c2f47b3535dd8db16c5e1e9a1f1/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/tree/14255f66a9686c2f47b3535dd8db16c5e1e9a1f1",
+  "readme": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/blob/3a0576be107e544ea5da4f190e2f684873cf1245/README.md",
   "aliases": [
     "polynomial field"
   ],
   "scope": {
     "text": "For one exposure at fixed aperture, binary stencils cancel lower moments and a Fourier receiver estimates the leading polynomial coefficient under bounded phase errors.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/blob/14255f66a9686c2f47b3535dd8db16c5e1e9a1f1/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/blob/3a0576be107e544ea5da4f190e2f684873cf1245/README.md#L3-L7"
   },
   "summary": {
     "question": "How do calibration errors limit single-exposure sensing of a polynomial coefficient?",
-    "answer": "Mean-square error scales as inverse sensor count times inverse entanglement depth, plus the squared phase uncertainty.",
-    "limits": "The physical aperture and polynomial degree are fixed and the deterministic site phase errors are sufficiently small.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/blob/14255f66a9686c2f47b3535dd8db16c5e1e9a1f1/README.md#L3-L7"
+    "answer": "Under bounded deterministic phase errors the risk scales as 1/(Nk) plus the squared error bound. For differences of adjacent independent Gaussian errors plus independent noise of variance σ², risk is of order 1/(Nk) + σ²/N for N sensors and entanglement depth k.",
+    "limits": "One exposure, fixed physical aperture and polynomial degree, and small phase errors.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Passive-Field-Sensing/blob/3a0576be107e544ea5da4f190e2f684873cf1245/README.md#L3-L16"
   }
 }

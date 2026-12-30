@@ -23,19 +23,20 @@
     "short-time shot cost"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Field-Chirality-Sensing/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Field-Chirality-Sensing/blob/a57afaac6fab34687c18bbf01295269312c684f4/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Field-Chirality-Sensing/tree/a57afaac6fab34687c18bbf01295269312c684f4",
+  "readme": "https://github.com/GoGoKo699/Quantum-Field-Chirality-Sensing/blob/504740bcda36eab6095588cddffd19d5764aba60/README.md",
   "aliases": [
     "magnetic fields",
     "scalar triple product"
   ],
   "scope": {
     "text": "With one simultaneous exposure and no calibrated spin axis, three spins alone cannot resolve common field reversal, while a sheltered fourth spin and two singlets reveal handedness.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Field-Chirality-Sensing/blob/a57afaac6fab34687c18bbf01295269312c684f4/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Field-Chirality-Sensing/blob/504740bcda36eab6095588cddffd19d5764aba60/README.md#L3-L5"
   },
   "summary": {
     "question": "Can three spins sense magnetic-field handedness without a calibrated axis?",
-    "answer": "Three spins alone cannot detect simultaneous reversal. Adding a sheltered spin and comparing two exchange schedules reveals the signed triple product.",
-    "limits": "Each round permits one simultaneous exposure. The optimal scaling assumes invariant controls, fresh probes and a nonzero chirality gap.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Field-Chirality-Sensing/blob/a57afaac6fab34687c18bbf01295269312c684f4/README.md#L3-L5"
+    "answer": "Three spins alone cannot detect simultaneous reversal. Adding a sheltered spin and comparing two exchange schedules reveals the signed triple product. Allowing b coherent short exposures before reset changes the fixed-confidence slot cost to order max(1/t, 1/(b³t⁴)) for exposure time t.",
+    "limits": "Single-exposure blindness assumes no calibrated spin axis. The cost comparison uses invariant controls and a nonzero chirality gap.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Field-Chirality-Sensing/blob/504740bcda36eab6095588cddffd19d5764aba60/README.md#L3-L22"
   }
 }

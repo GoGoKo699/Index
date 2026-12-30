@@ -12,7 +12,7 @@
     {
       "project": "projects/Quantum-Syndrome-Feedback.json",
       "why": "For repeated common rotations in an odd repetition memory, causal syndrome feedback limits long-time logical infidelity to order u² at small rotation magnitude u. Open-loop sign scheduling allows order-one error.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/98a8b51bf8812204855bdc196740adb29e149c74/README.md#L3-L12"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/d399e605cfb2380c806b75f9b0083be1be2138e2/README.md#L3-L12"
     },
     {
       "project": "projects/Quantum-Feedback-Budget-Metrology.json",

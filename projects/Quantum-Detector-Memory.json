@@ -20,20 +20,21 @@
     "retained quantum memory"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Detector-Memory/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Detector-Memory/blob/b88130e109bea1e9348c9d8b7cdbc90ab8140d7c/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Detector-Memory/tree/b88130e109bea1e9348c9d8b7cdbc90ab8140d7c",
+  "readme": "https://github.com/GoGoKo699/Quantum-Detector-Memory/blob/cf70d1244f5e7b7e1dbab05e06bf25c12319f3ad/README.md",
   "aliases": [
     "Pauli calibration",
     "retained ancilla"
   ],
   "scope": {
     "text": "Bounds the coherent memory needed to calibrate a destructive detector that chooses a random Pauli setting on every use and reveals it only after consuming the probe.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detector-Memory/blob/b88130e109bea1e9348c9d8b7cdbc90ab8140d7c/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detector-Memory/blob/cf70d1244f5e7b7e1dbab05e06bf25c12319f3ad/README.md#L3-L5"
   },
   "summary": {
     "question": "Can the frequencies and sizes of rare Pauli supports determine detector calibration cost?",
-    "answer": "Two detectors with identical frequency lists and support sizes can require exponentially different numbers of calls. For rare pairs on m blocks of dimension at least m², randomized Bell-pair placement attains the optimal order.",
-    "limits": "The probe is consumed before its setting is disclosed. Each rare support has a known common per-label rate within the specified bound. Other labels share the remaining probability equally. The fixed-block example leaves the exact exponent open.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detector-Memory/blob/b88130e109bea1e9348c9d8b7cdbc90ab8140d7c/README.md#L3-L87"
+    "answer": "The setting probabilities alone cannot determine the cost. Which Pauli observables are rare can change it exponentially. For unknown setting frequencies, feedback after a pilot that records only labels matches the known-frequency call order. A fixed probe schedule can require order d times as many calls.",
+    "limits": "The detector reveals each setting after consuming its probe. The comparison uses a common call budget. The pilot uses independent settings from a fixed positive distribution and no retained quantum reference. Here d is the input dimension.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detector-Memory/blob/cf70d1244f5e7b7e1dbab05e06bf25c12319f3ad/README.md#L3-L90"
   },
   "map": [
     "map/causal-cuts.json"

@@ -20,7 +20,8 @@
     "mean spacing"
   ],
   "release": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/blob/53128d59e17100b70e59fe9bdb9b02eae0e8109a/README.md",
+  "release_source": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/tree/53128d59e17100b70e59fe9bdb9b02eae0e8109a",
+  "readme": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/blob/e0f1d9edf251e865c9e2b1005390f2f780f204ab/README.md",
   "aliases": [
     "arrival time variance",
     "electron clock",
@@ -29,16 +30,16 @@
   ],
   "scope": {
     "text": "Count from a typical detection in a stationary number-conserving Gaussian stream with finite positive rate and finitely many observed channels per device.",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/blob/53128d59e17100b70e59fe9bdb9b02eae0e8109a/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/blob/e0f1d9edf251e865c9e2b1005390f2f780f204ab/README.md#L3-L11"
   },
   "result": {
     "text": "In units of the mean spacing squared, the minimum variance is asymptotic to ln n divided by π². A filled band gives the sine process.",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/blob/53128d59e17100b70e59fe9bdb9b02eae0e8109a/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/blob/e0f1d9edf251e865c9e2b1005390f2f780f204ab/README.md#L3-L11"
   },
   "summary": {
     "question": "How small can the timing variance of the nth detected fermion be?",
-    "answer": "In units of the mean spacing squared, the minimum variance is asymptotic to ln n divided by π². A filled band gives the sine process.",
-    "limits": "Count from a typical detection in a stationary number-conserving Gaussian stream with finite positive rate and finitely many observed channels per device.",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/blob/53128d59e17100b70e59fe9bdb9b02eae0e8109a/README.md#L3-L11"
+    "answer": "Starting at a typical detection, the minimum variance for one n-tick reading is asymptotic to ln n divided by π² in squared mean spacings. Starting at a stationary time and averaging n overlapping durations of n ticks gives constant-order optimal variance.",
+    "limits": "Stationary number-conserving Gaussian fermion streams have finite positive rate and finitely many observed channels per device.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Clock-Precision/blob/e0f1d9edf251e865c9e2b1005390f2f780f204ab/README.md#L3-L14"
   }
 }

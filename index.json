@@ -12,7 +12,7 @@
     "storage": "questions/storage.json",
     "thermodynamics": "questions/thermodynamics.json"
   },
-  "source_policy": "Each project points to a published version and its README at a fixed commit. Check for later changes before making a claim about the present version.",
+  "source_policy": "Use readme and evidence for the scientific claims at their cited commits. Where release_source appears, it identifies the earlier commit covered by release. Check for later changes before making a claim about the present version.",
   "project_path": "projects/{repository-name}.json",
   "subjects": {
     "algorithms": {

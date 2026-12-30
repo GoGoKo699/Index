@@ -1,6 +1,6 @@
 # Quantum information and mathematical physics
 
-Which results answer the same scientific question under different assumptions? This directory connects research questions to project summaries, methods and the original proofs. Each summary links to the lines supporting it in a published revision.
+Which results answer the same scientific question under different assumptions? This directory connects research questions to project summaries, methods and the original proofs. Each summary links to the lines supporting it at a specific public commit. A project’s scientific evidence can be newer than its last release.
 
 ## Start with a question
 

@@ -22,7 +22,8 @@
     "whole-word success"
   ],
   "release": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/README.md",
+  "release_source": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/tree/05fe0f3d575d5a9a51d842563665354df019cd94",
+  "readme": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/9481617f2530c9ce331224cafe3f4a73d2c930d7/README.md",
   "aliases": [
     "cube root charge span",
     "finite phase standard",
@@ -30,19 +31,19 @@
   ],
   "result": {
     "text": "With three copies per sign and one balanced two-level token, a retained charge span of order n^(1/3) is necessary and sufficient for error-free conclusive readout of the entire word with nonvanishing probability and exact return.",
-    "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/README.md#L34-L40"
+    "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/9481617f2530c9ce331224cafe3f4a73d2c930d7/README.md#L34-L40"
   },
   "references": [
     {
       "kind": "uses_method",
       "project": "projects/Quantum-Heralded-Phase-Reference.json",
       "text": "Uses the conclusive charge weights and final token recovery rule to distribute the available charge across successive signs.",
-      "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/README.md#L34-L40"
+      "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/9481617f2530c9ce331224cafe3f4a73d2c930d7/README.md#L34-L40"
     },
     {
       "kind": "cites",
       "project": "projects/Thermal-Output-Phase-Recovery.json",
-      "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/README.md#L54-L54"
+      "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/9481617f2530c9ce331224cafe3f4a73d2c930d7/README.md#L58-L58"
     }
   ],
   "referenced_by": [
@@ -52,13 +53,13 @@
   "sisters": "sisters/equal-span-phase-return.json",
   "joint_result": {
     "text": "Proves the cube-root span threshold with abstention and terminal return. For two thermal calls the width-one full record already beats the width-two sign benchmark.",
-    "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/README.md#L34-L54"
+    "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/9481617f2530c9ce331224cafe3f4a73d2c930d7/README.md#L34-L58"
   },
   "summary": {
     "question": "How much charge range lets streaming phase readout match a joint measurement?",
-    "answer": "The exact retained span equals the initial token span plus the word length minus one.",
+    "answer": "For a constant unknown phase the exact retained span equals the initial token span plus the word length minus one. With initial span of order √n and sufficient memory, whole-word success stays nonvanishing under independent Gaussian phase steps exactly when their variance times n² stays bounded.",
     "limits": "Independent uniform bits arrive in equatorial qubits with an aligned token and unknown phase. Every sign must be reported immediately and the entire word must be correct.",
-    "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/9481617f2530c9ce331224cafe3f4a73d2c930d7/README.md#L3-L44"
   },
   "routes": [
     "routes/returning-a-reference.json"

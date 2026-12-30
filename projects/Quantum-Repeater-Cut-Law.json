@@ -23,7 +23,8 @@
     "known purification"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/32e751bbb5bb778011d2c3019b1c6d4316f8db9b/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/tree/32e751bbb5bb778011d2c3019b1c6d4316f8db9b",
+  "readme": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/49886bfe367705b0d37385a5aa6f4a51929715f5/README.md",
   "aliases": [
     "entanglement swapping"
   ],
@@ -31,7 +32,7 @@
     {
       "kind": "cites",
       "project": "projects/Photonic-Swapping-Fidelity.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/32e751bbb5bb778011d2c3019b1c6d4316f8db9b/README.md#L5-L5"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/49886bfe367705b0d37385a5aa6f4a51929715f5/README.md#L5-L5"
     }
   ],
   "referenced_by": [
@@ -40,12 +41,12 @@
   "sisters": "sisters/one-auxiliary-qutrit-optics.json",
   "joint_result": {
     "text": "Derives the unrestricted joint-tail benchmark of 12% success, compared with 9% for cyclic Bell swapping followed by optimal filtering.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/32e751bbb5bb778011d2c3019b1c6d4316f8db9b/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/49886bfe367705b0d37385a5aa6f4a51929715f5/README.md#L3-L5"
   },
   "summary": {
     "question": "How often can one repeater turn two imperfect qutrit links into a perfect pair?",
-    "answer": "The optimal success probability is 12% for two identical links that each convert with 30% probability. Cyclic Bell swapping with optimal filtering reaches 9%.",
-    "limits": "The links are pure and each has Schmidt probabilities of 0.8, 0.1 and 0.1.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/32e751bbb5bb778011d2c3019b1c6d4316f8db9b/README.md#L3-L9"
+    "answer": "The optimal success probability is 12% for two identical links that each convert with 30% probability. Cyclic Bell swapping with optimal filtering reaches 9%. With n copies per pure link, the correction of order √n depends jointly on all minimum entropy cuts. Two equal fluctuating links in series succeed with probability tending to one quarter at the leading rate.",
+    "limits": "The single-copy comparison uses pure links with Schmidt probabilities 0.8, 0.1 and 0.1.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Cut-Law/blob/49886bfe367705b0d37385a5aa6f4a51929715f5/README.md#L3-L36"
   }
 }
