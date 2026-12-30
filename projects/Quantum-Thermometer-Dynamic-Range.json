@@ -1,0 +1,40 @@
+{
+  "id": "Quantum-Thermometer-Dynamic-Range",
+  "title": "How wide a range can a quantum thermometer cover?",
+  "repository": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range",
+  "subjects": [
+    "sensing",
+    "thermodynamics"
+  ],
+  "focus": "thermometer dynamic range",
+  "methods": [
+    "geometric energy gaps"
+  ],
+  "platforms": [
+    "equilibrium spins"
+  ],
+  "resources": [
+    "temperature range"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/6e121941d45d8eaea63aab1d2c74949dbdd2a2c7/README.md",
+  "aliases": [
+    "geometric level spacing",
+    "single-shot thermometry",
+    "temperature range"
+  ],
+  "scope": {
+    "text": "The design is fixed beforehand. The bound counts spins and leaves gap ratios, measurement resolution and equilibration time unconstrained.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/6e121941d45d8eaea63aab1d2c74949dbdd2a2c7/README.md#L3-L13"
+  },
+  "result": {
+    "text": "For interval width L ≥ 1 the minimax squared log error is Θ(L/n + (L/n)²). Geometric gaps suffice and attain (1+o(1))L/(n ln 2) when L grows and L/n vanishes.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/6e121941d45d8eaea63aab1d2c74949dbdd2a2c7/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "What is the smallest worst-case log-temperature error for one equilibrium reading of n spins?",
+    "answer": "For interval width L ≥ 1 the minimax squared log error is Θ(L/n + (L/n)²). Geometric gaps suffice and attain (1+o(1))L/(n ln 2) when L grows and L/n vanishes.",
+    "limits": "The design is fixed beforehand. The bound counts spins and leaves gap ratios, measurement resolution and equilibration time unconstrained.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/6e121941d45d8eaea63aab1d2c74949dbdd2a2c7/README.md#L3-L13"
+  }
+}

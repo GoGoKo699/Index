@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Pump-State-Crossover.json": "Validity of classical pump descriptions",
+  "projects/Quantum-Purity-Noise-Budget.json": "Noisy quantum property testing",
   "projects/Quantum-Records-Coherence.json": "Environmental records and decoherence",
   "projects/Quantum-Recurrence-Clock-Correlations.json": "Clock-order and dark-mode leakage in monitored quantum recurrence",
   "projects/Quantum-Repeater-Memory-Limits.json": "How much can arbitrary causal scheduling, noisy buffering and collective endpoint distillation improve the rate of an unencoded Bell-swap repeater chain?",
@@ -28,7 +30,5 @@
   "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
   "projects/Symmetry-Verified-Transport.json": "Whether global charge verification restores useful density-wave information once rejected attempts are paid.",
   "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
-  "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing",
-  "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records",
-  "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions"
+  "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing"
 }

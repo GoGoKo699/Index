@@ -1,13 +1,14 @@
 {
-  "topic": "Hidden permutations in memory and entanglement recovery",
-  "shared": "How much of a hidden pattern can one recover from noisy spins or entangled pairs? Some experiments preserve positions without revealing which ones. Others give the receiver a short message about a matching or correlations invisible to local tests.",
-  "boundary": "The Bell yield counts ebits per supplied batch. A future pairing request concerns routing fidelity. The spin experiments measure recovery of one bit or the accuracy of a thermal reset. Their thresholds require different noise and input assumptions.",
+  "topic": "Hidden labels and constraints on memory and entanglement recovery",
+  "shared": "What can a receiver recover from correlations hidden by local noise, unknown addresses or constrained messages? A prescribed pulse can further restrict how the writer encodes a bit.",
+  "boundary": "Routing fidelity, Bell yield, one-bit recovery and joint reset are distinct scores. In the pulse experiment the two messages are points on one orbit and every spin pair is maximally mixed before the noise.",
   "members": {
     "projects/Anonymous-Bell-Distillation.json": "For unencoded noisy Bell pairs, a rare exact address beats balanced bins of one address. With a clean zero per five travellers instead, protocols give constant yield at 45% fixed positions and linear yield at 49%.",
     "projects/Delayed-Entanglement-Routing.json": "Given one bit about which of six pairings will be requested, the optimal mean squared fidelity is 5/8 without quantum memory. One qubit attains about 0.711294, optimal for binary projective readout and Pauli corrections.",
     "projects/Entanglement-Matching-Metadata.json": "Bounds the effect of any stochastic message about a noisy matching. For one bit about six possible future pairing requests, bounds routing fidelity with one qubit by 0.730589305.",
     "projects/Locally-Thermal-Correlation-Cooling.json": "For bath spins whose pairs are thermal products at excitation probability 1/4 and a correlation budget of half the thermal entropy, a sector permutation and block exchange reset floor(log₄⁄₃ n) targets with optimal half-diamond error tending to 1 − Φ(x)/2 when √n r − 2√(ln n) tends to x.",
-    "projects/Locally-Thermal-Memory.json": "Transfers the optimal one-bit readout law to hidden fixed positions. Separately bounds rare-event acceptance for a stored bath at excitation probability 1/4, giving a converse for joint reset.",
+    "projects/Locally-Thermal-Memory.json": "A coarse match retains transverse information. The limiting readout at x = 0 and c = 1 reaches 67.07% versus 75% with free messages. Separate analyses treat hidden fixed positions and rare thermal events.",
+    "projects/Locally-Thermal-Orthogonality.json": "Sets the first orthogonal image at the prescribed time with a logarithmic-size quadratic clock, leaving the remaining spins for the parity pattern.",
     "projects/Partial-Shuffle-Entanglement.json": "Bounds Bell yield at the critical fixed fraction. With pairwise maximally mixed inputs at small visibility r, bounds trace distance to independent noise at reduced visibility by order r, including a reference.",
     "projects/Shuffled-Qubit-Purity-Threshold.json": "Bounds preparable polarization at phase flip probability 1/8 and unflagged replacement probability 1/5. With one clean input in five, the Bell yield stays bounded through about 48.09% fixed positions and grows linearly above the exact threshold."
   },
@@ -16,7 +17,8 @@
     "projects/Delayed-Entanglement-Routing.json": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L59-L71",
     "projects/Entanglement-Matching-Metadata.json": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md#L34-L55",
     "projects/Locally-Thermal-Correlation-Cooling.json": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/73dc47170d7373546a88a4b646613179a79aefde/README.md#L9-L17",
-    "projects/Locally-Thermal-Memory.json": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L15-L25",
+    "projects/Locally-Thermal-Memory.json": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/a2af322a52dc2ac1c740595462af1116fd17661b/README.md#L15-L33",
+    "projects/Locally-Thermal-Orthogonality.json": "https://github.com/GoGoKo699/Locally-Thermal-Orthogonality/blob/7e8abd90420ced52b7e2453f7bbe0f6bd23dfc34/README.md#L15-L19",
     "projects/Partial-Shuffle-Entanglement.json": "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/bff201c2d4ad6aad939115c5e0fb3080cc147041/README.md#L32-L44",
     "projects/Shuffled-Qubit-Purity-Threshold.json": "https://github.com/GoGoKo699/Shuffled-Qubit-Purity-Threshold/blob/2272f1209c7e2bbdbc6672677ae0f025d13ede3a/README.md#L11-L19"
   },
@@ -36,9 +38,13 @@
     "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/73dc47170d7373546a88a4b646613179a79aefde/README.md": [
       "projects/Locally-Thermal-Memory.json"
     ],
-    "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md": [
+    "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/a2af322a52dc2ac1c740595462af1116fd17661b/README.md": [
       "projects/Locally-Thermal-Correlation-Cooling.json",
+      "projects/Locally-Thermal-Orthogonality.json",
       "projects/Partial-Shuffle-Entanglement.json"
+    ],
+    "https://github.com/GoGoKo699/Locally-Thermal-Orthogonality/blob/7e8abd90420ced52b7e2453f7bbe0f6bd23dfc34/README.md": [
+      "projects/Locally-Thermal-Memory.json"
     ],
     "https://github.com/GoGoKo699/Partial-Shuffle-Entanglement/blob/bff201c2d4ad6aad939115c5e0fb3080cc147041/README.md": [
       "projects/Anonymous-Bell-Distillation.json",

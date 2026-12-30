@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Heralded-Phase-Reference.json": "Unambiguous phase decisions with exact reference return",
+  "projects/Quantum-Holonomy-Readout.json": "Photonic readout of non-Abelian loop relations",
   "projects/Quantum-Illumination-Feedback.json": "Can one classical phase update yield quantum illumination advantage after all calibration signals count?",
   "projects/Quantum-Illumination-Memory-Calibration.json": "Internal Gaussian illumination calibration",
   "projects/Quantum-Illumination-Noise-Tails.json": "Illumination under uncertain brightness",
@@ -20,6 +22,7 @@
   "projects/Quantum-Superresolution-Memory.json": "Optical discrimination with coherent memory",
   "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
   "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
+  "projects/Quantum-Thermometer-Dynamic-Range.json": "thermometer dynamic range",
   "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry",
   "projects/Quantum-Thermometry-Locality.json": "Temperature precision from a finite contact along an XX chain",
   "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
@@ -27,8 +30,5 @@
   "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
   "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
   "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels",
-  "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
-  "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
-  "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": "Hamiltonian testing under a spectral moment promise",
-  "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility"
+  "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit"
 }

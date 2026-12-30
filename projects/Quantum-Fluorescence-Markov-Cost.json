@@ -57,5 +57,8 @@
     "answer": "If exact timestamps require M states, counts over a single fixed duration require at least the smaller of M and nine. This is exact through nine states.",
     "limits": "The entire stationary count distribution of a resonantly driven two-level emitter is given. A single no-click probability does not suffice.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/9a267720b9ddb48fc92b30fd415d5f04aad98fce/README.md#L3-L19"
-  }
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
 }

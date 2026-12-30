@@ -36,8 +36,5 @@
     "answer": "Perfect transfer is possible exactly when the peak population decay rate times the flight time reaches at least the natural logarithm of two.",
     "limits": "Both endpoints share the same rate cap on a lossless dispersionless line.",
     "evidence": "https://github.com/GoGoKo699/Echo-Limited-Quantum-Transfer/blob/8d3f865c6ec55a4b0a9b42c0f241138cb7b227fb/README.md#L3-L10"
-  },
-  "map": [
-    "map/physical-realization.json"
-  ]
+  }
 }

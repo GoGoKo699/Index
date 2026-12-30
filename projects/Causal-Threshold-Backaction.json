@@ -35,5 +35,8 @@
     "answer": "Both the typical charge spread on the gap scale and the weighted information in rare distant charges must vanish. Together these conditions suffice.",
     "limits": "The background is in vacuum, the measured size m obeys 2g ≤ m ≤ min(a, N−a) for gap g and threshold a, and the channel preserves definite-charge states and forbids signaling from the background.",
     "evidence": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/4e73ee07fa7276b341bca2fdb6b41a10f5721b14/README.md#L3-L30"
-  }
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
 }

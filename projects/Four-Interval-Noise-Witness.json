@@ -39,5 +39,8 @@
     "answer": "Unequal conditional rotation speeds need three intervals with an intermediate record. Equal speeds still need four, even with adaptive measurements.",
     "limits": "The dephasing bath is a maximally mixed qubit with noncommuting conditional generators. The experiment uses one suitably chosen timing grid.",
     "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/b09bf74a0a8e2ed52c2fa4d95fc1c0c5d46dcc93/README.md#L3-L9"
-  }
+  },
+  "map": [
+    "map/noise-diagnostics.json"
+  ]
 }

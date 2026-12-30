@@ -54,5 +54,8 @@
     "answer": "Weight each requested pair by (1−2p) to the power −2k, with k the larger of one and its distance divided by twice the depth, rounded up. Weighted Majorana and link loads determine copy cost up to logarithms.",
     "limits": "The Gaussian circuit acts on a line, one copy at a time. Reports flip independently at a fixed known rate p below one half.",
     "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/5097334e34b824f41a12ce05d7b8ed45316249cf/README.md#L3-L21"
-  }
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
 }

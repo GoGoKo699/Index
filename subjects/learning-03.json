@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
   "projects/Quantum-Bandit-Certification.json": "Can arbitrary collective tests certify a known state against every state with reward at least r more efficiently?",
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
   "projects/Quantum-Channel-Moment-Cost.json": "Cost of predicting repeated channel outputs",
@@ -29,6 +30,5 @@
   "projects/Quantum-Imaging-Calibration.json": "Imaging with nuisance calibration",
   "projects/Quantum-Imaging-Timing.json": "Temporal scheduling for imaging resolution",
   "projects/Quantum-Impurity-Feedback.json": "Can a scalar self-consistent impurity response retain conditional quantum computational advantage after all costs and classical shortcuts are counted?",
-  "projects/Quantum-Interface-Cost.json": "Compressed memory for delayed measurements",
-  "projects/Quantum-Label-Parity-Memory.json": "Quantum training memory for late label-parity prediction"
+  "projects/Quantum-Interface-Cost.json": "Compressed memory for delayed measurements"
 }

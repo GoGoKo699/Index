@@ -10,6 +10,7 @@
     "projects/Drifting-Quantum-Channel-Certification.json": "Coherent certification of block-drifting reflection faults",
     "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
     "projects/Inverse-Query-Tradeoffs.json": "Forward and inverse oracle query tradeoffs",
+    "projects/Pauli-Error-Certification.json": "testing Hamiltonian errors",
     "projects/Phase-Uncertain-Search-Tradeoff.json": "Directional query costs of phase-uncertain search",
     "projects/Quantum-Inverse-Query-Tradeoff.json": "Forward/inverse query complexity",
     "projects/Quantum-Mean-Replay.json": "Mean estimation with bounded replay",

@@ -1,13 +1,18 @@
 {
+  "projects/GKP-Heralding-Photon-Cost.json": "heralding a square grid state",
+  "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
   "projects/Hamiltonian-Quantum-Memory.json": "Which controlled bath degrees of freedom must remain coherent in a physical emulator under arbitrary interventions?",
   "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",
   "projects/Inhomogeneous-Collective-Memory.json": "Passive common-field storage with class-wise rotations and endpoint recovery",
+  "projects/Late-Choice-Phase-Gates.json": "phase gate programming",
   "projects/Lattice-Logical-Decoding.json": "Lattice Logical Decoding",
   "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory",
   "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
   "projects/Locally-Thermal-Memory.json": "Information hidden from local tests",
+  "projects/Locally-Thermal-Orthogonality.json": "orthogonality under local thermal constraints",
   "projects/Logical-Error-Calibration-Threshold.json": "Logical error estimation",
   "projects/Loss-Limited-Dark-Memory.json": "What finite-local-loss capacity penalty survives restricting storage to common collective dark inputs?",
+  "projects/Loss-Resilient-Bell-Routing.json": "Bell routing with an absent hub",
   "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
   "projects/Magic-State-Feedforward-Width.json": "Early classical bits for magic-state corrections",
   "projects/Measurement-Free-Memory-Cost.json": "Coherent error correction with noisy workspace",
@@ -25,10 +30,5 @@
   "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates",
   "projects/Quantum-Burst-Erasure-Exponents.json": "Geometry-dependent modular codes for correlated spatial erasures",
   "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals",
-  "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources",
-  "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded",
-  "projects/Quantum-Cooling-Geometry.json": "Register reset with distributed cooling contacts",
-  "projects/Quantum-Delayed-Syndrome-Decoder.json": "Streaming quantum flags across delayed syndrome",
-  "projects/Quantum-Deletion-Capacity.json": "Quantum communication through deletions with limited shared entanglement",
-  "projects/Quantum-Detuning-Coding.json": "Quantum coding against polynomial phase drift"
+  "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources"
 }

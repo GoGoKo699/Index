@@ -1,0 +1,43 @@
+{
+  "id": "Quantum-Switch-Path-Records",
+  "title": "Path records in a quantum switch",
+  "repository": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "path records in coherent order",
+  "methods": [
+    "segmentwise cyclic tests"
+  ],
+  "platforms": [
+    "depolarizing channels"
+  ],
+  "resources": [
+    "order coherence"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/blob/49a98c779aea3f32765a8d28b76efc97286b67ca/README.md",
+  "aliases": [
+    "coherent permutations",
+    "depolarizing channels",
+    "indefinite causal order"
+  ],
+  "scope": {
+    "text": "The receiver learns the cut positions, measures the controller and corrects the target by a unitary. The construction uses n! order labels.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/blob/49a98c779aea3f32765a8d28b76efc97286b67ca/README.md#L3-L11"
+  },
+  "result": {
+    "text": "If completed sets are recorded independently at each boundary with probability c/n, the optimal asymptotic acceptance is exp(−3c/4)/4. A uniform order state and segmentwise cyclic tests attain it.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/blob/49a98c779aea3f32765a8d28b76efc97286b67ca/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "How often can a coherent switch of n completely depolarizing qubit channels transmit with conditional Bell fidelity tending to one?",
+    "answer": "If completed sets are recorded independently at each boundary with probability c/n, the optimal asymptotic acceptance is exp(−3c/4)/4. A uniform order state and segmentwise cyclic tests attain it.",
+    "limits": "The receiver learns the cut positions, measures the controller and corrects the target by a unitary. The construction uses n! order labels.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/blob/49a98c779aea3f32765a8d28b76efc97286b67ca/README.md#L3-L11"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

@@ -3,23 +3,28 @@
   "pages": [
     {
       "first": "Anonymous-Bell-Distillation",
-      "last": "Hamiltonian-Compression-Locality",
+      "last": "GHZ-Stabilization-Speed-Limit",
       "file": "subjects/storage-01.json"
     },
     {
-      "first": "Hamiltonian-Quantum-Memory",
-      "last": "Quantum-Detuning-Coding",
+      "first": "GKP-Heralding-Photon-Cost",
+      "last": "Quantum-Common-Mode-Magic-Distillation",
       "file": "subjects/storage-02.json"
     },
     {
-      "first": "Quantum-Dual-Rail-Erasure-Control",
-      "last": "Quantum-Singleton-Metadata-Cost",
+      "first": "Quantum-Context-Reuse",
+      "last": "Quantum-Purification-Memory",
       "file": "subjects/storage-03.json"
     },
     {
-      "first": "Quantum-Spectral-Memory",
-      "last": "Werner-Parity-Readout",
+      "first": "Quantum-Recurrence-Query-Depth",
+      "last": "Trine-Pulse-Memory-Benchmark",
       "file": "subjects/storage-04.json"
+    },
+    {
+      "first": "Universal-Magic-Noise-Cost",
+      "last": "Werner-Parity-Readout",
+      "file": "subjects/storage-05.json"
     }
   ]
 }

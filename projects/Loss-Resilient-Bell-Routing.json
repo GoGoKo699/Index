@@ -1,0 +1,40 @@
+{
+  "id": "Loss-Resilient-Bell-Routing",
+  "title": "Bell routing after the hub leaves",
+  "repository": "https://github.com/GoGoKo699/Loss-Resilient-Bell-Routing",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Bell routing with an absent hub",
+  "methods": [
+    "commuting grid checks"
+  ],
+  "platforms": [
+    "quantum star"
+  ],
+  "resources": [
+    "broadcast bits"
+  ],
+  "release": "https://github.com/GoGoKo699/Loss-Resilient-Bell-Routing/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Loss-Resilient-Bell-Routing/blob/cb4a18a809fa98ec78c50687c4052c515f27a81a/README.md",
+  "aliases": [
+    "Bell pair on demand",
+    "damaged star network",
+    "stabilizer broadcast"
+  ],
+  "scope": {
+    "text": "One ideal hub link per leaf. Here t ≥ 1 and n = q^(8t) with q a power of two at least 4t+1. Only one later request is served and recovery communication is free.",
+    "evidence": "https://github.com/GoGoKo699/Loss-Resilient-Bell-Routing/blob/cb4a18a809fa98ec78c50687c4052c515f27a81a/README.md#L3-L14"
+  },
+  "result": {
+    "text": "Commuting grid checks use 4t+1 helpers and at most 2(4t+1)√n setup broadcast bits. For fixed t this order is necessary when the conditional leaf states are normalized stabilizer projectors.",
+    "evidence": "https://github.com/GoGoKo699/Loss-Resilient-Bell-Routing/blob/cb4a18a809fa98ec78c50687c4052c515f27a81a/README.md#L3-L14"
+  },
+  "summary": {
+    "question": "Can any surviving pair of users share a perfect Bell pair after the hub leaves and up to t flagged losses occur?",
+    "answer": "Commuting grid checks use 4t+1 helpers and at most 2(4t+1)√n setup broadcast bits. For fixed t this order is necessary when the conditional leaf states are normalized stabilizer projectors.",
+    "limits": "One ideal hub link per leaf. Here t ≥ 1 and n = q^(8t) with q a power of two at least 4t+1. Only one later request is served and recovery communication is free.",
+    "evidence": "https://github.com/GoGoKo699/Loss-Resilient-Bell-Routing/blob/cb4a18a809fa98ec78c50687c4052c515f27a81a/README.md#L3-L14"
+  }
+}

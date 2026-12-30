@@ -1,0 +1,43 @@
+{
+  "id": "Pauli-Error-Certification",
+  "title": "When Pauli error detection needs backward evolution",
+  "repository": "https://github.com/GoGoKo699/Pauli-Error-Certification",
+  "subjects": [
+    "learning",
+    "control"
+  ],
+  "focus": "testing Hamiltonian errors",
+  "methods": [
+    "spectral return measurements"
+  ],
+  "platforms": [
+    "commuting Pauli terms"
+  ],
+  "resources": [
+    "reverse evolution time"
+  ],
+  "release": "https://github.com/GoGoKo699/Pauli-Error-Certification/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Pauli-Error-Certification/blob/ffb3c29aa43a16220e159d09592a0b2f1e1f0999/README.md",
+  "aliases": [
+    "backward evolution",
+    "commuting Hamiltonian test",
+    "time reversal"
+  ],
+  "scope": {
+    "text": "Test zero against operator norm at least ε, using unconditional evolutions with durations chosen in advance. Classical randomization is allowed.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Error-Certification/blob/ffb3c29aa43a16220e159d09592a0b2f1e1f0999/README.md#L3-L10"
+  },
+  "result": {
+    "text": "Two m-term families of equal binary rank allow total time of order √m/ε using both signs. Forward evolution alone reaches this order for local Z and selected adjacent ZZ terms, but needs order m/ε with all Z products on a small register.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Error-Certification/blob/ffb3c29aa43a16220e159d09592a0b2f1e1f0999/README.md#L3-L10"
+  },
+  "summary": {
+    "question": "When must a test for a nonzero commuting Pauli Hamiltonian spend time evolving backward?",
+    "answer": "Two m-term families of equal binary rank allow total time of order √m/ε using both signs. Forward evolution alone reaches this order for local Z and selected adjacent ZZ terms, but needs order m/ε with all Z products on a small register.",
+    "limits": "Test zero against operator norm at least ε, using unconditional evolutions with durations chosen in advance. Classical randomization is allowed.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Error-Certification/blob/ffb3c29aa43a16220e159d09592a0b2f1e1f0999/README.md#L3-L10"
+  },
+  "map": [
+    "map/reversible-access.json"
+  ]
+}

@@ -157,7 +157,7 @@
   },
   "projects/Quantum-Phase-Drift-Capacity.json": {
     "text": "How many carriers are needed to estimate phase-drift redundancy to prescribed relative accuracy for stationary independent increments?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L13-L19"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/05c18e27cb8de4e30282086613d6daefded0563c/README.md#L13-L19"
   },
   "projects/Quantum-Phase-Reference-Routing.json": {
     "text": "For two distinct same-color terminals on random simple four-regular bipartite graphs, does the optimal Bell extraction probability stay bounded away from zero?",
@@ -185,7 +185,7 @@
   },
   "projects/Reference-Free-Erasure-Coding.json": {
     "text": "What is the optimal overhead when the loss probability vanishes but the expected number of flagged losses diverges?",
-    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L49-L49"
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8f90469b8b6889c1ac2114e69eb6c4157c38842b/README.md#L55-L55"
   },
   "projects/Remote-Gate-Entanglement-Cost.json": {
     "text": "What is the exact minimum entanglement of formation for a remote controlled phase gradient at finite half-diamond error with one simultaneous classical exchange?",

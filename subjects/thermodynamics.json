@@ -3,13 +3,18 @@
   "pages": [
     {
       "first": "Bath-Interference-Bound-Entanglement",
-      "last": "Quantum-Control-Coherence",
+      "last": "Quantum-Clock-Thermal-Reset",
       "file": "subjects/thermodynamics-01.json"
     },
     {
-      "first": "Quantum-Cooling-Strip-Width",
-      "last": "Weak-Drive-Work-Readout",
+      "first": "Quantum-Coherence-Reuse",
+      "last": "Upstream-Electron-Preparation",
       "file": "subjects/thermodynamics-02.json"
+    },
+    {
+      "first": "Weak-Drive-Work-Readout",
+      "last": "Weak-Drive-Work-Readout",
+      "file": "subjects/thermodynamics-03.json"
     }
   ]
 }

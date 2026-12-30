@@ -1,0 +1,21 @@
+{
+  "topic": "Unbiased vector means with a bounded second moment",
+  "shared": "When can an exactly unbiased quantum mean estimate have a finite second error moment, uniformly in dimension and value range?",
+  "boundary": "The sampler is reversible, its centered p-th moment is bounded and both directions count. The cost is expected calls, allowing an unbounded stopping time and ideal arithmetic.",
+  "members": {
+    "projects/Quantum-Heavy-Tail-Debiasing.json": "Uses robust centering and a weighted conditional vector to give optimal order (σ/ε)² expected calls over dimensions for fixed p strictly between 4/3 and 2.",
+    "projects/Quantum-Mean-Variance-Threshold.json": "The scalar threshold is p strictly above 4/3 in the range from one to two. A positive clock reading triggers conditional vector search without risking an empty shell."
+  },
+  "evidence": {
+    "projects/Quantum-Heavy-Tail-Debiasing.json": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/64f57ec5a80c4ee50d3b5fb2a1c4984f092e5e4e/README.md#L9-L41",
+    "projects/Quantum-Mean-Variance-Threshold.json": "https://github.com/GoGoKo699/Quantum-Mean-Variance-Threshold/blob/674a95a5509d1ba90428b38ae9003039ea04a1eb/README.md#L3-L19"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/64f57ec5a80c4ee50d3b5fb2a1c4984f092e5e4e/README.md": [
+      "projects/Quantum-Mean-Variance-Threshold.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Mean-Variance-Threshold/blob/674a95a5509d1ba90428b38ae9003039ea04a1eb/README.md": [
+      "projects/Quantum-Heavy-Tail-Debiasing.json"
+    ]
+  }
+}

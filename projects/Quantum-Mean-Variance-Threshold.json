@@ -1,0 +1,61 @@
+{
+  "id": "Quantum-Mean-Variance-Threshold",
+  "title": "When can an unbiased quantum mean estimate have finite variance?",
+  "repository": "https://github.com/GoGoKo699/Quantum-Mean-Variance-Threshold",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "unbiased estimation with finite variance",
+  "methods": [
+    "positive clock readings"
+  ],
+  "platforms": [
+    "reversible quantum sampler"
+  ],
+  "resources": [
+    "expected queries"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Mean-Variance-Threshold/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Mean-Variance-Threshold/blob/674a95a5509d1ba90428b38ae9003039ea04a1eb/README.md",
+  "aliases": [
+    "finite variance",
+    "heavy-tailed vectors",
+    "sine clock",
+    "sine clock estimator",
+    "unbiased quantum mean"
+  ],
+  "scope": {
+    "text": "Finite support without a common range bound. Preparations and inverses count, stopping time can be unbounded and value arithmetic and rotations are ideal.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mean-Variance-Threshold/blob/674a95a5509d1ba90428b38ae9003039ea04a1eb/README.md#L3-L13"
+  },
+  "result": {
+    "text": "For a centered p-th absolute moment at most one and p strictly between 4/3 and 2, the optimal expected number of calls has order ε^(−p/(2p−2)). No uniform finite bound exists from just above one through 4/3.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mean-Variance-Threshold/blob/674a95a5509d1ba90428b38ae9003039ea04a1eb/README.md#L3-L13"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Heavy-Tail-Debiasing.json",
+      "text": "Robust centering extends the clock estimate to vectors with no common dimension bound.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Mean-Variance-Threshold/blob/674a95a5509d1ba90428b38ae9003039ea04a1eb/README.md#L15-L19"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Heavy-Tail-Debiasing.json"
+  ],
+  "sisters": "sisters/vector-variance-threshold.json",
+  "joint_result": {
+    "text": "The scalar threshold is p strictly above 4/3 in the range from one to two. A positive clock reading triggers conditional vector search without risking an empty shell.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mean-Variance-Threshold/blob/674a95a5509d1ba90428b38ae9003039ea04a1eb/README.md#L3-L19"
+  },
+  "summary": {
+    "question": "When does an exactly unbiased quantum mean estimator achieve uniform variance at most ε²?",
+    "answer": "For a centered p-th absolute moment at most one and p strictly between 4/3 and 2, the optimal expected number of calls has order ε^(−p/(2p−2)). No uniform finite bound exists from just above one through 4/3.",
+    "limits": "Finite support without a common range bound. Preparations and inverses count, stopping time can be unbounded and value arithmetic and rotations are ideal.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mean-Variance-Threshold/blob/674a95a5509d1ba90428b38ae9003039ea04a1eb/README.md#L3-L13"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

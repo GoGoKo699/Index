@@ -1,7 +1,10 @@
 {
+  "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
+  "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing",
   "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
   "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions",
   "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses",
+  "projects/Two-Lag-Generator-Stability.json": "inverse stability at two lags",
   "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration",
   "projects/Universal-Entanglement-Readout.json": "Universal entanglement certification",
   "projects/Universal-Quantum-Work.json": "Universal work extraction from unknown unbounded quantum sources",

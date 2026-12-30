@@ -1,4 +1,10 @@
 {
+  "projects/Quantum-Dirty-Bus-Phase-Compilation.json": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return",
+  "projects/Quantum-Distributed-Addressed-Phases.json": "Coherent tree compilation sharing addressed and collective table phases",
+  "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss",
+  "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency",
+  "projects/Quantum-Energy-Teleportation-Limits.json": "Energy unlocked by remote information",
+  "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure",
   "projects/Quantum-Exchange-Measurement-Cost.json": "Distributed coherent routing for nondestructive exchange measurement",
   "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget",
   "projects/Quantum-Feedback-Work.json": "Work extraction and reset costs for pure and mixed sources",
@@ -24,11 +30,5 @@
   "projects/Quantum-Mixing-Depth.json": "Controlled noisy mixing",
   "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return",
   "projects/Quantum-Order-Distillation.json": "Channel recovery through coherent order",
-  "projects/Quantum-Order-Entanglement.json": "Entanglement from coherent channel order",
-  "projects/Quantum-Paired-Ramsey-Calibration.json": "Native rotation calibration from two shared-fringe Ramsey shots",
-  "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
-  "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
-  "projects/Quantum-Passive-Field-Sensing.json": "Passive polynomial sensing with finite-aperture calibration uncertainty",
-  "projects/Quantum-Phase-Gate-Erasure.json": "Exact delayed phase gates after flagged losses",
-  "projects/Quantum-Phase-Reference-Lifetime.json": "Charge span and tolerated errors in repeated phase readout"
+  "projects/Quantum-Order-Entanglement.json": "Entanglement from coherent channel order"
 }

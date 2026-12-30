@@ -1,4 +1,5 @@
 {
+  "projects/Dispersive-Readout-Reset-Frontier.json": "Optimal dispersive readout pulse under a terminal reset cap",
   "projects/Dissipative-Gate-Return-Cost.json": "Dissipative gate action and approximate qubit-controller return",
   "projects/Dissipative-Locality-Accuracy.json": "Reservoir support and stationary target fidelity",
   "projects/Driven-Mechanical-Response-Limits.json": "Driven nonreciprocal mechanical response",
@@ -26,9 +27,8 @@
   "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
   "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
   "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?",
+  "projects/GKP-Heralding-Photon-Cost.json": "heralding a square grid state",
   "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
   "projects/Heralded-Gate-Battery.json": "Exact heralded gates with finite coherent batteries",
-  "projects/Hopf-ansatz.json": "Geometric state-preparation ansatz",
-  "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",
-  "projects/Hopf-Frame-Compilation.json": "Compilation of prescribed differential frames"
+  "projects/Hopf-ansatz.json": "Geometric state-preparation ansatz"
 }

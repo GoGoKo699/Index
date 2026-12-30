@@ -64,8 +64,8 @@
     "evidence": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/science/triple.md#L172-L186"
   },
   "projects/Quantum-Heavy-Tail-Debiasing.json": {
-    "text": "Is there a matching quantum query lower bound for convex stochastic optimization under the heavy-tail sampling assumptions?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md#L68-L70"
+    "text": "What is the optimal dependence on dimension for convex stochastic optimization under the stated moment condition?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/64f57ec5a80c4ee50d3b5fb2a1c4984f092e5e4e/README.md#L75-L77"
   },
   "projects/Quantum-Hidden-Source-Pairing.json": {
     "text": "How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?",

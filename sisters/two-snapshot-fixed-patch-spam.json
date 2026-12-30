@@ -1,21 +1,27 @@
 {
-  "topic": "Two snapshots with uncalibrated endpoints",
-  "shared": "Two forward experiments share a dynamical prefix on a measured patch with imperfect preparation and readout.",
-  "boundary": "Identifying gains needs conditioning and a singular gap. A dissipator crossing the patch boundary can hide a Hamiltonian change even with ideal endpoints.",
+  "topic": "Hamiltonian learning from two snapshots with different calibration assumptions",
+  "shared": "Can a local Hamiltonian be inferred from just two snapshots? Both the choice of times and the calibration of the measurement matter.",
+  "boundary": "With trusted controls a single static chain can be recovered at times one and the golden ratio. An unknown prefix can cancel across a short calibrated gap. Estimating readout gains from a measured patch needs extra confinement and conditioning.",
   "members": {
     "projects/Noise-Limited-Hamiltonian-Learning.json": "The fixed-patch comparison exhibits the loss of identifiability under boundary leakage and the role of a mixing prefix for gain calibration.",
-    "projects/Two-Snapshot-Hamiltonian-Learning.json": "Under confinement and an invertible compressed prefix, a matrix quotient cancels the prefix and preparation gains, and a positive Gram singular gap identifies readout ratios."
+    "projects/Two-Lag-Generator-Stability.json": "Proves that some fixed-window response at one of the two times separates static chains by a constant fraction of their largest coefficient difference.",
+    "projects/Two-Snapshot-Hamiltonian-Learning.json": "For the static chain, trusted product measurements recover all couplings in O(ε⁻² log(n/δ)) shots. A separate patch result identifies gain ratios under a singular gap and confinement."
   },
   "evidence": {
     "projects/Noise-Limited-Hamiltonian-Learning.json": "https://github.com/GoGoKo699/Noise-Limited-Hamiltonian-Learning/blob/3798ee6e89e78e743a9b3125d14994ae94da7576/README.md#L3-L5",
-    "projects/Two-Snapshot-Hamiltonian-Learning.json": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/51d81d11e6b2ab4201369543d9d68c6c430d45ea/README.md#L14-L14"
+    "projects/Two-Lag-Generator-Stability.json": "https://github.com/GoGoKo699/Two-Lag-Generator-Stability/blob/877bda708411f0f407a65277eefcc608e52fd9f8/README.md#L17-L21",
+    "projects/Two-Snapshot-Hamiltonian-Learning.json": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/d16016d581e9db99d817d7c4d0da4ba7170538d3/README.md#L3-L18"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Noise-Limited-Hamiltonian-Learning/blob/3798ee6e89e78e743a9b3125d14994ae94da7576/README.md": [
       "projects/Two-Snapshot-Hamiltonian-Learning.json"
     ],
-    "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/51d81d11e6b2ab4201369543d9d68c6c430d45ea/README.md": [
-      "projects/Noise-Limited-Hamiltonian-Learning.json"
+    "https://github.com/GoGoKo699/Two-Lag-Generator-Stability/blob/877bda708411f0f407a65277eefcc608e52fd9f8/README.md": [
+      "projects/Two-Snapshot-Hamiltonian-Learning.json"
+    ],
+    "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/d16016d581e9db99d817d7c4d0da4ba7170538d3/README.md": [
+      "projects/Noise-Limited-Hamiltonian-Learning.json",
+      "projects/Two-Lag-Generator-Stability.json"
     ]
   }
 }

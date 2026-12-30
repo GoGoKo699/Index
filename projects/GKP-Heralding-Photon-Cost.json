@@ -1,0 +1,40 @@
+{
+  "id": "GKP-Heralding-Photon-Cost",
+  "title": "Photon cost of heralding a square GKP grid",
+  "repository": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "heralding a square grid state",
+  "methods": [
+    "Gaussian optimization"
+  ],
+  "platforms": [
+    "optical mode"
+  ],
+  "resources": [
+    "detected photons"
+  ],
+  "release": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/blob/060958d6d4b849022ff3339408014c12cf6992dc/README.md",
+  "aliases": [
+    "Gottesman Kitaev Preskill",
+    "grid code",
+    "photon heralding"
+  ],
+  "scope": {
+    "text": "All destructively measured photons count on each successful branch. Success probability can be arbitrarily small.",
+    "evidence": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/blob/060958d6d4b849022ff3339408014c12cf6992dc/README.md#L3-L11"
+  },
+  "result": {
+    "text": "For a fixed codeword damped in amplitude by exp(−τN), the optimal squared fidelity tends to 1−exp(−2c) as τ decreases to zero and kτ → c ≥ 0 finite. Fock truncation achieves the limit.",
+    "evidence": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/blob/060958d6d4b849022ff3339408014c12cf6992dc/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "How many detected photons does Gaussian heralding need to approximate a square GKP codeword?",
+    "answer": "For a fixed codeword damped in amplitude by exp(−τN), the optimal squared fidelity tends to 1−exp(−2c) as τ decreases to zero and kτ → c ≥ 0 finite. Fock truncation achieves the limit.",
+    "limits": "All destructively measured photons count on each successful branch. Success probability can be arbitrarily small.",
+    "evidence": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/blob/060958d6d4b849022ff3339408014c12cf6992dc/README.md#L3-L11"
+  }
+}

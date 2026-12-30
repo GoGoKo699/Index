@@ -1,4 +1,7 @@
 {
+  "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
+  "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": "Hamiltonian testing under a spectral moment promise",
+  "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility",
   "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout",
   "projects/Superresolution-Block-Size.json": "Group size for moving-source discrimination",
   "projects/Synchronized-Emission-Spectroscopy.json": "Reference-free spectroscopy from common-onset photon contrasts",

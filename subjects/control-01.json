@@ -29,6 +29,6 @@
   "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
   "projects/Delayed-Erasure-Feedback.json": "Classical message transmission over delayed-feedback erasures",
   "projects/Dephasing-Control-Geometry.json": "Optimal population transfer under dephasing",
-  "projects/Directional-Quantum-Relay-Limits.json": "Passive directional relay transfer frontier",
-  "projects/Dispersive-Readout-Reset-Frontier.json": "Optimal dispersive readout pulse under a terminal reset cap"
+  "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter",
+  "projects/Directional-Quantum-Relay-Limits.json": "Passive directional relay transfer frontier"
 }

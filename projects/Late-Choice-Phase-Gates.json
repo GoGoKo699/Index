@@ -1,0 +1,61 @@
+{
+  "id": "Late-Choice-Phase-Gates",
+  "title": "A phase gate with a late choice of levels",
+  "repository": "https://github.com/GoGoKo699/Late-Choice-Phase-Gates",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "phase gate programming",
+  "methods": [
+    "occupation count bands"
+  ],
+  "platforms": [
+    "qutrit probes"
+  ],
+  "resources": [
+    "late requests"
+  ],
+  "release": "https://github.com/GoGoKo699/Late-Choice-Phase-Gates/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Late-Choice-Phase-Gates/blob/b75c7274ddd60ce4e1d582ea6825d63c9c9b42ac/README.md",
+  "aliases": [
+    "delayed phase requests",
+    "phase gate retrieval",
+    "probabilistic gate retrieval",
+    "qutrit crossover",
+    "qutrit program"
+  ],
+  "scope": {
+    "text": "Data and requested pair arrive after storage. Forward calls only, with unrestricted memory and no controlled bypass. One requested pair per program.",
+    "evidence": "https://github.com/GoGoKo699/Late-Choice-Phase-Gates/blob/b75c7274ddd60ce4e1d582ea6825d63c9c9b42ac/README.md#L3-L11"
+  },
+  "result": {
+    "text": "With lossless storage the optimal worst-case probability of failure is (1 + √(2/3) + o(1))/N. Cutting the corners of the occupation triangle supplies an optimal program.",
+    "evidence": "https://github.com/GoGoKo699/Late-Choice-Phase-Gates/blob/b75c7274ddd60ce4e1d582ea6825d63c9c9b42ac/README.md#L3-L11"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Phase-Gate-Erasure.json",
+      "text": "Applies the signed-probe recovery construction to the three candidate phase pairs.",
+      "evidence": "https://github.com/GoGoKo699/Late-Choice-Phase-Gates/blob/b75c7274ddd60ce4e1d582ea6825d63c9c9b42ac/README.md#L13-L26"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Phase-Gate-Erasure.json"
+  ],
+  "sisters": "sisters/phase-pair-crossover.json",
+  "joint_result": {
+    "text": "Optimizes one occupation law across all three requests. For a batch of about κ√N qubits the best design changes directly from equal occupations to a uniform choice of one pair at κ ≈ 3.364275.",
+    "evidence": "https://github.com/GoGoKo699/Late-Choice-Phase-Gates/blob/b75c7274ddd60ce4e1d582ea6825d63c9c9b42ac/README.md#L13-L26"
+  },
+  "summary": {
+    "question": "Can a stored diagonal qutrit gate serve any pair of levels chosen after N calls?",
+    "answer": "With lossless storage the optimal worst-case probability of failure is (1 + √(2/3) + o(1))/N. Cutting the corners of the occupation triangle supplies an optimal program.",
+    "limits": "Data and requested pair arrive after storage. Forward calls only, with unrestricted memory and no controlled bypass. One requested pair per program.",
+    "evidence": "https://github.com/GoGoKo699/Late-Choice-Phase-Gates/blob/b75c7274ddd60ce4e1d582ea6825d63c9c9b42ac/README.md#L3-L11"
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

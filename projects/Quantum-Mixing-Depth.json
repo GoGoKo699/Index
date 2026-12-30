@@ -36,5 +36,8 @@
     "answer": "Typical optimal depth has the larger of two scales, 1/p and the d-th root of ln(np)/p. They measure the cost of injecting enough noise and reaching contacts from empty regions.",
     "limits": "The d-dimensional lattice has n sites. Independent contact probability p vanishes while np diverges. Contact positions are fixed and known to the circuit planner.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Mixing-Depth/blob/819f0ddb601e09e38144ce27b55fd71eb2fe9f5d/README.md#L3-L38"
-  }
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
 }

@@ -71,5 +71,8 @@
   },
   "techniques": [
     "methods/absorbing-interval-spectrum.json"
+  ],
+  "map": [
+    "map/physical-realization.json"
   ]
 }

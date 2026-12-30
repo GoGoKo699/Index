@@ -1,4 +1,5 @@
 {
+  "projects/Directional-Quantum-Relay-Limits.json": "Passive directional relay transfer frontier",
   "projects/Dissipative-Gate-Return-Cost.json": "Dissipative gate action and approximate qubit-controller return",
   "projects/Dissipative-Locality-Accuracy.json": "Reservoir support and stationary target fidelity",
   "projects/Dissipative-Topology-Readout.json": "Inferring a winding transition from first-loss records",
@@ -29,6 +30,5 @@
   "projects/Ising-Annealing-Control-Threshold.json": "Inhomogeneous annealing",
   "projects/Ising-Ground-State-Accuracy.json": "Spectral gap versus accuracy of a coherent Ising ground state",
   "projects/Laser-von-Neumann-Entropy.json": "Laser entropy rates at matched optical correlations",
-  "projects/Leakage-Limited-Gate-Speed.json": "Gate time under peak leakage and bandwidth constraints",
-  "projects/Lindblad-Probe-Complexity.json": "Identifying a generator with limited preparations"
+  "projects/Leakage-Limited-Gate-Speed.json": "Gate time under peak leakage and bandwidth constraints"
 }

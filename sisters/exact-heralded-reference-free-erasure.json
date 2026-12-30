@@ -1,21 +1,27 @@
 {
-  "topic": "Exact heralded recovery of singlet erasure codes",
-  "shared": "A heralded decoder must act exactly as the logical identity on success, including on states entangled with a reference.",
-  "boundary": "The covariant qubit guarantee treats worst-case patterns at fixed weight. Singlet coding uses trivial logical symmetry and averages over independent erasures.",
+  "topic": "Reference-free erasure recovery with and without slot labels",
+  "shared": "How much quantum information survives deletion when all carriers experience a shared unknown rotation? The answer depends on which labels remain accessible.",
+  "boundary": "The labelled model averages over independent erasure flags and permits an exact success branch. The two scrambled bags have growing packet dimension, unknown positions and a uniform approximate guarantee.",
   "members": {
     "projects/Covariant-Erasure-Yield.json": "Applies the exact accepted-channel criterion to an eight-qubit singlet example with a logical qutrit, distinct from the charged logical qubit.",
-    "projects/Reference-Free-Erasure-Coding.json": "Uses the Gram-matrix criterion and Schur multiplicity filters to attain ordinary erasure capacity and the Gaussian term with exact heralded recovery."
+    "projects/Reference-Free-Erasure-Coding.json": "Uses Schur filters for exact accepted singlet recovery with flags. Without slot labels, a survivor-purity bound gives one decoder for a pair of independently scrambled bags in a common frame.",
+    "projects/Unordered-Quantum-Packets.json": "Follows both representation branchings through one lost partition. Independent permutations within two bags still allow floor(n/10) logical qubits after any floor(n/8) first-bag losses."
   },
   "evidence": {
     "projects/Covariant-Erasure-Yield.json": "https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/8e461009759ff478ee8a844199c857bb4a66d876/README.md#L5-L19",
-    "projects/Reference-Free-Erasure-Coding.json": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L28-L32"
+    "projects/Reference-Free-Erasure-Coding.json": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8f90469b8b6889c1ac2114e69eb6c4157c38842b/README.md#L28-L38",
+    "projects/Unordered-Quantum-Packets.json": "https://github.com/GoGoKo699/Unordered-Quantum-Packets/blob/8c30b10f833f64593ef126b45c35f91a0da57ed7/README.md#L9-L13"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Covariant-Erasure-Yield/blob/8e461009759ff478ee8a844199c857bb4a66d876/README.md": [
       "projects/Reference-Free-Erasure-Coding.json"
     ],
-    "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md": [
-      "projects/Covariant-Erasure-Yield.json"
+    "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8f90469b8b6889c1ac2114e69eb6c4157c38842b/README.md": [
+      "projects/Covariant-Erasure-Yield.json",
+      "projects/Unordered-Quantum-Packets.json"
+    ],
+    "https://github.com/GoGoKo699/Unordered-Quantum-Packets/blob/8c30b10f833f64593ef126b45c35f91a0da57ed7/README.md": [
+      "projects/Reference-Free-Erasure-Coding.json"
     ]
   }
 }

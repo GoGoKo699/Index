@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Erasure-Converse.json": "Finite-block erasure coding",
+  "projects/Quantum-Erasure-Crossover.json": "Erasure at the cloning boundary",
+  "projects/Quantum-Erasure-Flag-Compression.json": "Quantum flags for exact correlated-erasure recovery",
   "projects/Quantum-Exchange-Measurement-Cost.json": "Distributed coherent routing for nondestructive exchange measurement",
   "projects/Quantum-Flag-Memory-Capacity.json": "Capacity with compressed quantum error flags",
   "projects/Quantum-Group-Memory-Laws.json": "Symmetry memory and physical-erasure capacity",
@@ -27,8 +30,5 @@
   "projects/Quantum-Repeater-Memory-Limits.json": "How much can arbitrary causal scheduling, noisy buffering and collective endpoint distillation improve the rate of an unencoded Bell-swap repeater chain?",
   "projects/Quantum-Repeater-Purification.json": "Finite-chain purification with phase errors",
   "projects/Quantum-Routing-Bandwidth.json": "Quantum bus bandwidth",
-  "projects/Quantum-Singleton-Metadata-Cost.json": "Metadata at the quantum Singleton bound",
-  "projects/Quantum-Star-GHZ-Heralding.json": "GHZ heralding with limited broadcast or correlated dephasing",
-  "projects/Quantum-Streaming-Memory.json": "How much coherent receiver storage is forced by delayed erasure acknowledgments at the minimum deterministic quantum streaming deadline?",
-  "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery"
+  "projects/Quantum-Singleton-Metadata-Cost.json": "Metadata at the quantum Singleton bound"
 }

@@ -1,0 +1,21 @@
+{
+  "topic": "Which phase pair survives a quarter loss?",
+  "shared": "How can one store a diagonal qutrit gate, lose a quarter of the probes and still supply a phase gate for a pair of levels chosen later?",
+  "boundary": "Only lost positions are known. The request and the data arrive after the loss, with no further query. The accepted operation is exact, while the success formula is asymptotic and assumes unrestricted control costs.",
+  "members": {
+    "projects/Late-Choice-Phase-Gates.json": "Optimizes one occupation law across all three requests. For a batch of about κ√N qubits the best design changes directly from equal occupations to a uniform choice of one pair at κ ≈ 3.364275.",
+    "projects/Quantum-Phase-Gate-Erasure.json": "Realizes the limiting optimum with one fixed signed probe. A coherent filter using only survivors separates lost words even when their counts agree."
+  },
+  "evidence": {
+    "projects/Late-Choice-Phase-Gates.json": "https://github.com/GoGoKo699/Late-Choice-Phase-Gates/blob/b75c7274ddd60ce4e1d582ea6825d63c9c9b42ac/README.md#L13-L26",
+    "projects/Quantum-Phase-Gate-Erasure.json": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/730a023e0a19501a1ed1fdee2565b53804021aad/README.md#L32-L41"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Late-Choice-Phase-Gates/blob/b75c7274ddd60ce4e1d582ea6825d63c9c9b42ac/README.md": [
+      "projects/Quantum-Phase-Gate-Erasure.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/730a023e0a19501a1ed1fdee2565b53804021aad/README.md": [
+      "projects/Late-Choice-Phase-Gates.json"
+    ]
+  }
+}

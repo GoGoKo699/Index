@@ -1,0 +1,61 @@
+{
+  "id": "Two-Lag-Generator-Stability",
+  "title": "Two observation times and the stability of quantum generators",
+  "repository": "https://github.com/GoGoKo699/Two-Lag-Generator-Stability",
+  "subjects": [
+    "learning",
+    "dynamics"
+  ],
+  "focus": "inverse stability at two lags",
+  "methods": [
+    "balanced interpolation"
+  ],
+  "platforms": [
+    "autonomous quantum systems"
+  ],
+  "resources": [
+    "observation times"
+  ],
+  "release": "https://github.com/GoGoKo699/Two-Lag-Generator-Stability/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Two-Lag-Generator-Stability/blob/877bda708411f0f407a65277eefcc608e52fd9f8/README.md",
+  "aliases": [
+    "balanced Fibonacci interpolation",
+    "golden ratio",
+    "Hamiltonian learning",
+    "Lindblad generator recovery",
+    "local coefficient recovery"
+  ],
+  "scope": {
+    "text": "B is sufficiently large and the dissipative part is bounded by one in diamond norm. Both forward channel matrices are supplied.",
+    "evidence": "https://github.com/GoGoKo699/Two-Lag-Generator-Stability/blob/877bda708411f0f407a65277eefcc608e52fd9f8/README.md#L3-L15"
+  },
+  "result": {
+    "text": "With full channel error ε in diamond norm and generator norm at most B, worst-case diameter has the order of the smaller of B and B²ε. Even a qubit Hamiltonian exhibits the ambiguity.",
+    "evidence": "https://github.com/GoGoKo699/Two-Lag-Generator-Stability/blob/877bda708411f0f407a65277eefcc608e52fd9f8/README.md#L3-L15"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Two-Snapshot-Hamiltonian-Learning.json",
+      "text": "Converts the fixed-window comparison into an estimator using only product shots.",
+      "evidence": "https://github.com/GoGoKo699/Two-Lag-Generator-Stability/blob/877bda708411f0f407a65277eefcc608e52fd9f8/README.md#L17-L21"
+    }
+  ],
+  "referenced_by": [
+    "projects/Two-Snapshot-Hamiltonian-Learning.json"
+  ],
+  "sisters": "sisters/two-snapshot-fixed-patch-spam.json",
+  "joint_result": {
+    "text": "Proves that some fixed-window response at one of the two times separates static chains by a constant fraction of their largest coefficient difference.",
+    "evidence": "https://github.com/GoGoKo699/Two-Lag-Generator-Stability/blob/877bda708411f0f407a65277eefcc608e52fd9f8/README.md#L17-L21"
+  },
+  "summary": {
+    "question": "How stable is a Lindblad generator inferred from full channel data at times one and the golden ratio?",
+    "answer": "With full channel error ε in diamond norm and generator norm at most B, worst-case diameter has the order of the smaller of B and B²ε. Even a qubit Hamiltonian exhibits the ambiguity.",
+    "limits": "B is sufficiently large and the dissipative part is bounded by one in diamond norm. Both forward channel matrices are supplied.",
+    "evidence": "https://github.com/GoGoKo699/Two-Lag-Generator-Stability/blob/877bda708411f0f407a65277eefcc608e52fd9f8/README.md#L3-L15"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

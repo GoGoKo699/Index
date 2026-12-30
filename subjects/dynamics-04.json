@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
+  "projects/Quantum-Dephasing-Threshold.json": "Oracle complexity of dephasing simulation",
   "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations",
   "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss",
   "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency",
@@ -28,7 +30,5 @@
   "projects/Quantum-Observer-Redundancy.json": "Simultaneous accuracy of isolated observers of a driven source",
   "projects/Quantum-Parity-Correlated-Search.json": "Search under hidden high-order oracle-fault correlations",
   "projects/Quantum-Phase-Drift-Capacity.json": "Capacity limits and weak-signal diagnostics for matched phase laws",
-  "projects/Quantum-Phase-Noise-Readout.json": "Distinguishing weak streams with matched phase noise",
-  "projects/Quantum-Pump-State-Crossover.json": "Validity of classical pump descriptions",
-  "projects/Quantum-Purity-Noise-Budget.json": "Noisy quantum property testing"
+  "projects/Quantum-Phase-Noise-Readout.json": "Distinguishing weak streams with matched phase noise"
 }

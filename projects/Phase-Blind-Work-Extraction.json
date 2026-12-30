@@ -1,0 +1,61 @@
+{
+  "id": "Phase-Blind-Work-Extraction",
+  "title": "How fast can a spin chain discharge without knowing its phase?",
+  "repository": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction",
+  "subjects": [
+    "thermodynamics",
+    "control"
+  ],
+  "focus": "phase-blind discharge",
+  "methods": [
+    "reversible Dicke compression"
+  ],
+  "platforms": [
+    "spin chain"
+  ],
+  "resources": [
+    "circuit depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/blob/7d9f305cf333627807fa35c09eedf6cdddf119f3/README.md",
+  "aliases": [
+    "Brownian phase drift",
+    "Dicke compression",
+    "hidden phase path",
+    "phase-blind discharge",
+    "residual energy"
+  ],
+  "scope": {
+    "text": "Uniform phase and unit gaps. Only externally driven unitaries are allowed. Mean energy removal gives no deterministic work guarantee.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/blob/7d9f305cf333627807fa35c09eedf6cdddf119f3/README.md#L3-L15"
+  },
+  "result": {
+    "text": "Depth d on an open line leaves order n/d mean excitations for d between one and n. Inverse Dicke transforms on separate blocks attain this order with no extra spins.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/blob/7d9f305cf333627807fa35c09eedf6cdddf119f3/README.md#L3-L15"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Phase-Drift-Capacity.json",
+      "text": "Uses the entropy of the supplied train to bound the Brownian energy floor.",
+      "evidence": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/blob/7d9f305cf333627807fa35c09eedf6cdddf119f3/README.md#L17-L23"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Phase-Drift-Capacity.json"
+  ],
+  "sisters": "sisters/phase-drift-timestamped-entanglement.json",
+  "joint_result": {
+    "text": "Uses one reversible circuit on an open line for every possible reset position. At depth proportional to κ^(−2/3), the optimal residual energy per spin has order κ^(2/3) for matched resets.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/blob/7d9f305cf333627807fa35c09eedf6cdddf119f3/README.md#L17-L23"
+  },
+  "summary": {
+    "question": "How much energy remains after discharging n spins with one unknown common equatorial phase?",
+    "answer": "Depth d on an open line leaves order n/d mean excitations for d between one and n. Inverse Dicke transforms on separate blocks attain this order with no extra spins.",
+    "limits": "Uniform phase and unit gaps. Only externally driven unitaries are allowed. Mean energy removal gives no deterministic work guarantee.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/blob/7d9f305cf333627807fa35c09eedf6cdddf119f3/README.md#L3-L15"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

@@ -1,4 +1,8 @@
 {
+  "projects/Detector-Dead-Time-Metrology.json": {
+    "text": "How do noisy storage and finite gate speeds change the frequency information available from delayed detector records?",
+    "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L16-L18"
+  },
   "projects/Finite-Phase-Reference-Tradeoff.json": {
     "text": "As signal count and reference charge span grow equally with no wrong labels allowed, does the ratio of optimal exact-return to disposable abstention tend to one?",
     "evidence": "https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/46451e44f7ed03b2d82b65be36e00e3a4fa01884/README.md#L35-L43"
@@ -49,7 +53,7 @@
   },
   "projects/Quantum-Phase-Drift-Capacity.json": {
     "text": "How many carriers are needed to estimate phase-drift redundancy to prescribed relative accuracy for stationary independent increments?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L13-L19"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/05c18e27cb8de4e30282086613d6daefded0563c/README.md#L13-L19"
   },
   "projects/Quantum-Phase-Noise-Readout.json": {
     "text": "What success probability can a receiver achieve by buffering qubits and measuring them individually after later arrivals?",
