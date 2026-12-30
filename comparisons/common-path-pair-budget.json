@@ -6,7 +6,7 @@
       "project": "projects/Moving-Source-Superresolution.json",
       "setting": "A fixed positive speed bound, independent uniform arrival times and at most half the photons allowed in pairs.",
       "finding": "Adjacent pairs attain 61.0600% limiting success in the worst case. Measurements on the other photons can guide the choices without improving that limit.",
-      "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md#L7-L25"
+      "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md#L10-L32"
     },
     {
       "project": "projects/Superresolution-Block-Size.json",

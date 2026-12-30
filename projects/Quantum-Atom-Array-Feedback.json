@@ -21,7 +21,8 @@
     "photons per occupied trap"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/81183103271af3785317721ed323eb265759a9ce/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/tree/81183103271af3785317721ed323eb265759a9ce",
+  "readme": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/d9651d41c32b50ef5c9d35835faa3c2281d08ee6/README.md",
   "aliases": [
     "coherent image",
     "feedback bits",
@@ -29,18 +30,18 @@
     "vacancy detection"
   ],
   "scope": {
-    "text": "Occupancies are independent with vacancy probability δ. Nδ diverges while Nδ² vanishes. The known-phase coherent image permits a joint measurement. A single wrong selection loses the trial.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/81183103271af3785317721ed323eb265759a9ce/README.md#L3-L19"
+    "text": "Vacancies are independent with probability δ, Nδ diverges and Nδ² vanishes. A single wrong selection loses the trial.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/d9651d41c32b50ef5c9d35835faa3c2281d08ee6/README.md#L3-L19"
   },
   "result": {
     "text": "With five candidates per target the threshold is ln(4/3) detected photons per occupied trap. At threshold the feedback cost is asymptotic to 15/16 times Nδ log₂(1/δ) bits.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/81183103271af3785317721ed323eb265759a9ce/README.md#L3-L19"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/d9651d41c32b50ef5c9d35835faa3c2281d08ee6/README.md#L3-L19"
   },
   "summary": {
     "question": "How bright must an atom image be to choose one occupied trap for each target?",
-    "answer": "With five candidates per target the threshold is ln(4/3) detected photons per occupied trap. At threshold the feedback cost is asymptotic to 15/16 times Nδ log₂(1/δ) bits.",
-    "limits": "Occupancies are independent with vacancy probability δ. Nδ diverges while Nδ² vanishes. The known-phase coherent image permits a joint measurement. A single wrong selection loses the trial.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/81183103271af3785317721ed323eb265759a9ce/README.md#L3-L19"
+    "answer": "With five candidates per target the threshold is ln(4/3) detected photons per occupied trap. At threshold the feedback cost is asymptotic to 15/16 times Nδ log₂(1/δ) bits. The uniform optical mode supplies a phase reference even when the common phase is unknown. Independent pixel phases remove this advantage.",
+    "limits": "Vacancies are independent with probability δ, Nδ diverges and Nδ² vanishes. A single wrong selection loses the trial. A joint measurement acts on coherent light.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/d9651d41c32b50ef5c9d35835faa3c2281d08ee6/README.md#L3-L21"
   },
   "map": [
     "map/collective-processing.json"

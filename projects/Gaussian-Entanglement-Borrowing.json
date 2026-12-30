@@ -22,20 +22,21 @@
     "joint return error"
   ],
   "release": "https://github.com/GoGoKo699/Gaussian-Entanglement-Borrowing/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Gaussian-Entanglement-Borrowing/blob/55193e4aed5d940515cf4e77098e4a17aed7f432/README.md",
+  "release_source": "https://github.com/GoGoKo699/Gaussian-Entanglement-Borrowing/tree/55193e4aed5d940515cf4e77098e4a17aed7f432",
+  "readme": "https://github.com/GoGoKo699/Gaussian-Entanglement-Borrowing/blob/0a70b213ba1953cc690d1cead8a8bc0eadbbd625/README.md",
   "aliases": [
     "catalytic entanglement",
     "squeezing ladders"
   ],
   "scope": {
     "text": "For a pure Gaussian catalyst with fixed mode and photon budgets, local mode permutations attain the optimal joint fidelity with a prescribed pure Gaussian target, even allowing postselection.",
-    "evidence": "https://github.com/GoGoKo699/Gaussian-Entanglement-Borrowing/blob/55193e4aed5d940515cf4e77098e4a17aed7f432/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Entanglement-Borrowing/blob/0a70b213ba1953cc690d1cead8a8bc0eadbbd625/README.md#L3-L9"
   },
   "summary": {
     "question": "Can a rare measurement outcome improve borrowing entanglement from a pure Gaussian catalyst?",
-    "answer": "Optimizing a finite set of squeezing ladders and locally permuting modes attains the best joint fidelity. Postselection cannot improve it.",
-    "limits": "Both parties use local Gaussian processing with a fixed number of modes and an initial photon budget. The score includes catalyst return and decoupling.",
-    "evidence": "https://github.com/GoGoKo699/Gaussian-Entanglement-Borrowing/blob/55193e4aed5d940515cf4e77098e4a17aed7f432/README.md#L3-L9"
+    "answer": "Optimizing a finite set of squeezing ladders and locally permuting modes attains the best joint fidelity. Postselection cannot improve it. With unrestricted photons, choosing the catalyst before learning a request for up to two pairs raises the leading mode cost by one third at fixed total squeezing as joint error vanishes.",
+    "limits": "Both parties use local Gaussian processing. Joint fidelity includes catalyst return and decoupling. The prescribed-target optimization fixes both modes and initial photons.",
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Entanglement-Borrowing/blob/0a70b213ba1953cc690d1cead8a8bc0eadbbd625/README.md#L3-L67"
   },
   "map": [
     "map/returned-resources.json"

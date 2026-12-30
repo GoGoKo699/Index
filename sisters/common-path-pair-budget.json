@@ -7,11 +7,11 @@
     "projects/Superresolution-Block-Size.json": "Bounds the information from each pair by one useful count channel. Using the singles to choose distant partners cannot improve the limiting success."
   },
   "evidence": {
-    "projects/Moving-Source-Superresolution.json": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md#L7-L11",
+    "projects/Moving-Source-Superresolution.json": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md#L10-L14",
     "projects/Superresolution-Block-Size.json": "https://github.com/GoGoKo699/Superresolution-Block-Size/blob/fd5088bb5d96d8b5bcd71e1f8cfdd543e76097b7/README.md#L24-L28"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md": [
+    "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md": [
       "projects/Superresolution-Block-Size.json"
     ],
     "https://github.com/GoGoKo699/Superresolution-Block-Size/blob/fd5088bb5d96d8b5bcd71e1f8cfdd543e76097b7/README.md": [

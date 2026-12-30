@@ -12,7 +12,7 @@
       "project": "projects/Streaming-Phase-Reference-Readout.json",
       "setting": "A growing word with exact return on complete success.",
       "finding": "A charge span of order n^(1/3) keeps success bounded away from zero. Reaching the unlimited-span limit requires growth faster than that scale.",
-      "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/05fe0f3d575d5a9a51d842563665354df019cd94/README.md#L34-L40"
+      "evidence": "https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/9481617f2530c9ce331224cafe3f4a73d2c930d7/README.md#L34-L40"
     }
   ],
   "boundary": "The input token has two levels in both tests. The receiver counts all charge retained between arrivals. Mandatory guesses on one copy impose a different reliability criterion."

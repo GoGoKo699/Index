@@ -22,7 +22,8 @@
     "corrected rounds"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/98a8b51bf8812204855bdc196740adb29e149c74/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/tree/98a8b51bf8812204855bdc196740adb29e149c74",
+  "readme": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/d399e605cfb2380c806b75f9b0083be1be2138e2/README.md",
   "aliases": [
     "incomplete syndrome"
   ],
@@ -30,7 +31,7 @@
     {
       "kind": "cites",
       "project": "projects/Quantum-Syndrome-Covering-Radius.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/98a8b51bf8812204855bdc196740adb29e149c74/README.md#L40-L40"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/d399e605cfb2380c806b75f9b0083be1be2138e2/README.md#L43-L43"
     }
   ],
   "referenced_by": [
@@ -39,13 +40,13 @@
   "sisters": "sisters/five-qubit-partial-syndrome-feedback.json",
   "joint_result": {
     "text": "Shows how a gauge bit and joint recovery can identify the persistent sign and gives the resulting multi-round infidelity bounds for each layout.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/98a8b51bf8812204855bdc196740adb29e149c74/README.md#L28-L40"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/d399e605cfb2380c806b75f9b0083be1be2138e2/README.md#L31-L43"
   },
   "summary": {
     "question": "Can syndrome feedback prevent coherent logical errors from accumulating indefinitely?",
-    "answer": "Feedback caps optimal long-time infidelity at the order of the squared physical rotation angle. Open-loop sign schedules can reach order-one error.",
-    "limits": "An odd repetition code sees the same small unknown rotation at every site and round. The feedback uses earlier full syndromes and boundary Pauli pulses.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/98a8b51bf8812204855bdc196740adb29e149c74/README.md#L3-L12"
+    "answer": "Feedback caps optimal long-time infidelity at the order of the squared physical rotation angle. Open-loop sign schedules can reach order-one error. For known angle magnitude u and odd length d, delays of order u^(1−d) still permit the long-time u² error floor.",
+    "limits": "An odd repetition code sees a common static rotation. The controller uses full syndromes and boundary Pauli pulses.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Syndrome-Feedback/blob/d399e605cfb2380c806b75f9b0083be1be2138e2/README.md#L3-L15"
   },
   "routes": [
     "routes/measurement-and-feedback.json"

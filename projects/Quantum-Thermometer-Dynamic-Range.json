@@ -17,7 +17,8 @@
     "temperature range"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/6e121941d45d8eaea63aab1d2c74949dbdd2a2c7/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/tree/6e121941d45d8eaea63aab1d2c74949dbdd2a2c7",
+  "readme": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/f6c95b949f5fb00ea32a0ca4f3265e825f3801e2/README.md",
   "aliases": [
     "geometric level spacing",
     "single-shot thermometry",
@@ -25,16 +26,16 @@
   ],
   "scope": {
     "text": "The design is fixed beforehand. The bound counts spins and leaves gap ratios, measurement resolution and equilibration time unconstrained.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/6e121941d45d8eaea63aab1d2c74949dbdd2a2c7/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/f6c95b949f5fb00ea32a0ca4f3265e825f3801e2/README.md#L3-L13"
   },
   "result": {
     "text": "For interval width L ≥ 1 the minimax squared log error is Θ(L/n + (L/n)²). Geometric gaps suffice and attain (1+o(1))L/(n ln 2) when L grows and L/n vanishes.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/6e121941d45d8eaea63aab1d2c74949dbdd2a2c7/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/f6c95b949f5fb00ea32a0ca4f3265e825f3801e2/README.md#L3-L13"
   },
   "summary": {
     "question": "What is the smallest worst-case log-temperature error for one equilibrium reading of n spins?",
-    "answer": "For interval width L ≥ 1 the minimax squared log error is Θ(L/n + (L/n)²). Geometric gaps suffice and attain (1+o(1))L/(n ln 2) when L grows and L/n vanishes.",
+    "answer": "For interval width L ≥ 1 the minimax squared log error is Θ(L/n + (L/n)²). Geometric gaps suffice and attain (1+o(1))L/(n ln 2) when L grows and L/n vanishes. Keeping the dense-grid error order requires energy width of at least order n/L in units of the highest temperature.",
     "limits": "The design is fixed beforehand. The bound counts spins and leaves gap ratios, measurement resolution and equilibration time unconstrained.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/6e121941d45d8eaea63aab1d2c74949dbdd2a2c7/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/f6c95b949f5fb00ea32a0ca4f3265e825f3801e2/README.md#L3-L16"
   }
 }

@@ -19,7 +19,8 @@
     "photons"
   ],
   "release": "https://github.com/GoGoKo699/Moving-Source-Superresolution/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md",
+  "release_source": "https://github.com/GoGoKo699/Moving-Source-Superresolution/tree/c0ec411cd0615a48763c7e064e3bd465526ca18d",
+  "readme": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md",
   "aliases": [
     "centroid drift",
     "random arrival times",
@@ -27,13 +28,13 @@
   ],
   "result": {
     "text": "At bounded speed and random arrival times, separation scales as N^(−1/4) with position detection, N^(−2/5) with adaptive individual measurements and N^(−1/2) with pairs.",
-    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md#L13-L29"
+    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md#L16-L32"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Superresolution-Block-Size.json",
-      "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md#L11-L11"
+      "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md#L14-L14"
     }
   ],
   "referenced_by": [
@@ -42,13 +43,13 @@
   "sisters": "sisters/common-path-pair-budget.json",
   "joint_result": {
     "text": "Compares adjacent arrivals and declares two emitters on an antisymmetric outcome. Provides a common distribution of allowed paths for the two hypotheses.",
-    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md#L7-L11"
+    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md#L10-L14"
   },
   "summary": {
     "question": "Do photon pairs improve resolution when a source moves along an unknown path?",
-    "answer": "With N photons and bounded speed, pairs achieve resolution proportional to N raised to minus one half. The optimal adaptive single-photon exponent is only minus two fifths.",
-    "limits": "Arrival times are independent and uniform, the Gaussian width is known and the motion path is fixed before the arrivals.",
-    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/c0ec411cd0615a48763c7e064e3bd465526ca18d/README.md#L13-L29"
+    "answer": "With precise timestamps and bounded speed, disjoint pairs reach resolution of order N^(−1/2). Adaptive individual measurements reach N^(−2/5). Rounding arrival times to bins of width h changes the optimal scale to max(σ/√N, Lh) at speed bound L.",
+    "limits": "Arrival times are independent and uniform, the Gaussian width is known and the motion path is fixed before the arrivals. Binning discards the order within each bin.",
+    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md#L3-L32"
   },
   "routes": [
     "routes/moving-source-resolution.json"

@@ -17,27 +17,28 @@
     "locality"
   ],
   "release": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/releases/tag/v1.5.0",
-  "readme": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/5b23522cff77ffcf9764ab80dca036b135b832a0/README.md",
+  "release_source": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/tree/5b23522cff77ffcf9764ab80dca036b135b832a0",
+  "readme": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/12bcbe0dc9926ed3850c62d06c083c2c25d6c595/README.md",
   "aliases": [
     "local channels",
     "thermal fixed point"
   ],
   "scope": {
     "text": "For generic two-body qubit Hamiltonians on a fixed finite connected graph, only identity on a proper subsystem exactly preserves the Gibbs state at finite nonzero inverse temperature.",
-    "evidence": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/5b23522cff77ffcf9764ab80dca036b135b832a0/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/12bcbe0dc9926ed3850c62d06c083c2c25d6c595/README.md#L3-L5"
   },
   "result": {
     "text": "For a fixed finite Hamiltonian, if boundary operators first generate the local algebra at commutator depth d, the least Gibbs disturbance per unit diamond displacement has order β^(2d+1) at high temperature.",
-    "evidence": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/5b23522cff77ffcf9764ab80dca036b135b832a0/README.md#L17-L23"
+    "evidence": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/12bcbe0dc9926ed3850c62d06c083c2c25d6c595/README.md#L17-L23"
   },
   "referenced_by": [
     "projects/Gibbs-Cancellation-Obstruction.json"
   ],
   "summary": {
     "question": "Which local operations leave a generic interacting Gibbs state unchanged?",
-    "answer": "Only the identity channel on any proper subsystem preserves the entire state.",
-    "limits": "The Hamiltonian has generic two-body qubit interactions on a fixed finite connected graph at finite nonzero inverse temperature.",
-    "evidence": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/5b23522cff77ffcf9764ab80dca036b135b832a0/README.md#L3-L5"
+    "answer": "Only the identity channel on any proper subsystem preserves the entire state. The high-temperature disturbance exponent 2d+1 holds uniformly for growing bounded-degree baths with bounded interactions, a bounded update region and a uniform depth-d commutator gap.",
+    "limits": "Exact preservation assumes generic two-body qubit interactions on a finite connected graph at finite nonzero inverse temperature. Depth d is the first commutator depth generating the local algebra.",
+    "evidence": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/12bcbe0dc9926ed3850c62d06c083c2c25d6c595/README.md#L3-L25"
   },
   "map": [
     "map/local-targets.json"
