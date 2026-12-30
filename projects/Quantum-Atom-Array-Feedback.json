@@ -20,8 +20,7 @@
     "controller bits",
     "photons per occupied trap"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/tree/81183103271af3785317721ed323eb265759a9ce",
+  "release": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/6817f15df27a391b376aa735fe9d9510bb9eb6de/README.md",
   "aliases": [
     "coherent image",

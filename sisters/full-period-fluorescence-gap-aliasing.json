@@ -7,11 +7,11 @@
     "projects/Quantum-Waiting-Time-Aliasing.json": "Derives the aliased frequency for elapsed gaps with signs and gives the exact state count, including two states at full period with positive dephasing."
   },
   "evidence": {
-    "projects/Quantum-Fluorescence-Markov-Cost.json": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/9a267720b9ddb48fc92b30fd415d5f04aad98fce/README.md#L23-L27",
+    "projects/Quantum-Fluorescence-Markov-Cost.json": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/3419a686a5a69dda97457491177547999618e343/README.md#L27-L31",
     "projects/Quantum-Waiting-Time-Aliasing.json": "https://github.com/GoGoKo699/Quantum-Waiting-Time-Aliasing/blob/e26c00b483f778496be1815f2011505a9f0875f8/README.md#L16-L36"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/9a267720b9ddb48fc92b30fd415d5f04aad98fce/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/3419a686a5a69dda97457491177547999618e343/README.md": [
       "projects/Quantum-Waiting-Time-Aliasing.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Waiting-Time-Aliasing/blob/e26c00b483f778496be1815f2011505a9f0875f8/README.md": [

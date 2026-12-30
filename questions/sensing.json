@@ -29,7 +29,7 @@
   },
   "projects/Noisy-Readout-Depth.json": {
     "text": "With ideal two-qubit gates and independent terminal bit flips, what is the leading coefficient of the log log N all-to-all readout depth needed for Heisenberg precision?",
-    "evidence": "https://github.com/GoGoKo699/Noisy-Readout-Depth/blob/3de17f2f6900ab5cefe9c4ed8475d2415781e1d8/README.md#L18-L18"
+    "evidence": "https://github.com/GoGoKo699/Noisy-Readout-Depth/blob/76a15d5cb3f8e5b841075a1c2ba16b962674e492/README.md#L18-L18"
   },
   "projects/NOON-Threshold-Readout.json": {
     "text": "What is the optimal NOON sign contrast when detector count divided by N² and dark probability times N² both approach positive finite limits?",
@@ -73,7 +73,7 @@
   },
   "projects/Quantum-Thermometry-Locality.json": {
     "text": "At a quadratic band edge, can a single sensor spin attain the low-temperature law? How does the precision change when the field approaches the edge with temperature?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/10f1f2e8ab0b43929b540667a0a6185115d95ef3/README.md#L90-L94"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/c8aee5d544a7fdbc9c127f4238fb671706523be6/README.md#L94-L98"
   },
   "projects/Ramsey-Pattern-Readout.json": {
     "text": "Are the two-exposure upper bounds attainable for sites partitioned into groups of bounded size?",

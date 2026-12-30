@@ -20,25 +20,26 @@
     "free intervals"
   ],
   "release": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/b09bf74a0a8e2ed52c2fa4d95fc1c0c5d46dcc93/README.md",
+  "release_source": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/tree/b09bf74a0a8e2ed52c2fa4d95fc1c0c5d46dcc93",
+  "readme": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/567c5408582c30cd70676ea91bf28329f483d2d2/README.md",
   "aliases": [
     "bath memory",
     "classical noise simulation",
     "process tensor"
   ],
   "scope": {
-    "text": "The dephasing bath is a maximally mixed qubit with noncommuting conditional generators. The experiment uses one suitably chosen timing grid.",
-    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/b09bf74a0a8e2ed52c2fa4d95fc1c0c5d46dcc93/README.md#L3-L9"
+    "text": "A dephasing probe couples to a bath qubit about nonparallel conditional axes. Recorded interventions share one freely chosen timing grid.",
+    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/567c5408582c30cd70676ea91bf28329f483d2d2/README.md#L3-L13"
   },
   "result": {
-    "text": "Unequal conditional rotation speeds need three intervals with an intermediate record. Equal speeds still need four, even with adaptive measurements.",
-    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/b09bf74a0a8e2ed52c2fa4d95fc1c0c5d46dcc93/README.md#L3-L9"
+    "text": "A polarized bath needs two intervals except when speeds agree and polarization is perpendicular to the sum of the unit rotation axes. That case needs three.",
+    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/567c5408582c30cd70676ea91bf28329f483d2d2/README.md#L3-L13"
   },
   "summary": {
-    "question": "When can a measurement record distinguish a quantum bath from a preselected noise history in three intervals?",
-    "answer": "Unequal conditional rotation speeds need three intervals with an intermediate record. Equal speeds still need four, even with adaptive measurements.",
-    "limits": "The dephasing bath is a maximally mixed qubit with noncommuting conditional generators. The experiment uses one suitably chosen timing grid.",
-    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/b09bf74a0a8e2ed52c2fa4d95fc1c0c5d46dcc93/README.md#L3-L9"
+    "question": "How does initial polarization change the shortest test of a preselected noise history?",
+    "answer": "With nonzero polarization two intervals suffice unless speeds agree and the polarization is perpendicular to the sum of the two unit axes. Then three are needed. With no polarization the minimum is three for unequal speeds and four for equal speeds.",
+    "limits": "A dephasing probe couples to a bath qubit about nonparallel conditional axes. Recorded interventions share one freely chosen timing grid.",
+    "evidence": "https://github.com/GoGoKo699/Four-Interval-Noise-Witness/blob/567c5408582c30cd70676ea91bf28329f483d2d2/README.md#L3-L13"
   },
   "map": [
     "map/noise-diagnostics.json"

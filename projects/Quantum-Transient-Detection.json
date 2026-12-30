@@ -16,8 +16,7 @@
   "resources": [
     "quantum memory"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Transient-Detection/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Quantum-Transient-Detection/tree/4151c1e186bbccf6c987efdaa775d50f8f8bc032",
+  "release": "https://github.com/GoGoKo699/Quantum-Transient-Detection/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md",
   "aliases": [
     "false alarm",

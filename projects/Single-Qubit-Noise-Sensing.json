@@ -20,7 +20,8 @@
     "exposure time"
   ],
   "release": "https://github.com/GoGoKo699/Single-Qubit-Noise-Sensing/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Single-Qubit-Noise-Sensing/blob/6eaf603470e47311567f81cf250f7d2c1e192003/README.md",
+  "release_source": "https://github.com/GoGoKo699/Single-Qubit-Noise-Sensing/tree/6eaf603470e47311567f81cf250f7d2c1e192003",
+  "readme": "https://github.com/GoGoKo699/Single-Qubit-Noise-Sensing/blob/5633fcaf2bc465be12f50b3fd422bd5c50476911/README.md",
   "aliases": [
     "noise spectroscopy",
     "quantum feedback",
@@ -28,16 +29,16 @@
   ],
   "scope": {
     "text": "The signal rate tends to zero at fixed exposure. The jump operators are known and control is fast. Only classical information can supplement the sensor between steps.",
-    "evidence": "https://github.com/GoGoKo699/Single-Qubit-Noise-Sensing/blob/6eaf603470e47311567f81cf250f7d2c1e192003/README.md#L3-L42"
+    "evidence": "https://github.com/GoGoKo699/Single-Qubit-Noise-Sensing/blob/5633fcaf2bc465be12f50b3fd422bd5c50476911/README.md#L3-L46"
   },
   "result": {
-    "text": "Rapid measurement and reset attain the optimum. For the square root of signal rate, limiting Fisher information per exposure is four times the greatest signal escape rate from a background-invariant line, or zero if there is none.",
-    "evidence": "https://github.com/GoGoKo699/Single-Qubit-Noise-Sensing/blob/6eaf603470e47311567f81cf250f7d2c1e192003/README.md#L3-L42"
+    "text": "For the nonnormal background with signal rate κ, a regular grid retains a constant fraction of fast-control sensitivity exactly when its tick length is O(√κ). The measurement tracks the predicted no-jump direction.",
+    "evidence": "https://github.com/GoGoKo699/Single-Qubit-Noise-Sensing/blob/5633fcaf2bc465be12f50b3fd422bd5c50476911/README.md#L3-L9"
   },
   "summary": {
     "question": "Does keeping a single qubit coherent improve leading sensitivity to weak Markovian noise?",
     "answer": "Rapid measurement and reset attain the optimum. For the square root of signal rate, limiting Fisher information per exposure is four times the greatest signal escape rate from a background-invariant line, or zero if there is none.",
     "limits": "The signal rate tends to zero at fixed exposure. The jump operators are known and control is fast. Only classical information can supplement the sensor between steps.",
-    "evidence": "https://github.com/GoGoKo699/Single-Qubit-Noise-Sensing/blob/6eaf603470e47311567f81cf250f7d2c1e192003/README.md#L3-L42"
+    "evidence": "https://github.com/GoGoKo699/Single-Qubit-Noise-Sensing/blob/5633fcaf2bc465be12f50b3fd422bd5c50476911/README.md#L3-L46"
   }
 }

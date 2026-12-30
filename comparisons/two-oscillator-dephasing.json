@@ -6,7 +6,7 @@
       "project": "projects/Bosonic-Phase-Memory.json",
       "setting": "Two uses with entanglement fidelity 3/4",
       "finding": "The largest joint logical dimension is √(2N) + O(1).",
-      "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/b64226940050fef6d6605de8e2e424298ffd3ee9/README.md#L24-L34"
+      "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L30-L40"
     },
     {
       "project": "projects/Bosonic-Phase-Noise-Capacity.json",

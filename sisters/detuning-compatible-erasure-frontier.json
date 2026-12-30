@@ -8,13 +8,13 @@
   },
   "evidence": {
     "projects/Quantum-Dual-Rail-Erasure-Control.json": "https://github.com/GoGoKo699/Quantum-Dual-Rail-Erasure-Control/blob/078ff88a6e0d7bcf7eab875ffc9e18ae0d9aa640/README.md#L3-L18",
-    "projects/Quantum-Erasure-Budget-Metrology.json": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/6898521d143c52e3cd5bf159e87546a413f885ba/README.md#L32-L32"
+    "projects/Quantum-Erasure-Budget-Metrology.json": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/19b97e84ff9abf7dc8d4bbd53c3719591f4ae091/README.md#L36-L36"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Quantum-Dual-Rail-Erasure-Control/blob/078ff88a6e0d7bcf7eab875ffc9e18ae0d9aa640/README.md": [
       "projects/Quantum-Erasure-Budget-Metrology.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/6898521d143c52e3cd5bf159e87546a413f885ba/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/19b97e84ff9abf7dc8d4bbd53c3719591f4ae091/README.md": [
       "projects/Quantum-Dual-Rail-Erasure-Control.json"
     ]
   }

@@ -18,20 +18,25 @@
     "group labels"
   ],
   "release": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/blob/01a449ce9980dc717346f3aa6763f7eff7d4358f/README.md",
+  "release_source": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/tree/01a449ce9980dc717346f3aa6763f7eff7d4358f",
+  "readme": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/blob/195f9faf1c43548cc8e6d40ced98987318ac4316/README.md",
   "aliases": [
     "correlated samples",
     "identity testing"
   ],
   "scope": {
     "text": "With arbitrary correlations inside independent groups, retaining a balanced partition crossed by no group avoids the sample penalty of losing individual group labels.",
-    "evidence": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/blob/01a449ce9980dc717346f3aa6763f7eff7d4358f/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/blob/195f9faf1c43548cc8e6d40ced98987318ac4316/README.md#L3-L5"
+  },
+  "result": {
+    "text": "If at most a fraction α of registers belong to groups crossing a balanced split, order (d + b√d + αbd)/ε² samples suffice. This is sharp for α at least 20ε, where b bounds group size and ε is the trace-distance gap.",
+    "evidence": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/blob/195f9faf1c43548cc8e6d40ced98987318ac4316/README.md#L3-L15"
   },
   "summary": {
     "question": "Which preparation labels matter when testing correlated registers for maximal mixedness?",
     "answer": "Remembering a balanced split that no group crosses can match full group labels. Losing the split can increase the sample cost by the square root of the dimension.",
     "limits": "Independent groups have bounded size, arbitrary internal correlations and identical single-register marginals. Collective measurements are allowed.",
-    "evidence": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/blob/01a449ce9980dc717346f3aa6763f7eff7d4358f/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Correlated-Quantum-Mixedness-Testing/blob/195f9faf1c43548cc8e6d40ced98987318ac4316/README.md#L3-L15"
   },
   "map": [
     "map/quantum-access.json"

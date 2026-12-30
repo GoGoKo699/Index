@@ -65,7 +65,7 @@
   },
   "projects/Entanglement-Survival-Threshold.json": {
     "text": "How many qubits suffice for recovery with probability bounded away from zero near the depolarizing threshold?",
-    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/68e58fca1ed2c34afeeb9e0b9cb85cbf4c51ac8a/README.md#L14-L32"
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/da91e080f0f0da50ad915832453f132b196c15e8/README.md#L18-L36"
   },
   "projects/Exact-Heralded-Loss-Capacity.json": {
     "text": "Is the achievable Gaussian term optimal for exact heralded loss coding with independent channel uses and every trial counted?",
@@ -141,7 +141,7 @@
   },
   "projects/Quantum-Hidden-Source-Pairing.json": {
     "text": "How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/a8b4822a4fb10d182da91665dceff0176aaff471/README.md#L12-L15"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/7f647ca0bd495be3d4f9628fad93c9c79bf2488b/README.md#L12-L15"
   },
   "projects/Quantum-Learning-Batch-Threshold.json": {
     "text": "Where is the transition for unrestricted one-specimen measurements when the smaller marker population lies between about 0.07636 and 1/6?",
@@ -181,7 +181,7 @@
   },
   "projects/Quantum-Trine-Flag-Capacity.json": {
     "text": "What is the capacity with arbitrary encoded inputs for trine error flags when the retained quantum memory lies strictly between zero and one flag qubit per use?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md#L20-L24"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/6f710fd2d5ac41ceda6866ee352882632e7bc177/README.md#L24-L28"
   },
   "projects/Raw-Bell-Erasure-Activation.json": {
     "text": "For three or more independent unencoded Bell pairs with flagged losses at Bob, what is the unrestricted survival threshold for CHSH violation?",
