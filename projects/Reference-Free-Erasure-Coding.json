@@ -23,42 +23,51 @@
     "erasure flags",
     "heralded rejection"
   ],
-  "release": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md",
+  "release": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8f90469b8b6889c1ac2114e69eb6c4157c38842b/README.md",
   "aliases": [
-    "no shared reference frame"
+    "Littlewood–Richardson multiplicity",
+    "no shared reference frame",
+    "unordered bags"
   ],
   "scope": {
     "text": "A single unknown rotation acts across the block. The expected number of independent flagged erasures stays bounded. Entanglement infidelity averaged over flags has a fixed tolerance between zero and one.",
-    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L3-L24"
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8f90469b8b6889c1ac2114e69eb6c4157c38842b/README.md#L3-L24"
   },
   "result": {
     "text": "For fixed carrier dimension d, the optimal deficit in bits is (d−1)(d+2)/4 times log₂ n up to a bounded term. For qubits the coefficient drops from 3/2 in the singlet construction to one.",
-    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L3-L24"
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8f90469b8b6889c1ac2114e69eb6c4157c38842b/README.md#L3-L24"
   },
   "open_question": {
     "text": "What is the optimal overhead when the loss probability vanishes but the expected number of flagged losses diverges?",
-    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L49-L49"
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8f90469b8b6889c1ac2114e69eb6c4157c38842b/README.md#L55-L55"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Covariant-Erasure-Yield.json",
-      "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L32-L32"
+      "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8f90469b8b6889c1ac2114e69eb6c4157c38842b/README.md#L32-L32"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Unordered-Quantum-Packets.json",
+      "text": "Uses the two branching multiplicities of the scrambled bags to control the purity after deletion.",
+      "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8f90469b8b6889c1ac2114e69eb6c4157c38842b/README.md#L34-L38"
     }
   ],
   "referenced_by": [
-    "projects/Covariant-Erasure-Yield.json"
+    "projects/Covariant-Erasure-Yield.json",
+    "projects/Unordered-Quantum-Packets.json"
   ],
   "sisters": "sisters/exact-heralded-reference-free-erasure.json",
   "joint_result": {
-    "text": "Uses the Gram-matrix criterion and Schur multiplicity filters to attain ordinary erasure capacity and the Gaussian term with exact heralded recovery.",
-    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L28-L32"
+    "text": "Uses Schur filters for exact accepted singlet recovery with flags. Without slot labels, a survivor-purity bound gives one decoder for a pair of independently scrambled bags in a common frame.",
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8f90469b8b6889c1ac2114e69eb6c4157c38842b/README.md#L28-L38"
   },
   "summary": {
     "question": "How many qubits does a missing reference frame cost when the expected loss stays bounded?",
     "answer": "For fixed carrier dimension d, the optimal deficit in bits is (d−1)(d+2)/4 times log₂ n up to a bounded term. For qubits the coefficient drops from 3/2 in the singlet construction to one.",
     "limits": "A single unknown rotation acts across the block. The expected number of independent flagged erasures stays bounded. Entanglement infidelity averaged over flags has a fixed tolerance between zero and one.",
-    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L3-L24"
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8f90469b8b6889c1ac2114e69eb6c4157c38842b/README.md#L3-L24"
   }
 }

@@ -1,0 +1,40 @@
+{
+  "id": "One-Bit-Phase-Discrimination",
+  "title": "One classical bit for a distributed phase test",
+  "repository": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination",
+  "subjects": [
+    "sensing",
+    "communication"
+  ],
+  "focus": "distributed phase discrimination",
+  "methods": [
+    "nested string matching"
+  ],
+  "platforms": [
+    "dephased Bell pairs"
+  ],
+  "resources": [
+    "one-bit communication"
+  ],
+  "release": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/blob/a7ad7959b20e83d7e5000de24f0f30e384d14844/README.md",
+  "aliases": [
+    "dephased Bell pairs",
+    "distributed phase test",
+    "one-way communication"
+  ],
+  "scope": {
+    "text": "Equal priors, calibrated phase axes and collective local operations. The one-way message limit applies after encoding.",
+    "evidence": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/blob/a7ad7959b20e83d7e5000de24f0f30e384d14844/README.md#L3-L7"
+  },
+  "result": {
+    "text": "With coherence η between one half and one, the smallest separation for constant advantage scales as the larger of 1/√n and 1−η. Matching nested strings avoids sending the pair identity.",
+    "evidence": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/blob/a7ad7959b20e83d7e5000de24f0f30e384d14844/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "How small a phase difference can one classical bit resolve using n dephased Bell pairs?",
+    "answer": "With coherence η between one half and one, the smallest separation for constant advantage scales as the larger of 1/√n and 1−η. Matching nested strings avoids sending the pair identity.",
+    "limits": "Equal priors, calibrated phase axes and collective local operations. The one-way message limit applies after encoding.",
+    "evidence": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/blob/a7ad7959b20e83d7e5000de24f0f30e384d14844/README.md#L3-L7"
+  }
+}

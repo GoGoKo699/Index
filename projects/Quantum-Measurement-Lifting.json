@@ -38,8 +38,5 @@
     "answer": "In dimension d, exactly d calls suffice and are necessary for universal heralded recovery of the Lüders instrument.",
     "limits": "The rank partition is fixed and nontrivial. Adaptation and quantum memory do not lower the threshold.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Lifting/blob/c833b66019e530904a7e047c8e1dc32ebe2a32b4/README.md#L3-L15"
-  },
-  "map": [
-    "map/quantum-access.json"
-  ]
+  }
 }

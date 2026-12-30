@@ -36,5 +36,8 @@
     "answer": "Rare bursts reduce reliability to inverse signal energy. The optimal coherent transmitter incurs between 3.113 and 3.114 times the asymptotic quantum error.",
     "limits": "The same independent background has a positive mean bound. Reflectivity is fixed, phase is unknown and the signal photon count grows sublinearly in the number of modes.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/068cd8f90b72306d26f9cd4834ce360cdc5da23e/README.md#L3-L21"
-  }
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
 }

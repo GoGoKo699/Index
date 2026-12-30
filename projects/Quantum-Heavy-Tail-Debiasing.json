@@ -18,24 +18,46 @@
     "error moments",
     "expected queries"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/64f57ec5a80c4ee50d3b5fb2a1c4984f092e5e4e/README.md",
   "aliases": [
+    "heavy-tailed vectors",
+    "sine clock estimator",
     "stochastic optimization",
     "unbiased mean"
   ],
   "scope": {
     "text": "For finite-valued heavy-tailed vectors with coherent sampler and inverse access, gives an exactly unbiased mean estimator matching known query bounds up to logarithmic factors.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/64f57ec5a80c4ee50d3b5fb2a1c4984f092e5e4e/README.md#L3-L9"
+  },
+  "result": {
+    "text": "Uses robust centering and a weighted conditional vector to give optimal order (σ/ε)² expected calls over dimensions for fixed p strictly between 4/3 and 2.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/64f57ec5a80c4ee50d3b5fb2a1c4984f092e5e4e/README.md#L9-L41"
   },
   "open_question": {
-    "text": "Is there a matching quantum query lower bound for convex stochastic optimization under the heavy-tail sampling assumptions?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md#L68-L70"
+    "text": "What is the optimal dependence on dimension for convex stochastic optimization under the stated moment condition?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/64f57ec5a80c4ee50d3b5fb2a1c4984f092e5e4e/README.md#L75-L77"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Quantum-Mean-Variance-Threshold.json",
+      "text": "Uses the gap between zero and the first positive sine-clock reading to trigger search for a conditional vector.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/64f57ec5a80c4ee50d3b5fb2a1c4984f092e5e4e/README.md#L37-L41"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Mean-Variance-Threshold.json"
+  ],
+  "sisters": "sisters/vector-variance-threshold.json",
+  "joint_result": {
+    "text": "Uses robust centering and a weighted conditional vector to give optimal order (σ/ε)² expected calls over dimensions for fixed p strictly between 4/3 and 2.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/64f57ec5a80c4ee50d3b5fb2a1c4984f092e5e4e/README.md#L9-L41"
   },
   "summary": {
     "question": "Can quantum sampling estimate a heavy-tailed vector mean without bias at near-optimal cost?",
     "answer": "Randomizing precision gives an unbiased estimator matching known query lower bounds up to logarithmic factors across dimensions and tail indices.",
     "limits": "The sampling oracle is reusable and the bound charges expected query cost under a centered moment condition.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/64f57ec5a80c4ee50d3b5fb2a1c4984f092e5e4e/README.md#L3-L35"
   }
 }

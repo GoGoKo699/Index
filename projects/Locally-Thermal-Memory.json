@@ -17,45 +17,54 @@
     "correlation",
     "storage time"
   ],
-  "release": "https://github.com/GoGoKo699/Locally-Thermal-Memory/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md",
+  "release": "https://github.com/GoGoKo699/Locally-Thermal-Memory/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/a2af322a52dc2ac1c740595462af1116fd17661b/README.md",
   "aliases": [
+    "first orthogonal image",
     "hidden pins",
     "locally thermal states",
     "pairwise maximally mixed",
+    "parity array",
     "total spin readout"
   ],
   "result": {
     "text": "With every pair maximally mixed and half the sites fixed in secret, the 75% threshold for a stored bit moves to r√n/2 ≈ √(2 ln n) under depolarization with visibility r. This includes entangled encodings.",
-    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L3-L19"
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/a2af322a52dc2ac1c740595462af1116fd17661b/README.md#L3-L27"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Locally-Thermal-Correlation-Cooling.json",
-      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L25-L25"
+      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/a2af322a52dc2ac1c740595462af1116fd17661b/README.md#L33-L33"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Locally-Thermal-Orthogonality.json",
+      "text": "The quadratic clock fixes the first orthogonal image and a coarse projection preserves the transverse signal.",
+      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/a2af322a52dc2ac1c740595462af1116fd17661b/README.md#L15-L21"
     },
     {
       "kind": "uses_method",
       "project": "projects/Partial-Shuffle-Entanglement.json",
       "text": "Transfers the intact-label threshold to secretly pinned positions using a uniform approximation for the output of a random permutation.",
-      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L15-L19"
+      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/a2af322a52dc2ac1c740595462af1116fd17661b/README.md#L23-L27"
     }
   ],
   "referenced_by": [
     "projects/Locally-Thermal-Correlation-Cooling.json",
+    "projects/Locally-Thermal-Orthogonality.json",
     "projects/Partial-Shuffle-Entanglement.json"
   ],
   "sisters": "sisters/delayed-matching-advice.json",
   "joint_result": {
-    "text": "Transfers the optimal one-bit readout law to hidden fixed positions. Separately bounds rare-event acceptance for a stored bath at excitation probability 1/4, giving a converse for joint reset.",
-    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L15-L25"
+    "text": "A coarse match retains transverse information. The limiting readout at x = 0 and c = 1 reaches 67.07% versus 75% with free messages. Separate analyses treat hidden fixed positions and rare thermal events.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/a2af322a52dc2ac1c740595462af1116fd17661b/README.md#L15-L33"
   },
   "summary": {
     "question": "How long can spins store a bit invisible to every pairwise measurement?",
     "answer": "For n spins, the best readout crosses 75% success when polarization retention is near the square root of the ratio of twice the natural logarithm of n to n.",
     "limits": "Each pair is maximally mixed for either message and independent depolarization reduces polarization exponentially at unit rate.",
-    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/a2af322a52dc2ac1c740595462af1116fd17661b/README.md#L3-L13"
   },
   "techniques": [
     "methods/hidden-label-approximation.json"

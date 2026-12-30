@@ -1,6 +1,7 @@
 {
   "projects/Entanglement-Assistance-Output-Limits.json": "Entanglement-assisted capacity at bounded output dimension",
   "projects/Entanglement-Assisted-Swap-Test.json": "Distributed SWAP statistics and overlap estimation with a finite shared pair",
+  "projects/Entanglement-Borrowing-Block-Size.json": "block-limited entanglement borrowing",
   "projects/Entanglement-Breaking-Query-Threshold.json": "Unknown-frame entanglement-breaking channel testing threshold",
   "projects/Entanglement-Charge-Cost.json": "Charge-constrained entanglement borrowing",
   "projects/Entanglement-Decoupling-Precision.json": "Decoupling a reference while preserving both laboratories",
@@ -24,11 +25,10 @@
   "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer",
   "projects/Loss-Limited-Dark-Memory.json": "What finite-local-loss capacity penalty survives restricting storage to common collective dark inputs?",
   "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference",
+  "projects/Loss-Resilient-Bell-Routing.json": "Bell routing with an absent hub",
   "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
   "projects/Lossy-SWAP-Entanglement-Certification.json": "Entanglement certification",
   "projects/Measurement-Geometry-Superadditivity.json": "Measurement geometry and quantum-capacity superadditivity",
   "projects/Mixed-Bath-Feedback-Recovery.json": "Recovery with partial access to a mixed bath",
-  "projects/Monitored-Loss-Capacity-Plateau.json": "Energy-constrained quantum capacity",
-  "projects/Monitored-Phase-Estimation.json": "Global angle estimation with a bounded monitor",
-  "projects/Monitored-Sensing-Communication.json": "Communicating the timing of monitored flips"
+  "projects/Monitored-Loss-Capacity-Plateau.json": "Energy-constrained quantum capacity"
 }

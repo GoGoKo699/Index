@@ -7,6 +7,7 @@
   "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records",
   "projects/Imaginary-Time-Filter-Locality.json": "Success and conditional accuracy of local imaginary-time filters",
   "projects/Inverse-Query-Tradeoffs.json": "Forward and inverse oracle query tradeoffs",
+  "projects/Ising-Evolution-Reversal.json": "unknown Ising evolution reversal",
   "projects/Kerr-Phase-Query-Thresholds.json": "Globally consistent nonlinear optical phase estimation",
   "projects/Lattice-Hidden-Metrology.json": "Lattice Hidden Metrology",
   "projects/Lattice-Logical-Decoding.json": "Lattice Logical Decoding",
@@ -29,6 +30,5 @@
   "projects/Quantum-Adaptivity-Frontier.json": "How do receiver dimension and simulation precision jointly bound the communication saved by message-adaptive quantum measurement?",
   "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
-  "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
-  "projects/Quantum-Bernoulli-Stopping-Cost.json": "Stopping costs of fractional-power Bernoulli factories"
+  "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets"
 }

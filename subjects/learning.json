@@ -8,26 +8,26 @@
     },
     {
       "first": "Gentle-Spectrum-Estimation",
-      "last": "Quantum-Backpropagation-Frames",
+      "last": "Quantum-Atom-Array-Feedback",
       "file": "subjects/learning-02.json"
     },
     {
-      "first": "Quantum-Bandit-Certification",
-      "last": "Quantum-Label-Parity-Memory",
+      "first": "Quantum-Backpropagation-Frames",
+      "last": "Quantum-Interface-Cost",
       "file": "subjects/learning-03.json"
     },
     {
-      "first": "Quantum-Learning-Anisotropy",
-      "last": "Quantum-Shallow-Circuit-Certification",
+      "first": "Quantum-Label-Parity-Memory",
+      "last": "Quantum-Reference-Identification",
       "file": "subjects/learning-04.json"
     },
     {
-      "first": "Quantum-Simplex-Estimation",
-      "last": "Tetrahedral-Dephasing-Threshold",
+      "first": "Quantum-Sample-Index-Erasure",
+      "last": "Temporal-Parity-Memory",
       "file": "subjects/learning-05.json"
     },
     {
-      "first": "Thermal-Fisher-Time-Resolution",
+      "first": "Temporal-Pauli-Correlations",
       "last": "Werner-Parity-Readout",
       "file": "subjects/learning-06.json"
     }

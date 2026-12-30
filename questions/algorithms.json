@@ -116,8 +116,8 @@
     "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/58c18b3deeeb76359817b6adcbc5a7a3cfa01499/README.md#L36-L47"
   },
   "projects/Quantum-Heavy-Tail-Debiasing.json": {
-    "text": "Is there a matching quantum query lower bound for convex stochastic optimization under the heavy-tail sampling assumptions?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/README.md#L68-L70"
+    "text": "What is the optimal dependence on dimension for convex stochastic optimization under the stated moment condition?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/64f57ec5a80c4ee50d3b5fb2a1c4984f092e5e4e/README.md#L75-L77"
   },
   "projects/Quantum-Learning-Without-Resets.json": {
     "text": "What is the exact leading constant in the required initial purity for weight-one Pauli detection at retained coefficient 1/2 without resets?",

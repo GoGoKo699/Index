@@ -1,0 +1,21 @@
+{
+  "topic": "Exact recovery after a single transversal pulse",
+  "shared": "An even pulse denominator m with m/√n tending to three gives a nontrivial exact recovery probability after any flagged quarter loss.",
+  "boundary": "One pulse must enact Z on one qubit while leaving floor(n/4) logical qubits untouched. The exact acceptance probability and deterministic one-qubit Bell fidelity are different scores.",
+  "members": {
+    "projects/Transversal-Phase-Resolution.json": "Bounds exact acceptance by the common mass of two wrapped charge distributions. At quarter loss the limiting value is about 0.754233, compared with deterministic one-qubit fidelity of about 0.980844.",
+    "projects/Transversal-Rotation-Erasure.json": "Constructs a single coherent filter that preserves the entire input on success. Full matrix bounds include all survivor weights that share columns."
+  },
+  "evidence": {
+    "projects/Transversal-Phase-Resolution.json": "https://github.com/GoGoKo699/Transversal-Phase-Resolution/blob/2b6a03be49691cf54a1f8fb63d2a1defb2600ff8/README.md#L3-L17",
+    "projects/Transversal-Rotation-Erasure.json": "https://github.com/GoGoKo699/Transversal-Rotation-Erasure/blob/31ac6455ac99702a5d5e4f0500f0e8e7e236274f/README.md#L20-L24"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Transversal-Phase-Resolution/blob/2b6a03be49691cf54a1f8fb63d2a1defb2600ff8/README.md": [
+      "projects/Transversal-Rotation-Erasure.json"
+    ],
+    "https://github.com/GoGoKo699/Transversal-Rotation-Erasure/blob/31ac6455ac99702a5d5e4f0500f0e8e7e236274f/README.md": [
+      "projects/Transversal-Phase-Resolution.json"
+    ]
+  }
+}

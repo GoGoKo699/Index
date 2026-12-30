@@ -1,19 +1,25 @@
 {
-  "topic": "Phase diagnostics with weak carriers and timestamped links",
-  "shared": "Phase processes can agree on every three carriers yet give different long-stream losses and different fourth-order coherences.",
-  "boundary": "Clean bipartite heralds arrive on a Poisson clock. A separate readout experiment supplies weak single-party qubits at fixed cadence with no choice of probe.",
+  "topic": "Hidden phase paths in entanglement, detection and work",
+  "shared": "Processes with matching phase harmonics can still differ in communication loss, distinguishability and the energy remaining after discharge.",
+  "boundary": "Clean heralded links, weak test qubits and pure equatorial spins are three different inputs. The energy result takes a long train first and assumes a hidden trajectory with known law.",
   "members": {
-    "projects/Quantum-Phase-Drift-Capacity.json": "Constructs matched phase processes and bounds the cost of diagnosing diffusion versus resets with prescribed weak inputs at order 1/κ slots.",
+    "projects/Phase-Blind-Work-Extraction.json": "Uses one reversible circuit on an open line for every possible reset position. At depth proportional to κ^(−2/3), the optimal residual energy per spin has order κ^(2/3) for matched resets.",
+    "projects/Quantum-Phase-Drift-Capacity.json": "For supplied pure equatorial spins under Brownian phase drift of variance κ, the unrestricted minimum energy per spin is asymptotic to (π/2)√κ divided by ln(1/κ). Separate comparisons address heralds and weak inputs.",
     "projects/Quantum-Phase-Noise-Readout.json": "For visibility √κ and length ⌊T/κ⌋, shows a strict advantage of joint measurements at cubic order in T as κ tends to zero first.",
     "projects/Quantum-Timestamped-Entanglement.json": "For the matched three-herald example, shows that four heralds reveal different clocks and derives distinct long-stream distillation losses."
   },
   "evidence": {
-    "projects/Quantum-Phase-Drift-Capacity.json": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md#L7-L62",
+    "projects/Phase-Blind-Work-Extraction.json": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/blob/7d9f305cf333627807fa35c09eedf6cdddf119f3/README.md#L17-L23",
+    "projects/Quantum-Phase-Drift-Capacity.json": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/05c18e27cb8de4e30282086613d6daefded0563c/README.md#L21-L68",
     "projects/Quantum-Phase-Noise-Readout.json": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L7-L11",
     "projects/Quantum-Timestamped-Entanglement.json": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md#L37-L41"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/README.md": [
+    "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/blob/7d9f305cf333627807fa35c09eedf6cdddf119f3/README.md": [
+      "projects/Quantum-Phase-Drift-Capacity.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/05c18e27cb8de4e30282086613d6daefded0563c/README.md": [
+      "projects/Phase-Blind-Work-Extraction.json",
       "projects/Quantum-Phase-Noise-Readout.json",
       "projects/Quantum-Timestamped-Entanglement.json"
     ],

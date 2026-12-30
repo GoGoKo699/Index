@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Sample-Index-Erasure.json": "Fidelity from coherent injection examples across all range sizes",
+  "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout",
   "projects/Quantum-Simplex-Estimation.json": "Whether quantum probability variance reduction can preserve positivity, normalization and exact unbiasedness on every output.",
   "projects/Quantum-Spectral-Handedness.json": "Inverse unitary query invariants and exact causal gain in an unknown real frame",
   "projects/Quantum-Spectral-Readout.json": "Copy-only spectral approximation",
@@ -28,7 +30,5 @@
   "projects/Synchronized-Emission-Spectroscopy.json": "Reference-free spectroscopy from common-onset photon contrasts",
   "projects/Syndrome-Only-Loss-Localization.json": "Unflagged loss localization from CSS checks",
   "projects/Syndrome-Readout-Self-Calibration.json": "Self-calibrate both directional face-detector assignment rates from ordinary single-round 3D stabilizer toric-code syndrome records.",
-  "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime",
-  "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
-  "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing"
+  "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime"
 }

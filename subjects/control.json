@@ -3,38 +3,43 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Dispersive-Readout-Reset-Frontier",
+      "last": "Directional-Quantum-Relay-Limits",
       "file": "subjects/control-01.json"
     },
     {
-      "first": "Dissipative-Gate-Return-Cost",
-      "last": "Hopf-Frame-Compilation",
+      "first": "Dispersive-Readout-Reset-Frontier",
+      "last": "Hopf-ansatz",
       "file": "subjects/control-02.json"
     },
     {
-      "first": "Hopf-QBP",
-      "last": "Particle-Number-Error-Cancellation",
+      "first": "Hopf-Coherent-Updates",
+      "last": "Odd-Cycle-Trotter-Processing",
       "file": "subjects/control-03.json"
     },
     {
-      "first": "Pauli-Weight-Error-Cancellation",
-      "last": "Quantum-Erasure-Recovery-Compiler",
+      "first": "Optical-Bell-Measurement-Error",
+      "last": "Quantum-Design-Steering-Cost",
       "file": "subjects/control-04.json"
     },
     {
-      "first": "Quantum-Exchange-Measurement-Cost",
-      "last": "Quantum-Phase-Reference-Lifetime",
+      "first": "Quantum-Dirty-Bus-Phase-Compilation",
+      "last": "Quantum-Order-Entanglement",
       "file": "subjects/control-05.json"
     },
     {
-      "first": "Quantum-Phase-Reference-Routing",
-      "last": "Reciprocal-Lossy-Quantum-Transfer",
+      "first": "Quantum-Paired-Ramsey-Calibration",
+      "last": "Quantum-Thermometry-Feedback",
       "file": "subjects/control-06.json"
     },
     {
-      "first": "Remote-Entanglement-Delay-Limits",
-      "last": "Weak-Light-Loss-Readout",
+      "first": "Quantum-Tomography-Disturbance",
+      "last": "Weak-Drive-Work-Readout",
       "file": "subjects/control-07.json"
+    },
+    {
+      "first": "Weak-Light-Loss-Readout",
+      "last": "Weak-Light-Loss-Readout",
+      "file": "subjects/control-08.json"
     }
   ]
 }

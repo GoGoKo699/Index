@@ -7,11 +7,13 @@
   ],
   "projects": {
     "projects/Collective-CHSH-Limit.json": "Collective Bell tests on maximally correlated states",
+    "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
     "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
     "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
     "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
     "projects/Moving-Source-Superresolution.json": "Resolution with bounded centroid motion",
     "projects/Optical-Detector-Capacity.json": "Environment-assisted optical capacity",
+    "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge",
     "projects/Quantum-Atom-Array-Feedback.json": "Atom-array assembly with limited optical feedback",
     "projects/Quantum-Hidden-Source-Pairing.json": "Latent network topology learning with joint access or cut-limited classical communication",
     "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime",

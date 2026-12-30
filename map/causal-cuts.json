@@ -10,6 +10,7 @@
     "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
     "projects/Early-Quantum-Readout.json": "Coherent storage for a matching query after public prefix disclosure",
     "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",
+    "projects/Late-Choice-Phase-Gates.json": "phase gate programming",
     "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory",
     "projects/Measurement-Free-Memory-Cost.json": "Coherent error correction with noisy workspace",
     "projects/Pauli-Learning-Memory-Thresholds.json": "Memory thresholds for Pauli-channel learning",

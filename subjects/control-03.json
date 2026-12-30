@@ -1,12 +1,16 @@
 {
+  "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",
+  "projects/Hopf-Frame-Compilation.json": "Compilation of prescribed differential frames",
   "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records",
   "projects/Hot-Quantum-Bus-Speed-Limit.json": "Hot mediator return",
   "projects/Imaginary-Time-Filter-Locality.json": "Success and conditional accuracy of local imaginary-time filters",
   "projects/Interaction-Free-Discrimination-Rates.json": "Can a fixed pair of known lossy devices be discriminated with exponentially falling absorption, and what safe-input/output geometry controls inverse-query bounds?",
   "projects/Intervention-Reuse-Limits.json": "Effective models reused under interventions",
   "projects/Ising-Annealing-Control-Threshold.json": "Inhomogeneous annealing",
+  "projects/Ising-Evolution-Reversal.json": "unknown Ising evolution reversal",
   "projects/Ising-Ground-State-Accuracy.json": "Spectral gap versus accuracy of a coherent Ising ground state",
   "projects/Landauer-Bath-Threshold.json": "Excess heat of erasure with a finite thermal bath",
+  "projects/Late-Choice-Phase-Gates.json": "phase gate programming",
   "projects/Leakage-Limited-Gate-Speed.json": "Gate time under peak leakage and bandwidth constraints",
   "projects/Local-GHZ-Stabilization.json": "Autonomous local GHZ preparation",
   "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
@@ -26,9 +30,5 @@
   "projects/Non-Clifford-Work-Extraction.json": "Reversible majority and T cost of parity-to-work conversion",
   "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
   "projects/NOON-Threshold-Readout.json": "Passive threshold-detector NOON sign sensitivity and cycle-score comparison",
-  "projects/Odd-Cycle-Trotter-Processing.json": "Exact native pulse count for processed second-order simulation",
-  "projects/Optical-Bell-Measurement-Error.json": "Minimum error for a passive optical Bell analyzer",
-  "projects/Oscillator-Gate-Robustness-Cost.json": "Robust oscillator-mediated entangling gates",
-  "projects/Parallel-Rydberg-Phase-Crosstalk.json": "Joint phase from simultaneous Rydberg gates",
-  "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number"
+  "projects/Odd-Cycle-Trotter-Processing.json": "Exact native pulse count for processed second-order simulation"
 }

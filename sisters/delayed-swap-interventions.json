@@ -1,0 +1,21 @@
+{
+  "topic": "Information per intervention with a delayed detector",
+  "shared": "How much local frequency information can a qubit retain with unit-rate Poisson phase flips, a one-unit report delay and a one-unit blind period after each recorded hit?",
+  "boundary": "Unseen flips leave the recovery clock unchanged. Every run obeys the elapsed-time and intervention limits. The result concerns Fisher information at zero with ideal controls and noiseless storage.",
+  "members": {
+    "projects/Detector-Dead-Time-Metrology.json": "A flip swaps the state into a fresh memory slot. Its delayed address lets the receiver reach order T² information with order T² interventions, including waits in T.",
+    "projects/Finite-Cadence-Quantum-Metrology.json": "Bounding each adaptive gap while retaining the detector clock gives the intervention ceiling. The optimum scales as the smaller of the intervention count and elapsed time squared."
+  },
+  "evidence": {
+    "projects/Detector-Dead-Time-Metrology.json": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L3-L18",
+    "projects/Finite-Cadence-Quantum-Metrology.json": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/937a0a12b1620a954d112e01f12bb1935d23e730/README.md#L5-L9"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md": [
+      "projects/Finite-Cadence-Quantum-Metrology.json"
+    ],
+    "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/937a0a12b1620a954d112e01f12bb1935d23e730/README.md": [
+      "projects/Detector-Dead-Time-Metrology.json"
+    ]
+  }
+}

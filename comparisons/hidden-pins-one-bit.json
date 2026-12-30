@@ -6,7 +6,7 @@
       "project": "projects/Locally-Thermal-Memory.json",
       "setting": "Seven spins with r = 3/4 and three fixed positions.",
       "finding": "The parity code succeeds about 69.29% of the time versus 81.9% with intact labels. A total-spin code attains 72.38% with or without pins.",
-      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L3-L19"
+      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/a2af322a52dc2ac1c740595462af1116fd17661b/README.md#L3-L27"
     },
     {
       "project": "projects/Partial-Shuffle-Entanglement.json",
@@ -18,7 +18,7 @@
       "project": "projects/Locally-Thermal-Memory.json",
       "setting": "Optimal one-bit recovery without a reference.",
       "finding": "The 75% point shifts to r√n/2 ≈ √(2 ln n), including entangled encoders.",
-      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/7a5d4a9d15edda9ef9d7ff5cf035f79d7aee4202/README.md#L15-L19"
+      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Memory/blob/a2af322a52dc2ac1c740595462af1116fd17661b/README.md#L23-L27"
     }
   ],
   "boundary": "The approximation need not be an identity at finite size. The seven-spin quantum code supplies an achievable value. The one-bit transition is an asymptotic optimum."

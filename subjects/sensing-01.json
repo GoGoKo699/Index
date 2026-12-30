@@ -14,6 +14,7 @@
   "projects/Collective-Spin-Repair-Cost.json": "What local repair strength can replenish collective-phase probe QFI under persistent independent depolarization despite unrestricted sector-preserving control?",
   "projects/Collisional-Thermometer-Calibration.json": "Timing calibration of temperature with unknown bath and probe couplings",
   "projects/Dephasing-Code-Sensing.json": "Estimating dephasing while decoding",
+  "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter",
   "projects/Dispersive-Readout-Reset-Frontier.json": "Optimal dispersive readout pulse under a terminal reset cap",
   "projects/Dissipative-Topology-Readout.json": "Inferring a winding transition from first-loss records",
   "projects/Fermionic-Clock-Precision.json": "Timing variance of the nth fermionic detection",
@@ -29,6 +30,5 @@
   "projects/Lattice-Hidden-Metrology.json": "Lattice Hidden Metrology",
   "projects/Loss-Aware-Optical-Reading.json": "Loss-aware optical reading",
   "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference",
-  "projects/Lossy-Bosonic-Tomography.json": "Recovering an optical state from attenuated copies",
-  "projects/Lossy-Oscillator-Readout.json": "Detector settings after bosonic attenuation"
+  "projects/Lossy-Bosonic-Tomography.json": "Recovering an optical state from attenuated copies"
 }

@@ -22,6 +22,7 @@
   "projects/One-Qubit-Spectrum-Sampling.json": "Streaming spectrum counts and total spin",
   "projects/Online-Quantum-Readout.json": "Online observable estimation",
   "projects/Optical-Bell-Measurement-Error.json": "Minimum error for a passive optical Bell analyzer",
+  "projects/Pauli-Error-Certification.json": "testing Hamiltonian errors",
   "projects/Pauli-Learning-Memory-Thresholds.json": "Memory thresholds for Pauli-channel learning",
   "projects/Photon-Indistinguishability-Certification.json": "Testing photonic symmetry and certifying an untouched remainder",
   "projects/Photon-Loss-Certification.json": "Wigner-negativity certification with known or uncertain photon loss",
@@ -29,6 +30,5 @@
   "projects/Photonic-Cycle-Phase-Cost.json": "Cycle-phase Fisher information at optimal static threshold-detector density",
   "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
   "projects/QBM-Representation-Alignment.json": "Representation alignment in Boltzmann models",
-  "projects/Quantum-Atom-Array-Feedback.json": "Atom-array assembly with limited optical feedback",
-  "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives"
+  "projects/Quantum-Atom-Array-Feedback.json": "Atom-array assembly with limited optical feedback"
 }

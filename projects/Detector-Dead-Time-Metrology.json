@@ -1,0 +1,66 @@
+{
+  "id": "Detector-Dead-Time-Metrology",
+  "title": "Frequency sensing with detector dead time",
+  "repository": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology",
+  "subjects": [
+    "sensing",
+    "control",
+    "dynamics"
+  ],
+  "focus": "frequency sensing with a blind counter",
+  "methods": [
+    "delayed SWAP routing"
+  ],
+  "platforms": [
+    "monitored qubit"
+  ],
+  "resources": [
+    "intervention budget"
+  ],
+  "release": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md",
+  "aliases": [
+    "delayed detector reports",
+    "delayed timestamp",
+    "intervention budget",
+    "Poisson phase flips",
+    "SWAP routing"
+  ],
+  "scope": {
+    "text": "Unit-rate Poisson Z flips with one unit of delay and nonextending blindness. Time T includes waits. The construction assumes noiseless storage and instantaneous controls.",
+    "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L3-L18"
+  },
+  "result": {
+    "text": "With at most M interventions per run, optimal Fisher information at zero has the order of the smaller of M and T². A flip swaps the signal into a fresh memory slot and its later timestamp identifies the slot.",
+    "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L3-L18"
+  },
+  "open_question": {
+    "text": "How do noisy storage and finite gate speeds change the frequency information available from delayed detector records?",
+    "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L16-L18"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Finite-Cadence-Quantum-Metrology.json",
+      "text": "The adaptive converse retains the detector clock and charges each intervention.",
+      "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L16-L18"
+    }
+  ],
+  "referenced_by": [
+    "projects/Finite-Cadence-Quantum-Metrology.json"
+  ],
+  "sisters": "sisters/delayed-swap-interventions.json",
+  "joint_result": {
+    "text": "A flip swaps the state into a fresh memory slot. Its delayed address lets the receiver reach order T² information with order T² interventions, including waits in T.",
+    "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L3-L18"
+  },
+  "summary": {
+    "question": "How much frequency information survives a delayed detector report and a hard cap on interventions?",
+    "answer": "With at most M interventions per run, optimal Fisher information at zero has the order of the smaller of M and T². A flip swaps the signal into a fresh memory slot and its later timestamp identifies the slot.",
+    "limits": "Unit-rate Poisson Z flips with one unit of delay and nonextending blindness. Time T includes waits. The construction assumes noiseless storage and instantaneous controls.",
+    "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L3-L18"
+  },
+  "map": [
+    "map/noise-diagnostics.json"
+  ]
+}

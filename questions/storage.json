@@ -125,7 +125,7 @@
   },
   "projects/Quantum-Phase-Gate-Erasure.json": {
     "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/ef0052a5acd69f8e5df60afda345038725f7cf6c/README.md#L106-L106"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/730a023e0a19501a1ed1fdee2565b53804021aad/README.md#L117-L117"
   },
   "projects/Quantum-Predictive-Work-Hierarchy.json": {
     "text": "How much does doubling coherent memory dimension raise optimal mean work for noncommuting signals from a randomly switching, temporally correlated source bit?",
@@ -161,7 +161,7 @@
   },
   "projects/Reference-Free-Erasure-Coding.json": {
     "text": "What is the optimal overhead when the loss probability vanishes but the expected number of flagged losses diverges?",
-    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L49-L49"
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8f90469b8b6889c1ac2114e69eb6c4157c38842b/README.md#L55-L55"
   },
   "projects/Schur-Sampling-Memory.json": {
     "text": "How many coherent levels does site-by-site Schur sampling need for arbitrary joint inputs at growing intermediate tolerance?",

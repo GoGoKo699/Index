@@ -1,0 +1,43 @@
+{
+  "id": "Entanglement-Borrowing-Block-Size",
+  "title": "Borrowing entanglement from independent blocks",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "block-limited entanglement borrowing",
+  "methods": [
+    "coherent rank shifts"
+  ],
+  "platforms": [
+    "bipartite qubits"
+  ],
+  "resources": [
+    "block width"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/blob/1bfd072c3bc3faeb5f1ed673bb1edbc1fd3df0f6/README.md",
+  "aliases": [
+    "Bell pair borrowing",
+    "catalyst size",
+    "entanglement embezzlement"
+  ],
+  "scope": {
+    "text": "Each party can operate across all its local blocks and use unrestricted classical communication. The width limitation applies only at preparation.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/blob/1bfd072c3bc3faeb5f1ed673bb1edbc1fd3df0f6/README.md#L3-L11"
+  },
+  "result": {
+    "text": "For N qubits per side in independent pure blocks of width at most B, optimal joint infidelity has order 1/(NB). A coherent shift of rank labels attains this order.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/blob/1bfd072c3bc3faeb5f1ed673bb1edbc1fd3df0f6/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "How does the width of independently prepared pure blocks limit borrowing one Bell pair?",
+    "answer": "For N qubits per side in independent pure blocks of width at most B, optimal joint infidelity has order 1/(NB). A coherent shift of rank labels attains this order.",
+    "limits": "Each party can operate across all its local blocks and use unrestricted classical communication. The width limitation applies only at preparation.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/blob/1bfd072c3bc3faeb5f1ed673bb1edbc1fd3df0f6/README.md#L3-L11"
+  },
+  "map": [
+    "map/returned-resources.json"
+  ]
+}

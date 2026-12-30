@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Star-GHZ-Heralding.json": "GHZ heralding with limited broadcast or correlated dephasing",
+  "projects/Quantum-Streaming-Memory.json": "How much coherent receiver storage is forced by delayed erasure acknowledgments at the minimum deterministic quantum streaming deadline?",
+  "projects/Quantum-Switch-Path-Records.json": "path records in coherent order",
+  "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
   "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
   "projects/Quantum-Thermal-Correlation-Cost.json": "Thermal reservoir correlation cost for quantum communication",
   "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
@@ -26,8 +30,5 @@
   "projects/Subset-states.json": "Entanglement of sparse superpositions",
   "projects/SWAP-Measurement-Feedback.json": "Reverse communication for distributed SWAP measurements",
   "projects/Thermal-Teleportation-Limits.json": "When collective thermal entanglement yields fixed one-copy teleportation advantage under different helper access.",
-  "projects/Typical-Bell-Activation.json": "Typical-state Bell activation under local measurement noise",
-  "projects/Universal-Entanglement-Readout.json": "Universal entanglement certification",
-  "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot",
-  "projects/Werner-Parity-Readout.json": "Werner-sector parity decisions under an explicit coherent carry cap"
+  "projects/Typical-Bell-Activation.json": "Typical-state Bell activation under local measurement noise"
 }

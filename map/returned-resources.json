@@ -8,6 +8,7 @@
   ],
   "projects": {
     "projects/Borrowed-Qubit-State-Preparation.json": "State preparation under initialization and gate constraints",
+    "projects/Entanglement-Borrowing-Block-Size.json": "block-limited entanglement borrowing",
     "projects/Gaussian-Entanglement-Borrowing.json": "Gaussian joint return at finite mode and photon budgets",
     "projects/Hopf-Frame-Compilation.json": "Compilation of prescribed differential frames",
     "projects/Quantum-Heralded-Phase-Reference.json": "Unambiguous phase decisions with exact reference return",

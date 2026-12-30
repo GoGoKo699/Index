@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Label-Parity-Memory.json": "Quantum training memory for late label-parity prediction",
   "projects/Quantum-Learning-Anisotropy.json": "Quantum classifier trainability",
   "projects/Quantum-Learning-Batch-Threshold.json": "Spatial and interspecimen limits in learning signed Pauli contrasts",
   "projects/Quantum-Learning-Class-Imbalance.json": "When does deployment class imbalance make retaining native quantum training examples strictly better than any classical training record?",
@@ -12,6 +13,7 @@
   "projects/Quantum-Learning-Without-Resets.json": "Purity-limited channel detection",
   "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
   "projects/Quantum-Mean-Replay.json": "Mean estimation with bounded replay",
+  "projects/Quantum-Mean-Variance-Threshold.json": "unbiased estimation with finite variance",
   "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
   "projects/Quantum-Mpemba-Readout.json": "How the detector changes an ordering of thermal relaxation",
   "projects/Quantum-Observer-Redundancy.json": "Simultaneous accuracy of isolated observers of a driven source",
@@ -28,7 +30,5 @@
   "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
   "projects/Quantum-Reference-Coupon-Collection.json": "Growing sets of missing labels with imperfect phase alignment",
   "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout",
-  "projects/Quantum-Reference-Identification.json": "Identification with retained quantum references",
-  "projects/Quantum-Sample-Index-Erasure.json": "Fidelity from coherent injection examples across all range sizes",
-  "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout"
+  "projects/Quantum-Reference-Identification.json": "Identification with retained quantum references"
 }

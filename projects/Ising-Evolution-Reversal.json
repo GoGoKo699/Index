@@ -1,0 +1,43 @@
+{
+  "id": "Ising-Evolution-Reversal",
+  "title": "Reversing an unknown Ising evolution with forward calls",
+  "repository": "https://github.com/GoGoKo699/Ising-Evolution-Reversal",
+  "subjects": [
+    "control",
+    "algorithms"
+  ],
+  "focus": "unknown Ising evolution reversal",
+  "methods": [
+    "frequency counting"
+  ],
+  "platforms": [
+    "Ising spins"
+  ],
+  "resources": [
+    "forward calls"
+  ],
+  "release": "https://github.com/GoGoKo699/Ising-Evolution-Reversal/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Ising-Evolution-Reversal/blob/b753eab3a9d84f62a18a704065c447020550aa94/README.md",
+  "aliases": [
+    "Hadamard matrix",
+    "inverse unitary",
+    "Ising inversion"
+  ],
+  "scope": {
+    "text": "Independent unknown single-site Z and pair ZZ phases. Each call is unconditional, and the attaining lookup can cost exponential time.",
+    "evidence": "https://github.com/GoGoKo699/Ising-Evolution-Reversal/blob/b753eab3a9d84f62a18a704065c447020550aa94/README.md#L3-L13"
+  },
+  "result": {
+    "text": "With q between zero and n, worst-case half-diamond error is at least 1 − 2^(q−n), attained exactly when a real Hadamard matrix of order q+1 exists. A finite counting formula covers other cases.",
+    "evidence": "https://github.com/GoGoKo699/Ising-Evolution-Reversal/blob/b753eab3a9d84f62a18a704065c447020550aa94/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "What error is unavoidable when inverting an unknown Ising gate with q forward calls?",
+    "answer": "With q between zero and n, worst-case half-diamond error is at least 1 − 2^(q−n), attained exactly when a real Hadamard matrix of order q+1 exists. A finite counting formula covers other cases.",
+    "limits": "Independent unknown single-site Z and pair ZZ phases. Each call is unconditional, and the attaining lookup can cost exponential time.",
+    "evidence": "https://github.com/GoGoKo699/Ising-Evolution-Reversal/blob/b753eab3a9d84f62a18a704065c447020550aa94/README.md#L3-L13"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

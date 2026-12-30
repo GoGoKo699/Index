@@ -8,21 +8,21 @@
     },
     {
       "first": "Gaussian-Loop-Sampling",
-      "last": "Quantum-Bernoulli-Stopping-Cost",
+      "last": "Quantum-Bath-Reliability",
       "file": "subjects/algorithms-02.json"
     },
     {
-      "first": "Quantum-Channel-Coherentization",
-      "last": "Quantum-Hidden-Cycle-Filters",
+      "first": "Quantum-Bernoulli-Stopping-Cost",
+      "last": "Quantum-Heavy-Tail-Debiasing",
       "file": "subjects/algorithms-03.json"
     },
     {
-      "first": "Quantum-Holonomy-Sampling",
-      "last": "Quantum-Shallow-Circuit-Certification",
+      "first": "Quantum-Hidden-Cycle-Filters",
+      "last": "Quantum-Search-Noise-Clocks",
       "file": "subjects/algorithms-04.json"
     },
     {
-      "first": "Quantum-Simplex-Estimation",
+      "first": "Quantum-Seed-Efficient-Decoupling",
       "last": "Twist-Averaged-Quantum-Dynamics",
       "file": "subjects/algorithms-05.json"
     }

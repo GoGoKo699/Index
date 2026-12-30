@@ -52,5 +52,8 @@
     "answer": "For fixed excitation gaps, even unequal ones, the natural logarithm of the least bath dimension is asymptotic to the entropy in nats of the excitation weights divided by the half-diamond error.",
     "limits": "The critical weights sum to one. The bath spectrum can be designed for one energy-conserving interaction with the multilevel system.",
     "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/68418716642974fe974f1f8540361355a223f179/README.md#L3-L27"
-  }
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
 }

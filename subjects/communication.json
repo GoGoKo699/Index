@@ -8,23 +8,28 @@
     },
     {
       "first": "Entanglement-Assistance-Output-Limits",
-      "last": "Monitored-Sensing-Communication",
+      "last": "Monitored-Loss-Capacity-Plateau",
       "file": "subjects/communication-02.json"
     },
     {
-      "first": "Multirail-Quantum-Transfer",
-      "last": "Quantum-Erasure-Flag-Compression",
+      "first": "Monitored-Phase-Estimation",
+      "last": "Quantum-Environment-Reconstruction",
       "file": "subjects/communication-03.json"
     },
     {
-      "first": "Quantum-Exchange-Measurement-Cost",
-      "last": "Quantum-Telescope-Entanglement-Cost",
+      "first": "Quantum-Erasure-Converse",
+      "last": "Quantum-Singleton-Metadata-Cost",
       "file": "subjects/communication-04.json"
     },
     {
-      "first": "Quantum-Temporal-Feedback-Eraser",
-      "last": "Werner-Parity-Readout",
+      "first": "Quantum-Star-GHZ-Heralding",
+      "last": "Typical-Bell-Activation",
       "file": "subjects/communication-05.json"
+    },
+    {
+      "first": "Universal-Entanglement-Readout",
+      "last": "Werner-Parity-Readout",
+      "file": "subjects/communication-06.json"
     }
   ]
 }

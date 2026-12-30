@@ -1,0 +1,61 @@
+{
+  "id": "Unordered-Quantum-Packets",
+  "title": "Quantum payload in an unordered batch",
+  "repository": "https://github.com/GoGoKo699/Unordered-Quantum-Packets",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "unordered packet transmission",
+  "methods": [
+    "representation branching"
+  ],
+  "platforms": [
+    "qudit packets"
+  ],
+  "resources": [
+    "unknown deletions"
+  ],
+  "release": "https://github.com/GoGoKo699/Unordered-Quantum-Packets/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Unordered-Quantum-Packets/blob/8c30b10f833f64593ef126b45c35f91a0da57ed7/README.md",
+  "aliases": [
+    "Littlewood–Richardson multiplicity",
+    "permutation invariant encoding",
+    "quantum deletion channel",
+    "unknown packet order",
+    "unordered bags"
+  ],
+  "scope": {
+    "text": "No shared key, entangled assistance or record of the hidden pattern. The collective encoding has no efficiency guarantee.",
+    "evidence": "https://github.com/GoGoKo699/Unordered-Quantum-Packets/blob/8c30b10f833f64593ef126b45c35f91a0da57ed7/README.md#L3-L7"
+  },
+  "result": {
+    "text": "For fixed deletion fraction α below one half, the leading payload is (½−α)n log₂ n qubits with vanishing entanglement error. A mixed permutation factor removes dependence on order and deleted positions.",
+    "evidence": "https://github.com/GoGoKo699/Unordered-Quantum-Packets/blob/8c30b10f833f64593ef126b45c35f91a0da57ed7/README.md#L3-L7"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Reference-Free-Erasure-Coding.json",
+      "text": "The survivor-purity argument turns the branch counts into one recovery guarantee.",
+      "evidence": "https://github.com/GoGoKo699/Unordered-Quantum-Packets/blob/8c30b10f833f64593ef126b45c35f91a0da57ed7/README.md#L9-L13"
+    }
+  ],
+  "referenced_by": [
+    "projects/Reference-Free-Erasure-Coding.json"
+  ],
+  "sisters": "sisters/exact-heralded-reference-free-erasure.json",
+  "joint_result": {
+    "text": "Follows both representation branchings through one lost partition. Independent permutations within two bags still allow floor(n/10) logical qubits after any floor(n/8) first-bag losses.",
+    "evidence": "https://github.com/GoGoKo699/Unordered-Quantum-Packets/blob/8c30b10f833f64593ef126b45c35f91a0da57ed7/README.md#L9-L13"
+  },
+  "summary": {
+    "question": "How many qubits survive arbitrary deletion and reordering of n packets of dimension n?",
+    "answer": "For fixed deletion fraction α below one half, the leading payload is (½−α)n log₂ n qubits with vanishing entanglement error. A mixed permutation factor removes dependence on order and deleted positions.",
+    "limits": "No shared key, entangled assistance or record of the hidden pattern. The collective encoding has no efficiency guarantee.",
+    "evidence": "https://github.com/GoGoKo699/Unordered-Quantum-Packets/blob/8c30b10f833f64593ef126b45c35f91a0da57ed7/README.md#L3-L7"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

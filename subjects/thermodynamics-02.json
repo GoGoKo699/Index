@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Coherence-Reuse.json": "What initial mean energy must a reusable phase reference contain for globally accurate preparation of many independent coherent qubits?",
+  "projects/Quantum-Control-Coherence.json": "Coherence resources for conserving gates",
   "projects/Quantum-Cooling-Strip-Width.json": "Thermal bath width for accurate cooling",
   "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations",
   "projects/Quantum-Energy-Teleportation-Limits.json": "Energy unlocked by remote information",
@@ -13,6 +15,7 @@
   "projects/Quantum-Predictive-Work-Hierarchy.json": "Predictive work with finite memory and causal reporting deadlines",
   "projects/Quantum-Single-Sink-Reset.json": "Static and switched reset through a single vacuum sink",
   "projects/Quantum-Thermal-Correlation-Cost.json": "Thermal reservoir correlation cost for quantum communication",
+  "projects/Quantum-Thermometer-Dynamic-Range.json": "thermometer dynamic range",
   "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry",
   "projects/Quantum-Thermometry-Locality.json": "Temperature precision from a finite contact along an XX chain",
   "projects/Quantum-Tracking-Latency.json": "Classical and quantum tracking with one tick of delay",
@@ -27,6 +30,5 @@
   "projects/Thermal-Teleportation-Limits.json": "When collective thermal entanglement yields fixed one-copy teleportation advantage under different helper access.",
   "projects/Thermalization-Deadline-Limits.json": "How does a common deterministic deadline change the time needed to thermalize an unknown qubit Hamiltonian across a continuous energy interval?",
   "projects/Universal-Quantum-Work.json": "Universal work extraction from unknown unbounded quantum sources",
-  "projects/Upstream-Electron-Preparation.json": "Energy-efficient electronic state preparation",
-  "projects/Weak-Drive-Work-Readout.json": "Common leading copy cost for work and paired energy readout"
+  "projects/Upstream-Electron-Preparation.json": "Energy-efficient electronic state preparation"
 }

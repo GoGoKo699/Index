@@ -1,0 +1,61 @@
+{
+  "id": "Transversal-Phase-Resolution",
+  "title": "How finely can a transversal rotation resolve a protected qubit?",
+  "repository": "https://github.com/GoGoKo699/Transversal-Phase-Resolution",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "transversal phase resolution",
+  "methods": [
+    "wrapped charge laws"
+  ],
+  "platforms": [
+    "qubit code"
+  ],
+  "resources": [
+    "flagged erasures"
+  ],
+  "release": "https://github.com/GoGoKo699/Transversal-Phase-Resolution/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Transversal-Phase-Resolution/blob/2b6a03be49691cf54a1f8fb63d2a1defb2600ff8/README.md",
+  "aliases": [
+    "flagged loss",
+    "heralded recovery",
+    "transversal phase gate",
+    "wrapped charge distributions",
+    "wrapped Gaussian affinity"
+  ],
+  "scope": {
+    "text": "Even 2 ≤ m ≤ 2n and a fixed erased fraction strictly between zero and half. The decoder knows the pattern. Only one pulse is required and collective implementation costs are unrestricted.",
+    "evidence": "https://github.com/GoGoKo699/Transversal-Phase-Resolution/blob/2b6a03be49691cf54a1f8fb63d2a1defb2600ff8/README.md#L3-L11"
+  },
+  "result": {
+    "text": "At pulse angle 2π/m, optimal worst-pattern Bell fidelity tends to one for m ≪ √n and to one half for m ≫ √n. When m/√n has a positive finite limit, fidelity tends to (1+A)/2 for a wrapped Gaussian affinity A.",
+    "evidence": "https://github.com/GoGoKo699/Transversal-Phase-Resolution/blob/2b6a03be49691cf54a1f8fb63d2a1defb2600ff8/README.md#L3-L11"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Transversal-Rotation-Erasure.json",
+      "text": "The coherent survivor filter attains the common-mass upper bound even with passive data.",
+      "evidence": "https://github.com/GoGoKo699/Transversal-Phase-Resolution/blob/2b6a03be49691cf54a1f8fb63d2a1defb2600ff8/README.md#L13-L17"
+    }
+  ],
+  "referenced_by": [
+    "projects/Transversal-Rotation-Erasure.json"
+  ],
+  "sisters": "sisters/heralded-pulse-overlap.json",
+  "joint_result": {
+    "text": "Bounds exact acceptance by the common mass of two wrapped charge distributions. At quarter loss the limiting value is about 0.754233, compared with deterministic one-qubit fidelity of about 0.980844.",
+    "evidence": "https://github.com/GoGoKo699/Transversal-Phase-Resolution/blob/2b6a03be49691cf54a1f8fb63d2a1defb2600ff8/README.md#L3-L17"
+  },
+  "summary": {
+    "question": "How finely can a protected qubit resolve a transversal pulse that implements logical Z?",
+    "answer": "At pulse angle 2π/m, optimal worst-pattern Bell fidelity tends to one for m ≪ √n and to one half for m ≫ √n. When m/√n has a positive finite limit, fidelity tends to (1+A)/2 for a wrapped Gaussian affinity A.",
+    "limits": "Even 2 ≤ m ≤ 2n and a fixed erased fraction strictly between zero and half. The decoder knows the pattern. Only one pulse is required and collective implementation costs are unrestricted.",
+    "evidence": "https://github.com/GoGoKo699/Transversal-Phase-Resolution/blob/2b6a03be49691cf54a1f8fb63d2a1defb2600ff8/README.md#L3-L11"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

@@ -1,5 +1,11 @@
 {
+  "projects/Optical-Bell-Measurement-Error.json": "Minimum error for a passive optical Bell analyzer",
+  "projects/Oscillator-Gate-Robustness-Cost.json": "Robust oscillator-mediated entangling gates",
+  "projects/Parallel-Rydberg-Phase-Crosstalk.json": "Joint phase from simultaneous Rydberg gates",
+  "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number",
+  "projects/Pauli-Error-Certification.json": "testing Hamiltonian errors",
   "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
+  "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge",
   "projects/Phase-Uncertain-Search-Tradeoff.json": "Directional query costs of phase-uncertain search",
   "projects/Photon-Distillation-Yield-Limits.json": "Photonic resource-state purification",
   "projects/Photonic-Swapping-Fidelity.json": "Resource-resolved hidden-mode-blind swapping and qutrit relay restriction",
@@ -24,11 +30,5 @@
   "projects/Quantum-Cooling-Strip-Width.json": "Thermal bath width for accurate cooling",
   "projects/Quantum-Current-Speed-Limit.json": "Sustained current across a single bond",
   "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
-  "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation",
-  "projects/Quantum-Dirty-Bus-Phase-Compilation.json": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return",
-  "projects/Quantum-Distributed-Addressed-Phases.json": "Coherent tree compilation sharing addressed and collective table phases",
-  "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss",
-  "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency",
-  "projects/Quantum-Energy-Teleportation-Limits.json": "Energy unlocked by remote information",
-  "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure"
+  "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation"
 }

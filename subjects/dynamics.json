@@ -3,31 +3,31 @@
   "pages": [
     {
       "first": "Atomtronic-Isolation-Quantum-Limits",
-      "last": "Directional-Quantum-Relay-Limits",
+      "last": "Diffusive-Quantum-Storage",
       "file": "subjects/dynamics-01.json"
     },
     {
-      "first": "Dissipative-Gate-Return-Cost",
-      "last": "Lindblad-Probe-Complexity",
+      "first": "Directional-Quantum-Relay-Limits",
+      "last": "Leakage-Limited-Gate-Speed",
       "file": "subjects/dynamics-02.json"
     },
     {
-      "first": "Lindblad-Program-Cost",
-      "last": "Quantum-Dephasing-Threshold",
+      "first": "Lindblad-Probe-Complexity",
+      "last": "Quantum-Current-without-Equilibration",
       "file": "subjects/dynamics-03.json"
     },
     {
-      "first": "Quantum-Detailed-Balance-Readout",
-      "last": "Quantum-Purity-Noise-Budget",
+      "first": "Quantum-Decay-Fast-Forwarding",
+      "last": "Quantum-Phase-Noise-Readout",
       "file": "subjects/dynamics-04.json"
     },
     {
-      "first": "Quantum-Records-Coherence",
-      "last": "Thermal-Markovian-Resolution",
+      "first": "Quantum-Pump-State-Crossover",
+      "last": "Tetrahedral-Dephasing-Threshold",
       "file": "subjects/dynamics-05.json"
     },
     {
-      "first": "Thermal-Output-Phase-Recovery",
+      "first": "Tetrahedral-Environment-Erasure",
       "last": "Vacancy-Chirality-Readout",
       "file": "subjects/dynamics-06.json"
     }

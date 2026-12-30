@@ -1,7 +1,9 @@
 {
+  "projects/Lindblad-Probe-Complexity.json": "Identifying a generator with limited preparations",
   "projects/Lindblad-Program-Cost.json": "Program-copy cost of dissipative simulation",
   "projects/Local-Correlation-Topology.json": "Topology identification from parent-range ground-state correlations",
   "projects/Local-GHZ-Stabilization.json": "Autonomous local GHZ preparation",
+  "projects/Locally-Thermal-Orthogonality.json": "orthogonality under local thermal constraints",
   "projects/Logarithmic-Threshold-Return.json": "Adiabatic return at a continuum threshold",
   "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer",
   "projects/Loss-Limited-Dark-Memory.json": "What finite-local-loss capacity penalty survives restricting storage to common collective dark inputs?",
@@ -28,7 +30,5 @@
   "projects/Quantum-Cooling-Strip-Width.json": "Thermal bath width for accurate cooling",
   "projects/Quantum-Counting-Time-Arrow.json": "Time reversal in a thinned count record with background events",
   "projects/Quantum-Current-Speed-Limit.json": "Sustained current across a single bond",
-  "projects/Quantum-Current-without-Equilibration.json": "Steady-current estimation without equilibration",
-  "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
-  "projects/Quantum-Dephasing-Threshold.json": "Oracle complexity of dephasing simulation"
+  "projects/Quantum-Current-without-Equilibration.json": "Steady-current estimation without equilibration"
 }

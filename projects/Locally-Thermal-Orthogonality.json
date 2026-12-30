@@ -1,0 +1,62 @@
+{
+  "id": "Locally-Thermal-Orthogonality",
+  "title": "How quickly can locally thermal spins become orthogonal?",
+  "repository": "https://github.com/GoGoKo699/Locally-Thermal-Orthogonality",
+  "subjects": [
+    "dynamics",
+    "storage",
+    "thermodynamics"
+  ],
+  "focus": "orthogonality under local thermal constraints",
+  "methods": [
+    "quadratic clock"
+  ],
+  "platforms": [
+    "uniform spin field"
+  ],
+  "resources": [
+    "marginal order"
+  ],
+  "release": "https://github.com/GoGoKo699/Locally-Thermal-Orthogonality/releases/tag/v1.1.0",
+  "readme": "https://github.com/GoGoKo699/Locally-Thermal-Orthogonality/blob/7e8abd90420ced52b7e2453f7bbe0f6bd23dfc34/README.md",
+  "aliases": [
+    "first orthogonal image",
+    "locally thermal clock",
+    "orthogonalization time",
+    "parity array",
+    "quantum speed limit"
+  ],
+  "scope": {
+    "text": "For sufficiently large n and k between 2 and 10⁻⁴ n. The existence proof gives no efficient preparation guarantee.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Orthogonality/blob/7e8abd90420ced52b7e2453f7bbe0f6bd23dfc34/README.md#L3-L13"
+  },
+  "result": {
+    "text": "For the uniform sum of Z fields the earliest time is Θ(√(k/n)). Moment matching rules out earlier zeros up to a constant. Reweighting a code gives an exact zero at 5√(k/n).",
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Orthogonality/blob/7e8abd90420ced52b7e2453f7bbe0f6bd23dfc34/README.md#L3-L13"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Locally-Thermal-Memory.json",
+      "text": "The measured bit needs both a coarse pattern match and a surviving transverse signal.",
+      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Orthogonality/blob/7e8abd90420ced52b7e2453f7bbe0f6bd23dfc34/README.md#L15-L19"
+    }
+  ],
+  "referenced_by": [
+    "projects/Locally-Thermal-Memory.json"
+  ],
+  "sisters": "sisters/delayed-matching-advice.json",
+  "joint_result": {
+    "text": "Sets the first orthogonal image at the prescribed time with a logarithmic-size quadratic clock, leaving the remaining spins for the parity pattern.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Orthogonality/blob/7e8abd90420ced52b7e2453f7bbe0f6bd23dfc34/README.md#L15-L19"
+  },
+  "summary": {
+    "question": "How soon can a pure n-spin state with maximally mixed k-site marginals become orthogonal to itself?",
+    "answer": "For the uniform sum of Z fields the earliest time is Θ(√(k/n)). Moment matching rules out earlier zeros up to a constant. Reweighting a code gives an exact zero at 5√(k/n).",
+    "limits": "For sufficiently large n and k between 2 and 10⁻⁴ n. The existence proof gives no efficient preparation guarantee.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Orthogonality/blob/7e8abd90420ced52b7e2453f7bbe0f6bd23dfc34/README.md#L3-L13"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

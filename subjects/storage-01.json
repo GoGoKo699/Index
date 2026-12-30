@@ -18,6 +18,7 @@
   "projects/Diffusive-Quantum-Storage.json": "How much quantum information survives finite-time unobserved local random swaps on a path without interventions?",
   "projects/Drifting-Quantum-Channel-Certification.json": "Coherent certification of block-drifting reflection faults",
   "projects/Early-Quantum-Readout.json": "Coherent storage for a matching query after public prefix disclosure",
+  "projects/Entanglement-Borrowing-Block-Size.json": "block-limited entanglement borrowing",
   "projects/Entanglement-Decoupling-Precision.json": "Decoupling a reference while preserving both laboratories",
   "projects/Entanglement-Matching-Metadata.json": "Matching advice for repeated pure links and fresh noisy Bell pairs",
   "projects/Entanglement-Survival-Threshold.json": "Survival of entanglement under local depolarization",
@@ -29,6 +30,5 @@
   "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
   "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
   "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
-  "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
-  "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits"
+  "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation"
 }

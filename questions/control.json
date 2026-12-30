@@ -19,6 +19,10 @@
     "text": "What is the best average decoding success over all quantum protocols with five qubit slots, feedback delay four and erasure probability one half?",
     "evidence": "https://github.com/GoGoKo699/Delayed-Erasure-Feedback/blob/58d99cb9a8611e3e7b261f8dbc1aff4d4b4efa38/README.md#L14-L22"
   },
+  "projects/Detector-Dead-Time-Metrology.json": {
+    "text": "How do noisy storage and finite gate speeds change the frequency information available from delayed detector records?",
+    "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L16-L18"
+  },
   "projects/Dissipative-Gate-Return-Cost.json": {
     "text": "For the Z gate with exact return of a mixed controller marginal, what is the sharp coefficient of the optimal action cost?",
     "evidence": "https://github.com/GoGoKo699/Dissipative-Gate-Return-Cost/blob/d526de8588e4ebb9e3820b7245b86937eea7b4d3/README.md#L39-L43"
@@ -165,7 +169,7 @@
   },
   "projects/Quantum-Phase-Gate-Erasure.json": {
     "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/ef0052a5acd69f8e5df60afda345038725f7cf6c/README.md#L106-L106"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/730a023e0a19501a1ed1fdee2565b53804021aad/README.md#L117-L117"
   },
   "projects/Quantum-Phase-Reference-Routing.json": {
     "text": "For two distinct same-color terminals on random simple four-regular bipartite graphs, does the optimal Bell extraction probability stay bounded away from zero?",
