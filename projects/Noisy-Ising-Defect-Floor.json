@@ -17,7 +17,8 @@
     "nearest-neighbor depth"
   ],
   "release": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/d4db755b0e6c121a56c905b60fc7b5f213321f51/README.md",
+  "release_source": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/tree/d4db755b0e6c121a56c905b60fc7b5f213321f51",
+  "readme": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/7b4178ef8e807427c1ba9fda4ac0f36cfb512c93/README.md",
   "aliases": [
     "depolarizing noise",
     "Ising domain walls",
@@ -26,17 +27,17 @@
   ],
   "scope": {
     "text": "Start along +X in any fixed spatial dimension. Local gates preserve global spin flip. There is no external memory, measurement or reset.",
-    "evidence": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/d4db755b0e6c121a56c905b60fc7b5f213321f51/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/7b4178ef8e807427c1ba9fda4ac0f36cfb512c93/README.md#L3-L5"
   },
   "result": {
-    "text": "The minimum density has order √p at independent depolarization probability p after each layer. Depth of order 1/√p suffices.",
-    "evidence": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/d4db755b0e6c121a56c905b60fc7b5f213321f51/README.md#L3-L5"
+    "text": "On a line with gates of range R, the minimum defect density has the order of the larger of √(p/R) and p ln(1/p). Increasing the gate range past the crossover gives no further improvement in order.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/7b4178ef8e807427c1ba9fda4ac0f36cfb512c93/README.md#L3-L11"
   },
   "summary": {
     "question": "How small can the density of domain walls be in a noisy Ising preparation?",
     "answer": "The minimum density has order √p at independent depolarization probability p after each layer. Depth of order 1/√p suffices.",
     "limits": "Start along +X in any fixed spatial dimension. Local gates preserve global spin flip. There is no external memory, measurement or reset.",
-    "evidence": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/d4db755b0e6c121a56c905b60fc7b5f213321f51/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/7b4178ef8e807427c1ba9fda4ac0f36cfb512c93/README.md#L3-L5"
   },
   "map": [
     "map/physical-realization.json"

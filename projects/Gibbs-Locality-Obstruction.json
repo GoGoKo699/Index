@@ -16,8 +16,7 @@
   "resources": [
     "locality"
   ],
-  "release": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/releases/tag/v1.5.0",
-  "release_source": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/tree/5b23522cff77ffcf9764ab80dca036b135b832a0",
+  "release": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/releases/tag/v1.6.0",
   "readme": "https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/12bcbe0dc9926ed3850c62d06c083c2c25d6c595/README.md",
   "aliases": [
     "local channels",

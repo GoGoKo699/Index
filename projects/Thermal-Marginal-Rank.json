@@ -16,8 +16,7 @@
   "resources": [
     "ensemble size"
   ],
-  "release": "https://github.com/GoGoKo699/Thermal-Marginal-Rank/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Thermal-Marginal-Rank/tree/c13b95049d0114aad757ee0adabe00e341710218",
+  "release": "https://github.com/GoGoKo699/Thermal-Marginal-Rank/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Thermal-Marginal-Rank/blob/216fbb00417a7d30b7b0916200b37e3e2410cdcd/README.md",
   "aliases": [
     "ensemble size",

@@ -15,8 +15,7 @@
   "resources": [
     "excess heat"
   ],
-  "release": "https://github.com/GoGoKo699/Landauer-Heat-Capacity-Gap/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Landauer-Heat-Capacity-Gap/tree/886df43ff81f746abe08ada7667bfbd6d782d836",
+  "release": "https://github.com/GoGoKo699/Landauer-Heat-Capacity-Gap/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Landauer-Heat-Capacity-Gap/blob/b8d0f2eb1ee02f45881a51a9c66592ddc3527fef/README.md",
   "aliases": [
     "discrete rank sorting",

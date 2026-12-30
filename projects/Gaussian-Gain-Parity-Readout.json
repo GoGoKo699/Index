@@ -16,8 +16,7 @@
   "resources": [
     "intensity gain"
   ],
-  "release": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/tree/613ccebb8d595d6d32e794a81073bbad991375ab",
+  "release": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/blob/ce43886304efa34ec7309345ad542b5f3390d30d/README.md",
   "aliases": [
     "optical parity",

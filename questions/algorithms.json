@@ -141,7 +141,7 @@
   },
   "projects/Quantum-Recurrence-Query-Depth.json": {
     "text": "In dimension eight, do three retained coherent levels suffice to distinguish the two recurrence promises with two forward calls and worst-case success at least two thirds?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/175af696aad4e3264cf62bd537ae16ba098e2e49/README.md#L28-L43"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/71470da27ea6055d912417f619f98569275c4f78/README.md#L32-L47"
   },
   "projects/Quantum-Reference-Coupon-Collection.json": {
     "text": "For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?",
@@ -161,7 +161,7 @@
   },
   "projects/Quantum-Trine-Flag-Capacity.json": {
     "text": "What is the capacity with arbitrary encoded inputs for trine error flags when the retained quantum memory lies strictly between zero and one flag qubit per use?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/13e44c1b9726d74277d8d4828bff2691bade470c/README.md#L20-L24"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/6f710fd2d5ac41ceda6866ee352882632e7bc177/README.md#L24-L28"
   },
   "projects/Ramsey-Pattern-Readout.json": {
     "text": "Are the two-exposure upper bounds attainable for sites partitioned into groups of bounded size?",

@@ -23,24 +23,25 @@
     "elapsed-time bin width"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/9a267720b9ddb48fc92b30fd415d5f04aad98fce/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/tree/9a267720b9ddb48fc92b30fd415d5f04aad98fce",
+  "readme": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/3419a686a5a69dda97457491177547999618e343/README.md",
   "aliases": [
     "binned waiting times",
     "elapsed gaps"
   ],
   "scope": {
     "text": "The entire stationary count distribution of a resonantly driven two-level emitter is given. A single no-click probability does not suffice.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/9a267720b9ddb48fc92b30fd415d5f04aad98fce/README.md#L3-L19"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/3419a686a5a69dda97457491177547999618e343/README.md#L3-L23"
   },
   "result": {
-    "text": "If exact timestamps require M states, counts over a single fixed duration require at least the smaller of M and nine. This is exact through nine states.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/9a267720b9ddb48fc92b30fd415d5f04aad98fce/README.md#L3-L19"
+    "text": "A hidden independent Poisson number of equal time steps makes a single exact count distribution require the full timestamp simulator size. At fixed duration the lower bound is the smaller of that size and nine.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/3419a686a5a69dda97457491177547999618e343/README.md#L3-L23"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Waiting-Time-Aliasing.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/9a267720b9ddb48fc92b30fd415d5f04aad98fce/README.md#L27-L27"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/3419a686a5a69dda97457491177547999618e343/README.md#L31-L31"
     }
   ],
   "referenced_by": [
@@ -50,13 +51,13 @@
   "sisters": "sisters/full-period-fluorescence-gap-aliasing.json",
   "joint_result": {
     "text": "Shows that full-period bins need at most four states without dark counts, even along a family with diverging exact timestamp cost.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/9a267720b9ddb48fc92b30fd415d5f04aad98fce/README.md#L23-L27"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/3419a686a5a69dda97457491177547999618e343/README.md#L27-L31"
   },
   "summary": {
     "question": "How much classical memory can one photon count distribution certify?",
     "answer": "If exact timestamps require M states, counts over a single fixed duration require at least the smaller of M and nine. This is exact through nine states.",
     "limits": "The entire stationary count distribution of a resonantly driven two-level emitter is given. A single no-click probability does not suffice.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/9a267720b9ddb48fc92b30fd415d5f04aad98fce/README.md#L3-L19"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Fluorescence-Markov-Cost/blob/3419a686a5a69dda97457491177547999618e343/README.md#L3-L23"
   },
   "map": [
     "map/observations-guarantees.json"

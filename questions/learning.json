@@ -77,7 +77,7 @@
   },
   "projects/Quantum-Hidden-Source-Pairing.json": {
     "text": "How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/a8b4822a4fb10d182da91665dceff0176aaff471/README.md#L12-L15"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/7f647ca0bd495be3d4f9628fad93c9c79bf2488b/README.md#L12-L15"
   },
   "projects/Quantum-Interface-Cost.json": {
     "text": "What is the optimal common accuracy for delayed local X or Z measurement of five input qubits with two retained qubits and free classical storage?",
@@ -121,7 +121,7 @@
   },
   "projects/Quantum-Recurrence-Query-Depth.json": {
     "text": "In dimension eight, do three retained coherent levels suffice to distinguish the two recurrence promises with two forward calls and worst-case success at least two thirds?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/175af696aad4e3264cf62bd537ae16ba098e2e49/README.md#L28-L43"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/71470da27ea6055d912417f619f98569275c4f78/README.md#L32-L47"
   },
   "projects/Quantum-Reference-Coupon-Collection.json": {
     "text": "For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?",

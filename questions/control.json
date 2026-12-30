@@ -121,7 +121,7 @@
   },
   "projects/Noisy-Readout-Depth.json": {
     "text": "With ideal two-qubit gates and independent terminal bit flips, what is the leading coefficient of the log log N all-to-all readout depth needed for Heisenberg precision?",
-    "evidence": "https://github.com/GoGoKo699/Noisy-Readout-Depth/blob/3de17f2f6900ab5cefe9c4ed8475d2415781e1d8/README.md#L18-L18"
+    "evidence": "https://github.com/GoGoKo699/Noisy-Readout-Depth/blob/76a15d5cb3f8e5b841075a1c2ba16b962674e492/README.md#L18-L18"
   },
   "projects/NOON-Threshold-Readout.json": {
     "text": "What is the optimal NOON sign contrast when detector count divided by N² and dark probability times N² both approach positive finite limits?",

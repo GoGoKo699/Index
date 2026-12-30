@@ -23,18 +23,23 @@
     "source copies"
   ],
   "release": "https://github.com/GoGoKo699/Universal-Quantum-Work/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Universal-Quantum-Work/blob/3fb8e9dca2eaec4c1ab449323820c2f97251c15b/README.md",
+  "release_source": "https://github.com/GoGoKo699/Universal-Quantum-Work/tree/3fb8e9dca2eaec4c1ab449323820c2f97251c15b",
+  "readme": "https://github.com/GoGoKo699/Universal-Quantum-Work/blob/8bf958c945117d704b22a50207f2f8365dd82c5e/README.md",
   "aliases": [
     "thermal operations"
   ],
   "scope": {
     "text": "For independent identical inputs with finite relative entropy to equilibrium, source-independent thermal operations attain the free-energy work rate under a known discrete Hamiltonian with finite partition function.",
-    "evidence": "https://github.com/GoGoKo699/Universal-Quantum-Work/blob/3fb8e9dca2eaec4c1ab449323820c2f97251c15b/README.md#L3-L12"
+    "evidence": "https://github.com/GoGoKo699/Universal-Quantum-Work/blob/8bf958c945117d704b22a50207f2f8365dd82c5e/README.md#L3-L12"
+  },
+  "result": {
+    "text": "For oscillator families with bounded mean energy, the limiting minimax mean absolute error in work per copy equals the energy that can remain above arbitrarily high cutoffs. A common mean bound alone need not make this zero.",
+    "evidence": "https://github.com/GoGoKo699/Universal-Quantum-Work/blob/8bf958c945117d704b22a50207f2f8365dd82c5e/README.md#L3-L19"
   },
   "summary": {
     "question": "Can one thermal engine attain the free-energy rate for unknown quantum sources?",
     "answer": "One source-independent sequence of thermal operations reaches the free-energy work rate in mean absolute deviation, counting training specimens.",
     "limits": "The source supplies independent identical states of finite relative entropy to equilibrium. The Hamiltonian is known, and convergence need not be uniform across sources.",
-    "evidence": "https://github.com/GoGoKo699/Universal-Quantum-Work/blob/3fb8e9dca2eaec4c1ab449323820c2f97251c15b/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Universal-Quantum-Work/blob/8bf958c945117d704b22a50207f2f8365dd82c5e/README.md#L3-L13"
   }
 }

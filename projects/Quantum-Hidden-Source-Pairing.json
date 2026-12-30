@@ -21,24 +21,29 @@
     "port-local temporal memory"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/a8b4822a4fb10d182da91665dceff0176aaff471/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/tree/a8b4822a4fb10d182da91665dceff0176aaff471",
+  "readme": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/7f647ca0bd495be3d4f9628fad93c9c79bf2488b/README.md",
   "aliases": [
     "shared preparation",
     "wire identification"
   ],
   "scope": {
     "text": "With known visibility θ and m labeled ports, joint measurements across ports and shots recover the full wiring with error at most δ using order log(m/δ)/θ² shots.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/a8b4822a4fb10d182da91665dceff0176aaff471/README.md#L3-L10"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/7f647ca0bd495be3d4f9628fad93c9c79bf2488b/README.md#L3-L10"
+  },
+  "result": {
+    "text": "At four ports with visibility θ and success 3/4, independent unknown port bases fixed across shots raise the joint cost from order 1/θ² to order d²/θ².",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/7f647ca0bd495be3d4f9628fad93c9c79bf2488b/README.md#L3-L21"
   },
   "open_question": {
     "text": "How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/a8b4822a4fb10d182da91665dceff0176aaff471/README.md#L12-L15"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/7f647ca0bd495be3d4f9628fad93c9c79bf2488b/README.md#L12-L15"
   },
   "summary": {
     "question": "How many shots recover a hidden pairing when one side must reset and both sides can exchange classical messages?",
     "answer": "For fixed reset interval b the optimal shot count is Θ_b(d θ⁻² log(m/δ)), versus Θ(θ⁻² log(m/δ)) for joint readout. Here d is port dimension, θ is visibility, m counts ports and δ is target failure probability.",
-    "limits": "Across a balanced split, each restricted port clears its quantum memory within b consecutive shots. The weak-visibility law with unrestricted memory on both sides and feedback remains open.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/a8b4822a4fb10d182da91665dceff0176aaff471/README.md#L3-L15"
+    "limits": "Port bases are aligned. Across a balanced split, each restricted port resets within b shots. The weak-visibility law with unrestricted memory on both sides and feedback remains open.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/7f647ca0bd495be3d4f9628fad93c9c79bf2488b/README.md#L3-L15"
   },
   "map": [
     "map/collective-processing.json"

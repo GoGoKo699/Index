@@ -57,7 +57,7 @@
   },
   "projects/Quantum-Thermometry-Locality.json": {
     "text": "At a quadratic band edge, can a single sensor spin attain the low-temperature law? How does the precision change when the field approaches the edge with temperature?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/10f1f2e8ab0b43929b540667a0a6185115d95ef3/README.md#L90-L94"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Locality/blob/c8aee5d544a7fdbc9c127f4238fb671706523be6/README.md#L94-L98"
   },
   "projects/Quantum-Tracking-Latency.json": {
     "text": "What is the exact optimal error per rare flip when a one-tick delay is allowed but only classical memory survives?",
