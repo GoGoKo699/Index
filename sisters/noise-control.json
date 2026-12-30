@@ -7,11 +7,11 @@
     "projects/Noise-Rate-Activated-Sensing.json": "For boundary-only controls, shows that two suitable positive couplings improve optimal global risk from order 1/n at either fixed choice to order 1/n²."
   },
   "evidence": {
-    "projects/Markovian-Resolution-Limit.json": "https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/70752f3c606d7acc63ce8a83a3a3ad9a0099b8c4/README.md#L88-L88",
+    "projects/Markovian-Resolution-Limit.json": "https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/14c191fa9f4c89e979d10c06d4896288b26e8efa/README.md#L94-L94",
     "projects/Noise-Rate-Activated-Sensing.json": "https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/a46faa43faff046217d587a5248c27419294433e/README.md#L15-L23"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/70752f3c606d7acc63ce8a83a3a3ad9a0099b8c4/README.md": [
+    "https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/14c191fa9f4c89e979d10c06d4896288b26e8efa/README.md": [
       "projects/Noise-Rate-Activated-Sensing.json"
     ],
     "https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/a46faa43faff046217d587a5248c27419294433e/README.md": [

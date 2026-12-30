@@ -20,8 +20,8 @@
     "evidence": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md#L3-L11"
   },
   "projects/Fermionic-Nonunitarity-Thresholds.json": {
-    "text": "At fixed filling and ballistic time, what is the success probability curve for an unknown pure Slater determinant through intermediate asymmetry in the Hatano–Nelson chain?",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md#L18-L28"
+    "text": "What is the sharp coefficient of the intermediate success exponent, and how does success cross over at smaller asymmetry?",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/6ecf22dce317feb343b1cd54e7b6667a7b1a7cde/README.md#L9-L34"
   },
   "projects/Forward-Only-Trace-Estimation.json": {
     "text": "For forward-only trace estimation at intermediate precision, what is the optimal dependence of the query count on dimension?",
@@ -89,7 +89,7 @@
   },
   "projects/Quantum-Detuning-Coding.json": {
     "text": "For affine Gaussian detuning of scale a n^(−3/2), what is the asymptotic dimension relative to the middle-weight dimension at fidelities above Λ(a)?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L34-L34"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L40-L40"
   },
   "projects/Quantum-Echo-Memory-Cost.json": {
     "text": "What is the exact optimum for detecting a fresh inverse pair when the retained dimension lies strictly between the gate dimension and its square?",

@@ -113,7 +113,7 @@
   },
   "projects/Quantum-Detuning-Coding.json": {
     "text": "For affine Gaussian detuning of scale a n^(−3/2), what is the asymptotic dimension relative to the middle-weight dimension at fidelities above Λ(a)?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L34-L34"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L40-L40"
   },
   "projects/Quantum-Environment-Reconstruction.json": {
     "text": "What is the best coefficient valid at all noise strengths for recovering the environment from the channel output?",
@@ -184,8 +184,8 @@
     "evidence": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation/blob/b820c3dba6e43169172167782232010a94dec4ca/README.md#L29-L29"
   },
   "projects/Reference-Free-Erasure-Coding.json": {
-    "text": "With a common unknown rotation per block and flagged erasures, what is the optimal coding overhead as the loss rate tends to zero?",
-    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/8319f38cc0e6a18e9b390dd3fec11fff932e5013/README.md#L43-L43"
+    "text": "What is the optimal overhead when the loss probability vanishes but the expected number of flagged losses diverges?",
+    "evidence": "https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/d33756e3555b7d348aad09fcb7162648513e46d4/README.md#L49-L49"
   },
   "projects/Remote-Gate-Entanglement-Cost.json": {
     "text": "What is the exact minimum entanglement of formation for a remote controlled phase gradient at finite half-diamond error with one simultaneous classical exchange?",

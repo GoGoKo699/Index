@@ -21,7 +21,7 @@
   },
   "projects/Dephased-Spin-Transport.json": {
     "text": "What are the dynamical scaling limit and exact transport coefficient of the interacting spin system at fixed positive dephasing rate?",
-    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/9e80933c545bb1e42edfc64f8e5f13869173a32f/README.md#L51-L51"
+    "evidence": "https://github.com/GoGoKo699/Dephased-Spin-Transport/blob/b5c9c026db8e1a6cea54894aedebbace54eeb1aa/README.md#L57-L57"
   },
   "projects/Diffusive-Quantum-Storage.json": {
     "text": "At fixed error, how many logical qubits can be stored optimally at intermediate times under unobserved adjacent random swaps on a path?",
@@ -40,8 +40,8 @@
     "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/68e58fca1ed2c34afeeb9e0b9cb85cbf4c51ac8a/README.md#L14-L32"
   },
   "projects/Fermionic-Nonunitarity-Thresholds.json": {
-    "text": "At fixed filling and ballistic time, what is the success probability curve for an unknown pure Slater determinant through intermediate asymmetry in the Hatano–Nelson chain?",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/f60f9d8695ce30b224cc3510de1613301227bba2/README.md#L18-L28"
+    "text": "What is the sharp coefficient of the intermediate success exponent, and how does success cross over at smaller asymmetry?",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Nonunitarity-Thresholds/blob/6ecf22dce317feb343b1cd54e7b6667a7b1a7cde/README.md#L9-L34"
   },
   "projects/Fermionic-Reset-Complexity.json": {
     "text": "For interacting reset with every mode retained and no pure auxiliary workspace, what is the exact action frontier for three or more modes?",
@@ -76,8 +76,8 @@
     "evidence": "https://github.com/GoGoKo699/Mixed-State-Order-Entropy/blob/90bb72f1b9b63673b089ce54c6aee4a9dfbe82d0/README.md#L27-L43"
   },
   "projects/Noise-Assisted-Fermionic-Reset.json": {
-    "text": "Can dephasing substantially fewer than half the sites of the clean fermion path retain order N log N reset time at fixed global error?",
-    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L58-L68"
+    "text": "What is the minimum number of dephased sites that retains optimal reset time on a clean path?",
+    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/8ebb8a5afc36c757ee1f657cd692bce001acf378/README.md#L26-L26"
   },
   "projects/QAOA-Disorder-Relaxation.json": {
     "text": "What is the optimal global first-moment mixing upper bound for random standard QAOA layers on the weighted star?",

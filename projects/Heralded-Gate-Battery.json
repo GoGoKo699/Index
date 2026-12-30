@@ -21,16 +21,24 @@
     "energy coherence",
     "failure probability"
   ],
-  "release": "https://github.com/GoGoKo699/Heralded-Gate-Battery/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/f0a99a154a73a007b4995bd7cba9c76682147a40/README.md",
+  "release": "https://github.com/GoGoKo699/Heralded-Gate-Battery/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/baa984af6ab1d32935f8fb5d172dd6f064b642f0/README.md",
   "aliases": [
     "heralded gate implementation"
   ],
+  "scope": {
+    "text": "For a fixed gate and small failure probability the joint operation must work on entangled inputs. The battery may be mixed and consumed, and the flag is energy-degenerate.",
+    "evidence": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/baa984af6ab1d32935f8fb5d172dd6f064b642f0/README.md#L3-L16"
+  },
+  "result": {
+    "text": "The required number of levels grows as the ratio of copy count to failure probability raised to the rational rank of the gate’s energy shifts.",
+    "evidence": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/baa984af6ab1d32935f8fb5d172dd6f064b642f0/README.md#L3-L16"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Control-Coherence.json",
-      "evidence": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/f0a99a154a73a007b4995bd7cba9c76682147a40/README.md#L26-L26"
+      "evidence": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/baa984af6ab1d32935f8fb5d172dd6f064b642f0/README.md#L32-L32"
     }
   ],
   "referenced_by": [
@@ -39,15 +47,12 @@
   "sisters": "sisters/exact-flag-with-approximate-fallback.json",
   "joint_result": {
     "text": "Uses a sector filter to determine the joint tradeoff at five, seven and nine battery levels and analyze its dependence on ladder parity.",
-    "evidence": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/f0a99a154a73a007b4995bd7cba9c76682147a40/README.md#L20-L26"
+    "evidence": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/baa984af6ab1d32935f8fb5d172dd6f064b642f0/README.md#L26-L32"
   },
   "summary": {
-    "question": "How large must a battery be for an energy-conserving gate that heralds exact success?",
-    "answer": "The minimum dimension grows as a power of inverse failure probability. The exponent is the rational rank of the gate’s energy shifts.",
-    "limits": "The gate is fixed, the battery may be mixed and consumed, and the success flag is energy-degenerate.",
-    "evidence": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/f0a99a154a73a007b4995bd7cba9c76682147a40/README.md#L3-L16"
-  },
-  "map": [
-    "map/physical-realization.json"
-  ]
+    "question": "How large a battery can herald exact success for n copies of a gate?",
+    "answer": "The required number of levels grows as the ratio of copy count to failure probability raised to the rational rank of the gate’s energy shifts.",
+    "limits": "For a fixed gate and small failure probability the joint operation must work on entangled inputs. The battery may be mixed and consumed, and the flag is energy-degenerate.",
+    "evidence": "https://github.com/GoGoKo699/Heralded-Gate-Battery/blob/baa984af6ab1d32935f8fb5d172dd6f064b642f0/README.md#L3-L16"
+  }
 }

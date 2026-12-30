@@ -8,13 +8,13 @@
   },
   "evidence": {
     "projects/Kerr-Phase-Query-Thresholds.json": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md#L5-L5",
-    "projects/Quantum-Detuning-Coding.json": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L30-L38"
+    "projects/Quantum-Detuning-Coding.json": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L36-L44"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md": [
       "projects/Quantum-Detuning-Coding.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md": [
       "projects/Kerr-Phase-Query-Thresholds.json"
     ]
   }

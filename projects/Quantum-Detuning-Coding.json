@@ -21,21 +21,29 @@
     "encoder/decoder gates",
     "slot redundancy"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md",
+  "release": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/releases/tag/v1.3.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md",
   "aliases": [
     "frequency drift",
     "Kerr nonlinearity"
   ],
+  "scope": {
+    "text": "The polynomial degree and entanglement error are fixed. Coefficients can vary over a joint uncertainty set in labelled slots.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L3-L32"
+  },
+  "result": {
+    "text": "The cost in bits equals the base-two logarithm of the number of distinguishable coefficient vectors at block resolution, up to a bounded term.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L3-L32"
+  },
   "open_question": {
     "text": "For affine Gaussian detuning of scale a n^(−3/2), what is the asymptotic dimension relative to the middle-weight dimension at fidelities above Λ(a)?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L34-L34"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L40-L40"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Kerr-Phase-Query-Thresholds.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L38-L38"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L44-L44"
     }
   ],
   "referenced_by": [
@@ -44,12 +52,12 @@
   "sisters": "sisters/affine-drift-kerr-query-threshold.json",
   "joint_result": {
     "text": "Quantifies the qubit redundancy for an unknown frequency offset and identifies the two occupation constraints used in the optical construction.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L30-L38"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L36-L44"
   },
   "summary": {
-    "question": "When does uncertain oscillator drift add redundancy to lossless qubit transmission?",
-    "answer": "For n slots, frequency offset starts costing redundancy at width n to the power −3/2 and chirp at n to the power −5/2.",
-    "limits": "The phase is a fixed-degree polynomial in slot position and entanglement infidelity is fixed.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/8e83bad12600f380bcbd7383bb3a63732ef4d85f/README.md#L3-L13"
+    "question": "What redundancy does correlated uncertainty in polynomial phase drift require?",
+    "answer": "The cost in bits equals the base-two logarithm of the number of distinguishable coefficient vectors at block resolution, up to a bounded term.",
+    "limits": "The polynomial degree and entanglement error are fixed. Coefficients can vary over a joint uncertainty set in labelled slots.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L3-L32"
   }
 }

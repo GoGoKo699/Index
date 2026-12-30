@@ -21,29 +21,37 @@
     "one loss port",
     "total dephasing strength"
   ],
-  "release": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md",
+  "release": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/releases/tag/v1.5.0",
+  "readme": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/8ebb8a5afc36c757ee1f657cd692bce001acf378/README.md",
   "aliases": [
     "absorbing boundary",
     "long range transport",
     "lossy end",
     "power law"
   ],
+  "scope": {
+    "text": "A clean chain has unit nearest-neighbor coupling and a fixed positive total dephasing strength. A logarithmic gap remains in the site count.",
+    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/8ebb8a5afc36c757ee1f657cd692bce001acf378/README.md#L3-L26"
+  },
+  "result": {
+    "text": "Randomly placing order √N log N dephasing contacts once suffices with high probability for reset time of order N log(N/ε), uniformly in the port filling.",
+    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/8ebb8a5afc36c757ee1f657cd692bce001acf378/README.md#L3-L26"
+  },
   "open_question": {
-    "text": "Can dephasing substantially fewer than half the sites of the clean fermion path retain order N log N reset time at fixed global error?",
-    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L58-L68"
+    "text": "What is the minimum number of dephased sites that retains optimal reset time on a clean path?",
+    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/8ebb8a5afc36c757ee1f657cd692bce001acf378/README.md#L26-L26"
   },
   "references": [
     {
       "kind": "uses_method",
       "project": "projects/Dephased-Spin-Transport.json",
       "text": "Uses the slow spectrum of the critical interval to analyze the decay of a register with one sink.",
-      "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L26-L26"
+      "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/8ebb8a5afc36c757ee1f657cd692bce001acf378/README.md#L32-L32"
     },
     {
       "kind": "cites",
       "project": "projects/Fermionic-Reset-Complexity.json",
-      "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L38-L38"
+      "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/8ebb8a5afc36c757ee1f657cd692bce001acf378/README.md#L44-L44"
     }
   ],
   "referenced_by": [
@@ -53,18 +61,15 @@
   "sisters": "sisters/critical-interval-reset.json",
   "joint_result": {
     "text": "Transfers the mode to fermionic covariance decay and derives a half-diamond vacuum reset cutoff at 2N²/π² with a window of order N²/log N.",
-    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L24-L34"
+    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/8ebb8a5afc36c757ee1f657cd692bce001acf378/README.md#L30-L40"
   },
   "summary": {
-    "question": "Can unobserved dephasing speed up quantum chain reset through one boundary port?",
-    "answer": "Distributed dephasing at a rate inversely proportional to chain length reduces reset to order N log N for N modes. A clean chain can retain information for cubic time.",
-    "limits": "The chain has unit nearest-neighbor coupling, unit endpoint loss and a fixed global accuracy target.",
-    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/26b0c04b3fdc8cc520cd1bc6e496c6075185070b/README.md#L3-L5"
+    "question": "How sparse can phase noise be while retaining fast reset through one boundary port?",
+    "answer": "Randomly placing order √N log N dephasing contacts once suffices with high probability for reset time of order N log(N/ε), uniformly in the port filling.",
+    "limits": "A clean chain has unit nearest-neighbor coupling and a fixed positive total dephasing strength. A logarithmic gap remains in the site count.",
+    "evidence": "https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/8ebb8a5afc36c757ee1f657cd692bce001acf378/README.md#L3-L26"
   },
   "techniques": [
     "methods/absorbing-interval-spectrum.json"
-  ],
-  "map": [
-    "map/physical-realization.json"
   ]
 }
