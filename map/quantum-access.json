@@ -16,6 +16,7 @@
     "projects/Hopf-ansatz.json": "Geometric state-preparation ansatz",
     "projects/Ising-Evolution-Reversal.json": "unknown Ising evolution reversal",
     "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
+    "projects/Moving-Target-Quantum-Search.json": "Identifying the current mark after random redraws",
     "projects/Quantum-Bath-Memory-Gap.json": "Physical memory for a compressed bath model",
     "projects/Quantum-Delayed-Syndrome-Decoder.json": "Streaming quantum flags across delayed syndrome",
     "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",

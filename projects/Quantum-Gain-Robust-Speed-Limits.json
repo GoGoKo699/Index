@@ -19,20 +19,37 @@
     "time"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/blob/dfe153781c6c72a25dd61d81b478a5da2f3c4b1b/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/tree/dfe153781c6c72a25dd61d81b478a5da2f3c4b1b",
+  "readme": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/blob/c71cab758fec1dc574f4c50a1ec7b2365b9dfabc/README.md",
   "aliases": [
     "calibration error",
     "composite pulse"
   ],
   "scope": {
     "text": "For a drift-free qubit with bounded three-axis control, determines the exact minimum gate duration that cancels first-order sensitivity to a constant multiplicative gain error.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/blob/dfe153781c6c72a25dd61d81b478a5da2f3c4b1b/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/blob/c71cab758fec1dc574f4c50a1ec7b2365b9dfabc/README.md#L3-L13"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Frequency-Selective-Gate-Time.json",
+      "text": "The leading logarithmic time coefficient for a gain-corrected resonant flip is the squared minimum robust area divided by 4Δ arcsin ε. The gain constraint applies to the resonant propagator.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/blob/c71cab758fec1dc574f4c50a1ec7b2365b9dfabc/README.md#L48-L52"
+    }
+  ],
+  "referenced_by": [
+    "projects/Frequency-Selective-Gate-Time.json"
+  ],
+  "sisters": "sisters/gain-robust-selectivity.json",
+  "joint_result": {
+    "text": "The shortest transverse pulse for an exact flip with zero gain derivative has area about 8.09349569. A spherical curve encodes the derivative constraint.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/blob/c71cab758fec1dc574f4c50a1ec7b2365b9dfabc/science/robust-selectivity.md#L3-L32"
   },
   "summary": {
     "question": "What is the fastest qubit gate that cancels a constant gain error to first order?",
     "answer": "For principal eigenangle θ and norm bound Ω, the minimum time is √(θ² + 2πθ) divided by Ω.",
     "limits": "The phase-sensitive gate allows full three-axis control without drift. One multiplicative error affects the entire waveform.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/blob/dfe153781c6c72a25dd61d81b478a5da2f3c4b1b/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/blob/c71cab758fec1dc574f4c50a1ec7b2365b9dfabc/README.md#L3-L13"
   },
   "map": [
     "map/physical-realization.json"

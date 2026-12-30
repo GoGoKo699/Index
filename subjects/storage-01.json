@@ -15,6 +15,7 @@
   "projects/Covariant-Erasure-Yield.json": "Covariant recovery after extensive erasure",
   "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
   "projects/Dephasing-Code-Sensing.json": "Estimating dephasing while decoding",
+  "projects/Dicke-Source-Memory.json": "Sequential preparation under charge conservation",
   "projects/Diffusive-Quantum-Storage.json": "How much quantum information survives finite-time unobserved local random swaps on a path without interventions?",
   "projects/Drifting-Quantum-Channel-Certification.json": "Coherent certification of block-drifting reflection faults",
   "projects/Early-Quantum-Readout.json": "Coherent storage for a matching query after public prefix disclosure",
@@ -29,6 +30,5 @@
   "projects/Flag-Equivariant-Phantom-Codes.json": "Growing-distance CSS codes with logical permutations",
   "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
   "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
-  "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
-  "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation"
+  "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement"
 }

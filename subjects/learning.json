@@ -3,31 +3,31 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Four-Interval-Noise-Witness",
+      "last": "Fixed-Alphabet-Quantum-Metrology",
       "file": "subjects/learning-01.json"
     },
     {
-      "first": "Gate-Entanglement-Covariance",
-      "last": "Purity-Limited-Quantum-Readout",
+      "first": "Fixed-Order-Quantum-Switch",
+      "last": "Pauli-Learning-Memory-Thresholds",
       "file": "subjects/learning-02.json"
     },
     {
-      "first": "QBM-Representation-Alignment",
-      "last": "Quantum-Imaging-Calibration",
+      "first": "Photon-Counting-Moment-Threshold",
+      "last": "Quantum-Gibbs-Testing",
       "file": "subjects/learning-03.json"
     },
     {
-      "first": "Quantum-Imaging-Timing",
-      "last": "Quantum-Purity-Noise-Budget",
+      "first": "Quantum-Gyroscope-Backaction",
+      "last": "Quantum-Phase-Noise-Readout",
       "file": "subjects/learning-04.json"
     },
     {
-      "first": "Quantum-Recurrence-Query-Depth",
-      "last": "Symmetry-Audit-Limits",
+      "first": "Quantum-Pilot-Wigner-Readout",
+      "last": "Sequential-Bell-Limits",
       "file": "subjects/learning-05.json"
     },
     {
-      "first": "Symmetry-Verified-Transport",
+      "first": "Single-Time-Ising-Calibration",
       "last": "Werner-Parity-Readout",
       "file": "subjects/learning-06.json"
     }

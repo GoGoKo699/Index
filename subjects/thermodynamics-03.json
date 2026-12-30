@@ -1,5 +1,7 @@
 {
+  "projects/Thermalization-Deadline-Limits.json": "How does a common deterministic deadline change the time needed to thermalize an unknown qubit Hamiltonian across a continuous energy interval?",
   "projects/Universal-Quantum-Work.json": "Universal work extraction from unknown unbounded quantum sources",
+  "projects/Unknown-Axis-Ergotropy.json": "Discharging uncalibrated thermal spins",
   "projects/Upstream-Electron-Preparation.json": "Energy-efficient electronic state preparation",
   "projects/Weak-Drive-Work-Readout.json": "Common leading copy cost for work and paired energy readout"
 }

@@ -8,11 +8,11 @@
     },
     {
       "first": "Quantum-Clock-Thermal-Reset",
-      "last": "Thermalization-Deadline-Limits",
+      "last": "Thermal-Teleportation-Limits",
       "file": "subjects/thermodynamics-02.json"
     },
     {
-      "first": "Universal-Quantum-Work",
+      "first": "Thermalization-Deadline-Limits",
       "last": "Weak-Drive-Work-Readout",
       "file": "subjects/thermodynamics-03.json"
     }

@@ -7,7 +7,9 @@
   ],
   "projects": {
     "projects/Bell-Pair-Wiring-Recovery.json": "Recovering a hidden Bell matching",
+    "projects/Bell-Wiring-Reliability.json": "Identifying a permutation with conditional error",
     "projects/Collective-CHSH-Limit.json": "Collective Bell tests on maximally correlated states",
+    "projects/Fermi-Sea-Phase-Readout.json": "Reading phase across an inaccessible interval",
     "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
     "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
     "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
@@ -26,6 +28,7 @@
     "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
     "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
     "projects/Superresolution-Block-Size.json": "Group size for moving-source discrimination",
+    "projects/Unknown-Axis-Ergotropy.json": "Discharging uncalibrated thermal spins",
     "projects/Werner-Parity-Readout.json": "Werner-sector parity decisions under an explicit coherent carry cap"
   }
 }

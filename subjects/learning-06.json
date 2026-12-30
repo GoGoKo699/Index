@@ -1,4 +1,10 @@
 {
+  "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
+  "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": "Hamiltonian testing under a spectral moment promise",
+  "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
+  "projects/Stabilizer-Purification-Thresholds.json": "What minimum number of noisy copies allows universal fidelity improvement of an unknown pure qubit with stabilizer processing, with and without heralding?",
+  "projects/Superresolution-Block-Size.json": "Group size for moving-source discrimination",
+  "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
   "projects/Symmetry-Verified-Transport.json": "Whether global charge verification restores useful density-wave information once rejected attempts are paid.",
   "projects/Synchronized-Emission-Spectroscopy.json": "Reference-free spectroscopy from common-onset photon contrasts",
   "projects/Syndrome-Only-Loss-Localization.json": "Unflagged loss localization from CSS checks",

@@ -8,22 +8,22 @@
     },
     {
       "first": "Gaussian-Loop-Sampling",
-      "last": "Quantum-Bath-Reliability",
+      "last": "Quantum-Bargmann-Memory",
       "file": "subjects/algorithms-02.json"
     },
     {
-      "first": "Quantum-Bernoulli-Stopping-Cost",
-      "last": "Quantum-Heavy-Tail-Debiasing",
+      "first": "Quantum-Bath-Reliability",
+      "last": "Quantum-Hamming-Weight-Query-Depth",
       "file": "subjects/algorithms-03.json"
     },
     {
-      "first": "Quantum-Hidden-Cycle-Filters",
-      "last": "Quantum-Search-Memory-Laws",
+      "first": "Quantum-Heavy-Tail-Debiasing",
+      "last": "Quantum-Sample-Index-Erasure",
       "file": "subjects/algorithms-04.json"
     },
     {
-      "first": "Quantum-Search-Noise-Clocks",
-      "last": "Twist-Averaged-Quantum-Dynamics",
+      "first": "Quantum-Search-Memory-Laws",
+      "last": "Weak-Ising-Gate-Cost",
       "file": "subjects/algorithms-05.json"
     }
   ]

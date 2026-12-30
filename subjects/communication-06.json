@@ -1,10 +1,17 @@
 {
+  "projects/Single-Particle-Bell-Relay.json": "Relaying coherence through particle-conserving links",
+  "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion",
+  "projects/Spontaneous-Emission-Record-Cost.json": "Coherent affine two-hole decoding and the cost of a detector message",
+  "projects/Stabilizer-Bell-Copy-Cost.json": "Exact distributed stabilizer Bell localization and copy compiler",
+  "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility",
+  "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout",
   "projects/Subset-states.json": "Entanglement of sparse superpositions",
   "projects/SWAP-Measurement-Feedback.json": "Reverse communication for distributed SWAP measurements",
   "projects/Thermal-Teleportation-Limits.json": "When collective thermal entanglement yields fixed one-copy teleportation advantage under different helper access.",
   "projects/Typical-Bell-Activation.json": "Typical-state Bell activation under local measurement noise",
   "projects/Universal-Entanglement-Readout.json": "Universal entanglement certification",
   "projects/Unordered-Quantum-Packets.json": "unordered packet transmission",
+  "projects/Weak-Ising-Gate-Cost.json": "Simulation of disjoint weak remote rotations",
   "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot",
   "projects/Werner-Parity-Readout.json": "Werner-sector parity decisions under an explicit coherent carry cap"
 }

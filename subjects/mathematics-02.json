@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources",
+  "projects/Quantum-Dirty-Bus-Phase-Compilation.json": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return",
   "projects/Quantum-Erasure-Flag-Compression.json": "Quantum flags for exact correlated-erasure recovery",
   "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure",
   "projects/Quantum-Ergotropy-Copy-Cost.json": "Ergotropy testing with banded energy coherence",
@@ -28,7 +30,5 @@
   "projects/Quantum-Work-Activation.json": "Arithmetic and calibration in collective work extraction",
   "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
   "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
-  "projects/Sparse-Weil-Reconstruction.json": "Reconstruction of Weil polynomials",
-  "projects/Spin-Bath-Purity-Threshold.json": "Bath dimension for a rotation-invariant register reset",
-  "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction"
+  "projects/Sparse-Weil-Reconstruction.json": "Reconstruction of Weil polynomials"
 }

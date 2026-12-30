@@ -1,4 +1,6 @@
 {
+  "projects/Thermal-Syndrome-Decoding.json": "Quantum syndrome recovery with a finite Gibbs bath",
+  "projects/Transversal-Phase-Resolution.json": "transversal phase resolution",
   "projects/Transversal-Rotation-Erasure.json": "Heralded erasure recovery under transversal rotations",
   "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses",
   "projects/Universal-Magic-Noise-Cost.json": "Fault-tolerant magic-state distillation",

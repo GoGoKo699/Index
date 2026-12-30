@@ -14,6 +14,7 @@
   "projects/Lindblad-Program-Cost.json": "Program-copy cost of dissipative simulation",
   "projects/Local-Quantum-Complement-Sampling.json": "Complement sampling with retained quantum input",
   "projects/Low-Rank-Quantum-Symmetry.json": "Learning state symmetries",
+  "projects/Moving-Target-Quantum-Search.json": "Identifying the current mark after random redraws",
   "projects/Non-Clifford-Work-Extraction.json": "Reversible majority and T cost of parity-to-work conversion",
   "projects/Objective-Revision-Memory.json": "Summary memory for delayed archive queries",
   "projects/Odd-Cycle-Trotter-Processing.json": "Exact native pulse count for processed second-order simulation",
@@ -29,6 +30,5 @@
   "projects/QBM-Representation-Alignment.json": "Representation alignment in Boltzmann models",
   "projects/Quantum-Adaptivity-Frontier.json": "How do receiver dimension and simulation precision jointly bound the communication saved by message-adaptive quantum measurement?",
   "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
-  "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
-  "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets"
+  "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps"
 }

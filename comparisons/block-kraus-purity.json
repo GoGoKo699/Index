@@ -1,6 +1,6 @@
 {
-  "question": "What changes when coherent blocks are used to test a channel instead of reconstructing it?",
-  "common_model": "A repeatable channel can be queried in parallel blocks. Only classical records pass between blocks.",
+  "question": "Which channel tasks benefit from keeping quantum information between calls?",
+  "common_model": "A fixed unknown channel is queried repeatedly. The task specifies the allowed calls within one experiment and the records retained between experiments.",
   "cases": [
     {
       "project": "projects/Quantum-Kraus-Rank-Testing.json",
@@ -12,8 +12,20 @@
       "project": "projects/Coherent-Block-Process-Tomography.json",
       "setting": "Reconstruct an a-to-b dimensional channel to small diamond error ε with blocks of size k at most b².",
       "finding": "The optimum has order (ab)³/(√k ε²) calls.",
-      "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L3-L14"
+      "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/README.md#L3-L14"
+    },
+    {
+      "project": "projects/Quantum-Echo-Memory-Cost.json",
+      "setting": "Distinguish two fixed balanced root spectra with exactly two calls to one hidden unitary. Charge the dimension kept coherently between them.",
+      "finding": "For d a power of two at least four, the required dimension at success two thirds lies between d/2 − 5 and d/2.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L76-L84"
+    },
+    {
+      "project": "projects/Quantum-Recurrence-Query-Depth.json",
+      "setting": "Estimate a two-call return with fresh single-call experiments and classical feedback.",
+      "finding": "At additive error 0.1 with confidence two thirds, o(d) calls suffice. The best sublinear rate is open.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md#L85-L89"
     }
   ],
-  "boundary": "A bound for the decision problem does not estimate the rank or give the optimal decision exponent."
+  "boundary": "Reconstruction, a rank decision, a two-call spectral test and scalar estimation use different promises and success criteria. The two-call memory bound leaves open what can be done with more calls and less memory."
 }

@@ -1,0 +1,42 @@
+{
+  "id": "Dicke-Source-Memory",
+  "title": "The memory cost of emitting a Dicke state",
+  "repository": "https://github.com/GoGoKo699/Dicke-Source-Memory",
+  "subjects": [
+    "control",
+    "dynamics",
+    "storage"
+  ],
+  "focus": "Sequential preparation under charge conservation",
+  "methods": [
+    "suffix counting"
+  ],
+  "platforms": [
+    "sequential qubit emitter"
+  ],
+  "resources": [
+    "coherent memory levels"
+  ],
+  "release": "https://github.com/GoGoKo699/Dicke-Source-Memory/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Dicke-Source-Memory/blob/b9d06ec7f104fb663a4cb1442e8614b533cf4b63/README.md",
+  "aliases": [
+    "conserving quantum emitter"
+  ],
+  "scope": {
+    "text": "Even n, unconditional fidelity and no access to emitted qubits. The conserving model lacks an uncounted coherent charge reservoir.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Source-Memory/blob/b9d06ec7f104fb663a4cb1442e8614b533cf4b63/README.md#L3-L9"
+  },
+  "result": {
+    "text": "For D=o(√n) memory levels, optimal squared fidelity drops from Θ(D/√n) to exp(−Θ(n/D²)) under conservation. The conserving optimum equals the fraction of balanced walks confined to a centered path with 2D vertices.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Source-Memory/blob/b9d06ec7f104fb663a4cb1442e8614b533cf4b63/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "How does charge conservation affect sequential preparation of balanced Dicke states?",
+    "answer": "For D=o(√n) memory levels, optimal squared fidelity drops from Θ(D/√n) to exp(−Θ(n/D²)) under conservation. The conserving optimum equals the fraction of balanced walks confined to a centered path with 2D vertices.",
+    "limits": "Even n, unconditional fidelity and no access to emitted qubits. The conserving model lacks an uncounted coherent charge reservoir.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Source-Memory/blob/b9d06ec7f104fb663a4cb1442e8614b533cf4b63/README.md#L3-L9"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

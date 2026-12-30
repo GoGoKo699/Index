@@ -1,0 +1,58 @@
+{
+  "id": "Fermi-Sea-Phase-Readout",
+  "title": "Reading a phase across a gap in a Fermi sea",
+  "repository": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout",
+  "subjects": [
+    "sensing",
+    "dynamics"
+  ],
+  "focus": "Reading phase across an inaccessible interval",
+  "methods": [
+    "singular-mode interferometry"
+  ],
+  "platforms": [
+    "fermionic lattice"
+  ],
+  "resources": [
+    "cross-window beam splitters"
+  ],
+  "release": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/tree/d7a5cb7ceb328119f28674edad441ba4c1647622",
+  "readme": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/641b581499130f82fedb640df1f8be786087f323/README.md",
+  "aliases": [
+    "fermion interferometry"
+  ],
+  "scope": {
+    "text": "Local estimation on the infinite ground state as L/R grows. Internal passive rotations are free, with terminal occupation counting and no intermediate readout.",
+    "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/641b581499130f82fedb640df1f8be786087f323/README.md#L3-L15"
+  },
+  "result": {
+    "text": "Quantum Fisher information is (2/π²) ln(L/R)+O(1). Interfering selected singular modes achieves any fixed fraction in (0,1) with an optimal order of ln(L/R) cross-window splitters.",
+    "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/641b581499130f82fedb640df1f8be786087f323/README.md#L3-L15"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Fermionic-Correlation-Readout.json",
+      "text": "Two separated Gaussian receivers with a common pairing phase recover a positive fraction of the logarithmic phase information. Each uses only local gates and a terminal occupation measurement.",
+      "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/641b581499130f82fedb640df1f8be786087f323/README.md#L23-L27"
+    }
+  ],
+  "referenced_by": [
+    "projects/Fermionic-Correlation-Readout.json"
+  ],
+  "sisters": "sisters/fermionic-magic-terminal-fidelity.json",
+  "joint_result": {
+    "text": "Selecting opposite sublattices of two separated windows factors the mixed Gaussian state into mode pairs with measurable phase information.",
+    "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/641b581499130f82fedb640df1f8be786087f323/science/local-pairing.md#L3-L23"
+  },
+  "summary": {
+    "question": "How many coherent links reveal a phase between separated windows of a half-filled Fermi sea?",
+    "answer": "Quantum Fisher information is (2/π²) ln(L/R)+O(1). Interfering selected singular modes achieves any fixed fraction in (0,1) with an optimal order of ln(L/R) cross-window splitters.",
+    "limits": "Local estimation on the infinite ground state as L/R grows. Internal passive rotations are free, with terminal occupation counting and no intermediate readout.",
+    "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/641b581499130f82fedb640df1f8be786087f323/README.md#L3-L15"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

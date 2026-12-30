@@ -74,7 +74,7 @@
     "map/reversible-access.json": "Reversal and replay as inference resources"
   },
   "comparisons": {
-    "comparisons/block-kraus-purity.json": "What changes when coherent blocks are used to test a channel instead of reconstructing it?",
+    "comparisons/block-kraus-purity.json": "Which channel tasks benefit from keeping quantum information between calls?",
     "comparisons/causal-spectrum-memory.json": "How does the coherent memory requirement change between estimation, sampling and rare signal detection?",
     "comparisons/common-path-pair-budget.json": "When does a limit on group size leave a gap in optical discrimination?",
     "comparisons/dark-memory-loss-crossover.json": "If collective emission vanishes on the code, what can still limit dark memory?",

@@ -1,4 +1,9 @@
 {
+  "projects/Quantum-Control-Coherence.json": "Coherence resources for conserving gates",
+  "projects/Quantum-Cooling-Geometry.json": "Register reset with distributed cooling contacts",
+  "projects/Quantum-Cooling-Strip-Width.json": "Thermal bath width for accurate cooling",
+  "projects/Quantum-Current-Speed-Limit.json": "Sustained current across a single bond",
+  "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
   "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation",
   "projects/Quantum-Dirty-Bus-Phase-Compilation.json": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return",
   "projects/Quantum-Distributed-Addressed-Phases.json": "Coherent tree compilation sharing addressed and collective table phases",
@@ -25,10 +30,5 @@
   "projects/Quantum-Local-Syndrome-Compression.json": "Local syndrome extraction and sparse-report compression",
   "projects/Quantum-Logical-Y-Readout.json": "Terminal logical Y computation with a fixed-fold report-noise threshold",
   "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
-  "projects/Quantum-Magic-Burst-Routing.json": "Source-aware magic-state factory routing",
-  "projects/Quantum-Measurement-Lifting.json": "Coherent measurement instruments from destructive detector calls",
-  "projects/Quantum-Memory-Circuit-Cutting.json": "Memory-limited circuit reconstruction",
-  "projects/Quantum-Mixing-Depth.json": "Controlled noisy mixing",
-  "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return",
-  "projects/Quantum-Order-Distillation.json": "Channel recovery through coherent order"
+  "projects/Quantum-Magic-Burst-Routing.json": "Source-aware magic-state factory routing"
 }

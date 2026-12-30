@@ -3,16 +3,16 @@
   "pages": [
     {
       "first": "Algebraic-Loop-Certificates",
-      "last": "Quantum-Dirty-Bus-Phase-Compilation",
+      "last": "Quantum-Channel-Classical-Cost",
       "file": "subjects/mathematics-01.json"
     },
     {
-      "first": "Quantum-Erasure-Flag-Compression",
-      "last": "Stabilizer-Generator-Copy-Threshold",
+      "first": "Quantum-Common-Mode-Magic-Distillation",
+      "last": "Sparse-Weil-Reconstruction",
       "file": "subjects/mathematics-02.json"
     },
     {
-      "first": "Subset-states",
+      "first": "Spin-Bath-Purity-Threshold",
       "last": "Transversal-Rotation-Erasure",
       "file": "subjects/mathematics-03.json"
     }

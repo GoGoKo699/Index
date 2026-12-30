@@ -1,0 +1,21 @@
+{
+  "topic": "Repeated CHSH scores on dephased pairs",
+  "shared": "Independent uniform CHSH inputs arrive in each round. The two laboratories retain local memory and cannot communicate. Scores count the positive excess of each unconditional CHSH value over two.",
+  "boundary": "The bound for many pairs covers common binary relabellings and separate logical stages. Simultaneous recycling of several retained quantum registers remains open.",
+  "members": {
+    "projects/Bell-Advantage-Budget.json": "One dephased Bell pair at visibility one half has total excess at most √5 − 2 over any number of rounds, including adaptive biased instruments.",
+    "projects/Collective-CHSH-Limit.json": "An entropy deficit bounds the sum after a common invertible binary relabelling if each logical stage ends before the next begins."
+  },
+  "evidence": {
+    "projects/Bell-Advantage-Budget.json": "https://github.com/GoGoKo699/Bell-Advantage-Budget/blob/0ffbc242d60f1c662d07471e5877c9f7ee45c75a/science/sequential-budget.md#L3-L27",
+    "projects/Collective-CHSH-Limit.json": "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/0d8973443d9bd2cf93387ed9677ffd79ccc3c049/science/sequential-budget.md#L13-L17"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Bell-Advantage-Budget/blob/0ffbc242d60f1c662d07471e5877c9f7ee45c75a/README.md": [
+      "projects/Collective-CHSH-Limit.json"
+    ],
+    "https://github.com/GoGoKo699/Collective-CHSH-Limit/blob/0d8973443d9bd2cf93387ed9677ffd79ccc3c049/README.md": [
+      "projects/Bell-Advantage-Budget.json"
+    ]
+  }
+}

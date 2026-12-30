@@ -16,6 +16,7 @@
   "projects/Boundary-Return-Resolution.json": "Resolution time for boundary return",
   "projects/Catalytic-Work-Depth.json": "Exact depth and returned-memory tradeoff in catalytic work extraction",
   "projects/Causal-Threshold-Backaction.json": "Causal measurement backaction",
+  "projects/Chern-Number-from-Snapshots.json": "Topology from a single measurement basis",
   "projects/Chiral-Index-Under-Noise.json": "Local chiral-index reconstruction from noisy transfer measurements",
   "projects/Classical-Cost-of-Quantum-Clicks.json": "Entropy production for simulating an inefficient photon counter",
   "projects/Coarse-Dephasing-Quantum-Search.json": "Optimal quantum search under bank-selective and renewal-clock dephasing",
@@ -29,6 +30,5 @@
   "projects/Current-Induced-Bound-Entanglement.json": "Currents and bound-entanglement decay",
   "projects/Cyclic-Order-Capacity-Limits.json": "Can high-quality heralded transmission through superposed cyclic orders imply unassisted capacity of the complete depolarizing device?",
   "projects/Dephased-Spin-Transport.json": "Transport under dephasing",
-  "projects/Dephasing-Control-Geometry.json": "Optimal population transfer under dephasing",
-  "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter"
+  "projects/Dephasing-Control-Geometry.json": "Optimal population transfer under dephasing"
 }

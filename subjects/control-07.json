@@ -1,4 +1,9 @@
 {
+  "projects/Quantum-Star-GHZ-Heralding.json": "GHZ heralding with limited broadcast or correlated dephasing",
+  "projects/Quantum-Switch-Path-Records.json": "path records in coherent order",
+  "projects/Quantum-Syndrome-Covering-Radius.json": "Sharp logical error from the geometry of partial syndrome measurements",
+  "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
+  "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
   "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
   "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
   "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry",
@@ -14,6 +19,7 @@
   "projects/Rydberg-GHZ-Loss-Limit.json": "Excitation price of GHZ preparation",
   "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
   "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
+  "projects/Sparse-Fermion-Cooling.json": "Emptying a chain with fixed losses",
   "projects/Spectator-Leakage-Phase-Threshold.json": "Coherent spectator leakage and phase",
   "projects/Spin-Bath-Purity-Threshold.json": "Bath dimension for a rotation-invariant register reset",
   "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget",
@@ -24,11 +30,5 @@
   "projects/Syndrome-Readout-Self-Calibration.json": "Self-calibrate both directional face-detector assignment rates from ordinary single-round 3D stabilizer toric-code syndrome records.",
   "projects/Syndrome-Reversibility-Distance.json": "Logical disclosure from syndrome readout",
   "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
-  "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation",
-  "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
-  "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy",
-  "projects/Thermalization-Deadline-Limits.json": "How does a common deterministic deadline change the time needed to thermalize an unknown qubit Hamiltonian across a continuous energy interval?",
-  "projects/Transversal-Phase-Resolution.json": "transversal phase resolution",
-  "projects/Transversal-Rotation-Erasure.json": "Heralded erasure recovery under transversal rotations",
-  "projects/Twist-Averaged-Quantum-Dynamics.json": "Use a small ring with a tunable seam and fixed periodic input to estimate one-site infinite-chain dynamics with controlled finite-size and circuit-step errors."
+  "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation"
 }

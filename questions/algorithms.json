@@ -9,7 +9,7 @@
   },
   "projects/Coherent-Block-Process-Tomography.json": {
     "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
-    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L38-L40"
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/README.md#L38-L40"
   },
   "projects/Early-Quantum-Readout.json": {
     "text": "For two copies with four addresses per bank and one leading bit disclosed, how many coherent levels are necessary and sufficient at joint total variation 0.06 for XOR and field-affine queries?",
@@ -46,6 +46,10 @@
   "projects/Kerr-Phase-Query-Thresholds.json": {
     "text": "With three identical calls, a fixed absolutely continuous target-phase prior and independent linear phase uniform on a known-center interval, what is the optimal estimation rate as the interval shrinks?",
     "evidence": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md#L80-L80"
+  },
+  "projects/Moving-Target-Quantum-Search.json": {
+    "text": "What is the optimal success coefficient with a measured bank and an independently moving mark?",
+    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/bf347b7c92a728721324e22b9d3b8bdde0831201/README.md#L19-L23"
   },
   "projects/Particle-Number-Error-Cancellation.json": {
     "text": "What are the optimal real-mask and local-phase costs for exact dephasing cancellation at general finite width on a fixed particle-number sector?",
@@ -141,7 +145,7 @@
   },
   "projects/Quantum-Recurrence-Query-Depth.json": {
     "text": "In dimension eight, do three retained coherent levels suffice to distinguish the two recurrence promises with two forward calls and worst-case success at least two thirds?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/71470da27ea6055d912417f619f98569275c4f78/README.md#L32-L47"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md#L32-L47"
   },
   "projects/Quantum-Reference-Coupon-Collection.json": {
     "text": "For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?",

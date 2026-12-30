@@ -1,0 +1,58 @@
+{
+  "id": "Bell-Wiring-Reliability",
+  "title": "Certifying the wiring of shuffled Bell pairs",
+  "repository": "https://github.com/GoGoKo699/Bell-Wiring-Reliability",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "Identifying a permutation with conditional error",
+  "methods": [
+    "spectral filtering"
+  ],
+  "platforms": [
+    "Bell pair banks"
+  ],
+  "resources": [
+    "local dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/tree/020cdb0b3815a69b1066b22d18801f62bfc04544",
+  "readme": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/blob/548f97fd02a8848a50d04e6ae7d92a5612e27b53/README.md",
+  "aliases": [
+    "permutation with abstention"
+  ],
+  "scope": {
+    "text": "One fixed source of ideal Bell pairs, known basis, uniform permutation and fixed acceptance strictly between zero and one. No communication-length or gate-efficiency guarantee.",
+    "evidence": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/blob/548f97fd02a8848a50d04e6ae7d92a5612e27b53/README.md#L3-L15"
+  },
+  "result": {
+    "text": "For conditional error at most 1/n, the leading dimension is n√ln n / ln(1/a). Requiring zero error raises it to n² / (2 ln(1/a)). One classical message achieves both leading costs.",
+    "evidence": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/blob/548f97fd02a8848a50d04e6ae7d92a5612e27b53/README.md#L3-L15"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Hidden-Source-Pairing.json",
+      "text": "With fixed unknown port rotations and zero tolerance for wrong wirings, optimal acceptance is the probability of no repeated spin and multiplicity label. For two pairs and two shots it is 3/8.",
+      "evidence": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/blob/548f97fd02a8848a50d04e6ae7d92a5612e27b53/README.md#L25-L29"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Hidden-Source-Pairing.json"
+  ],
+  "sisters": "sisters/fixed-frame-bell-wiring.json",
+  "joint_result": {
+    "text": "Obtains a product of minimum Gram eigenvalues at fixed spin counts. Matching labels attains it, with acceptance 3/8 for two pairs in two shots.",
+    "evidence": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/blob/548f97fd02a8848a50d04e6ae7d92a5612e27b53/science/fixed-frame-wiring.md#L5-L17"
+  },
+  "summary": {
+    "question": "How large must each Bell pair be for reliable full wiring recovery at fixed acceptance a?",
+    "answer": "For conditional error at most 1/n, the leading dimension is n√ln n / ln(1/a). Requiring zero error raises it to n² / (2 ln(1/a)). One classical message achieves both leading costs.",
+    "limits": "One fixed source of ideal Bell pairs, known basis, uniform permutation and fixed acceptance strictly between zero and one. No communication-length or gate-efficiency guarantee.",
+    "evidence": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/blob/548f97fd02a8848a50d04e6ae7d92a5612e27b53/README.md#L3-L15"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

@@ -38,7 +38,7 @@
   "referenced_by": [
     "projects/Quantum-Recurrence-Query-Depth.json"
   ],
-  "sisters": "sisters/forward-recurrence-memory.json",
+  "sisters": "sisters/block-kraus-purity.json",
   "joint_result": {
     "text": "Supplies the charged memory cut and block compression method transferred from echo detection to forward recurrence.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L76-L84"
@@ -51,5 +51,8 @@
   },
   "map": [
     "map/causal-cuts.json"
+  ],
+  "comparisons": [
+    "comparisons/block-kraus-purity.json"
   ]
 }

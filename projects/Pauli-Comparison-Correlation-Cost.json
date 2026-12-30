@@ -1,0 +1,42 @@
+{
+  "id": "Pauli-Comparison-Correlation-Cost",
+  "title": "The cost of comparing hidden Pauli axes",
+  "repository": "https://github.com/GoGoKo699/Pauli-Comparison-Correlation-Cost",
+  "subjects": [
+    "communication",
+    "learning",
+    "mathematics"
+  ],
+  "focus": "Distributed axis comparisons with correlated real sources",
+  "methods": [
+    "graph contraction"
+  ],
+  "platforms": [
+    "real quantum networks"
+  ],
+  "resources": [
+    "total correlation"
+  ],
+  "release": "https://github.com/GoGoKo699/Pauli-Comparison-Correlation-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Pauli-Comparison-Correlation-Cost/blob/6505aaf8effe27aa9c9b858b5bb52f1bdd487e23/README.md",
+  "aliases": [
+    "real quantum networks"
+  ],
+  "scope": {
+    "text": "Local marginal hiding only. The receiver sees two signals and shares no resource with the sources.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Comparison-Correlation-Cost/blob/6505aaf8effe27aa9c9b858b5bb52f1bdd487e23/README.md#L3-L18"
+  },
+  "result": {
+    "text": "On a three-colorable graph the correlation cost scales as the fewest edges contracted to make it bipartite, from zero error to any fixed per-edge error below 1/18.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Comparison-Correlation-Cost/blob/6505aaf8effe27aa9c9b858b5bb52f1bdd487e23/README.md#L3-L18"
+  },
+  "summary": {
+    "question": "How much initial correlation must real quantum sources share to compare hidden Pauli signs on a graph?",
+    "answer": "On a three-colorable graph the correlation cost scales as the fewest edges contracted to make it bipartite, from zero error to any fixed per-edge error below 1/18.",
+    "limits": "Local marginal hiding only. The receiver sees two signals and shares no resource with the sources.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Comparison-Correlation-Cost/blob/6505aaf8effe27aa9c9b858b5bb52f1bdd487e23/README.md#L3-L18"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

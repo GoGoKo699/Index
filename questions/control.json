@@ -173,7 +173,7 @@
   },
   "projects/Quantum-Phase-Gate-Erasure.json": {
     "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/730a023e0a19501a1ed1fdee2565b53804021aad/README.md#L117-L117"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure/blob/c909aea3868f0cc48c4c42e07502532be3d7ba21/README.md#L117-L117"
   },
   "projects/Quantum-Phase-Reference-Routing.json": {
     "text": "For two distinct same-color terminals on random simple four-regular bipartite graphs, does the optimal Bell extraction probability stay bounded away from zero?",
@@ -189,7 +189,7 @@
   },
   "projects/Quantum-Single-Sink-Reset.json": {
     "text": "What are the exact order-N time offsets for fixed-error reset through one lossy endpoint when the coupling cap is at or below one quarter of the loss rate?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/a576ada524c963139a4f38b42d6498bc62098954/README.md#L11-L27"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Single-Sink-Reset/blob/623677b5a4f143730bb3ebcb2de024bc4ad25765/README.md#L11-L27"
   },
   "projects/Quantum-Thermometry-Feedback.json": {
     "text": "For a fixed number of Gibbs preparation batches and a pathwise budget of thermalized qubits, what are the optimal leading constants in worst-case squared log-temperature risk?",

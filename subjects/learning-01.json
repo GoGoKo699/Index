@@ -1,9 +1,12 @@
 {
   "projects/Ancilla-Free-Damping-Localization.json": "Locating a damping fault with fractional protected memory",
   "projects/Anytime-Quantum-Estimation.json": "Anytime coherent phase and amplitude estimation",
+  "projects/Bell-Advantage-Budget.json": "Cumulative nonlocality with fresh inputs",
   "projects/Bell-Pair-Wiring-Recovery.json": "Recovering a hidden Bell matching",
+  "projects/Bell-Wiring-Reliability.json": "Identifying a permutation with conditional error",
   "projects/Boundary-Population-Hamiltonian-Learning.json": "Endpoint-only reconstruction of a chain Hamiltonian",
   "projects/Bounded-Unbiased-Amplitude-Estimation.json": "Bounded unbiased amplitude estimation",
+  "projects/Chern-Number-from-Snapshots.json": "Topology from a single measurement basis",
   "projects/Chiral-Index-Under-Noise.json": "Local chiral-index reconstruction from noisy transfer measurements",
   "projects/Classical-Cost-of-Quantum-Clicks.json": "Entropy production for simulating an inefficient photon counter",
   "projects/Clifford-Calibration-Shot-Cost.json": "Cost of predicting noisy circuit outputs",
@@ -27,8 +30,5 @@
   "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
   "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
   "projects/Finite-Clock-Coherence-Testing.json": "Clock alignment, span and mean energy in coherence testing",
-  "projects/Fixed-Alphabet-Quantum-Metrology.json": "Global phase risk at fixed detector rank across repetition budgets",
-  "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning",
-  "projects/Forward-Only-Quantum-Discrimination.json": "Forward-only oracle discrimination",
-  "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories"
+  "projects/Fixed-Alphabet-Quantum-Metrology.json": "Global phase risk at fixed detector rank across repetition budgets"
 }

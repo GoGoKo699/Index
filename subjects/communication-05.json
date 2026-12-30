@@ -1,4 +1,10 @@
 {
+  "projects/Quantum-Phase-Drift-Capacity.json": "Capacity limits and weak-signal diagnostics for matched phase laws",
+  "projects/Quantum-Phase-Reference-Lifetime.json": "Charge span and tolerated errors in repeated phase readout",
+  "projects/Quantum-Phase-Reference-Routing.json": "Routing without a shared node phase",
+  "projects/Quantum-Polarization-Loss-Coding.json": "Orientation-independent coding under polarization-selective loss",
+  "projects/Quantum-Repeater-Cut-Law.json": "Heralded entanglement and conditional fidelity with a helper",
+  "projects/Quantum-Repeater-Memory-Limits.json": "How much can arbitrary causal scheduling, noisy buffering and collective endpoint distillation improve the rate of an unencoded Bell-swap repeater chain?",
   "projects/Quantum-Repeater-Purification.json": "Finite-chain purification with phase errors",
   "projects/Quantum-Routing-Bandwidth.json": "Quantum bus bandwidth",
   "projects/Quantum-Singleton-Metadata-Cost.json": "Metadata at the quantum Singleton bound",
@@ -24,11 +30,5 @@
   "projects/Sequential-Bell-Memory.json": "Nonlocality shared by successive observers",
   "projects/Shamir-Network-Leakage.json": "Shamir Network Leakage",
   "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance",
-  "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
-  "projects/Single-Particle-Bell-Relay.json": "Relaying coherence through particle-conserving links",
-  "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion",
-  "projects/Spontaneous-Emission-Record-Cost.json": "Coherent affine two-hole decoding and the cost of a detector message",
-  "projects/Stabilizer-Bell-Copy-Cost.json": "Exact distributed stabilizer Bell localization and copy compiler",
-  "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility",
-  "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout"
+  "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss"
 }

@@ -13,6 +13,7 @@
     "projects/Late-Choice-Phase-Gates.json": "phase gate programming",
     "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory",
     "projects/Measurement-Free-Memory-Cost.json": "Coherent error correction with noisy workspace",
+    "projects/One-Qubit-Phase-Program.json": "Delayed exact retrieval of one phase operation",
     "projects/Pauli-Learning-Memory-Thresholds.json": "Memory thresholds for Pauli-channel learning",
     "projects/Quantum-Conjugation-Hierarchy.json": "Query and storage costs for delayed direct and conjugate outputs",
     "projects/Quantum-Detector-Memory.json": "Simultaneous detector calibration with delayed settings and bounded memory",

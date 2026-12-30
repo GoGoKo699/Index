@@ -10,7 +10,9 @@
   "projects": {
     "projects/Approximate-Degradability-Separation.json": "Stability of channel simulation",
     "projects/Boundary-Return-Resolution.json": "Resolution time for boundary return",
+    "projects/Chern-Number-from-Snapshots.json": "Topology from a single measurement basis",
     "projects/Clifford-Calibration-Shot-Cost.json": "Cost of predicting noisy circuit outputs",
+    "projects/Dicke-Counting-Entanglement.json": "Entanglement after a partial photon record",
     "projects/Dicke-Rotation-Detection.json": "Repetition cost for lossy Dicke probes",
     "projects/Discrete-Phase-Loss-Capacity.json": "Assisted and unassisted capacities under cyclic phase noise and loss",
     "projects/Entanglement-Depth-Under-Erasure.json": "Certifying entanglement depth with missing outcomes",
@@ -20,6 +22,7 @@
     "projects/Locally-Thermal-Orthogonality.json": "orthogonality under local thermal constraints",
     "projects/Lossy-Oscillator-Readout.json": "Detector settings after bosonic attenuation",
     "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
+    "projects/Photon-Counting-Moment-Threshold.json": "First moment order witnessing nonclassical light",
     "projects/Photon-Indistinguishability-Certification.json": "Testing photonic symmetry and certifying an untouched remainder",
     "projects/Photon-Mismatch-Under-Loss.json": "Photon distinguishability",
     "projects/Quantum-Fluorescence-Markov-Cost.json": "Classical memory needed to reproduce photon arrival times",

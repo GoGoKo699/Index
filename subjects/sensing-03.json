@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness",
+  "projects/Quantum-First-Detection-Cadence.json": "Detector footprint and time-resolved first detection on an anisotropic torus",
   "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks",
   "projects/Quantum-Frame-Blind-Differential-Sensing.json": "Differential sensing under a shared unknown receiver rotation",
   "projects/Quantum-Gyroscope-Backaction.json": "Conserving directional readout with quartic reference backaction",
@@ -28,7 +30,5 @@
   "projects/Quantum-Thermometer-Dynamic-Range.json": "thermometer dynamic range",
   "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry",
   "projects/Quantum-Thermometry-Locality.json": "Temperature precision from a finite contact along an XX chain",
-  "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
-  "projects/Quantum-Trajectory-Reference-Threshold.json": "Unambiguous unknown-angle location sensing with paid bypass reference",
-  "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames"
+  "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision."
 }

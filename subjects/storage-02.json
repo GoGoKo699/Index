@@ -1,4 +1,5 @@
 {
+  "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
   "projects/GKP-Heralding-Photon-Cost.json": "heralding a square grid state",
   "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
   "projects/Hamiltonian-Quantum-Memory.json": "Which controlled bath degrees of freedom must remain coherent in a physical emulator under arbitrary interventions?",
@@ -21,6 +22,7 @@
   "projects/Multimode-Dark-Memory.json": "Radiative-rank redundancy and paid encoding for passive vacuum dark memories",
   "projects/Noisy-Environment-Feedback.json": "Coherent and classical reporting of environmental errors",
   "projects/Nonclassical-Quantum-Access.json": "Heralded recovery after correlated erasure",
+  "projects/One-Qubit-Phase-Program.json": "Delayed exact retrieval of one phase operation",
   "projects/Partial-Shuffle-Entanglement.json": "Entanglement distribution with hidden routing",
   "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number",
   "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
@@ -28,7 +30,5 @@
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
   "projects/Quantum-Bath-Memory-Gap.json": "Physical memory for a compressed bath model",
   "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
-  "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates",
-  "projects/Quantum-Burst-Erasure-Exponents.json": "Geometry-dependent modular codes for correlated spatial erasures",
-  "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals"
+  "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates"
 }

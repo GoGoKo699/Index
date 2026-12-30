@@ -1,0 +1,42 @@
+{
+  "id": "Directed-Quantum-Transfer-Front",
+  "title": "How fast can a passive one-way chain transfer a quantum state?",
+  "repository": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front",
+  "subjects": [
+    "dynamics",
+    "communication",
+    "control"
+  ],
+  "focus": "A timed transfer front in a passive chain",
+  "methods": [
+    "traveling pulse shaping"
+  ],
+  "platforms": [
+    "directed oscillator chain"
+  ],
+  "resources": [
+    "decay-rate cap"
+  ],
+  "release": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/caa0a3221859ef156c511d8b31b69c2d84883ca9/README.md",
+  "aliases": [
+    "one-way state transfer"
+  ],
+  "scope": {
+    "text": "Strict nearest-neighbor directionality, programmed controls and vacuum baths. No gain, extra relay modes or feedback. Unit transfer is asymptotic.",
+    "evidence": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/caa0a3221859ef156c511d8b31b69c2d84883ca9/README.md#L3-L17"
+  },
+  "result": {
+    "text": "With n links and unit amplitude-decay cap, optimal transfer at time n+x√n converges to exp(−min(x,0)²). Matched exchange and loss ports approach perfect transfer at x=0, above the 4/e² static ceiling.",
+    "evidence": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/caa0a3221859ef156c511d8b31b69c2d84883ca9/README.md#L3-L17"
+  },
+  "summary": {
+    "question": "How quickly can timed passive couplings transfer an excitation along a directed chain?",
+    "answer": "With n links and unit amplitude-decay cap, optimal transfer at time n+x√n converges to exp(−min(x,0)²). Matched exchange and loss ports approach perfect transfer at x=0, above the 4/e² static ceiling.",
+    "limits": "Strict nearest-neighbor directionality, programmed controls and vacuum baths. No gain, extra relay modes or feedback. Unit transfer is asymptotic.",
+    "evidence": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/caa0a3221859ef156c511d8b31b69c2d84883ca9/README.md#L3-L17"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

@@ -5,6 +5,7 @@
   "projects": {
     "projects/Anonymous-Bell-Distillation.json": "Anonymous noisy Bell pairs",
     "projects/Charge-Conserving-Communication.json": "Entanglement transfer with fixed excitations and a finite number of crossings",
+    "projects/Dicke-Source-Memory.json": "Sequential preparation under charge conservation",
     "projects/Entanglement-Matching-Metadata.json": "Matching advice for repeated pure links and fresh noisy Bell pairs",
     "projects/Locally-Thermal-Memory.json": "Information hidden from local tests",
     "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",

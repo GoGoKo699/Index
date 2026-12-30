@@ -1,5 +1,10 @@
 {
+  "projects/Noisy-Readout-Depth.json": "Metrological readout with noise after each layer",
+  "projects/Non-Clifford-Work-Extraction.json": "Reversible majority and T cost of parity-to-work conversion",
+  "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
+  "projects/NOON-Threshold-Readout.json": "Passive threshold-detector NOON sign sensitivity and cycle-score comparison",
   "projects/Odd-Cycle-Trotter-Processing.json": "Exact native pulse count for processed second-order simulation",
+  "projects/One-Qubit-Phase-Program.json": "Delayed exact retrieval of one phase operation",
   "projects/Optical-Bell-Measurement-Error.json": "Minimum error for a passive optical Bell analyzer",
   "projects/Oscillator-Gate-Robustness-Cost.json": "Robust oscillator-mediated entangling gates",
   "projects/Parallel-Rydberg-Phase-Crosstalk.json": "Joint phase from simultaneous Rydberg gates",
@@ -25,10 +30,5 @@
   "projects/Quantum-Coherent-Collisions.json": "Copy-based nonlinear state transformation",
   "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process",
   "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources",
-  "projects/Quantum-Conjugation-Hierarchy.json": "Query and storage costs for delayed direct and conjugate outputs",
-  "projects/Quantum-Control-Coherence.json": "Coherence resources for conserving gates",
-  "projects/Quantum-Cooling-Geometry.json": "Register reset with distributed cooling contacts",
-  "projects/Quantum-Cooling-Strip-Width.json": "Thermal bath width for accurate cooling",
-  "projects/Quantum-Current-Speed-Limit.json": "Sustained current across a single bond",
-  "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?"
+  "projects/Quantum-Conjugation-Hierarchy.json": "Query and storage costs for delayed direct and conjugate outputs"
 }

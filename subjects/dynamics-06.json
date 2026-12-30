@@ -1,4 +1,12 @@
 {
+  "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
+  "projects/Rydberg-GHZ-Loss-Limit.json": "Excitation price of GHZ preparation",
+  "projects/Sequential-Bell-Memory.json": "Nonlocality shared by successive observers",
+  "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
+  "projects/Sparse-Fermion-Cooling.json": "Emptying a chain with fixed losses",
+  "projects/Spectator-Leakage-Phase-Threshold.json": "Coherent spectator leakage and phase",
+  "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion",
+  "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget",
   "projects/Squeezing-Simulation-Cutoffs.json": "Finite Fock cutoffs for squeezing",
   "projects/Sublattice-Disorder-Quantum-Walks.json": "Whether prescribed hidden-graph quantum traversal survives microscopic symmetry-breaking onsite disorder.",
   "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
