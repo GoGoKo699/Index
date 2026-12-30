@@ -26,9 +26,9 @@
   "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
   "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
+  "projects/Quantum-Bath-Memory-Gap.json": "Physical memory for a compressed bath model",
   "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
   "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates",
   "projects/Quantum-Burst-Erasure-Exponents.json": "Geometry-dependent modular codes for correlated spatial erasures",
-  "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals",
-  "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources"
+  "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals"
 }

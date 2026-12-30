@@ -1,0 +1,21 @@
+{
+  "topic": "Shift depth with the erasure record hidden",
+  "shared": "A controller sees a mask before implementing a one-site shift on a full qubit ring. Each output becomes maximally mixed with probability 3/4, independently, and the receiver sees no flags.",
+  "boundary": "The noisy transfer still reveals the exact flow invariant. This alone gives no general depth bound for randomized simulation at fixed error.",
+  "members": {
+    "projects/Chiral-Index-Under-Noise.json": "A Bell test on a shifted output and its input reference passes with probability 7/16. Relative to that background the squared clean mass gives the factor 1/7.",
+    "projects/Quantum-Shift-Erasure-Depth.json": "A moving cut and a randomized schedule give minimum depth ln(n)/ln(7) + O(1) at fixed half-diamond error between zero and one."
+  },
+  "evidence": {
+    "projects/Chiral-Index-Under-Noise.json": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/c83f86d00e8f809af3d68a8b76ea7703a9563709/science/hidden-replacements.md#L3-L11",
+    "projects/Quantum-Shift-Erasure-Depth.json": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/cdfce94615852e56f0720c8c8bbbd68b4ef25841/science/hidden-replacements.md#L3-L5"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/c83f86d00e8f809af3d68a8b76ea7703a9563709/README.md": [
+      "projects/Quantum-Shift-Erasure-Depth.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/cdfce94615852e56f0720c8c8bbbd68b4ef25841/README.md": [
+      "projects/Chiral-Index-Under-Noise.json"
+    ]
+  }
+}

@@ -1,8 +1,10 @@
 {
+  "projects/Monitored-Loss-Capacity-Plateau.json": "Energy-constrained quantum capacity",
   "projects/Monitored-Phase-Estimation.json": "Global angle estimation with a bounded monitor",
   "projects/Monitored-Sensing-Communication.json": "Communicating the timing of monitored flips",
   "projects/Multirail-Quantum-Transfer.json": "Cyclic lossy-bus transfer of an unknown multirail code",
   "projects/Noisy-Environment-Feedback.json": "Coherent and classical reporting of environmental errors",
+  "projects/Noisy-GHZ-Broadcast-Cost.json": "Receiver reports before a broadcast",
   "projects/Nonclassical-Quantum-Access.json": "Heralded recovery after correlated erasure",
   "projects/Nonlinear-Diffusion-Entanglement.json": "Entanglement loss under nonlinear diffusion",
   "projects/One-Bit-Phase-Discrimination.json": "distributed phase discrimination",
@@ -10,6 +12,7 @@
   "projects/Optical-Detector-Capacity.json": "Environment-assisted optical capacity",
   "projects/Partial-Monitoring-Capacity.json": "Capacity with partial environment monitoring",
   "projects/Partial-Shuffle-Entanglement.json": "Entanglement distribution with hidden routing",
+  "projects/Photon-Entanglement-Percolation.json": "Recovering entanglement after vertex phase loss",
   "projects/Photon-Indistinguishability-Certification.json": "Testing photonic symmetry and certifying an untouched remainder",
   "projects/Photonic-Swapping-Fidelity.json": "Resource-resolved hidden-mode-blind swapping and qutrit relay restriction",
   "projects/Planar-GHZ-Bell-Amplification.json": "Multipartite Bell nonlocality",
@@ -27,8 +30,5 @@
   "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
   "projects/Quantum-Compression-Fluctuations.json": "Fluctuations in entanglement-preserving compression",
   "projects/Quantum-Deletion-Capacity.json": "Quantum communication through deletions with limited shared entanglement",
-  "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation",
-  "projects/Quantum-Detuning-Coding.json": "Quantum coding against polynomial phase drift",
-  "projects/Quantum-Distributed-Addressed-Phases.json": "Coherent tree compilation sharing addressed and collective table phases",
-  "projects/Quantum-Environment-Reconstruction.json": "Simulation of a channel’s complementary output"
+  "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation"
 }

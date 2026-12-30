@@ -1,0 +1,44 @@
+{
+  "id": "Boundary-Return-Resolution",
+  "title": "How long does it take to see a boundary memory?",
+  "repository": "https://github.com/GoGoKo699/Boundary-Return-Resolution",
+  "subjects": [
+    "dynamics",
+    "sensing"
+  ],
+  "focus": "Resolution time for boundary return",
+  "methods": [
+    "spectral projections"
+  ],
+  "platforms": [
+    "open spin chain"
+  ],
+  "resources": [
+    "endpoint access"
+  ],
+  "release": "https://github.com/GoGoKo699/Boundary-Return-Resolution/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Boundary-Return-Resolution/blob/4916af1074c619dbfaf4669b00f1882de645c37a/README.md",
+  "aliases": [
+    "boundary memory",
+    "return time",
+    "spin chain end probe",
+    "survival probability"
+  ],
+  "scope": {
+    "text": "The deterministic spin chains have unit nearest-neighbor coupling and differ only in the field at the inaccessible end. The controller may keep unlimited memory.",
+    "evidence": "https://github.com/GoGoKo699/Boundary-Return-Resolution/blob/4916af1074c619dbfaf4669b00f1882de645c37a/README.md#L3-L5"
+  },
+  "result": {
+    "text": "The infinite-time return can change from at most 50% to above 95%. Distinguishing these chains requires exponential evolution time even with arbitrary interventions at the accessible end. A passive experiment matches that time scale.",
+    "evidence": "https://github.com/GoGoKo699/Boundary-Return-Resolution/blob/4916af1074c619dbfaf4669b00f1882de645c37a/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "Can a probe at one end detect a large change in long-time return caused by the far end?",
+    "answer": "The infinite-time return can change from at most 50% to above 95%. Distinguishing these chains requires exponential evolution time even with arbitrary interventions at the accessible end. A passive experiment matches that time scale.",
+    "limits": "The deterministic spin chains have unit nearest-neighbor coupling and differ only in the field at the inaccessible end. The controller may keep unlimited memory.",
+    "evidence": "https://github.com/GoGoKo699/Boundary-Return-Resolution/blob/4916af1074c619dbfaf4669b00f1882de645c37a/README.md#L3-L5"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

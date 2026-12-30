@@ -22,28 +22,50 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/tree/81183103271af3785317721ed323eb265759a9ce",
-  "readme": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/d9651d41c32b50ef5c9d35835faa3c2281d08ee6/README.md",
+  "readme": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/6817f15df27a391b376aa735fe9d9510bb9eb6de/README.md",
   "aliases": [
     "coherent image",
     "feedback bits",
     "neutral atom array",
-    "vacancy detection"
+    "shared optical phase",
+    "two-bank exclusion",
+    "vacancy detection",
+    "vacancy pair"
   ],
   "scope": {
     "text": "Vacancies are independent with probability δ, Nδ diverges and Nδ² vanishes. A single wrong selection loses the trial.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/d9651d41c32b50ef5c9d35835faa3c2281d08ee6/README.md#L3-L19"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/6817f15df27a391b376aa735fe9d9510bb9eb6de/README.md#L3-L19"
   },
   "result": {
     "text": "With five candidates per target the threshold is ln(4/3) detected photons per occupied trap. At threshold the feedback cost is asymptotic to 15/16 times Nδ log₂(1/δ) bits.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/d9651d41c32b50ef5c9d35835faa3c2281d08ee6/README.md#L3-L19"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/6817f15df27a391b376aa735fe9d9510bb9eb6de/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Exclusion-Multiplicativity.json",
+      "text": "The common optical phase forces a single photon total for the entire array, and the uniform modes supply an internal reference. Exclusion of one pair of letters gives a polygon equality for each cell.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/6817f15df27a391b376aa735fe9d9510bb9eb6de/README.md#L37-L39"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Exclusion-Multiplicativity.json"
+  ],
+  "sisters": "sisters/two-bank-phase-exclusion.json",
+  "joint_result": {
+    "text": "Conditioning on total photon number changes the allowed measurement statistics. Collecting the uniform modes preserves a positive chance of passing the entire array.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/6817f15df27a391b376aa735fe9d9510bb9eb6de/science/phase-boundary.md#L3-L11"
   },
   "summary": {
     "question": "How bright must an atom image be to choose one occupied trap for each target?",
     "answer": "With five candidates per target the threshold is ln(4/3) detected photons per occupied trap. At threshold the feedback cost is asymptotic to 15/16 times Nδ log₂(1/δ) bits. The uniform optical mode supplies a phase reference even when the common phase is unknown. Independent pixel phases remove this advantage.",
     "limits": "Vacancies are independent with probability δ, Nδ diverges and Nδ² vanishes. A single wrong selection loses the trial. A joint measurement acts on coherent light.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/d9651d41c32b50ef5c9d35835faa3c2281d08ee6/README.md#L3-L21"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/6817f15df27a391b376aa735fe9d9510bb9eb6de/README.md#L3-L21"
   },
   "map": [
     "map/collective-processing.json"
+  ],
+  "comparisons": [
+    "comparisons/two-bank-phase-exclusion.json"
   ]
 }

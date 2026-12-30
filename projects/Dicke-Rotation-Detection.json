@@ -1,0 +1,45 @@
+{
+  "id": "Dicke-Rotation-Detection",
+  "title": "How many trials reveal a Dicke rotation?",
+  "repository": "https://github.com/GoGoKo699/Dicke-Rotation-Detection",
+  "subjects": [
+    "sensing",
+    "dynamics"
+  ],
+  "focus": "Repetition cost for lossy Dicke probes",
+  "methods": [
+    "affinity bounds"
+  ],
+  "platforms": [
+    "collective spin"
+  ],
+  "resources": [
+    "repetitions"
+  ],
+  "release": "https://github.com/GoGoKo699/Dicke-Rotation-Detection/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Dicke-Rotation-Detection/blob/8a5fac72a4ca10b85de7a4c8c354d5c4c13b7f16/README.md",
+  "aliases": [
+    "Dicke state",
+    "finite trials",
+    "Fisher information",
+    "particle loss",
+    "spin rotation"
+  ],
+  "scope": {
+    "text": "Uniform mixture of k+1 central Dicke levels, k particles lost, r independent blocks and a collective binary test. Both n and k are even, n ≥ k³ and k grows.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Rotation-Detection/blob/8a5fac72a4ca10b85de7a4c8c354d5c4c13b7f16/README.md#L3-L10"
+  },
+  "result": {
+    "text": "The smallest detectable angle has order k/(nr) up to √k trials. For r at least √k it has order k^(3/4)/(n√r).",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Rotation-Detection/blob/8a5fac72a4ca10b85de7a4c8c354d5c4c13b7f16/README.md#L3-L10"
+  },
+  "summary": {
+    "question": "How many trials resolve a small transverse rotation after particle loss?",
+    "answer": "The smallest detectable angle has order k/(nr) up to √k trials. For r at least √k it has order k^(3/4)/(n√r).",
+    "limits": "Uniform mixture of k+1 central Dicke levels, k particles lost, r independent blocks and a collective binary test. Both n and k are even, n ≥ k³ and k grows.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Rotation-Detection/blob/8a5fac72a4ca10b85de7a4c8c354d5c4c13b7f16/README.md#L3-L10"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

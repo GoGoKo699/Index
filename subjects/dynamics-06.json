@@ -1,4 +1,10 @@
 {
+  "projects/Squeezing-Simulation-Cutoffs.json": "Finite Fock cutoffs for squeezing",
+  "projects/Sublattice-Disorder-Quantum-Walks.json": "Whether prescribed hidden-graph quantum traversal survives microscopic symmetry-breaking onsite disorder.",
+  "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
+  "projects/Symmetry-Verified-Transport.json": "Whether global charge verification restores useful density-wave information once rejected attempts are paid.",
+  "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
+  "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing",
   "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records",
   "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions",
   "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",

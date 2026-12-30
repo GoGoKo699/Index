@@ -6,6 +6,7 @@
   "projects/Ballistic-Quantum-Capacity-Delay.json": "Capacity onset at ballistic bosonic wavefronts",
   "projects/Bath-Interference-Bound-Entanglement.json": "Equilibrium pathway interference and bound-entanglement lifetime",
   "projects/BB84-Basis-Information.json": "BB84 Basis Information",
+  "projects/Bell-Pair-Wiring-Recovery.json": "Recovering a hidden Bell matching",
   "projects/Bosonic-Noise-Dimension.json": "How does fine-scale displacement-noise geometry determine an oscillator's unassisted quantum rate under a mean-photon budget?",
   "projects/Bosonic-Phase-Noise-Capacity.json": "Finite-energy capacity for smooth and discontinuous phase noise",
   "projects/Bosonic-Squeezing-Capacity.json": "How much extra oscillator energy protects quantum communication against unobserved fixed-axis squeezing noise?",
@@ -29,6 +30,5 @@
   "projects/Discrete-Phase-Loss-Capacity.json": "Assisted and unassisted capacities under cyclic phase noise and loss",
   "projects/Distributed-SWAP-Search.json": "Entanglement cost of searching for an antisymmetric pair",
   "projects/Early-Quantum-Readout.json": "Coherent storage for a matching query after public prefix disclosure",
-  "projects/Echo-Limited-Quantum-Transfer.json": "Transfer with coherent echoes",
-  "projects/Entangled-Causal-Witnesses.json": "How much initial entanglement produces a dimension-independent strong temporal negativity witness under a noisy reported bit?"
+  "projects/Echo-Limited-Quantum-Transfer.json": "Transfer with coherent echoes"
 }

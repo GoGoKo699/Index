@@ -1,0 +1,22 @@
+{
+  "topic": "Adaptive purity measurements for testing a channel",
+  "shared": "A fixed d-dimensional channel completely depolarizes or has Kraus rank at most d. Each experiment allows ⌊√d⌋ parallel calls, with classical information retained between experiments.",
+  "boundary": "Testing the two cases costs fewer calls than the direct blockwise swap guarantee. An optimal exponent for the adaptive test is unknown.",
+  "members": {
+    "projects/Coherent-Block-Process-Tomography.json": "A block estimator defines a Hermitian observable for fresh outputs. Its covariance controls the variance even when the estimate has negative eigenvalues.",
+    "projects/Quantum-Kraus-Rank-Testing.json": "A random pure input exposes a purity gap with constant probability. The adaptive test uses O(d^(11/8)) calls at error one third."
+  },
+  "evidence": {
+    "projects/Coherent-Block-Process-Tomography.json": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/science/adaptive-purity.md#L3-L11",
+    "projects/Quantum-Kraus-Rank-Testing.json": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/science/adaptive-purity.md#L3-L7"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md": [
+      "projects/Quantum-Kraus-Rank-Testing.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/README.md": [
+      "projects/Coherent-Block-Process-Tomography.json"
+    ]
+  },
+  "comparison": "comparisons/block-kraus-purity.json"
+}

@@ -8,21 +8,21 @@
     },
     {
       "first": "GKP-Heralding-Photon-Cost",
-      "last": "Quantum-Common-Mode-Magic-Distillation",
+      "last": "Quantum-Chirality-Receiver",
       "file": "subjects/storage-02.json"
     },
     {
-      "first": "Quantum-Context-Reuse",
-      "last": "Quantum-Purification-Memory",
+      "first": "Quantum-Common-Mode-Magic-Distillation",
+      "last": "Quantum-Predictive-Work-Hierarchy",
       "file": "subjects/storage-03.json"
     },
     {
-      "first": "Quantum-Recurrence-Query-Depth",
-      "last": "Trine-Pulse-Memory-Benchmark",
+      "first": "Quantum-Purification-Memory",
+      "last": "Transversal-Phase-Resolution",
       "file": "subjects/storage-04.json"
     },
     {
-      "first": "Universal-Magic-Noise-Cost",
+      "first": "Transversal-Rotation-Erasure",
       "last": "Werner-Parity-Readout",
       "file": "subjects/storage-05.json"
     }

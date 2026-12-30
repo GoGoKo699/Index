@@ -1,0 +1,64 @@
+{
+  "id": "Thermal-Marginal-Rank",
+  "title": "The rank needed to imitate a thermal state",
+  "repository": "https://github.com/GoGoKo699/Thermal-Marginal-Rank",
+  "subjects": [
+    "thermodynamics",
+    "mathematics"
+  ],
+  "focus": "Global rank under thermal subsystem tests",
+  "methods": [
+    "sector sampling"
+  ],
+  "platforms": [
+    "equal-gap spins"
+  ],
+  "resources": [
+    "ensemble size"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Marginal-Rank/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Thermal-Marginal-Rank/tree/c13b95049d0114aad757ee0adabe00e341710218",
+  "readme": "https://github.com/GoGoKo699/Thermal-Marginal-Rank/blob/216fbb00417a7d30b7b0916200b37e3e2410cdcd/README.md",
+  "aliases": [
+    "ensemble size",
+    "exact qubit reset",
+    "Gibbs marginals",
+    "half-system tests",
+    "thermal half register",
+    "thermal state rank",
+    "two-energy cooling"
+  ],
+  "scope": {
+    "text": "Equal-gap independent thermal spins at fixed positive finite temperature define the target. Trace distance tolerance is fixed strictly between zero and one half.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Marginal-Rank/blob/216fbb00417a7d30b7b0916200b37e3e2410cdcd/README.md#L3-L13"
+  },
+  "result": {
+    "text": "One prescribed half permits a pure state. Matching every half needs rank exponential in √n. Stationarity preserves the leading logarithm.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Marginal-Rank/blob/216fbb00417a7d30b7b0916200b37e3e2410cdcd/README.md#L3-L13"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Locally-Thermal-Correlation-Cooling.json",
+      "text": "The missing Schmidt directions impose a count-dependent limit on overlap with product Gibbs. Number conservation turns the rank budget into empty sites that can be swapped with the input.",
+      "evidence": "https://github.com/GoGoKo699/Thermal-Marginal-Rank/blob/216fbb00417a7d30b7b0916200b37e3e2410cdcd/README.md#L23-L25"
+    }
+  ],
+  "referenced_by": [
+    "projects/Locally-Thermal-Correlation-Cooling.json"
+  ],
+  "sisters": "sisters/delayed-matching-advice.json",
+  "joint_result": {
+    "text": "The optimal reset size is 3n/4 minus a correction of order √n/log₂ n. Its leading coefficient falls from about 1.893 at fixed energy to 1.682 with two energies.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Marginal-Rank/blob/216fbb00417a7d30b7b0916200b37e3e2410cdcd/science/two-energies.md#L3-L7"
+  },
+  "summary": {
+    "question": "How small can a global state be in rank if every half of its spins looks thermal?",
+    "answer": "One prescribed half permits a pure state. Matching every half needs rank exponential in √n. Stationarity preserves the leading logarithm.",
+    "limits": "Equal-gap independent thermal spins at fixed positive finite temperature define the target. Trace distance tolerance is fixed strictly between zero and one half.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Marginal-Rank/blob/216fbb00417a7d30b7b0916200b37e3e2410cdcd/README.md#L3-L13"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

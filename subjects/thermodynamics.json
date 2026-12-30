@@ -3,16 +3,16 @@
   "pages": [
     {
       "first": "Bath-Interference-Bound-Entanglement",
-      "last": "Quantum-Clock-Thermal-Reset",
+      "last": "Quantum-Clock-Entropy-Limits",
       "file": "subjects/thermodynamics-01.json"
     },
     {
-      "first": "Quantum-Coherence-Reuse",
-      "last": "Upstream-Electron-Preparation",
+      "first": "Quantum-Clock-Thermal-Reset",
+      "last": "Thermalization-Deadline-Limits",
       "file": "subjects/thermodynamics-02.json"
     },
     {
-      "first": "Weak-Drive-Work-Readout",
+      "first": "Universal-Quantum-Work",
       "last": "Weak-Drive-Work-Readout",
       "file": "subjects/thermodynamics-03.json"
     }

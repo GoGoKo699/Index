@@ -1,0 +1,70 @@
+{
+  "id": "Quantum-Transient-Detection",
+  "title": "Detecting a transient quantum signal",
+  "repository": "https://github.com/GoGoKo699/Quantum-Transient-Detection",
+  "subjects": [
+    "learning",
+    "storage"
+  ],
+  "focus": "Finding a transient change in a qubit stream",
+  "methods": [
+    "total spin measurement"
+  ],
+  "platforms": [
+    "qubit streams"
+  ],
+  "resources": [
+    "quantum memory"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Transient-Detection/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Transient-Detection/tree/4151c1e186bbccf6c987efdaa775d50f8f8bc032",
+  "readme": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md",
+  "aliases": [
+    "false alarm",
+    "fixed quantum register",
+    "quantum burst verification",
+    "quantum change point",
+    "qubit burst detection",
+    "sandwiched Rényi divergence",
+    "transient signal"
+  ],
+  "scope": {
+    "text": "The background state and length m of a single possible burst are known. The detector makes one binary decision.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md#L3-L7"
+  },
+  "result": {
+    "text": "A classical trigger and logarithmic quantum memory attain the collective Gaussian error curve, even for an unknown burst state. Immediate measurement of every qubit loses at leading order for distinct full-rank noncommuting states.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md#L3-L7"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Schur-Sampling-Memory.json",
+      "text": "The rare-event test fixes the divergence per arrival needed to accept a burst with appreciable probability. The symmetric subspace reveals what an instrument with a small quantum output loses, even when its classical labels are unrestricted.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md#L23-L25"
+    }
+  ],
+  "referenced_by": [
+    "projects/Schur-Sampling-Memory.json"
+  ],
+  "sisters": "sisters/causal-spectrum-memory.json",
+  "joint_result": {
+    "text": "With every fixed quantum register the probability of accepting the signal decays exponentially under the stated false alarm constraint, even with unlimited classical records.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/science/fixed-memory-bursts.md#L3-L7"
+  },
+  "summary": {
+    "question": "Can a one-pass detector match a joint measurement for a short burst at an unknown time?",
+    "answer": "A classical trigger and logarithmic quantum memory attain the collective Gaussian error curve, even for an unknown burst state. Immediate measurement of every qubit loses at leading order for distinct full-rank noncommuting states.",
+    "limits": "The background state and length m of a single possible burst are known. The detector makes one binary decision.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md#L3-L7"
+  },
+  "routes": [
+    "routes/quantum-memory-lower-bounds.json"
+  ],
+  "map": [
+    "map/quantum-access.json"
+  ],
+  "comparisons": [
+    "comparisons/causal-spectrum-memory.json"
+  ]
+}

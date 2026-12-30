@@ -36,8 +36,5 @@
     "answer": "Reversing the force on one branch divides the loss exponent by three at the shortest asymptotic readout time.",
     "limits": "The two signs have equal priors. The drive coupling between adjacent levels is limited by the square root of the upper photon number times the drive strength.",
     "evidence": "https://github.com/GoGoKo699/Fock-Coherence-Readout/blob/2a9233d6b54c66d15f213d4914124a40458828d1/README.md#L3-L14"
-  },
-  "map": [
-    "map/physical-realization.json"
-  ]
+  }
 }

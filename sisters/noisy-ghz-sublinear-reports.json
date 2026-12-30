@@ -1,0 +1,21 @@
+{
+  "topic": "Bell rates with sublinear feedback to the hub",
+  "shared": "The receivers share noisy GHZ triples with a hub. The phase error probability is 0.1. The hub broadcasts at most half a bit per triple once, and the receivers communicate freely.",
+  "boundary": "The bound counts incoming reports on every branch and includes failures in Bell overlap. It leaves the precise tradeoff for a positive linear report budget open.",
+  "members": {
+    "projects/Entanglement-Distillation-Feedback.json": "Guessing a padded b-bit report preserves the unnormalized contribution on matching histories and costs a factor of at most 2ᵇ in the converse.",
+    "projects/Noisy-GHZ-Broadcast-Cost.json": "With sublinear reports the capacity stays at about 0.302684 pairs per triple. At every fixed excess over capacity the Bell overlap decays exponentially."
+  },
+  "evidence": {
+    "projects/Entanglement-Distillation-Feedback.json": "https://github.com/GoGoKo699/Entanglement-Distillation-Feedback/blob/65f319bb76da14bdfbabbee09f28886d404196c3/science/sublinear-reports.md#L3-L11",
+    "projects/Noisy-GHZ-Broadcast-Cost.json": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/blob/054b1dc819eb4981978eb102ee6311b3647f6533/science/sublinear-reports.md#L3-L15"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Entanglement-Distillation-Feedback/blob/65f319bb76da14bdfbabbee09f28886d404196c3/README.md": [
+      "projects/Noisy-GHZ-Broadcast-Cost.json"
+    ],
+    "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/blob/054b1dc819eb4981978eb102ee6311b3647f6533/README.md": [
+      "projects/Entanglement-Distillation-Feedback.json"
+    ]
+  }
+}

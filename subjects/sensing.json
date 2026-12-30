@@ -3,21 +3,21 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Lossy-Bosonic-Tomography",
+      "last": "Lattice-Hidden-Metrology",
       "file": "subjects/sensing-01.json"
     },
     {
-      "first": "Lossy-Oscillator-Readout",
-      "last": "Quantum-Gyroscope-Backaction",
+      "first": "Loss-Aware-Optical-Reading",
+      "last": "Quantum-First-Detection-Cadence",
       "file": "subjects/sensing-02.json"
     },
     {
-      "first": "Quantum-Heralded-Phase-Reference",
-      "last": "Single-Qubit-Noise-Sensing",
+      "first": "Quantum-Flux-Observability",
+      "last": "Qubit-Channel-Handedness",
       "file": "subjects/sensing-03.json"
     },
     {
-      "first": "Single-Time-Ising-Calibration",
+      "first": "Ramsey-Pattern-Readout",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/sensing-04.json"
     }

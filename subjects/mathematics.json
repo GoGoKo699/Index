@@ -8,11 +8,11 @@
     },
     {
       "first": "Quantum-Erasure-Flag-Compression",
-      "last": "Subset-states",
+      "last": "Stabilizer-Generator-Copy-Threshold",
       "file": "subjects/mathematics-02.json"
     },
     {
-      "first": "Tetrahedral-Dephasing-Threshold",
+      "first": "Subset-states",
       "last": "Transversal-Rotation-Erasure",
       "file": "subjects/mathematics-03.json"
     }

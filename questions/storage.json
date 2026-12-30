@@ -165,7 +165,7 @@
   },
   "projects/Schur-Sampling-Memory.json": {
     "text": "How many coherent levels does site-by-site Schur sampling need for arbitrary joint inputs at growing intermediate tolerance?",
-    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L33-L40"
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/9c83aa5accad6d8cea7cab247e5c3be20f107d27/README.md#L33-L40"
   },
   "projects/Shuffled-Qubit-Purity-Threshold.json": {
     "text": "What is the exact positive distillation rate above the clean-qubit threshold with phase-flip probability 1/8 and unflagged replacement probability 1/5?",

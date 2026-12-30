@@ -2,6 +2,7 @@
   "projects/Quantum-Erasure-Flag-Compression.json": "Quantum flags for exact correlated-erasure recovery",
   "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure",
   "projects/Quantum-Ergotropy-Copy-Cost.json": "Ergotropy testing with banded energy coherence",
+  "projects/Quantum-Exclusion-Multiplicativity.json": "Collective exclusion of independent labels",
   "projects/Quantum-Fluorescence-Markov-Cost.json": "Classical memory needed to reproduce photon arrival times",
   "projects/Quantum-Gain-Robust-Speed-Limits.json": "Time-optimal correction of common gain",
   "projects/Quantum-Group-Escape.json": "How do known algebraic cancellations control optimal calls to unknown unitary generators for random-unitary simulation?",
@@ -29,6 +30,5 @@
   "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
   "projects/Sparse-Weil-Reconstruction.json": "Reconstruction of Weil polynomials",
   "projects/Spin-Bath-Purity-Threshold.json": "Bath dimension for a rotation-invariant register reset",
-  "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
-  "projects/Subset-states.json": "Entanglement of sparse superpositions"
+  "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction"
 }

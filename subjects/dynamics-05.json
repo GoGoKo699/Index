@@ -1,4 +1,9 @@
 {
+  "projects/Quantum-Mpemba-Readout.json": "How the detector changes an ordering of thermal relaxation",
+  "projects/Quantum-Observer-Redundancy.json": "Simultaneous accuracy of isolated observers of a driven source",
+  "projects/Quantum-Parity-Correlated-Search.json": "Search under hidden high-order oracle-fault correlations",
+  "projects/Quantum-Phase-Drift-Capacity.json": "Capacity limits and weak-signal diagnostics for matched phase laws",
+  "projects/Quantum-Phase-Noise-Readout.json": "Distinguishing weak streams with matched phase noise",
   "projects/Quantum-Pump-State-Crossover.json": "Validity of classical pump descriptions",
   "projects/Quantum-Purity-Noise-Budget.json": "Noisy quantum property testing",
   "projects/Quantum-Records-Coherence.json": "Environmental records and decoherence",
@@ -8,6 +13,7 @@
   "projects/Quantum-Search-Noise-Clocks.json": "Search with renewal-clock dephasing",
   "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling",
   "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath",
+  "projects/Quantum-Shift-Erasure-Depth.json": "Circuit depth for a lossy shift",
   "projects/Quantum-Single-Sink-Reset.json": "Static and switched reset through a single vacuum sink",
   "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
   "projects/Quantum-Thermometry-Locality.json": "Temperature precision from a finite contact along an XX chain",
@@ -24,11 +30,5 @@
   "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
   "projects/Spectator-Leakage-Phase-Threshold.json": "Coherent spectator leakage and phase",
   "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion",
-  "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget",
-  "projects/Squeezing-Simulation-Cutoffs.json": "Finite Fock cutoffs for squeezing",
-  "projects/Sublattice-Disorder-Quantum-Walks.json": "Whether prescribed hidden-graph quantum traversal survives microscopic symmetry-breaking onsite disorder.",
-  "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
-  "projects/Symmetry-Verified-Transport.json": "Whether global charge verification restores useful density-wave information once rejected attempts are paid.",
-  "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
-  "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing"
+  "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget"
 }

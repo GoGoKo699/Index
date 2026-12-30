@@ -1,6 +1,7 @@
 {
   "projects/Ancilla-Free-Damping-Localization.json": "Locating a damping fault with fractional protected memory",
   "projects/Anytime-Quantum-Estimation.json": "Anytime coherent phase and amplitude estimation",
+  "projects/Bell-Pair-Wiring-Recovery.json": "Recovering a hidden Bell matching",
   "projects/Boundary-Population-Hamiltonian-Learning.json": "Endpoint-only reconstruction of a chain Hamiltonian",
   "projects/Bounded-Unbiased-Amplitude-Estimation.json": "Bounded unbiased amplitude estimation",
   "projects/Chiral-Index-Under-Noise.json": "Local chiral-index reconstruction from noisy transfer measurements",
@@ -29,6 +30,5 @@
   "projects/Fixed-Alphabet-Quantum-Metrology.json": "Global phase risk at fixed detector rank across repetition budgets",
   "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning",
   "projects/Forward-Only-Quantum-Discrimination.json": "Forward-only oracle discrimination",
-  "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
-  "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates"
+  "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories"
 }

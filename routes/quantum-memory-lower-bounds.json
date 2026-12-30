@@ -16,12 +16,22 @@
     {
       "project": "projects/Schur-Sampling-Memory.json",
       "why": "For total spin on two balanced batches of n qubits, tolerance w reduces the required number of coherent levels to order n/(w+1)², with a minimum of one.",
-      "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L3-L7"
+      "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/9c83aa5accad6d8cea7cab247e5c3be20f107d27/README.md#L3-L7"
     },
     {
       "project": "projects/Quantum-Purification-Memory.json",
       "why": "For purification from independent copies with a known full-rank spectrum and simple leading eigenvalue, even one level less than the output dimension increases the leading infidelity.",
       "evidence": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/631b6687fb9201118ec6bf3816bff7d08bd2d9eb/README.md#L3-L5"
+    },
+    {
+      "project": "projects/Quantum-Bath-Memory-Gap.json",
+      "why": "A late parity question can require n−O(1) retained qubits despite a linear bond dimension for the experiment. The requested basis arrives after the input.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Memory-Gap/blob/8cf3ac8867f6ba3b7a270b8ba42cff3963701dad/README.md#L3-L14"
+    },
+    {
+      "project": "projects/Quantum-Transient-Detection.json",
+      "why": "For a specific pair of full-rank states, a verifier with any fixed quantum dimension loses exponentially in acceptance at the rare false alarm threshold.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md#L21-L25"
     }
   ]
 }

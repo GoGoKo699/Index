@@ -3,31 +3,31 @@
   "pages": [
     {
       "first": "Atomtronic-Isolation-Quantum-Limits",
-      "last": "Diffusive-Quantum-Storage",
+      "last": "Detector-Dead-Time-Metrology",
       "file": "subjects/dynamics-01.json"
     },
     {
-      "first": "Directional-Quantum-Relay-Limits",
-      "last": "Leakage-Limited-Gate-Speed",
+      "first": "Dicke-Rotation-Detection",
+      "last": "Ising-Ground-State-Accuracy",
       "file": "subjects/dynamics-02.json"
     },
     {
-      "first": "Lindblad-Probe-Complexity",
-      "last": "Quantum-Current-without-Equilibration",
+      "first": "Laser-von-Neumann-Entropy",
+      "last": "Quantum-Collision-Memory-Readout",
       "file": "subjects/dynamics-03.json"
     },
     {
-      "first": "Quantum-Decay-Fast-Forwarding",
-      "last": "Quantum-Phase-Noise-Readout",
+      "first": "Quantum-Cooling-Geometry",
+      "last": "Quantum-Monitoring-Thresholds",
       "file": "subjects/dynamics-04.json"
     },
     {
-      "first": "Quantum-Pump-State-Crossover",
-      "last": "Tetrahedral-Dephasing-Threshold",
+      "first": "Quantum-Mpemba-Readout",
+      "last": "Spin-Gradient-Error-Correction",
       "file": "subjects/dynamics-05.json"
     },
     {
-      "first": "Tetrahedral-Environment-Erasure",
+      "first": "Squeezing-Simulation-Cutoffs",
       "last": "Vacancy-Chirality-Readout",
       "file": "subjects/dynamics-06.json"
     }

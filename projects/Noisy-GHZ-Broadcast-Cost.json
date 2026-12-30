@@ -1,0 +1,63 @@
+{
+  "id": "Noisy-GHZ-Broadcast-Cost",
+  "title": "When should a hub broadcast?",
+  "repository": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost",
+  "subjects": [
+    "communication"
+  ],
+  "focus": "Receiver reports before a broadcast",
+  "methods": [
+    "phase hashing"
+  ],
+  "platforms": [
+    "noisy GHZ states"
+  ],
+  "resources": [
+    "classical bits"
+  ],
+  "release": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/tree/fc4df85bfcde385b01aa5620b4058c7bc7a2afaf",
+  "readme": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/blob/054b1dc819eb4981978eb102ee6311b3647f6533/README.md",
+  "aliases": [
+    "Bell rate",
+    "GHZ distillation",
+    "GHZ phase flips",
+    "hub broadcast",
+    "receiver reports",
+    "sublinear feedback",
+    "sublinear reports"
+  ],
+  "scope": {
+    "text": "Independent phase errors strictly between zero and one half. The hub broadcasts once and the two receivers communicate freely.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/blob/054b1dc819eb4981978eb102ee6311b3647f6533/README.md#L3-L25"
+  },
+  "result": {
+    "text": "Prior reports help at every intermediate broadcast budget. With phase error 0.1 and half a broadcast bit per triple the rate rises from about 0.302684 to 0.5. Sublinear reports leave the rate at the smaller value.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/blob/054b1dc819eb4981978eb102ee6311b3647f6533/README.md#L3-L25"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Entanglement-Distillation-Feedback.json",
+      "text": "The sharp one-coordinate coherence inequality controls the decay of powers of a noisy hub effect. Guessing the entire incoming report preserves the unnormalized contribution of every matching branch to the Bell overlap.",
+      "evidence": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/blob/054b1dc819eb4981978eb102ee6311b3647f6533/README.md#L23-L25"
+    }
+  ],
+  "referenced_by": [
+    "projects/Entanglement-Distillation-Feedback.json"
+  ],
+  "sisters": "sisters/noisy-ghz-sublinear-reports.json",
+  "joint_result": {
+    "text": "With sublinear reports the capacity stays at about 0.302684 pairs per triple. At every fixed excess over capacity the Bell overlap decays exponentially.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/blob/054b1dc819eb4981978eb102ee6311b3647f6533/science/sublinear-reports.md#L3-L15"
+  },
+  "summary": {
+    "question": "When can messages to a hub improve its Bell pair yield?",
+    "answer": "Prior reports help at every intermediate broadcast budget. With phase error 0.1 and half a broadcast bit per triple the rate rises from about 0.302684 to 0.5. Sublinear reports leave the rate at the smaller value.",
+    "limits": "Independent phase errors strictly between zero and one half. The hub broadcasts once and the two receivers communicate freely.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/blob/054b1dc819eb4981978eb102ee6311b3647f6533/README.md#L3-L25"
+  },
+  "map": [
+    "map/composition-reuse.json"
+  ]
+}

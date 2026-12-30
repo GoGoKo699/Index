@@ -1,4 +1,6 @@
 {
+  "projects/Transversal-Rotation-Erasure.json": "Heralded erasure recovery under transversal rotations",
+  "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses",
   "projects/Universal-Magic-Noise-Cost.json": "Fault-tolerant magic-state distillation",
   "projects/Unordered-Quantum-Packets.json": "unordered packet transmission",
   "projects/Werner-Parity-Readout.json": "Werner-sector parity decisions under an explicit coherent carry cap"

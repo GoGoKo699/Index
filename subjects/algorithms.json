@@ -18,11 +18,11 @@
     },
     {
       "first": "Quantum-Hidden-Cycle-Filters",
-      "last": "Quantum-Search-Noise-Clocks",
+      "last": "Quantum-Search-Memory-Laws",
       "file": "subjects/algorithms-04.json"
     },
     {
-      "first": "Quantum-Seed-Efficient-Decoupling",
+      "first": "Quantum-Search-Noise-Clocks",
       "last": "Twist-Averaged-Quantum-Dynamics",
       "file": "subjects/algorithms-05.json"
     }

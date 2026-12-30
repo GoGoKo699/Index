@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks",
+  "projects/Quantum-Frame-Blind-Differential-Sensing.json": "Differential sensing under a shared unknown receiver rotation",
+  "projects/Quantum-Gyroscope-Backaction.json": "Conserving directional readout with quartic reference backaction",
   "projects/Quantum-Heralded-Phase-Reference.json": "Unambiguous phase decisions with exact reference return",
   "projects/Quantum-Holonomy-Readout.json": "Photonic readout of non-Abelian loop relations",
   "projects/Quantum-Illumination-Feedback.json": "Can one classical phase update yield quantum illumination advantage after all calibration signals count?",
@@ -27,8 +30,5 @@
   "projects/Quantum-Thermometry-Locality.json": "Temperature precision from a finite contact along an XX chain",
   "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
   "projects/Quantum-Trajectory-Reference-Threshold.json": "Unambiguous unknown-angle location sensing with paid bypass reference",
-  "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
-  "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
-  "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels",
-  "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit"
+  "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames"
 }

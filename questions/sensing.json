@@ -15,6 +15,10 @@
     "text": "How does the excess compatibility threshold for binary reports over the full Fourier measurement threshold scale with dimension within the logarithmic gap?",
     "evidence": "https://github.com/GoGoKo699/Fourier-Measurement-Compression/blob/b7d9f2646744c838da9a9d3715bd6c18d8952889/README.md#L32-L34"
   },
+  "projects/Gaussian-Gain-Parity-Readout.json": {
+    "text": "Can the parity sign under hidden uniform loss be read with order ε⁻² copies at gain at most 1/ε without a pilot?",
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/blob/ce43886304efa34ec7309345ad542b5f3390d30d/science/squeezed-uniform-loss.md#L3-L5"
+  },
   "projects/Kerr-Phase-Query-Thresholds.json": {
     "text": "With three identical calls, a fixed absolutely continuous target-phase prior and independent linear phase uniform on a known-center interval, what is the optimal estimation rate as the interval shrinks?",
     "evidence": "https://github.com/GoGoKo699/Kerr-Phase-Query-Thresholds/blob/7ce356380876cad5fc34028478680ec799166fd7/README.md#L80-L80"

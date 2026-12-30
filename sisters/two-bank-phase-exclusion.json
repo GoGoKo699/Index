@@ -1,0 +1,22 @@
+{
+  "topic": "Excluding vacancy pairs without a phase standard",
+  "shared": "Each cell has two five-trap banks with one independent uniform vacancy in each. At least one pick in every cell must be occupied. All occupied traps share a single unknown phase.",
+  "boundary": "At the known-phase threshold, the chance of passing every cell stays bounded away from zero and one without a phase standard. This does not determine the exact limiting probability.",
+  "members": {
+    "projects/Quantum-Atom-Array-Feedback.json": "Conditioning on total photon number changes the allowed measurement statistics. Collecting the uniform modes preserves a positive chance of passing the entire array.",
+    "projects/Quantum-Exclusion-Multiplicativity.json": "At mean brightness about 0.05278, a constraint on all successful outcomes together forces a nonzero chance of failure."
+  },
+  "evidence": {
+    "projects/Quantum-Atom-Array-Feedback.json": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/6817f15df27a391b376aa735fe9d9510bb9eb6de/science/phase-boundary.md#L3-L11",
+    "projects/Quantum-Exclusion-Multiplicativity.json": "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity/blob/cc8dfd1cbef2f0ff31951796a5eda64e54b85d95/science/phase-boundary.md#L3-L9"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/6817f15df27a391b376aa735fe9d9510bb9eb6de/README.md": [
+      "projects/Quantum-Exclusion-Multiplicativity.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity/blob/cc8dfd1cbef2f0ff31951796a5eda64e54b85d95/README.md": [
+      "projects/Quantum-Atom-Array-Feedback.json"
+    ]
+  },
+  "comparison": "comparisons/two-bank-phase-exclusion.json"
+}

@@ -9,7 +9,7 @@
   },
   "projects/Coherent-Block-Process-Tomography.json": {
     "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
-    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md#L38-L40"
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L38-L40"
   },
   "projects/Early-Quantum-Readout.json": {
     "text": "For two copies with four addresses per bank and one leading bit disclosed, how many coherent levels are necessary and sufficient at joint total variation 0.06 for XOR and field-affine queries?",
@@ -169,7 +169,7 @@
   },
   "projects/Schur-Sampling-Memory.json": {
     "text": "How many coherent levels does site-by-site Schur sampling need for arbitrary joint inputs at growing intermediate tolerance?",
-    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L33-L40"
+    "evidence": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/9c83aa5accad6d8cea7cab247e5c3be20f107d27/README.md#L33-L40"
   },
   "projects/Temporal-Pauli-Correlations.json": {
     "text": "How does allowing coherent retention of a noisy reference across independent blocks affect the sample cost for detecting an unknown full-order temporal Pauli correlation?",

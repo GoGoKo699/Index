@@ -1,4 +1,5 @@
 {
+  "projects/Odd-Cycle-Trotter-Processing.json": "Exact native pulse count for processed second-order simulation",
   "projects/Optical-Bell-Measurement-Error.json": "Minimum error for a passive optical Bell analyzer",
   "projects/Oscillator-Gate-Robustness-Cost.json": "Robust oscillator-mediated entangling gates",
   "projects/Parallel-Rydberg-Phase-Crosstalk.json": "Joint phase from simultaneous Rydberg gates",
@@ -29,6 +30,5 @@
   "projects/Quantum-Cooling-Geometry.json": "Register reset with distributed cooling contacts",
   "projects/Quantum-Cooling-Strip-Width.json": "Thermal bath width for accurate cooling",
   "projects/Quantum-Current-Speed-Limit.json": "Sustained current across a single bond",
-  "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
-  "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation"
+  "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?"
 }

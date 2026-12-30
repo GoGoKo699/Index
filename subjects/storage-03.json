@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources",
   "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded",
   "projects/Quantum-Cooling-Geometry.json": "Register reset with distributed cooling contacts",
   "projects/Quantum-Delayed-Syndrome-Decoder.json": "Streaming quantum flags across delayed syndrome",
@@ -29,6 +30,5 @@
   "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
   "projects/Quantum-Phase-Gate-Erasure.json": "Exact delayed phase gates after flagged losses",
   "projects/Quantum-Polarization-Loss-Coding.json": "Orientation-independent coding under polarization-selective loss",
-  "projects/Quantum-Predictive-Work-Hierarchy.json": "Predictive work with finite memory and causal reporting deadlines",
-  "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system"
+  "projects/Quantum-Predictive-Work-Hierarchy.json": "Predictive work with finite memory and causal reporting deadlines"
 }

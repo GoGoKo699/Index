@@ -1,0 +1,47 @@
+{
+  "id": "Quantum-Bath-Memory-Gap",
+  "title": "A small tensor can describe a large quantum memory",
+  "repository": "https://github.com/GoGoKo699/Quantum-Bath-Memory-Gap",
+  "subjects": [
+    "storage",
+    "dynamics"
+  ],
+  "focus": "Physical memory for a compressed bath model",
+  "methods": [
+    "parity discrimination"
+  ],
+  "platforms": [
+    "qubit process"
+  ],
+  "resources": [
+    "retained qubits"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Bath-Memory-Gap/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Bath-Memory-Gap/blob/8cf3ac8867f6ba3b7a270b8ba42cff3963701dad/README.md",
+  "aliases": [
+    "bond dimension",
+    "late parity question",
+    "process tensor",
+    "quantum simulator memory"
+  ],
+  "scope": {
+    "text": "The device receives a logarithmic-size parity question after n qubits and returns one answer. Operational error is fixed below one half and classical records are unlimited.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Memory-Gap/blob/8cf3ac8867f6ba3b7a270b8ba42cff3963701dad/README.md#L3-L14"
+  },
+  "result": {
+    "text": "A family with linear bond dimension needs n−O(1) retained qubits. Storing all n qubits suffices.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Memory-Gap/blob/8cf3ac8867f6ba3b7a270b8ba42cff3963701dad/README.md#L3-L14"
+  },
+  "summary": {
+    "question": "Does a small tensor representation imply a small physical quantum memory?",
+    "answer": "A family with linear bond dimension needs n−O(1) retained qubits. Storing all n qubits suffices.",
+    "limits": "The device receives a logarithmic-size parity question after n qubits and returns one answer. Operational error is fixed below one half and classical records are unlimited.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Memory-Gap/blob/8cf3ac8867f6ba3b7a270b8ba42cff3963701dad/README.md#L3-L14"
+  },
+  "routes": [
+    "routes/quantum-memory-lower-bounds.json"
+  ],
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

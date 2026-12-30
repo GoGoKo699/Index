@@ -1,0 +1,66 @@
+{
+  "id": "Single-Particle-Bell-Relay",
+  "title": "Relaying a Bell pair that carries one particle",
+  "repository": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay",
+  "subjects": [
+    "communication"
+  ],
+  "focus": "Relaying coherence through particle-conserving links",
+  "methods": [
+    "charge filtering"
+  ],
+  "platforms": [
+    "single-particle links"
+  ],
+  "resources": [
+    "link width"
+  ],
+  "release": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/tree/6a39bd8e5136da413c438c38ba7cb47569417b4b",
+  "readme": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md",
+  "aliases": [
+    "critical random graph",
+    "line relay",
+    "number superselection",
+    "phase coherence",
+    "relay charge",
+    "single-particle entanglement",
+    "two-leaf routing"
+  ],
+  "scope": {
+    "text": "Local operations conserve particle number. The links use a consistent phase convention with no independent phase standard.",
+    "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md#L3-L7"
+  },
+  "result": {
+    "text": "At 90% success the width grows linearly with the number of links. The total cost grows quadratically. Conditional terminal charge parity determines the finite optimum.",
+    "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md#L3-L7"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Photon-Entanglement-Percolation.json",
+      "text": "Adaptive local measurements and a one-leaf filter turn those alternatives into a usable Bell pair. Relay totals turn graph orientations into coherent alternatives.",
+      "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md#L17-L19"
+    }
+  ],
+  "referenced_by": [
+    "projects/Photon-Entanglement-Percolation.json"
+  ],
+  "sisters": "sisters/leaf-bell-routing.json",
+  "joint_result": {
+    "text": "Adaptive local measurements preserve the two leaf odds. A one-leaf filter extracts twice the smaller mass in each record.",
+    "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/science/leaf-routing.md#L3-L11"
+  },
+  "summary": {
+    "question": "How many single-particle Bell pairs per edge deliver one exact pair along a line?",
+    "answer": "At 90% success the width grows linearly with the number of links. The total cost grows quadratically. Conditional terminal charge parity determines the finite optimum.",
+    "limits": "Local operations conserve particle number. The links use a consistent phase convention with no independent phase standard.",
+    "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md#L3-L7"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ],
+  "comparisons": [
+    "comparisons/leaf-bell-routing.json"
+  ]
+}

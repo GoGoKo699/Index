@@ -19,24 +19,50 @@
     "shots"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/1cfe250e996376eda772a4d54319a24ec353d4e0/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/tree/1cfe250e996376eda772a4d54319a24ec353d4e0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/96663c081ef92437856b683eebf4174fcd03e6a0/README.md",
   "aliases": [
     "optical pilot",
     "parity measurement",
+    "pilot-free parity",
+    "squeezed light",
+    "uniform fading",
     "Wigner negativity"
   ],
   "scope": {
     "text": "A signal with at most one photon on average and its pilot share a fresh hidden transmission uniform on the unit interval.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/1cfe250e996376eda772a4d54319a24ec353d4e0/README.md#L3-L30"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/96663c081ef92437856b683eebf4174fcd03e6a0/README.md#L3-L30"
   },
   "result": {
     "text": "At parity error ε, general pilots need order 1/ε mean photons per shot. Classically chosen coherent pulses need order 1/ε². Separate photon counting achieves the rates.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/1cfe250e996376eda772a4d54319a24ec353d4e0/README.md#L3-L30"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/96663c081ef92437856b683eebf4174fcd03e6a0/README.md#L3-L30"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Gaussian-Gain-Parity-Readout.json",
+      "text": "Inverting the uniformly averaged loss channel recovers those contributions without learning the individual transmissions. Oriented squeezing selects the phase-space scales that contribute to input parity.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/96663c081ef92437856b683eebf4174fcd03e6a0/README.md#L44-L46"
+    }
+  ],
+  "referenced_by": [
+    "projects/Gaussian-Gain-Parity-Readout.json"
+  ],
+  "sisters": "sisters/parity-hidden-uniform-loss.json",
+  "joint_result": {
+    "text": "A radial derivative inverts the average loss without estimating each transmission. Smooth weights turn the inverse into an observable at each scale.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/96663c081ef92437856b683eebf4174fcd03e6a0/science/squeezed-uniform-loss.md#L3-L11"
   },
   "summary": {
     "question": "How much reference light restores the usual inverse-square sample cost of estimating parity before loss?",
     "answer": "At parity error ε, general pilots need order 1/ε mean photons per shot. Classically chosen coherent pulses need order 1/ε². Separate photon counting achieves the rates.",
     "limits": "A signal with at most one photon on average and its pilot share a fresh hidden transmission uniform on the unit interval.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/1cfe250e996376eda772a4d54319a24ec353d4e0/README.md#L3-L30"
-  }
+    "evidence": "https://github.com/GoGoKo699/Quantum-Pilot-Wigner-Readout/blob/96663c081ef92437856b683eebf4174fcd03e6a0/README.md#L3-L30"
+  },
+  "routes": [
+    "routes/parity-through-loss.json"
+  ],
+  "comparisons": [
+    "comparisons/parity-hidden-uniform-loss.json"
+  ]
 }

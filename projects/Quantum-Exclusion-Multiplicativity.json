@@ -1,0 +1,71 @@
+{
+  "id": "Quantum-Exclusion-Multiplicativity",
+  "title": "When does joint exclusion help?",
+  "repository": "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity",
+  "subjects": [
+    "learning",
+    "mathematics"
+  ],
+  "focus": "Collective exclusion of independent labels",
+  "methods": [
+    "semidefinite duality"
+  ],
+  "platforms": [
+    "finite quantum ensembles"
+  ],
+  "resources": [
+    "measurement block length"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity/tree/5bb53df33583145a27fc515a34b7d1d370db2229",
+  "readme": "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity/blob/cc8dfd1cbef2f0ff31951796a5eda64e54b85d95/README.md",
+  "aliases": [
+    "antidistinguishability",
+    "joint readout",
+    "quantum state exclusion",
+    "shared optical phase",
+    "two-bank exclusion",
+    "two-copy advantage",
+    "vacancy pair"
+  ],
+  "scope": {
+    "text": "Letters have independent labels from one ensemble. The detector loses only if every output letter matches the corresponding label.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity/blob/cc8dfd1cbef2f0ff31951796a5eda64e54b85d95/README.md#L3-L7"
+  },
+  "result": {
+    "text": "Every improvement over separate measurements already appears with two letters. Repeating the two-letter measurement compounds a strict relative advantage exponentially.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity/blob/cc8dfd1cbef2f0ff31951796a5eda64e54b85d95/README.md#L3-L7"
+  },
+  "open_question": {
+    "text": "What is the exact limiting chance of passing every two-bank cell at the known-phase threshold with one common unknown optical phase?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity/blob/cc8dfd1cbef2f0ff31951796a5eda64e54b85d95/science/phase-boundary.md#L3-L9"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Atom-Array-Feedback.json",
+      "text": "Exclusion of one pair of letters gives a polygon equality for each cell. The common optical phase forces a single photon total for the entire array, and the uniform modes supply an internal reference.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity/blob/cc8dfd1cbef2f0ff31951796a5eda64e54b85d95/README.md#L23-L25"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Atom-Array-Feedback.json"
+  ],
+  "sisters": "sisters/two-bank-phase-exclusion.json",
+  "joint_result": {
+    "text": "At mean brightness about 0.05278, a constraint on all successful outcomes together forces a nonzero chance of failure.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity/blob/cc8dfd1cbef2f0ff31951796a5eda64e54b85d95/science/phase-boundary.md#L3-L9"
+  },
+  "summary": {
+    "question": "Can a longer joint measurement help exclusion when two letters show no improvement?",
+    "answer": "Every improvement over separate measurements already appears with two letters. Repeating the two-letter measurement compounds a strict relative advantage exponentially.",
+    "limits": "Letters have independent labels from one ensemble. The detector loses only if every output letter matches the corresponding label.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity/blob/cc8dfd1cbef2f0ff31951796a5eda64e54b85d95/README.md#L3-L7"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ],
+  "comparisons": [
+    "comparisons/two-bank-phase-exclusion.json"
+  ]
+}

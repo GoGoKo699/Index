@@ -1,4 +1,7 @@
 {
+  "projects/Loss-Aware-Optical-Reading.json": "Loss-aware optical reading",
+  "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference",
+  "projects/Lossy-Bosonic-Tomography.json": "Recovering an optical state from attenuated copies",
   "projects/Lossy-Oscillator-Readout.json": "Detector settings after bosonic attenuation",
   "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
   "projects/Markovian-Resolution-Limit.json": "Operational resolution of Markovian dynamics",
@@ -27,8 +30,5 @@
   "projects/Quantum-Erasure-Budget-Metrology.json": "Compatibility of local sensitivity and global phase estimation after erasure",
   "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget",
   "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness",
-  "projects/Quantum-First-Detection-Cadence.json": "Detector footprint and time-resolved first detection on an anisotropic torus",
-  "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks",
-  "projects/Quantum-Frame-Blind-Differential-Sensing.json": "Differential sensing under a shared unknown receiver rotation",
-  "projects/Quantum-Gyroscope-Backaction.json": "Conserving directional readout with quartic reference backaction"
+  "projects/Quantum-First-Detection-Cadence.json": "Detector footprint and time-resolved first detection on an anisotropic torus"
 }

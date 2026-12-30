@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation",
   "projects/Quantum-Dirty-Bus-Phase-Compilation.json": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return",
   "projects/Quantum-Distributed-Addressed-Phases.json": "Coherent tree compilation sharing addressed and collective table phases",
   "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss",
@@ -29,6 +30,5 @@
   "projects/Quantum-Memory-Circuit-Cutting.json": "Memory-limited circuit reconstruction",
   "projects/Quantum-Mixing-Depth.json": "Controlled noisy mixing",
   "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return",
-  "projects/Quantum-Order-Distillation.json": "Channel recovery through coherent order",
-  "projects/Quantum-Order-Entanglement.json": "Entanglement from coherent channel order"
+  "projects/Quantum-Order-Distillation.json": "Channel recovery through coherent order"
 }

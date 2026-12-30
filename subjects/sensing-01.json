@@ -7,6 +7,7 @@
   "projects/Bosonic-Sensor-Memory-Limit.json": "Displacement precision with quantum data in the sensing mode",
   "projects/Boundary-Calibration-Thermometry.json": "Boundary-calibrated absolute equilibrium thermometry",
   "projects/Boundary-Population-Hamiltonian-Learning.json": "Endpoint-only reconstruction of a chain Hamiltonian",
+  "projects/Boundary-Return-Resolution.json": "Resolution time for boundary return",
   "projects/Calibrated-Quantum-Readout.json": "Optimal calibrated single-copy Fisher-information fraction",
   "projects/Coherence-Calibration-Thermometry.json": "Thermometry with uncertain dephasing and selectable contact durations",
   "projects/Coherent-Replay-Hamiltonian-Learning.json": "Learning time-dependent local Hamiltonians",
@@ -15,6 +16,7 @@
   "projects/Collisional-Thermometer-Calibration.json": "Timing calibration of temperature with unknown bath and probe couplings",
   "projects/Dephasing-Code-Sensing.json": "Estimating dephasing while decoding",
   "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter",
+  "projects/Dicke-Rotation-Detection.json": "Repetition cost for lossy Dicke probes",
   "projects/Dispersive-Readout-Reset-Frontier.json": "Optimal dispersive readout pulse under a terminal reset cap",
   "projects/Dissipative-Topology-Readout.json": "Inferring a winding transition from first-loss records",
   "projects/Fermionic-Clock-Precision.json": "Timing variance of the nth fermionic detection",
@@ -23,12 +25,10 @@
   "projects/Fixed-Alphabet-Quantum-Metrology.json": "Global phase risk at fixed detector rank across repetition budgets",
   "projects/Fock-Coherence-Readout.json": "Fock coherence under loss",
   "projects/Fourier-Measurement-Compression.json": "Preserving measurement incompatibility",
+  "projects/Gaussian-Gain-Parity-Readout.json": "Amplification before parity readout",
   "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations",
   "projects/Hidden-Vacancy-Spectroscopy.json": "Inference from hidden vacancies",
   "projects/Interaction-Free-Discrimination-Rates.json": "Can a fixed pair of known lossy devices be discriminated with exponentially falling absorption, and what safe-input/output geometry controls inverse-query bounds?",
   "projects/Kerr-Phase-Query-Thresholds.json": "Globally consistent nonlinear optical phase estimation",
-  "projects/Lattice-Hidden-Metrology.json": "Lattice Hidden Metrology",
-  "projects/Loss-Aware-Optical-Reading.json": "Loss-aware optical reading",
-  "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference",
-  "projects/Lossy-Bosonic-Tomography.json": "Recovering an optical state from attenuated copies"
+  "projects/Lattice-Hidden-Metrology.json": "Lattice Hidden Metrology"
 }

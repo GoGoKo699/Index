@@ -55,6 +55,10 @@
     "text": "For the promised unital channel pair in dimension 3n, how many calls achieve constant confidence when both bases are arbitrary, fixed and unknown?",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md#L3-L11"
   },
+  "projects/Entanglement-Distillation-Feedback.json": {
+    "text": "What Bell rate is attainable with a fixed positive number of report bits per noisy GHZ triple before the broadcast?",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Distillation-Feedback/blob/65f319bb76da14bdfbabbee09f28886d404196c3/science/sublinear-reports.md#L3-L5"
+  },
   "projects/Entanglement-Matching-Metadata.json": {
     "text": "When a pairing persists across repeated deliveries, what distillation gain is possible with general interactive assistance under the same total message budget?",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Matching-Metadata/blob/e42be980304c4686481312055eb0ada9e15658da/README.md#L40-L51"

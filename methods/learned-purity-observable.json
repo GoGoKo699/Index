@@ -1,0 +1,24 @@
+{
+  "question": "How can I estimate output purity using only classical memory between blocks?",
+  "aliases": [
+    "adaptive purity test",
+    "classical feedback",
+    "debiased Keyl estimator"
+  ],
+  "name": "Measure an observable learned from earlier blocks",
+  "requires": "Within a trial, repeat the same pure input on a fixed memoryless channel. Allow collective readout inside each block and change the measurement of fresh outputs after seeing earlier records.",
+  "yields": "The classical average of the first measurements defines one observable for the next stage. Its expectation estimates purity after averaging both stages.",
+  "limits": "The test needs a random input that exposes the rank promise with constant probability. The query bound does not give an efficient measurement circuit or a matching lower bound.",
+  "applications": [
+    {
+      "project": "projects/Quantum-Kraus-Rank-Testing.json",
+      "use": "Controls both the classical variation of the learned direction and the variance measured on independent outputs.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/science/adaptive-purity.md#L28-L46"
+    },
+    {
+      "project": "projects/Coherent-Block-Process-Tomography.json",
+      "use": "A Hermitian estimate with negative eigenvalues can still be measured. Block covariance gives the cost O(d^(3/2)/k^(1/4)) for the rank test with block size k at most d.",
+      "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/science/adaptive-purity.md#L3-L11"
+    }
+  ]
+}

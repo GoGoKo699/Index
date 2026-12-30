@@ -19,23 +19,49 @@
     "coherent block length"
   ],
   "release": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md",
+  "release_source": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/tree/e7a7c2ce6d1ec8e87713b142119cd0acdd578510",
+  "readme": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md",
   "aliases": [
+    "adaptive purity test",
     "channel estimation",
-    "parallel queries"
+    "classical memory between blocks",
+    "parallel queries",
+    "small environment"
   ],
   "scope": {
     "text": "For a repeatable channel measured in parallel blocks of up to the squared output dimension, worst-case query cost falls as the inverse square root of block size at small diamond error.",
-    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md#L5-L14"
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L5-L14"
   },
   "open_question": {
     "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
-    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md#L38-L40"
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L38-L40"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Kraus-Rank-Testing.json",
+      "text": "The covariance of a debiased block estimate lets fresh outputs be measured along a direction learned from earlier blocks. A purity gap separates the completely depolarizing channel from channels of Kraus rank at most d.",
+      "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L44-L46"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Kraus-Rank-Testing.json"
+  ],
+  "sisters": "sisters/block-kraus-purity.json",
+  "joint_result": {
+    "text": "A block estimator defines a Hermitian observable for fresh outputs. Its covariance controls the variance even when the estimate has negative eigenvalues.",
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/science/adaptive-purity.md#L3-L11"
   },
   "summary": {
     "question": "How much can coherent blocks reduce the query cost of quantum process tomography?",
     "answer": "At fixed dimensions and accuracy the optimal call count decreases as the inverse square root of the block size.",
     "limits": "Each block uses parallel calls and a fresh reference. Only classical information passes between blocks, and the law covers small diamond error and block size up to the squared output dimension.",
-    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md#L3-L12"
-  }
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L3-L12"
+  },
+  "techniques": [
+    "methods/learned-purity-observable.json"
+  ],
+  "comparisons": [
+    "comparisons/block-kraus-purity.json"
+  ]
 }
