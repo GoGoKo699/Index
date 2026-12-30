@@ -23,6 +23,10 @@
     "text": "For a battery with a thermal energy histogram, what control cost is necessary to extract the work whose presence is detected by the copy test?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/blob/840a6fbd360101fef8b9efdd2bc438e9390ffeb6/README.md#L58-L58"
   },
+  "projects/Quantum-Exclusion-Multiplicativity.json": {
+    "text": "What is the exact limiting chance of passing every two-bank cell at the known-phase threshold with one common unknown optical phase?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity/blob/cc8dfd1cbef2f0ff31951796a5eda64e54b85d95/science/phase-boundary.md#L3-L9"
+  },
   "projects/Quantum-Hamming-Weight-Query-Depth.json": {
     "text": "For one intact layer of simultaneous queries, what is the optimal coefficient of the √n excess over n/2 calls for exact Hamming weight at fixed success above one half?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Hamming-Weight-Query-Depth/blob/58c18b3deeeb76359817b6adcbc5a7a3cfa01499/README.md#L36-L47"

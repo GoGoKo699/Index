@@ -13,31 +13,31 @@
     },
     {
       "first": "Hopf-Coherent-Updates",
-      "last": "Odd-Cycle-Trotter-Processing",
+      "last": "NOON-Threshold-Readout",
       "file": "subjects/control-03.json"
     },
     {
-      "first": "Optical-Bell-Measurement-Error",
-      "last": "Quantum-Design-Steering-Cost",
+      "first": "Odd-Cycle-Trotter-Processing",
+      "last": "Quantum-Decay-Fast-Forwarding",
       "file": "subjects/control-04.json"
     },
     {
-      "first": "Quantum-Dirty-Bus-Phase-Compilation",
-      "last": "Quantum-Order-Entanglement",
+      "first": "Quantum-Design-Steering-Cost",
+      "last": "Quantum-Order-Distillation",
       "file": "subjects/control-05.json"
     },
     {
-      "first": "Quantum-Paired-Ramsey-Calibration",
-      "last": "Quantum-Thermometry-Feedback",
+      "first": "Quantum-Order-Entanglement",
+      "last": "Quantum-Telescope-Entanglement-Cost",
       "file": "subjects/control-06.json"
     },
     {
-      "first": "Quantum-Tomography-Disturbance",
-      "last": "Weak-Drive-Work-Readout",
+      "first": "Quantum-Temporal-Feedback-Eraser",
+      "last": "Twist-Averaged-Quantum-Dynamics",
       "file": "subjects/control-07.json"
     },
     {
-      "first": "Weak-Light-Loss-Readout",
+      "first": "Upstream-Electron-Preparation",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/control-08.json"
     }

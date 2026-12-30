@@ -1,4 +1,6 @@
 {
+  "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates",
+  "projects/Gaussian-Gain-Parity-Readout.json": "Amplification before parity readout",
   "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
   "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations",
   "projects/Hidden-Vacancy-Spectroscopy.json": "Inference from hidden vacancies",
@@ -28,7 +30,5 @@
   "projects/Photon-Loss-Certification.json": "Wigner-negativity certification with known or uncertain photon loss",
   "projects/Photon-Mismatch-Under-Loss.json": "Photon distinguishability",
   "projects/Photonic-Cycle-Phase-Cost.json": "Cycle-phase Fisher information at optimal static threshold-detector density",
-  "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
-  "projects/QBM-Representation-Alignment.json": "Representation alignment in Boltzmann models",
-  "projects/Quantum-Atom-Array-Feedback.json": "Atom-array assembly with limited optical feedback"
+  "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout"
 }

@@ -1,4 +1,9 @@
 {
+  "projects/Quantum-Cooling-Geometry.json": "Register reset with distributed cooling contacts",
+  "projects/Quantum-Cooling-Strip-Width.json": "Thermal bath width for accurate cooling",
+  "projects/Quantum-Counting-Time-Arrow.json": "Time reversal in a thinned count record with background events",
+  "projects/Quantum-Current-Speed-Limit.json": "Sustained current across a single bond",
+  "projects/Quantum-Current-without-Equilibration.json": "Steady-current estimation without equilibration",
   "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
   "projects/Quantum-Dephasing-Threshold.json": "Oracle complexity of dephasing simulation",
   "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations",
@@ -25,10 +30,5 @@
   "projects/Quantum-Mean-Field-Dynamics.json": "What complete precision cost reconstructs unknown finite-moment feedback and a terminal expectation of an additive-noise diffusion?",
   "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
   "projects/Quantum-Mixing-Depth.json": "Controlled noisy mixing",
-  "projects/Quantum-Monitoring-Thresholds.json": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?",
-  "projects/Quantum-Mpemba-Readout.json": "How the detector changes an ordering of thermal relaxation",
-  "projects/Quantum-Observer-Redundancy.json": "Simultaneous accuracy of isolated observers of a driven source",
-  "projects/Quantum-Parity-Correlated-Search.json": "Search under hidden high-order oracle-fault correlations",
-  "projects/Quantum-Phase-Drift-Capacity.json": "Capacity limits and weak-signal diagnostics for matched phase laws",
-  "projects/Quantum-Phase-Noise-Readout.json": "Distinguishing weak streams with matched phase noise"
+  "projects/Quantum-Monitoring-Thresholds.json": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?"
 }

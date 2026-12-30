@@ -23,30 +23,41 @@
     "reset error"
   ],
   "release": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/73dc47170d7373546a88a4b646613179a79aefde/README.md",
+  "release_source": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/tree/73dc47170d7373546a88a4b646613179a79aefde",
+  "readme": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/20e1586dd1f53f5547ba1f6abf0a34bccee81127/README.md",
   "aliases": [
-    "locally thermal states"
+    "exact qubit reset",
+    "locally thermal states",
+    "thermal half register",
+    "two-energy cooling"
   ],
   "references": [
     {
       "kind": "cites",
       "project": "projects/Locally-Thermal-Memory.json",
-      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/73dc47170d7373546a88a4b646613179a79aefde/README.md#L17-L17"
+      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/20e1586dd1f53f5547ba1f6abf0a34bccee81127/README.md#L17-L17"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Thermal-Marginal-Rank.json",
+      "text": "Number conservation turns the rank budget into empty sites that can be swapped with the input. The missing Schmidt directions impose a count-dependent limit on overlap with product Gibbs.",
+      "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/20e1586dd1f53f5547ba1f6abf0a34bccee81127/README.md#L71-L73"
     }
   ],
   "referenced_by": [
-    "projects/Locally-Thermal-Memory.json"
+    "projects/Locally-Thermal-Memory.json",
+    "projects/Thermal-Marginal-Rank.json"
   ],
   "sisters": "sisters/delayed-matching-advice.json",
   "joint_result": {
-    "text": "For bath spins whose pairs are thermal products at excitation probability 1/4 and a correlation budget of half the thermal entropy, a sector permutation and block exchange reset floor(log₄⁄₃ n) targets with optimal half-diamond error tending to 1 − Φ(x)/2 when √n r − 2√(ln n) tends to x.",
-    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/73dc47170d7373546a88a4b646613179a79aefde/README.md#L9-L17"
+    "text": "A bound on sector ranks comes from testing an all-excited input. A matching leading rank budget lets the bath expose empty sites for a register swap.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/20e1586dd1f53f5547ba1f6abf0a34bccee81127/science/two-energies.md#L3-L11"
   },
   "summary": {
     "question": "Can a bath whose individual sites look thermal reset a whole quantum register?",
     "answer": "An optimal bath concentrates the required correlation in orbitals jointly empty with the desired probability. A rotation and exchange transfer that resource to the targets.",
     "limits": "One energy-conserving unitary must reset the full register even for inputs entangled with a reference.",
-    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/73dc47170d7373546a88a4b646613179a79aefde/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Locally-Thermal-Correlation-Cooling/blob/20e1586dd1f53f5547ba1f6abf0a34bccee81127/README.md#L3-L5"
   },
   "map": [
     "map/collective-processing.json"

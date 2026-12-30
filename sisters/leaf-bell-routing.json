@@ -1,0 +1,22 @@
+{
+  "topic": "Critical routing between two specified leaves",
+  "shared": "A known graph has one coherently shared particle per edge. Two specified leaves keep their phase coherence while separate stations use number-conserving operations and classical messages.",
+  "boundary": "A feasible relay record need not yield a pair. On a triangle with two leaves, feasible records weigh 10/32 and usable pairs occur with probability 8/32.",
+  "members": {
+    "projects/Photon-Entanglement-Percolation.json": "Grouping orientations by relay totals gives optimal success of order n^(−2/3) on G(n,2/n).",
+    "projects/Single-Particle-Bell-Relay.json": "Adaptive local measurements preserve the two leaf odds. A one-leaf filter extracts twice the smaller mass in each record."
+  },
+  "evidence": {
+    "projects/Photon-Entanglement-Percolation.json": "https://github.com/GoGoKo699/Photon-Entanglement-Percolation/blob/ccacb43a3dbe4ce95a8e6755a681d2c371e2e5ef/science/leaf-routing.md#L3-L19",
+    "projects/Single-Particle-Bell-Relay.json": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/science/leaf-routing.md#L3-L11"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Photon-Entanglement-Percolation/blob/ccacb43a3dbe4ce95a8e6755a681d2c371e2e5ef/README.md": [
+      "projects/Single-Particle-Bell-Relay.json"
+    ],
+    "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md": [
+      "projects/Photon-Entanglement-Percolation.json"
+    ]
+  },
+  "comparison": "comparisons/leaf-bell-routing.json"
+}

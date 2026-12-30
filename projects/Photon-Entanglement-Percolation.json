@@ -1,0 +1,67 @@
+{
+  "id": "Photon-Entanglement-Percolation",
+  "title": "Photon entanglement percolation",
+  "repository": "https://github.com/GoGoKo699/Photon-Entanglement-Percolation",
+  "subjects": [
+    "communication",
+    "dynamics"
+  ],
+  "focus": "Recovering entanglement after vertex phase loss",
+  "methods": [
+    "charge-sector filtering"
+  ],
+  "platforms": [
+    "optical graph"
+  ],
+  "resources": [
+    "Bell yield"
+  ],
+  "release": "https://github.com/GoGoKo699/Photon-Entanglement-Percolation/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Photon-Entanglement-Percolation/tree/388c08898f2c951c4095c84e2afa87955a41ad08",
+  "readme": "https://github.com/GoGoKo699/Photon-Entanglement-Percolation/blob/ccacb43a3dbe4ce95a8e6755a681d2c371e2e5ef/README.md",
+  "aliases": [
+    "Bell pair yield",
+    "critical random graph",
+    "Erdős–Rényi network",
+    "relay charge",
+    "single photon network",
+    "two-leaf routing",
+    "vertex phase noise"
+  ],
+  "scope": {
+    "text": "An Erdős–Rényi graph carries one delocalized photon per edge. Each vertex has one unknown uniform phase. Two predetermined equal banks control their own pooled vertices jointly.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Entanglement-Percolation/blob/ccacb43a3dbe4ce95a8e6755a681d2c371e2e5ef/README.md#L3-L7"
+  },
+  "result": {
+    "text": "Above mean degree two, linear yield is possible with high probability. At or below two even a nonvanishing chance of linear yield is impossible.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Entanglement-Percolation/blob/ccacb43a3dbe4ce95a8e6755a681d2c371e2e5ef/README.md#L3-L7"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Single-Particle-Bell-Relay.json",
+      "text": "Relay totals turn graph orientations into coherent alternatives. Adaptive local measurements and a one-leaf filter turn those alternatives into a usable Bell pair.",
+      "evidence": "https://github.com/GoGoKo699/Photon-Entanglement-Percolation/blob/ccacb43a3dbe4ce95a8e6755a681d2c371e2e5ef/README.md#L23-L25"
+    }
+  ],
+  "referenced_by": [
+    "projects/Single-Particle-Bell-Relay.json"
+  ],
+  "sisters": "sisters/leaf-bell-routing.json",
+  "joint_result": {
+    "text": "Grouping orientations by relay totals gives optimal success of order n^(−2/3) on G(n,2/n).",
+    "evidence": "https://github.com/GoGoKo699/Photon-Entanglement-Percolation/blob/ccacb43a3dbe4ce95a8e6755a681d2c371e2e5ef/science/leaf-routing.md#L3-L19"
+  },
+  "summary": {
+    "question": "When can two banks recover linearly many Bell pairs after losing all vertex phases?",
+    "answer": "Above mean degree two, linear yield is possible with high probability. At or below two even a nonvanishing chance of linear yield is impossible.",
+    "limits": "An Erdős–Rényi graph carries one delocalized photon per edge. Each vertex has one unknown uniform phase. Two predetermined equal banks control their own pooled vertices jointly.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Entanglement-Percolation/blob/ccacb43a3dbe4ce95a8e6755a681d2c371e2e5ef/README.md#L3-L7"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ],
+  "comparisons": [
+    "comparisons/leaf-bell-routing.json"
+  ]
+}

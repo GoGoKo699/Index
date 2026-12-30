@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system",
   "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
   "projects/Quantum-Repeater-Memory-Limits.json": "How much can arbitrary causal scheduling, noisy buffering and collective endpoint distillation improve the rate of an unencoded Bell-swap repeater chain?",
   "projects/Quantum-Repeater-Purification.json": "Finite-chain purification with phase errors",
@@ -11,6 +12,7 @@
   "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
   "projects/Quantum-Syndrome-Memory.json": "Retained information under early syndrome advice",
   "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
+  "projects/Quantum-Transient-Detection.json": "Finding a transient change in a qubit stream",
   "projects/Quantum-Trine-Flag-Capacity.json": "Trine error flags, syndrome timing and rates across multiple uses",
   "projects/Quantum-Weak-Swap-Purification.json": "One-register streaming purity amplification",
   "projects/Qutrit-Environment-Memory.json": "Exact recovery using sequential qutrit environment memory",
@@ -28,7 +30,5 @@
   "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime",
   "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records",
   "projects/Thermal-Syndrome-Decoding.json": "Quantum syndrome recovery with a finite Gibbs bath",
-  "projects/Transversal-Phase-Resolution.json": "transversal phase resolution",
-  "projects/Transversal-Rotation-Erasure.json": "Heralded erasure recovery under transversal rotations",
-  "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses"
+  "projects/Transversal-Phase-Resolution.json": "transversal phase resolution"
 }

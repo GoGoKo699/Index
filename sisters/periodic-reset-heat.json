@@ -1,0 +1,21 @@
+{
+  "topic": "The heat cost of overlapping reservoir bands",
+  "shared": "A thermal bath combines N spins of gap ln 2 and a band register at inverse temperature one. A driven unitary resets k = ⌊√N⌋ degenerate qubits to half-diamond error N⁻³.",
+  "boundary": "The quantity is worst-input heat above k ln 2. Smooth interpolation of the energy counts misses the rounding cost of discrete ranks.",
+  "members": {
+    "projects/Landauer-Bath-Threshold.json": "Sorting discrete ranks within overlapping shells gives a reset for the whole input, including a reference. The smooth estimate at spacing 2k is only 0.50224643.",
+    "projects/Landauer-Heat-Capacity-Gap.json": "Band spacing 2k gives limiting excess heat about 0.53948439. Spacing k gives zero, despite the same leading heat capacity."
+  },
+  "evidence": {
+    "projects/Landauer-Bath-Threshold.json": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/b583249b27b28253705d2813068dba490414aea3/science/periodic-shells.md#L3-L11",
+    "projects/Landauer-Heat-Capacity-Gap.json": "https://github.com/GoGoKo699/Landauer-Heat-Capacity-Gap/blob/b8d0f2eb1ee02f45881a51a9c66592ddc3527fef/science/periodic-shells.md#L3-L7"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/b583249b27b28253705d2813068dba490414aea3/README.md": [
+      "projects/Landauer-Heat-Capacity-Gap.json"
+    ],
+    "https://github.com/GoGoKo699/Landauer-Heat-Capacity-Gap/blob/b8d0f2eb1ee02f45881a51a9c66592ddc3527fef/README.md": [
+      "projects/Landauer-Bath-Threshold.json"
+    ]
+  }
+}

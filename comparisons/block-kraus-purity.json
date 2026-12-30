@@ -1,0 +1,19 @@
+{
+  "question": "What changes when coherent blocks are used to test a channel instead of reconstructing it?",
+  "common_model": "A repeatable channel can be queried in parallel blocks. Only classical records pass between blocks.",
+  "cases": [
+    {
+      "project": "projects/Quantum-Kraus-Rank-Testing.json",
+      "setting": "Decide between depolarization and Kraus rank at most d with blocks of up to ⌊√d⌋ calls in dimension d.",
+      "finding": "O(d^(11/8)) calls suffice at worst-case error one third.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/README.md#L21-L25"
+    },
+    {
+      "project": "projects/Coherent-Block-Process-Tomography.json",
+      "setting": "Reconstruct an a-to-b dimensional channel to small diamond error ε with blocks of size k at most b².",
+      "finding": "The optimum has order (ab)³/(√k ε²) calls.",
+      "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L3-L14"
+    }
+  ],
+  "boundary": "A bound for the decision problem does not estimate the rank or give the optimal decision exponent."
+}

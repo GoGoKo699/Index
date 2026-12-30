@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Repeater-Purification.json": "Finite-chain purification with phase errors",
+  "projects/Quantum-Routing-Bandwidth.json": "Quantum bus bandwidth",
+  "projects/Quantum-Singleton-Metadata-Cost.json": "Metadata at the quantum Singleton bound",
   "projects/Quantum-Star-GHZ-Heralding.json": "GHZ heralding with limited broadcast or correlated dephasing",
   "projects/Quantum-Streaming-Memory.json": "How much coherent receiver storage is forced by delayed erasure acknowledgments at the minimum deterministic quantum streaming deadline?",
   "projects/Quantum-Switch-Path-Records.json": "path records in coherent order",
@@ -22,13 +25,10 @@
   "projects/Shamir-Network-Leakage.json": "Shamir Network Leakage",
   "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance",
   "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
+  "projects/Single-Particle-Bell-Relay.json": "Relaying coherence through particle-conserving links",
   "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion",
   "projects/Spontaneous-Emission-Record-Cost.json": "Coherent affine two-hole decoding and the cost of a detector message",
   "projects/Stabilizer-Bell-Copy-Cost.json": "Exact distributed stabilizer Bell localization and copy compiler",
   "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility",
-  "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout",
-  "projects/Subset-states.json": "Entanglement of sparse superpositions",
-  "projects/SWAP-Measurement-Feedback.json": "Reverse communication for distributed SWAP measurements",
-  "projects/Thermal-Teleportation-Limits.json": "When collective thermal entanglement yields fixed one-copy teleportation advantage under different helper access.",
-  "projects/Typical-Bell-Activation.json": "Typical-state Bell activation under local measurement noise"
+  "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout"
 }

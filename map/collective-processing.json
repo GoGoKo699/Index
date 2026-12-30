@@ -6,6 +6,7 @@
     "map/fixed-readouts.json"
   ],
   "projects": {
+    "projects/Bell-Pair-Wiring-Recovery.json": "Recovering a hidden Bell matching",
     "projects/Collective-CHSH-Limit.json": "Collective Bell tests on maximally correlated states",
     "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
     "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
@@ -15,8 +16,10 @@
     "projects/Optical-Detector-Capacity.json": "Environment-assisted optical capacity",
     "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge",
     "projects/Quantum-Atom-Array-Feedback.json": "Atom-array assembly with limited optical feedback",
+    "projects/Quantum-Exclusion-Multiplicativity.json": "Collective exclusion of independent labels",
     "projects/Quantum-Hidden-Source-Pairing.json": "Latent network topology learning with joint access or cut-limited classical communication",
     "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime",
+    "projects/Quantum-Kraus-Rank-Testing.json": "Testing depolarization against low Kraus rank",
     "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
     "projects/Quantum-Purity-Noise-Budget.json": "Noisy quantum property testing",
     "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",

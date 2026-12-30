@@ -20,6 +20,7 @@
   "projects/Quantum-Parallel-Marked-Set.json": "Exact parallel search under flagged port losses",
   "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
   "projects/Quantum-Parity-Correlated-Search.json": "Search under hidden high-order oracle-fault correlations",
+  "projects/Quantum-Phase-Programming-Cost.json": "Programming adaptive phase gates",
   "projects/Quantum-Polarization-Loss-Coding.json": "Orientation-independent coding under polarization-selective loss",
   "projects/Quantum-Polynomial-Dilation-Workspace.json": "Workspace for nonnormal polynomial transformations",
   "projects/Quantum-Postselection-Reflection.json": "Exact controlled reflection about the range of a postselected source",
@@ -29,6 +30,5 @@
   "projects/Quantum-Reference-Coupon-Collection.json": "Growing sets of missing labels with imperfect phase alignment",
   "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
   "projects/Quantum-Sample-Index-Erasure.json": "Fidelity from coherent injection examples across all range sizes",
-  "projects/Quantum-Search-Memory-Laws.json": "Search under temporally correlated faults",
-  "projects/Quantum-Search-Noise-Clocks.json": "Search with renewal-clock dephasing"
+  "projects/Quantum-Search-Memory-Laws.json": "Search under temporally correlated faults"
 }

@@ -21,22 +21,45 @@
     "retained levels"
   ],
   "release": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/7865dbac1847da98a9440731f1fc782ca890c475/README.md",
+  "release_source": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/tree/7865dbac1847da98a9440731f1fc782ca890c475",
+  "readme": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/66bc647e8817abe48cc389b02ecc8f90f3fd2f03/README.md",
   "aliases": [
     "clock distillation",
-    "phase gates"
+    "Dicke weight tag",
+    "flagged survival",
+    "phase gates",
+    "signed phase slots"
   ],
   "result": {
     "text": "At fixed survival η strictly between zero and one with flagged erasures, parallel phase gates exchange reversibly with η/(1−η) pure clock qubits per use.",
-    "evidence": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/7865dbac1847da98a9440731f1fc782ca890c475/README.md#L3-L16"
+    "evidence": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/66bc647e8817abe48cc389b02ecc8f90f3fd2f03/README.md#L3-L16"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Phase-Programming-Cost.json",
+      "text": "A Dicke weight tag resolves loss counts without giving the receiver erased strings. The highest harmonic tests signed simulation and the offset grid restores the lower modes.",
+      "evidence": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/66bc647e8817abe48cc389b02ecc8f90f3fd2f03/README.md#L50-L52"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Phase-Programming-Cost.json"
+  ],
+  "sisters": "sisters/signed-slots-after-loss.json",
+  "joint_result": {
+    "text": "A coherent tag for initial Dicke weight and the surviving count reveal loss counts without identifying which erased qubits were excited.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/66bc647e8817abe48cc389b02ecc8f90f3fd2f03/science/signed-loss.md#L3-L11"
   },
   "summary": {
     "question": "Can noisy quantum phase gates be stored as clock qubits for future inputs?",
     "answer": "At 75% survival each gate is asymptotically equivalent to three clock qubits. At 50% survival each gate is worth one clock qubit.",
     "limits": "The gates share an unknown phase and losses produce a vacuum flag.",
-    "evidence": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/7865dbac1847da98a9440731f1fc782ca890c475/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/66bc647e8817abe48cc389b02ecc8f90f3fd2f03/README.md#L3-L9"
   },
   "map": [
     "map/quantum-access.json"
+  ],
+  "comparisons": [
+    "comparisons/signed-slots-after-loss.json"
   ]
 }

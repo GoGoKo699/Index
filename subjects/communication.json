@@ -3,31 +3,31 @@
   "pages": [
     {
       "first": "Anonymous-Bell-Distillation",
-      "last": "Entangled-Causal-Witnesses",
+      "last": "Echo-Limited-Quantum-Transfer",
       "file": "subjects/communication-01.json"
     },
     {
-      "first": "Entanglement-Assistance-Output-Limits",
-      "last": "Monitored-Loss-Capacity-Plateau",
+      "first": "Entangled-Causal-Witnesses",
+      "last": "Mixed-Bath-Feedback-Recovery",
       "file": "subjects/communication-02.json"
     },
     {
-      "first": "Monitored-Phase-Estimation",
-      "last": "Quantum-Environment-Reconstruction",
+      "first": "Monitored-Loss-Capacity-Plateau",
+      "last": "Quantum-Design-Steering-Cost",
       "file": "subjects/communication-03.json"
     },
     {
-      "first": "Quantum-Erasure-Converse",
-      "last": "Quantum-Singleton-Metadata-Cost",
+      "first": "Quantum-Detuning-Coding",
+      "last": "Quantum-Repeater-Memory-Limits",
       "file": "subjects/communication-04.json"
     },
     {
-      "first": "Quantum-Star-GHZ-Heralding",
-      "last": "Typical-Bell-Activation",
+      "first": "Quantum-Repeater-Purification",
+      "last": "Streaming-Phase-Reference-Readout",
       "file": "subjects/communication-05.json"
     },
     {
-      "first": "Universal-Entanglement-Readout",
+      "first": "Subset-states",
       "last": "Werner-Parity-Readout",
       "file": "subjects/communication-06.json"
     }

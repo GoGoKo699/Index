@@ -1,9 +1,11 @@
 {
+  "projects/Quantum-Order-Entanglement.json": "Entanglement from coherent channel order",
   "projects/Quantum-Paired-Ramsey-Calibration.json": "Native rotation calibration from two shared-fringe Ramsey shots",
   "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
   "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
   "projects/Quantum-Passive-Field-Sensing.json": "Passive polynomial sensing with finite-aperture calibration uncertainty",
   "projects/Quantum-Phase-Gate-Erasure.json": "Exact delayed phase gates after flagged losses",
+  "projects/Quantum-Phase-Programming-Cost.json": "Programming adaptive phase gates",
   "projects/Quantum-Phase-Reference-Lifetime.json": "Charge span and tolerated errors in repeated phase readout",
   "projects/Quantum-Phase-Reference-Routing.json": "Routing without a shared node phase",
   "projects/Quantum-Polynomial-Dilation-Workspace.json": "Workspace for nonnormal polynomial transformations",
@@ -20,6 +22,7 @@
   "projects/Quantum-Sensing-Beyond-Stabilizers.json": "Global phase estimation after correlated erasure",
   "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath",
   "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout",
+  "projects/Quantum-Shift-Erasure-Depth.json": "Circuit depth for a lossy shift",
   "projects/Quantum-Single-Sink-Reset.json": "Static and switched reset through a single vacuum sink",
   "projects/Quantum-Spanning-Tree-Preparation.json": "Clean positive coherent preparation of a graph's uniform spanning-tree state from implicit local graph access.",
   "projects/Quantum-Spectral-Memory.json": "Finite-time spectral occupancy, reversible encoders and matched commuting calibration",
@@ -27,8 +30,5 @@
   "projects/Quantum-Switch-Path-Records.json": "path records in coherent order",
   "projects/Quantum-Syndrome-Covering-Radius.json": "Sharp logical error from the geometry of partial syndrome measurements",
   "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
-  "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
-  "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
-  "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
-  "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry"
+  "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery"
 }

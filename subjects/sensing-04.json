@@ -1,4 +1,7 @@
 {
+  "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
+  "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels",
+  "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
   "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
   "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": "Hamiltonian testing under a spectral moment promise",
   "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility",

@@ -65,9 +65,6 @@
   "techniques": [
     "methods/stationary-jump-balance.json"
   ],
-  "map": [
-    "map/local-targets.json"
-  ],
   "comparisons": [
     "comparisons/positive-wall-mixing.json"
   ]

@@ -9,7 +9,9 @@
   ],
   "projects": {
     "projects/Approximate-Degradability-Separation.json": "Stability of channel simulation",
+    "projects/Boundary-Return-Resolution.json": "Resolution time for boundary return",
     "projects/Clifford-Calibration-Shot-Cost.json": "Cost of predicting noisy circuit outputs",
+    "projects/Dicke-Rotation-Detection.json": "Repetition cost for lossy Dicke probes",
     "projects/Discrete-Phase-Loss-Capacity.json": "Assisted and unassisted capacities under cyclic phase noise and loss",
     "projects/Entanglement-Depth-Under-Erasure.json": "Certifying entanglement depth with missing outcomes",
     "projects/Fourier-Measurement-Compression.json": "Preserving measurement incompatibility",
@@ -29,6 +31,7 @@
     "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
     "projects/Quantum-Training-Robustness.json": "Channel certification from training probes",
     "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels",
+    "projects/Thermal-Marginal-Rank.json": "Global rank under thermal subsystem tests",
     "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses",
     "projects/Two-Lag-Generator-Stability.json": "inverse stability at two lags"
   }

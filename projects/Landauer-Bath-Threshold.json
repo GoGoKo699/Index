@@ -18,25 +18,45 @@
     "bath-gap variation"
   ],
   "release": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/9cbda1c4fa0acbec84066d0b97dea2d97596c742/README.md",
+  "release_source": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/tree/9cbda1c4fa0acbec84066d0b97dea2d97596c742",
+  "readme": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/b583249b27b28253705d2813068dba490414aea3/README.md",
   "aliases": [
     "discrete energy shells",
+    "discrete rank sorting",
+    "excess reset heat",
     "growing memory",
     "memory reset",
+    "periodic energy shells",
     "thermal qubits"
   ],
   "scope": {
     "text": "For bath gaps converging uniformly to a positive nonresonant value, reversible erasure requires and permits a diverging sum of squared deviations from the mean gap.",
-    "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/9cbda1c4fa0acbec84066d0b97dea2d97596c742/README.md#L9-L17"
+    "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/b583249b27b28253705d2813068dba490414aea3/README.md#L9-L17"
   },
   "result": {
     "text": "With n identical thermal qubits at dimensionless gap ln 2, erasing ⌊c√n⌋ memory qubits at half-diamond error at most n⁻² has limiting excess heat strictly above 9c²/4 in thermal units for fixed c positive.",
-    "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/9cbda1c4fa0acbec84066d0b97dea2d97596c742/README.md#L23-L27"
+    "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/b583249b27b28253705d2813068dba490414aea3/README.md#L23-L27"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Landauer-Heat-Capacity-Gap.json",
+      "text": "The spin bath supplies the discrete rank law inside a shell and a channel test for worst-case inputs. The engineered register fixes the Gibbs envelope and the band spacing.",
+      "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/b583249b27b28253705d2813068dba490414aea3/README.md#L125-L127"
+    }
+  ],
+  "referenced_by": [
+    "projects/Landauer-Heat-Capacity-Gap.json"
+  ],
+  "sisters": "sisters/periodic-reset-heat.json",
+  "joint_result": {
+    "text": "Sorting discrete ranks within overlapping shells gives a reset for the whole input, including a reference. The smooth estimate at spacing 2k is only 0.50224643.",
+    "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/b583249b27b28253705d2813068dba490414aea3/science/periodic-shells.md#L3-L11"
   },
   "summary": {
     "question": "Which variations in thermal bath gaps allow reversible memory erasure?",
     "answer": "Away from resonance, reversible erasure is possible exactly when the sum of squared gap deviations from the bath mean diverges.",
     "limits": "Independent Gibbs qubit gaps converge uniformly to one positive value. The reset uses one joint unitary and a fixed memory dimension.",
-    "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/9cbda1c4fa0acbec84066d0b97dea2d97596c742/README.md#L3-L17"
+    "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/b583249b27b28253705d2813068dba490414aea3/README.md#L3-L17"
   }
 }

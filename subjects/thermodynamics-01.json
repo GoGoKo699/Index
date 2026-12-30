@@ -19,6 +19,7 @@
   "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations",
   "projects/Hot-Quantum-Bus-Speed-Limit.json": "Hot mediator return",
   "projects/Landauer-Bath-Threshold.json": "Excess heat of erasure with a finite thermal bath",
+  "projects/Landauer-Heat-Capacity-Gap.json": "Reservoir band spacing and erasure heat",
   "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
   "projects/Locally-Thermal-Memory.json": "Information hidden from local tests",
   "projects/Locally-Thermal-Orthogonality.json": "orthogonality under local thermal constraints",
@@ -29,6 +30,5 @@
   "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge",
   "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
   "projects/Quantum-Clock-Calibration-Cost.json": "Finite-reference autonomous timing",
-  "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults",
-  "projects/Quantum-Clock-Thermal-Reset.json": "Does a finite-rate thermal reset preserve useful quantum clock accuracy under a whole-device activity budget?"
+  "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults"
 }

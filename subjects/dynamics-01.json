@@ -13,6 +13,7 @@
   "projects/Boundary-Entangling-Susceptibility.json": "Entanglement response across a boundary",
   "projects/Boundary-Memory-Erasure.json": "Reservoir control of protected-memory erasure",
   "projects/Boundary-Population-Hamiltonian-Learning.json": "Endpoint-only reconstruction of a chain Hamiltonian",
+  "projects/Boundary-Return-Resolution.json": "Resolution time for boundary return",
   "projects/Catalytic-Work-Depth.json": "Exact depth and returned-memory tradeoff in catalytic work extraction",
   "projects/Causal-Threshold-Backaction.json": "Causal measurement backaction",
   "projects/Chiral-Index-Under-Noise.json": "Local chiral-index reconstruction from noisy transfer measurements",
@@ -29,6 +30,5 @@
   "projects/Cyclic-Order-Capacity-Limits.json": "Can high-quality heralded transmission through superposed cyclic orders imply unassisted capacity of the complete depolarizing device?",
   "projects/Dephased-Spin-Transport.json": "Transport under dephasing",
   "projects/Dephasing-Control-Geometry.json": "Optimal population transfer under dephasing",
-  "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter",
-  "projects/Diffusive-Quantum-Storage.json": "How much quantum information survives finite-time unobserved local random swaps on a path without interventions?"
+  "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter"
 }

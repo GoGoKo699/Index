@@ -1,0 +1,22 @@
+{
+  "topic": "Exact phase programming after flagged loss",
+  "shared": "N parallel uses of one qubit phase gate survive independently with probability one half. Noiseless ancillas are available. The goal is exact signed simulation of later adaptive slots.",
+  "boundary": "Approximate recovery of a batch of clock states does not itself reproduce every moment exactly. The simulation cost counts the sum of absolute weights.",
+  "members": {
+    "projects/Lossy-Phase-Conversion.json": "A coherent tag for initial Dicke weight and the surviving count reveal loss counts without identifying which erased qubits were excited.",
+    "projects/Quantum-Phase-Programming-Cost.json": "The minimum weight tends to √e for ⌊√N⌋ slots. A single signed offset used across the entire experiment attains it."
+  },
+  "evidence": {
+    "projects/Lossy-Phase-Conversion.json": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/66bc647e8817abe48cc389b02ecc8f90f3fd2f03/science/signed-loss.md#L3-L11",
+    "projects/Quantum-Phase-Programming-Cost.json": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/03e53a79cac32ddb3cb085494d0824e3636bf024/science/signed-loss.md#L3-L5"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/66bc647e8817abe48cc389b02ecc8f90f3fd2f03/README.md": [
+      "projects/Quantum-Phase-Programming-Cost.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/03e53a79cac32ddb3cb085494d0824e3636bf024/README.md": [
+      "projects/Lossy-Phase-Conversion.json"
+    ]
+  },
+  "comparison": "comparisons/signed-slots-after-loss.json"
+}

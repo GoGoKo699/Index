@@ -1,16 +1,18 @@
 {
-  "topic": "Coherent memory for consumed and returned spin samples",
-  "shared": "How much quantum memory must survive between arrivals to preserve spectral information from independent copies?",
-  "boundary": "A sampler may consume each qubit to reproduce the total-spin law. The fidelity experiment must instead return a first batch before the second arrives and preserve a purification.",
+  "topic": "Coherent memory for spectrum sampling and burst detection",
+  "shared": "Which quantum memory preserves information between arrivals of independent qubits when a detector may keep classical records? For the burst test, m copies all have state ρ = diag(0.8,0.2) or σ = (I+0.4X)/2. The false alarm budget is exp(−mD(σ‖ρ)−m^(1/3)), with divergence in nats.",
+  "boundary": "A detector can consume each copy, return a batch while preserving its purification, or verify a triggered burst. The symmetric-subspace test applies to a specified pair of states. Reproducing a full spin distribution and accepting a rare signal are different requirements.",
   "members": {
     "projects/Gentle-Spectrum-Estimation.json": "Uses one pointer across both batches. For larger eigenvalue between 0.6 and 0.8 and scaled risk at most 33/32 + o(1), classical records alone give limiting fidelity at most 0.145762.",
     "projects/One-Qubit-Spectrum-Sampling.json": "Constructs a sampler using growing spin blocks near equal eigenvalues and a one-qubit count sampler farther away. Any diverging coherent dimension suffices for consumed copies.",
-    "projects/Schur-Sampling-Memory.json": "Proves a strict gap for every fixed dimension in a total-spin test. For returned samples a ten-level detector preserves fidelity above 0.197283 at scaled risk 33/32 + o(1)."
+    "projects/Quantum-Transient-Detection.json": "With every fixed quantum register the probability of accepting the signal decays exponentially under the stated false alarm constraint, even with unlimited classical records.",
+    "projects/Schur-Sampling-Memory.json": "A qubit retained across four arrivals cannot preserve the required divergence. The obstruction on the symmetric subspace survives nearly singular incoming memory states."
   },
   "evidence": {
     "projects/Gentle-Spectrum-Estimation.json": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md#L7-L20",
     "projects/One-Qubit-Spectrum-Sampling.json": "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/blob/68e45bb332b57533a728fad08146ba5a46a105a6/README.md#L29-L35",
-    "projects/Schur-Sampling-Memory.json": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md#L9-L21"
+    "projects/Quantum-Transient-Detection.json": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/science/fixed-memory-bursts.md#L3-L7",
+    "projects/Schur-Sampling-Memory.json": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/9c83aa5accad6d8cea7cab247e5c3be20f107d27/science/fixed-memory-bursts.md#L3-L11"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md": [
@@ -19,9 +21,13 @@
     "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/blob/68e45bb332b57533a728fad08146ba5a46a105a6/README.md": [
       "projects/Schur-Sampling-Memory.json"
     ],
-    "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/5fa10529ed23ebdb8e763760ba96ed47468015e3/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md": [
+      "projects/Schur-Sampling-Memory.json"
+    ],
+    "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/9c83aa5accad6d8cea7cab247e5c3be20f107d27/README.md": [
       "projects/Gentle-Spectrum-Estimation.json",
-      "projects/One-Qubit-Spectrum-Sampling.json"
+      "projects/One-Qubit-Spectrum-Sampling.json",
+      "projects/Quantum-Transient-Detection.json"
     ]
   },
   "comparison": "comparisons/causal-spectrum-memory.json"

@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Imaging-Timing.json": "Temporal scheduling for imaging resolution",
+  "projects/Quantum-Impurity-Feedback.json": "Can a scalar self-consistent impurity response retain conditional quantum computational advantage after all costs and classical shortcuts are counted?",
+  "projects/Quantum-Interface-Cost.json": "Compressed memory for delayed measurements",
+  "projects/Quantum-Kraus-Rank-Testing.json": "Testing depolarization against low Kraus rank",
   "projects/Quantum-Label-Parity-Memory.json": "Quantum training memory for late label-parity prediction",
   "projects/Quantum-Learning-Anisotropy.json": "Quantum classifier trainability",
   "projects/Quantum-Learning-Batch-Threshold.json": "Spatial and interspecimen limits in learning signed Pauli contrasts",
@@ -26,9 +30,5 @@
   "projects/Quantum-Predictive-Work-Hierarchy.json": "Predictive work with finite memory and causal reporting deadlines",
   "projects/Quantum-Probe-Design.json": "Coherent specimen-to-probe conversion for one detector use",
   "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system",
-  "projects/Quantum-Purity-Noise-Budget.json": "Noisy quantum property testing",
-  "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
-  "projects/Quantum-Reference-Coupon-Collection.json": "Growing sets of missing labels with imperfect phase alignment",
-  "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout",
-  "projects/Quantum-Reference-Identification.json": "Identification with retained quantum references"
+  "projects/Quantum-Purity-Noise-Budget.json": "Noisy quantum property testing"
 }

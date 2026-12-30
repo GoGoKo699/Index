@@ -1,0 +1,47 @@
+{
+  "id": "Bell-Pair-Wiring-Recovery",
+  "title": "Recovering the wiring of Bell pairs",
+  "repository": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "Recovering a hidden Bell matching",
+  "methods": [
+    "covariant measurement"
+  ],
+  "platforms": [
+    "two banks of qudits"
+  ],
+  "resources": [
+    "classical message"
+  ],
+  "release": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/31d1dab745b6bf2724c467037d3294743098f347/README.md",
+  "aliases": [
+    "Bell pair labels",
+    "one-way local measurement",
+    "permuted entanglement",
+    "unknown matching"
+  ],
+  "scope": {
+    "text": "A uniform permutation scrambles one bank of n ideal pairs in a known basis. At equality the ratio alone does not determine the one-way limit.",
+    "evidence": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/31d1dab745b6bf2724c467037d3294743098f347/README.md#L3-L7"
+  },
+  "result": {
+    "text": "For local dimension d with d/n tending to c positive, joint success approaches exp(−1/(8c²)). One classical message attains this above c = 1/e. Below it even interactive local success vanishes.",
+    "evidence": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/31d1dab745b6bf2724c467037d3294743098f347/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "Can two separated laboratories recover the entire matching of a batch of Bell pairs?",
+    "answer": "For local dimension d with d/n tending to c positive, joint success approaches exp(−1/(8c²)). One classical message attains this above c = 1/e. Below it even interactive local success vanishes.",
+    "limits": "A uniform permutation scrambles one bank of n ideal pairs in a known basis. At equality the ratio alone does not determine the one-way limit.",
+    "evidence": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/31d1dab745b6bf2724c467037d3294743098f347/README.md#L3-L7"
+  },
+  "routes": [
+    "routes/lost-pair-labels.json"
+  ],
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

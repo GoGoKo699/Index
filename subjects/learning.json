@@ -3,31 +3,31 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Gate-Entanglement-Covariance",
+      "last": "Four-Interval-Noise-Witness",
       "file": "subjects/learning-01.json"
     },
     {
-      "first": "Gentle-Spectrum-Estimation",
-      "last": "Quantum-Atom-Array-Feedback",
+      "first": "Gate-Entanglement-Covariance",
+      "last": "Purity-Limited-Quantum-Readout",
       "file": "subjects/learning-02.json"
     },
     {
-      "first": "Quantum-Backpropagation-Frames",
-      "last": "Quantum-Interface-Cost",
+      "first": "QBM-Representation-Alignment",
+      "last": "Quantum-Imaging-Calibration",
       "file": "subjects/learning-03.json"
     },
     {
-      "first": "Quantum-Label-Parity-Memory",
-      "last": "Quantum-Reference-Identification",
+      "first": "Quantum-Imaging-Timing",
+      "last": "Quantum-Purity-Noise-Budget",
       "file": "subjects/learning-04.json"
     },
     {
-      "first": "Quantum-Sample-Index-Erasure",
-      "last": "Temporal-Parity-Memory",
+      "first": "Quantum-Recurrence-Query-Depth",
+      "last": "Symmetry-Audit-Limits",
       "file": "subjects/learning-05.json"
     },
     {
-      "first": "Temporal-Pauli-Correlations",
+      "first": "Symmetry-Verified-Transport",
       "last": "Werner-Parity-Readout",
       "file": "subjects/learning-06.json"
     }

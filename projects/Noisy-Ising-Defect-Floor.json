@@ -1,0 +1,44 @@
+{
+  "id": "Noisy-Ising-Defect-Floor",
+  "title": "How few domain walls survive noisy Ising preparation?",
+  "repository": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Preparing an ordered magnet under noise",
+  "methods": [
+    "recursive subdivision"
+  ],
+  "platforms": [
+    "Ising lattice"
+  ],
+  "resources": [
+    "nearest-neighbor depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/d4db755b0e6c121a56c905b60fc7b5f213321f51/README.md",
+  "aliases": [
+    "depolarizing noise",
+    "Ising domain walls",
+    "noisy state preparation",
+    "spin flip symmetry"
+  ],
+  "scope": {
+    "text": "Start along +X in any fixed spatial dimension. Local gates preserve global spin flip. There is no external memory, measurement or reset.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/d4db755b0e6c121a56c905b60fc7b5f213321f51/README.md#L3-L5"
+  },
+  "result": {
+    "text": "The minimum density has order √p at independent depolarization probability p after each layer. Depth of order 1/√p suffices.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/d4db755b0e6c121a56c905b60fc7b5f213321f51/README.md#L3-L5"
+  },
+  "summary": {
+    "question": "How small can the density of domain walls be in a noisy Ising preparation?",
+    "answer": "The minimum density has order √p at independent depolarization probability p after each layer. Depth of order 1/√p suffices.",
+    "limits": "Start along +X in any fixed spatial dimension. Local gates preserve global spin flip. There is no external memory, measurement or reset.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/d4db755b0e6c121a56c905b60fc7b5f213321f51/README.md#L3-L5"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

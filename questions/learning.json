@@ -5,11 +5,15 @@
   },
   "projects/Coherent-Block-Process-Tomography.json": {
     "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
-    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/e7a7c2ce6d1ec8e87713b142119cd0acdd578510/README.md#L38-L40"
+    "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/4b82e3d9523fba8b2b5f8c822c9238bfb5fc3651/README.md#L38-L40"
   },
   "projects/Entanglement-Breaking-Query-Threshold.json": {
     "text": "For the promised unital channel pair in dimension 3n, how many calls achieve constant confidence when both bases are arbitrary, fixed and unknown?",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md#L3-L11"
+  },
+  "projects/Gaussian-Gain-Parity-Readout.json": {
+    "text": "Can the parity sign under hidden uniform loss be read with order ε⁻² copies at gain at most 1/ε without a pilot?",
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/blob/ce43886304efa34ec7309345ad542b5f3390d30d/science/squeezed-uniform-loss.md#L3-L5"
   },
   "projects/NOON-Threshold-Readout.json": {
     "text": "What is the optimal NOON sign contrast when detector count divided by N² and dark probability times N² both approach positive finite limits?",
@@ -51,6 +55,10 @@
     "text": "For a battery with a thermal energy histogram, what control cost is necessary to extract the work whose presence is detected by the copy test?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Ergotropy-Copy-Cost/blob/840a6fbd360101fef8b9efdd2bc438e9390ffeb6/README.md#L58-L58"
   },
+  "projects/Quantum-Exclusion-Multiplicativity.json": {
+    "text": "What is the exact limiting chance of passing every two-bank cell at the known-phase threshold with one common unknown optical phase?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity/blob/cc8dfd1cbef2f0ff31951796a5eda64e54b85d95/science/phase-boundary.md#L3-L9"
+  },
   "projects/Quantum-Exponential-Update-Cost.json": {
     "text": "For one normalized Esscher output at fixed tilt, accuracy and spectral scale, what collective copy count closes the gap between linear and quadratic dimension dependence?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Exponential-Update-Cost/blob/278710a6d746a1b1af0f5e43ed765ba0938999b6/README.md#L17-L25"
@@ -74,6 +82,10 @@
   "projects/Quantum-Interface-Cost.json": {
     "text": "What is the optimal common accuracy for delayed local X or Z measurement of five input qubits with two retained qubits and free classical storage?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Interface-Cost/blob/a6b183cc31bbc4b94c271ff3d25766440576aba4/README.md#L131-L134"
+  },
+  "projects/Quantum-Kraus-Rank-Testing.json": {
+    "text": "What is the optimal exponent in d for testing rank at most d against complete depolarization with blocks of ⌊√d⌋ calls and only classical memory between blocks?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/science/adaptive-purity.md#L3-L5"
   },
   "projects/Quantum-Learning-Batch-Threshold.json": {
     "text": "Where is the transition for unrestricted one-specimen measurements when the smaller marker population lies between about 0.07636 and 1/6?",

@@ -1,0 +1,74 @@
+{
+  "id": "Gaussian-Gain-Parity-Readout",
+  "title": "Gaussian gain for parity readout",
+  "repository": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout",
+  "subjects": [
+    "learning",
+    "sensing"
+  ],
+  "focus": "Amplification before parity readout",
+  "methods": [
+    "random quadratures"
+  ],
+  "platforms": [
+    "optical modes"
+  ],
+  "resources": [
+    "intensity gain"
+  ],
+  "release": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/tree/613ccebb8d595d6d32e794a81073bbad991375ab",
+  "readme": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/blob/ce43886304efa34ec7309345ad542b5f3390d30d/README.md",
+  "aliases": [
+    "optical parity",
+    "pilot-free parity",
+    "randomized homodyne",
+    "squeezed light",
+    "squeezing threshold",
+    "uniform fading",
+    "Wigner negativity"
+  ],
+  "scope": {
+    "text": "Fixed transmission strictly between zero and one, mean photon cap above one half and loss on every encoded mode. Gain is the largest squared quadrature stretch.",
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/blob/ce43886304efa34ec7309345ad542b5f3390d30d/README.md#L3-L7"
+  },
+  "result": {
+    "text": "The required intensity gain has order 1/(ε log(1/ε)) for parity magnitude at least ε. Amplifying a random quadrature suffices. Mixing the sample in a Gaussian interferometer cannot lower that order.",
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/blob/ce43886304efa34ec7309345ad542b5f3390d30d/README.md#L3-L7"
+  },
+  "open_question": {
+    "text": "Can the parity sign under hidden uniform loss be read with order ε⁻² copies at gain at most 1/ε without a pilot?",
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/blob/ce43886304efa34ec7309345ad542b5f3390d30d/science/squeezed-uniform-loss.md#L3-L5"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Pilot-Wigner-Readout.json",
+      "text": "Oriented squeezing selects the phase-space scales that contribute to input parity. Inverting the uniformly averaged loss channel recovers those contributions without learning the individual transmissions.",
+      "evidence": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/blob/ce43886304efa34ec7309345ad542b5f3390d30d/README.md#L23-L25"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Pilot-Wigner-Readout.json"
+  ],
+  "sisters": "sisters/parity-hidden-uniform-loss.json",
+  "joint_result": {
+    "text": "Randomizing the squeeze orientation and measuring a bounded observable gives sign error at most one third with O(ε⁻² log²(1/ε)) copies.",
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/blob/ce43886304efa34ec7309345ad542b5f3390d30d/science/squeezed-uniform-loss.md#L3-L7"
+  },
+  "summary": {
+    "question": "How much Gaussian gain makes parity testing polynomial under fixed optical loss?",
+    "answer": "The required intensity gain has order 1/(ε log(1/ε)) for parity magnitude at least ε. Amplifying a random quadrature suffices. Mixing the sample in a Gaussian interferometer cannot lower that order.",
+    "limits": "Fixed transmission strictly between zero and one, mean photon cap above one half and loss on every encoded mode. Gain is the largest squared quadrature stretch.",
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout/blob/ce43886304efa34ec7309345ad542b5f3390d30d/README.md#L3-L7"
+  },
+  "routes": [
+    "routes/parity-through-loss.json"
+  ],
+  "map": [
+    "map/physical-realization.json"
+  ],
+  "comparisons": [
+    "comparisons/parity-hidden-uniform-loss.json"
+  ]
+}

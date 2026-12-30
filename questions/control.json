@@ -35,6 +35,10 @@
     "text": "What is the minimum perfect transfer time on a lossless dispersionless line when the peak population decay rate times the one-way flight time is below ln 2?",
     "evidence": "https://github.com/GoGoKo699/Echo-Limited-Quantum-Transfer/blob/8d3f865c6ec55a4b0a9b42c0f241138cb7b227fb/README.md#L3-L14"
   },
+  "projects/Entanglement-Distillation-Feedback.json": {
+    "text": "What Bell rate is attainable with a fixed positive number of report bits per noisy GHZ triple before the broadcast?",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Distillation-Feedback/blob/65f319bb76da14bdfbabbee09f28886d404196c3/science/sublinear-reports.md#L3-L5"
+  },
   "projects/Error-Transparent-Locality.json": {
     "text": "Can a code of distance d attain native interaction order d + t for error transparency through t faults when t exceeds one?",
     "evidence": "https://github.com/GoGoKo699/Error-Transparent-Locality/blob/24d3cb3d72d37340608c6f73772f0f61707386d8/README.md#L34-L40"

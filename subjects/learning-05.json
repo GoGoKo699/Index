@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
+  "projects/Quantum-Reference-Coupon-Collection.json": "Growing sets of missing labels with imperfect phase alignment",
+  "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout",
+  "projects/Quantum-Reference-Identification.json": "Identification with retained quantum references",
   "projects/Quantum-Sample-Index-Erasure.json": "Fidelity from coherent injection examples across all range sizes",
   "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout",
   "projects/Quantum-Simplex-Estimation.json": "Whether quantum probability variance reduction can preserve positivity, normalization and exact unbiasedness on every output.",
@@ -14,6 +18,7 @@
   "projects/Quantum-Training-Contamination.json": "Prediction and reflection ambiguity from contaminated quantum training",
   "projects/Quantum-Training-Robustness.json": "Channel certification from training probes",
   "projects/Quantum-Trajectory-Cloning-Cost.json": "Labeled trajectory replication and copy complexity",
+  "projects/Quantum-Transient-Detection.json": "Finding a transient change in a qubit stream",
   "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
   "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
   "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
@@ -25,10 +30,5 @@
   "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
   "projects/Stabilizer-Purification-Thresholds.json": "What minimum number of noisy copies allows universal fidelity improvement of an unknown pure qubit with stabilizer processing, with and without heralding?",
   "projects/Superresolution-Block-Size.json": "Group size for moving-source discrimination",
-  "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
-  "projects/Symmetry-Verified-Transport.json": "Whether global charge verification restores useful density-wave information once rejected attempts are paid.",
-  "projects/Synchronized-Emission-Spectroscopy.json": "Reference-free spectroscopy from common-onset photon contrasts",
-  "projects/Syndrome-Only-Loss-Localization.json": "Unflagged loss localization from CSS checks",
-  "projects/Syndrome-Readout-Self-Calibration.json": "Self-calibrate both directional face-detector assignment rates from ordinary single-round 3D stabilizer toric-code syndrome records.",
-  "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime"
+  "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions."
 }

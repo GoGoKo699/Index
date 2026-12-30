@@ -1,0 +1,64 @@
+{
+  "id": "Quantum-Shift-Erasure-Depth",
+  "title": "How fast can a lossy quantum shift run?",
+  "repository": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Circuit depth for a lossy shift",
+  "methods": [
+    "reverse SWAP runs"
+  ],
+  "platforms": [
+    "qudit ring"
+  ],
+  "resources": [
+    "circuit depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/tree/a581b4f7d780519a1ec497d5ba89031280bcac0c",
+  "readme": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/cdfce94615852e56f0720c8c8bbbd68b4ef25841/README.md",
+  "aliases": [
+    "Bell window test",
+    "erasure flag",
+    "hidden replacement mask",
+    "nearest neighbor depth",
+    "noisy qubit shift",
+    "qudit shift",
+    "SWAP schedule"
+  ],
+  "scope": {
+    "text": "The controller knows the erasure mask before the circuit. There are no spare sites. Loss probability p lies strictly between zero and one and channel error is fixed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/cdfce94615852e56f0720c8c8bbbd68b4ef25841/README.md#L3-L7"
+  },
+  "result": {
+    "text": "The minimum depth equals log n divided by −log(1−p), up to an additive constant. Reverse SWAP sequences fill surviving runs.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/cdfce94615852e56f0720c8c8bbbd68b4ef25841/README.md#L3-L7"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Chiral-Index-Under-Noise.json",
+      "text": "The moving cut bounds transfer through a clean interval and a reverse SWAP sequence implements short runs. The noisy Pauli transfer identifies a Bell statistic for the averaged channel and separates recovery of the exact flow invariant from simulation cost.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/cdfce94615852e56f0720c8c8bbbd68b4ef25841/README.md#L17-L19"
+    }
+  ],
+  "referenced_by": [
+    "projects/Chiral-Index-Under-Noise.json"
+  ],
+  "sisters": "sisters/hidden-replacement-shift.json",
+  "joint_result": {
+    "text": "A moving cut and a randomized schedule give minimum depth ln(n)/ln(7) + O(1) at fixed half-diamond error between zero and one.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/cdfce94615852e56f0720c8c8bbbd68b4ef25841/science/hidden-replacements.md#L3-L5"
+  },
+  "summary": {
+    "question": "How does independently flagged loss change the depth of a one-site shift on a full ring?",
+    "answer": "The minimum depth equals log n divided by −log(1−p), up to an additive constant. Reverse SWAP sequences fill surviving runs.",
+    "limits": "The controller knows the erasure mask before the circuit. There are no spare sites. Loss probability p lies strictly between zero and one and channel error is fixed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/cdfce94615852e56f0720c8c8bbbd68b4ef25841/README.md#L3-L7"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

@@ -1,3 +1,6 @@
 {
+  "projects/Upstream-Electron-Preparation.json": "Energy-efficient electronic state preparation",
+  "projects/Vacancy-Chirality-Readout.json": "Readout of many-body spin chirality",
+  "projects/Weak-Drive-Work-Readout.json": "Common leading copy cost for work and paired energy readout",
   "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot"
 }

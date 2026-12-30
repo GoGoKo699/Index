@@ -6,7 +6,6 @@
     "map/physical-realization.json"
   ],
   "projects": {
-    "projects/Dissipative-Locality-Accuracy.json": "Reservoir support and stationary target fidelity",
     "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
     "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
     "projects/Gibbs-Locality-Obstruction.json": "High-temperature disturbance of a local Gibbs update",
