@@ -17,28 +17,31 @@
     "calls between redraws"
   ],
   "release": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/bf347b7c92a728721324e22b9d3b8bdde0831201/README.md",
+  "release_source": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/tree/bf347b7c92a728721324e22b9d3b8bdde0831201",
+  "readme": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/a152324c6c1fa4e5a6f5ef92a4551ac2ff2491d8/README.md",
   "aliases": [
-    "moving oracle"
+    "moving oracle",
+    "renewal search",
+    "stationary redraw clocks"
   ],
   "scope": {
     "text": "One independent late readout, uniform independent redraws, p→0 and p√N→∞. Correlated moves and repeated reports change the task.",
-    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/bf347b7c92a728721324e22b9d3b8bdde0831201/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/a152324c6c1fa4e5a6f5ef92a4551ac2ff2491d8/README.md#L3-L9"
   },
   "result": {
-    "text": "Blind restarts achieve the same leading success as knowledge of the redraw schedule, 8/(Np²) for N addresses. Classical success has order 1/(Np).",
-    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/bf347b7c92a728721324e22b9d3b8bdde0831201/README.md#L3-L9"
+    "text": "For any independent stationary redraw clock with finite age A almost surely, the optimal quantum success has order E min(1,A²/N), versus E min(1,A/N) classically. Knowing the clock cannot improve either order.",
+    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/a152324c6c1fa4e5a6f5ef92a4551ac2ff2491d8/science/renewal-clocks.md#L5-L12"
   },
   "open_question": {
     "text": "What is the optimal success coefficient with a measured bank and an independently moving mark?",
-    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/bf347b7c92a728721324e22b9d3b8bdde0831201/README.md#L19-L23"
+    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/a152324c6c1fa4e5a6f5ef92a4551ac2ff2491d8/README.md#L19-L23"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Coarse-Dephasing-Quantum-Search.json",
       "text": "When the mark moves but typically survives many bank trials, a weak test of the uniform direction gives coefficient at least 1.47530, above the fixed-restart value 1.44922. The optimal coefficient is open.",
-      "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/bf347b7c92a728721324e22b9d3b8bdde0831201/README.md#L19-L23"
+      "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/a152324c6c1fa4e5a6f5ef92a4551ac2ff2491d8/README.md#L19-L23"
     }
   ],
   "referenced_by": [
@@ -47,13 +50,13 @@
   "sisters": "sisters/renewal-clock-bank-dephasing-search.json",
   "joint_result": {
     "text": "When many trials fit in one typical lifetime of a mark, an early filter improves the success coefficient from about 1.44922 to at least 1.47530.",
-    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/bf347b7c92a728721324e22b9d3b8bdde0831201/science/filtered-search.md#L3-L34"
+    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/a152324c6c1fa4e5a6f5ef92a4551ac2ff2491d8/science/filtered-search.md#L3-L34"
   },
   "summary": {
     "question": "Does learning redraw times help quantum search at one surprise stop?",
     "answer": "Blind restarts achieve the same leading success as knowledge of the redraw schedule, 8/(Np²) for N addresses. Classical success has order 1/(Np).",
     "limits": "One independent late readout, uniform independent redraws, p→0 and p√N→∞. Correlated moves and repeated reports change the task.",
-    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/bf347b7c92a728721324e22b9d3b8bdde0831201/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/a152324c6c1fa4e5a6f5ef92a4551ac2ff2491d8/README.md#L3-L9"
   },
   "map": [
     "map/quantum-access.json"

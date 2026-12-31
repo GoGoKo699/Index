@@ -7,11 +7,11 @@
     "projects/Temporal-Parity-Memory.json": "The joint calculation for fresh probes gives three-site two-layer endpoint information sin⁴(θ)/4, matching the unrestricted angle exponent."
   },
   "evidence": {
-    "projects/Quantum-Parity-Under-Erasure.json": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/1b5ada4d9dca2b9b5daa1140e7430e2c0b753d78/README.md#L40-L47",
+    "projects/Quantum-Parity-Under-Erasure.json": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/00ca67508db3c94bd3c032f74a977186ccf50d6e/README.md#L40-L47",
     "projects/Temporal-Parity-Memory.json": "https://github.com/GoGoKo699/Temporal-Parity-Memory/blob/225b1b037bbca486dae1867c5abf390e2a758389/README.md#L40-L42"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/1b5ada4d9dca2b9b5daa1140e7430e2c0b753d78/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/00ca67508db3c94bd3c032f74a977186ccf50d6e/README.md": [
       "projects/Temporal-Parity-Memory.json"
     ],
     "https://github.com/GoGoKo699/Temporal-Parity-Memory/blob/225b1b037bbca486dae1867c5abf390e2a758389/README.md": [

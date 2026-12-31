@@ -11,7 +11,7 @@
   "evidence": {
     "projects/Gentle-Spectrum-Estimation.json": "https://github.com/GoGoKo699/Gentle-Spectrum-Estimation/blob/65883b6c4e69985480d9d98abccf925e2d3a8536/README.md#L7-L20",
     "projects/One-Qubit-Spectrum-Sampling.json": "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/blob/68e45bb332b57533a728fad08146ba5a46a105a6/README.md#L29-L35",
-    "projects/Quantum-Transient-Detection.json": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/science/fixed-memory-bursts.md#L3-L7",
+    "projects/Quantum-Transient-Detection.json": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/20be9a01f364c6c94a032eb5a7f5192b54016cf1/science/fixed-memory-bursts.md#L3-L7",
     "projects/Schur-Sampling-Memory.json": "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/9c83aa5accad6d8cea7cab247e5c3be20f107d27/science/fixed-memory-bursts.md#L3-L11"
   },
   "readme_cross_references": {
@@ -21,7 +21,7 @@
     "https://github.com/GoGoKo699/One-Qubit-Spectrum-Sampling/blob/68e45bb332b57533a728fad08146ba5a46a105a6/README.md": [
       "projects/Schur-Sampling-Memory.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/20be9a01f364c6c94a032eb5a7f5192b54016cf1/README.md": [
       "projects/Schur-Sampling-Memory.json"
     ],
     "https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/9c83aa5accad6d8cea7cab247e5c3be20f107d27/README.md": [

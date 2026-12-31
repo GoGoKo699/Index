@@ -12,8 +12,8 @@
   "evidence": {
     "projects/Coherent-Block-Process-Tomography.json": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/science/return-estimation.md#L3-L34",
     "projects/Floquet-Spectrum-Readout.json": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/blob/610380541c7c0364f95e57273e4e9e1f9e51af83/science/two-layer-spectrum.md#L1-L109",
-    "projects/Quantum-Echo-Memory-Cost.json": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L76-L84",
-    "projects/Quantum-Kraus-Rank-Testing.json": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/science/adaptive-purity.md#L3-L7",
+    "projects/Quantum-Echo-Memory-Cost.json": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/e1928745bfa96b57c401de266df58d28c2960d99/README.md#L76-L84",
+    "projects/Quantum-Kraus-Rank-Testing.json": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/686ef4ed668940ebd8492e0584f8a216355319d0/science/adaptive-purity.md#L3-L7",
     "projects/Quantum-Recurrence-Query-Depth.json": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/science/return-estimation.md#L3-L13"
   },
   "readme_cross_references": {
@@ -24,10 +24,10 @@
     "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/blob/610380541c7c0364f95e57273e4e9e1f9e51af83/README.md": [
       "projects/Quantum-Recurrence-Query-Depth.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/e1928745bfa96b57c401de266df58d28c2960d99/README.md": [
       "projects/Quantum-Recurrence-Query-Depth.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/686ef4ed668940ebd8492e0584f8a216355319d0/README.md": [
       "projects/Coherent-Block-Process-Tomography.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/README.md": [

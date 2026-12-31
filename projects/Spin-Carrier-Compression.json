@@ -16,8 +16,7 @@
   "resources": [
     "carrier count"
   ],
-  "release": "https://github.com/GoGoKo699/Spin-Carrier-Compression/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Spin-Carrier-Compression/tree/a24d0cc553679da5b71493b8e3e7de520576f699",
+  "release": "https://github.com/GoGoKo699/Spin-Carrier-Compression/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Spin-Carrier-Compression/blob/926a7f912a3a359379ed024c2aed036cb389dd5f/README.md",
   "aliases": [
     "angular momentum filtering"

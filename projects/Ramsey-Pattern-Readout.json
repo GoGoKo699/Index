@@ -20,24 +20,27 @@
     "work qubits"
   ],
   "release": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md",
+  "release_source": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/tree/fc22920c25ebf123879ab2f0eaf9d8462b250d26",
+  "readme": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/c6f7c495cc5d7e18bb7d96dc3fa730ae3d735b9b/README.md",
   "aliases": [
+    "critical phase flips",
     "random common phase",
-    "relative signs"
+    "relative signs",
+    "whole-pattern success"
   ],
   "result": {
-    "text": "Two exposures suffice for vanishing joint error on the whole relative sign pattern. Separate sites have limiting success at most one quarter with two exposures, but three suffice for vanishing error.",
-    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md#L3-L10"
+    "text": "With three exposures and independent phase flips of probability p such that p√n tends to c, individual measurements reach the joint whole-pattern success limit exp(−3c²) without prior knowledge of c.",
+    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/c6f7c495cc5d7e18bb7d96dc3fa730ae3d735b9b/science/critical-noise.md#L5-L29"
   },
   "open_question": {
     "text": "Are the two-exposure upper bounds attainable for sites partitioned into groups of bounded size?",
-    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md#L10-L10"
+    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/c6f7c495cc5d7e18bb7d96dc3fa730ae3d735b9b/README.md#L10-L10"
   },
   "summary": {
     "question": "Can an extra exposure replace joint readout of a Ramsey sensor array?",
     "answer": "With two exposures separate sites have limiting success at most one quarter. Three exposures allow individual measurements with vanishing error.",
     "limits": "Each exposure adds a fresh uniform common phase. The task is to recover a fixed binary sign pattern up to global reversal.",
-    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md#L3-L10"
+    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/c6f7c495cc5d7e18bb7d96dc3fa730ae3d735b9b/README.md#L3-L10"
   },
   "map": [
     "map/collective-processing.json"

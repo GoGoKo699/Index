@@ -23,15 +23,22 @@
     "two-qubit layers"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/1b5ada4d9dca2b9b5daa1140e7430e2c0b753d78/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/tree/1b5ada4d9dca2b9b5daa1140e7430e2c0b753d78",
+  "readme": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/00ca67508db3c94bd3c032f74a977186ccf50d6e/README.md",
   "aliases": [
-    "parity information"
+    "eigenvalue products",
+    "parity information",
+    "survival record spectrum"
   ],
+  "result": {
+    "text": "For m independent records with a pure survival state, exact streaming readout needs one coherent level per distinct product of m−1 occupied eigenvalues of the average record, allowing repetition. Equally spaced logarithms yield linear growth for fixed nontrivial support.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/00ca67508db3c94bd3c032f74a977186ccf50d6e/science/record-spectrum.md#L5-L7"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Temporal-Parity-Memory.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/1b5ada4d9dca2b9b5daa1140e7430e2c0b753d78/README.md#L40-L40"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/00ca67508db3c94bd3c032f74a977186ccf50d6e/README.md#L40-L40"
     }
   ],
   "referenced_by": [
@@ -40,13 +47,13 @@
   "sisters": "sisters/weak-parity-fisher-after-erasure.json",
   "joint_result": {
     "text": "For five sites and four layers the optimal endpoint Fisher information has order θ⁸, improving on the Clifford order θ¹⁰.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/1b5ada4d9dca2b9b5daa1140e7430e2c0b753d78/README.md#L40-L47"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/00ca67508db3c94bd3c032f74a977186ccf50d6e/README.md#L40-L47"
   },
   "summary": {
     "question": "How much coherent memory retains the information in a stream of quantum erasure records?",
     "answer": "For m records, retaining a fixed fraction strictly between zero and one of the collective information costs Θ(√m) levels. Exact readout costs Θ(m) levels. Any diverging dimension recovers the exponential rate.",
     "limits": "Independent identically calibrated noncommuting qubit records may be mixed. The receiver finishes a single pass before accessing the data and may retain unlimited classical information.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/1b5ada4d9dca2b9b5daa1140e7430e2c0b753d78/README.md#L32-L36"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/00ca67508db3c94bd3c032f74a977186ccf50d6e/README.md#L32-L36"
   },
   "map": [
     "map/observations-guarantees.json"

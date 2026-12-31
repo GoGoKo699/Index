@@ -18,24 +18,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/tree/6e121941d45d8eaea63aab1d2c74949dbdd2a2c7",
-  "readme": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/f6c95b949f5fb00ea32a0ca4f3265e825f3801e2/README.md",
+  "readme": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/881c90656099bfe34b2da267bee106cfee343cde/README.md",
   "aliases": [
+    "adaptive gap selection",
     "geometric level spacing",
     "single-shot thermometry",
-    "temperature range"
+    "temperature range",
+    "two-stage thermometry"
   ],
   "scope": {
-    "text": "The design is fixed beforehand. The bound counts spins and leaves gap ratios, measurement resolution and equilibration time unconstrained.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/f6c95b949f5fb00ea32a0ca4f3265e825f3801e2/README.md#L3-L13"
+    "text": "The single-reading design is fixed beforehand. This model counts spins and leaves gap ratios, measurement resolution and equilibration time unconstrained.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/881c90656099bfe34b2da267bee106cfee343cde/README.md#L3-L13"
   },
   "result": {
-    "text": "For interval width L ≥ 1 the minimax squared log error is Θ(L/n + (L/n)²). Geometric gaps suffice and attain (1+o(1))L/(n ln 2) when L grows and L/n vanishes.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/f6c95b949f5fb00ea32a0ca4f3265e825f3801e2/README.md#L3-L13"
+    "text": "For two batches of n independent equilibrium spins, selecting the second gaps from the first reading gives minimax squared log error of order 1/n + L/n² + (L/n²)² on log width L ≥ 1. At L=n² the error remains bounded.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/881c90656099bfe34b2da267bee106cfee343cde/science/second-batch.md#L5-L11"
   },
   "summary": {
     "question": "What is the smallest worst-case log-temperature error for one equilibrium reading of n spins?",
     "answer": "For interval width L ≥ 1 the minimax squared log error is Θ(L/n + (L/n)²). Geometric gaps suffice and attain (1+o(1))L/(n ln 2) when L grows and L/n vanishes. Keeping the dense-grid error order requires energy width of at least order n/L in units of the highest temperature.",
     "limits": "The design is fixed beforehand. The bound counts spins and leaves gap ratios, measurement resolution and equilibration time unconstrained.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/f6c95b949f5fb00ea32a0ca4f3265e825f3801e2/README.md#L3-L16"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/881c90656099bfe34b2da267bee106cfee343cde/README.md#L3-L16"
   }
 }

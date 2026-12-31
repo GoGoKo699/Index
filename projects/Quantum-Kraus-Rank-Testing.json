@@ -17,34 +17,36 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/tree/8c37471c03db26c6321604cb59c193d93a40e875",
-  "readme": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/README.md",
+  "readme": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/686ef4ed668940ebd8492e0584f8a216355319d0/README.md",
   "aliases": [
     "adaptive purity test",
+    "channel changes",
     "Choi purity",
     "classical memory between blocks",
     "depolarizing channel",
     "environment dimension",
     "Kraus rank",
-    "small environment"
+    "small environment",
+    "within-interval query pairs"
   ],
   "scope": {
-    "text": "One fixed channel under a two-case promise. The tester may keep arbitrary quantum memory between calls. The test does not estimate an unknown rank.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/README.md#L3-L7"
+    "text": "The baseline tests one fixed channel under a two-case promise and permits arbitrary quantum memory between calls. It does not estimate an unknown rank.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/686ef4ed668940ebd8492e0584f8a216355319d0/README.md#L3-L7"
   },
   "result": {
-    "text": "The optimal order is r calls for rank at most r, up to half the squared system dimension. A joint swap statistic on output and reference pairs attains it.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/README.md#L3-L7"
+    "text": "When the low-rank alternative can change between known intervals of lengths bᵢ, the threshold for the sum of bᵢ(bᵢ−1) is of order r² for rank bound r. Single-use intervals cannot give a uniform test, even with unrestricted quantum memory.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/686ef4ed668940ebd8492e0584f8a216355319d0/science/changing-channels.md#L5-L11"
   },
   "open_question": {
     "text": "What is the optimal exponent in d for testing rank at most d against complete depolarization with blocks of ⌊√d⌋ calls and only classical memory between blocks?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/science/adaptive-purity.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/686ef4ed668940ebd8492e0584f8a216355319d0/science/adaptive-purity.md#L3-L5"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Coherent-Block-Process-Tomography.json",
       "text": "A purity gap separates the completely depolarizing channel from channels of Kraus rank at most d. The covariance of a debiased block estimate lets fresh outputs be measured along a direction learned from earlier blocks.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/README.md#L23-L25"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/686ef4ed668940ebd8492e0584f8a216355319d0/README.md#L23-L25"
     }
   ],
   "referenced_by": [
@@ -53,13 +55,13 @@
   "sisters": "sisters/block-kraus-purity.json",
   "joint_result": {
     "text": "A random pure input exposes a purity gap with constant probability. The adaptive test uses O(d^(11/8)) calls at error one third.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/science/adaptive-purity.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/686ef4ed668940ebd8492e0584f8a216355319d0/science/adaptive-purity.md#L3-L7"
   },
   "summary": {
     "question": "How many calls distinguish complete depolarization from a low Kraus rank channel?",
     "answer": "The optimal order is r calls for rank at most r, up to half the squared system dimension. A joint swap statistic on output and reference pairs attains it.",
     "limits": "One fixed channel under a two-case promise. The tester may keep arbitrary quantum memory between calls. The test does not estimate an unknown rank.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/686ef4ed668940ebd8492e0584f8a216355319d0/README.md#L3-L7"
   },
   "techniques": [
     "methods/learned-purity-observable.json"

@@ -17,8 +17,7 @@
   "resources": [
     "Bell stock"
   ],
-  "release": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/tree/8845e455c76a1e270998e4d0ef34f98c05ebb762",
+  "release": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/blob/89c62989b53479aa9136d970759b747298847041/README.md",
   "aliases": [
     "remote ZZ rotations"

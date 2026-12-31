@@ -5,7 +5,7 @@
   },
   "projects/Classical-Cost-of-Quantum-Clicks.json": {
     "text": "At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?",
-    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/35118d5069fb2a503d9ca0c5d7ea0be58a92fde3/README.md#L21-L34"
+    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/3b7511248faa91bf698253f73f653732a1081044/README.md#L21-L34"
   },
   "projects/Coherent-Block-Process-Tomography.json": {
     "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
@@ -21,7 +21,7 @@
   },
   "projects/Moving-Target-Quantum-Search.json": {
     "text": "What is the optimal success coefficient with a measured bank and an independently moving mark?",
-    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/bf347b7c92a728721324e22b9d3b8bdde0831201/README.md#L19-L23"
+    "evidence": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/a152324c6c1fa4e5a6f5ef92a4551ac2ff2491d8/README.md#L19-L23"
   },
   "projects/NOON-Threshold-Readout.json": {
     "text": "What is the optimal NOON sign contrast when detector count divided by N² and dark probability times N² both approach positive finite limits?",
@@ -57,7 +57,7 @@
   },
   "projects/Quantum-Echo-Memory-Cost.json": {
     "text": "What is the exact optimum for detecting a fresh inverse pair when the retained dimension lies strictly between the gate dimension and its square?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L74-L74"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/e1928745bfa96b57c401de266df58d28c2960d99/README.md#L74-L74"
   },
   "projects/Quantum-Ergotropy-Copy-Cost.json": {
     "text": "For a battery with a thermal energy histogram, what control cost is necessary to extract the work whose presence is detected by the copy test?",
@@ -93,7 +93,7 @@
   },
   "projects/Quantum-Kraus-Rank-Testing.json": {
     "text": "What is the optimal exponent in d for testing rank at most d against complete depolarization with blocks of ⌊√d⌋ calls and only classical memory between blocks?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/science/adaptive-purity.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/686ef4ed668940ebd8492e0584f8a216355319d0/science/adaptive-purity.md#L3-L5"
   },
   "projects/Quantum-Learning-Batch-Threshold.json": {
     "text": "Where is the transition for unrestricted one-specimen measurements when the smaller marker population lies between about 0.07636 and 1/6?",
@@ -157,7 +157,7 @@
   },
   "projects/Ramsey-Pattern-Readout.json": {
     "text": "Are the two-exposure upper bounds attainable for sites partitioned into groups of bounded size?",
-    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md#L10-L10"
+    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/c6f7c495cc5d7e18bb7d96dc3fa730ae3d735b9b/README.md#L10-L10"
   },
   "projects/Raw-Bell-Erasure-Activation.json": {
     "text": "For three or more independent unencoded Bell pairs with flagged losses at Bob, what is the unrestricted survival threshold for CHSH violation?",

@@ -16,8 +16,7 @@
   "resources": [
     "reset supply"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/tree/0b330a259ebd6c7833afc7feec2c962977910dd8",
+  "release": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/blob/226bdfda43028df2e99f3ba45023968a44793579/README.md",
   "aliases": [
     "total-spin purity concentration"

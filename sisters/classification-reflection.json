@@ -8,12 +8,12 @@
     "projects/Quantum-Training-Contamination.json": "Analyzes recognition from contaminated training and quantifies the quadratic response of balanced recognition cost to weak contamination."
   },
   "evidence": {
-    "projects/Collective-Quantum-Programming.json": "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/eb4df5561b532bfcfbdb70adc715b0b9130fe393/README.md#L41-L49",
+    "projects/Collective-Quantum-Programming.json": "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/0f91ee9ec51932b400f5a471922d6635ed6b58ef/README.md#L41-L49",
     "projects/Quantum-Classification-Rank-Limits.json": "https://github.com/GoGoKo699/Quantum-Classification-Rank-Limits/blob/38d4ac0643ce1c70dde6bf916aafa92c48dba6f0/README.md#L47-L51",
-    "projects/Quantum-Training-Contamination.json": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md#L80-L90"
+    "projects/Quantum-Training-Contamination.json": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/486d0e48a4c009cccbda728ff37712e806fb4e3d/README.md#L80-L90"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/eb4df5561b532bfcfbdb70adc715b0b9130fe393/README.md": [
+    "https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/0f91ee9ec51932b400f5a471922d6635ed6b58ef/README.md": [
       "projects/Quantum-Classification-Rank-Limits.json",
       "projects/Quantum-Training-Contamination.json"
     ],
@@ -21,7 +21,7 @@
       "projects/Collective-Quantum-Programming.json",
       "projects/Quantum-Training-Contamination.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/486d0e48a4c009cccbda728ff37712e806fb4e3d/README.md": [
       "projects/Collective-Quantum-Programming.json",
       "projects/Quantum-Classification-Rank-Limits.json"
     ]

@@ -22,19 +22,21 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/releases/tag/v1.2.0",
   "release_source": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/tree/6898521d143c52e3cd5bf159e87546a413f885ba",
-  "readme": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/19b97e84ff9abf7dc8d4bbd53c3719591f4ae091/README.md",
+  "readme": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/0cd6b6a15caf2efc001a1ce6fd6123acd1eb2ebd/README.md",
   "aliases": [
-    "loss tolerant sensing"
+    "loss tolerant sensing",
+    "simultaneous phase estimation",
+    "unknown erasure count"
   ],
   "result": {
-    "text": "For a fixed positive number of announced erasures, one symmetric probe without protected memory approaches optimal local Fisher information and achieves order 1/N² full-circle risk with a different measurement.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/19b97e84ff9abf7dc8d4bbd53c3719591f4ae091/README.md#L3-L24"
+    "text": "One symmetric probe and phase readout without protected storage attain circular risk of order N⁻² + t/(Ns) simultaneously for every announced erasure count t with s=N−t positive. Losing all sensors gives risk two.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/0cd6b6a15caf2efc001a1ce6fd6123acd1eb2ebd/science/unknown-count.md#L5-L13"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Dual-Rail-Erasure-Control.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/19b97e84ff9abf7dc8d4bbd53c3719591f4ae091/README.md#L36-L36"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/0cd6b6a15caf2efc001a1ce6fd6123acd1eb2ebd/README.md#L36-L36"
     }
   ],
   "referenced_by": [
@@ -43,12 +45,12 @@
   "sisters": "sisters/detuning-compatible-erasure-frontier.json",
   "joint_result": {
     "text": "Derives the aligned-array sensing optimum with a protected charge register and gives a ten-sensor example where leaving the drive off improves sensitivity.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/19b97e84ff9abf7dc8d4bbd53c3719591f4ae091/README.md#L36-L36"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/0cd6b6a15caf2efc001a1ce6fd6123acd1eb2ebd/README.md#L36-L36"
   },
   "summary": {
     "question": "How much phase information survives loss of any three of thirty sensors?",
     "answer": "A four-level protected register and symmetric probes achieve optimal worst-case quantum Fisher information 115.20, compared with 27 for independent Ramsey probes.",
     "limits": "The phase exposure is parallel and the erased positions are announced.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/19b97e84ff9abf7dc8d4bbd53c3719591f4ae091/README.md#L3-L12"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology/blob/0cd6b6a15caf2efc001a1ce6fd6123acd1eb2ebd/README.md#L3-L12"
   }
 }

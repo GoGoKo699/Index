@@ -8,13 +8,13 @@
   },
   "evidence": {
     "projects/Noncommuting-Charge-Cooling.json": "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/ad66bbe577f0d2072d6c02088af5936a4cb249a7/README.md#L56-L71",
-    "projects/Thermal-Bath-Branching-Cost.json": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/637c82833eb7b5dcb9f498fd018649a62cdb8a37/README.md#L50-L59"
+    "projects/Thermal-Bath-Branching-Cost.json": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/bcd825512a7061ecfd6c56485430d0f0b2376aff/README.md#L50-L59"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Noncommuting-Charge-Cooling/blob/ad66bbe577f0d2072d6c02088af5936a4cb249a7/README.md": [
       "projects/Thermal-Bath-Branching-Cost.json"
     ],
-    "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/637c82833eb7b5dcb9f498fd018649a62cdb8a37/README.md": [
+    "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/bcd825512a7061ecfd6c56485430d0f0b2376aff/README.md": [
       "projects/Noncommuting-Charge-Cooling.json"
     ]
   }
