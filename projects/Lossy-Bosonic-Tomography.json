@@ -20,25 +20,28 @@
     "vacuum loss"
   ],
   "release": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/blob/5369c94be213e228d92979475187437dad988ed7/README.md",
+  "release_source": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/tree/5369c94be213e228d92979475187437dad988ed7",
+  "readme": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/blob/0df6f8f31d764a687b3c766e2496bf00cfd4bd68/README.md",
   "aliases": [
     "heterodyne detection",
     "homodyne tomography",
+    "observed fading",
     "optical reconstruction",
+    "tagged optical loss",
     "vacuum attenuation"
   ],
   "scope": {
     "text": "An arbitrary single-mode input has mean photon number at most E. Transmission is fixed strictly between zero and one. The small-error guarantee has confidence two thirds.",
-    "evidence": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/blob/5369c94be213e228d92979475187437dad988ed7/README.md#L3-L21"
+    "evidence": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/blob/0df6f8f31d764a687b3c766e2496bf00cfd4bd68/README.md#L3-L21"
   },
   "result": {
-    "text": "Homodyne detection attains the optimal leading logarithm of the copy count, E times the loss-to-transmission ratio divided by squared trace-distance tolerance. At half transmission direct heterodyne triples that logarithm.",
-    "evidence": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/blob/5369c94be213e228d92979475187437dad988ed7/README.md#L3-L21"
+    "text": "For independent tagged loss ratios T = (1−η)/η between zero and one inclusive, let H(x) be the negative logarithm of the mean of exp(−xT). Homodyne and joint measurements both require ln N asymptotic to H(E/ε²) if H grows faster than ln x.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/blob/0df6f8f31d764a687b3c766e2496bf00cfd4bd68/science/observed-fading.md#L3-L13"
   },
   "summary": {
-    "question": "Can separate quadrature measurements match collective tomography after loss?",
-    "answer": "Homodyne detection attains the optimal leading logarithm of the copy count, E times the loss-to-transmission ratio divided by squared trace-distance tolerance. At half transmission direct heterodyne triples that logarithm.",
-    "limits": "An arbitrary single-mode input has mean photon number at most E. Transmission is fixed strictly between zero and one. The small-error guarantee has confidence two thirds.",
-    "evidence": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/blob/5369c94be213e228d92979475187437dad988ed7/README.md#L3-L21"
+    "question": "Can homodyne tomography exploit a different known transmission on every shot?",
+    "answer": "Weighting data by transmission makes a Laplace transform of the loss law control the copy cost. In one example the leading logarithm grows as inverse trace-distance tolerance instead of its inverse square.",
+    "limits": "The receiver learns the exact transmission on each shot. The unknown input is a single mode with bounded mean photon number.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Bosonic-Tomography/blob/0df6f8f31d764a687b3c766e2496bf00cfd4bd68/README.md#L3-L36"
   }
 }

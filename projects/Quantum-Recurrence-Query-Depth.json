@@ -19,8 +19,7 @@
     "coherent gap dimension",
     "parallel calls"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/releases/tag/v1.1.0",
-  "release_source": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/tree/175af696aad4e3264cf62bd537ae16ba098e2e49",
+  "release": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md",
   "aliases": [
     "unitary recurrence"

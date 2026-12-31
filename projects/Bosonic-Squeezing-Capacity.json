@@ -8,19 +8,26 @@
   ],
   "focus": "How much extra oscillator energy protects quantum communication against unobserved fixed-axis squeezing noise?",
   "release": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/blob/3441ed238c18e7afd38fc82812b201d9028e695a/README.md",
+  "release_source": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/tree/3441ed238c18e7afd38fc82812b201d9028e695a",
+  "readme": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/blob/76f5052e97f13130985cce4a6f586ec896297a23/README.md",
   "aliases": [
+    "fractal squeezing",
     "photon budget",
-    "random squeezing"
+    "random squeezing",
+    "singular noise"
   ],
   "scope": {
     "text": "For independent unobserved Gaussian squeezing on a known axis at fixed positive noise width, unassisted capacity grows doubly logarithmically with input energy.",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/blob/3441ed238c18e7afd38fc82812b201d9028e695a/README.md#L3-L25"
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/blob/76f5052e97f13130985cce4a6f586ec896297a23/README.md#L3-L25"
+  },
+  "result": {
+    "text": "For a compact Ahlfors-regular squeeze law of dimension α below one, unassisted capacity is log₂ E − α log₂(1+Eσ) up to a bounded term. A thermal input attains this order.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/blob/76f5052e97f13130985cce4a6f586ec896297a23/science/10-regular-noise.md#L3-L16"
   },
   "summary": {
-    "question": "Does squeezing noise of equal variance always give the same high-energy quantum capacity?",
-    "answer": "The capacity offset from log₂(ln(Eσ)/σ) tends to one minus the differential entropy in bits of the noise variable Z. Uniform noise gains about 0.255 qubits per use over Gaussian noise at equal variance.",
-    "limits": "Each squeeze σZ is independent and hidden along a known axis. The law of Z is fixed with the stated exponential moment, and the mean photon budget E satisfies Eσ tending to infinity. A singular component makes the offset diverge.",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/blob/3441ed238c18e7afd38fc82812b201d9028e695a/README.md#L3-L25"
+    "question": "How much quantum information survives independent random squeezing with a fractal distribution?",
+    "answer": "At fixed positive width, regular noise of dimension α below one leaves (1−α) log₂ E qubits per use up to a bounded term. Fixed-width Gaussian noise gives only doubly logarithmic growth.",
+    "limits": "The squeezing axis is known, the individual draws are hidden and E is the block mean input photon budget.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Squeezing-Capacity/blob/76f5052e97f13130985cce4a6f586ec896297a23/README.md#L3-L47"
   }
 }

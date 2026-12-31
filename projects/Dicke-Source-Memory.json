@@ -18,23 +18,26 @@
     "coherent memory levels"
   ],
   "release": "https://github.com/GoGoKo699/Dicke-Source-Memory/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Dicke-Source-Memory/blob/b9d06ec7f104fb663a4cb1442e8614b533cf4b63/README.md",
+  "release_source": "https://github.com/GoGoKo699/Dicke-Source-Memory/tree/b9d06ec7f104fb663a4cb1442e8614b533cf4b63",
+  "readme": "https://github.com/GoGoKo699/Dicke-Source-Memory/blob/6cdad24863b6733941ca5679e31570594bc405e0/README.md",
   "aliases": [
-    "conserving quantum emitter"
+    "conserving quantum emitter",
+    "excitation conservation",
+    "vanishing infidelity"
   ],
   "scope": {
     "text": "Even n, unconditional fidelity and no access to emitted qubits. The conserving model lacks an uncounted coherent charge reservoir.",
-    "evidence": "https://github.com/GoGoKo699/Dicke-Source-Memory/blob/b9d06ec7f104fb663a4cb1442e8614b533cf4b63/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Dicke-Source-Memory/blob/6cdad24863b6733941ca5679e31570594bc405e0/README.md#L3-L9"
   },
   "result": {
-    "text": "For D=o(√n) memory levels, optimal squared fidelity drops from Θ(D/√n) to exp(−Θ(n/D²)) under conservation. The conserving optimum equals the fraction of balanced walks confined to a centered path with 2D vertices.",
-    "evidence": "https://github.com/GoGoKo699/Dicke-Source-Memory/blob/b9d06ec7f104fb663a4cb1442e8614b533cf4b63/README.md#L3-L9"
+    "text": "For even n, vanishing unconditional infidelity requires and suffices that the number of persistent levels D grow faster than √n. Up to n/2 levels both source classes have the same leading negative log infidelity in this regime.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Source-Memory/blob/6cdad24863b6733941ca5679e31570594bc405e0/science/vanishing-error.md#L3-L15"
   },
   "summary": {
-    "question": "How does charge conservation affect sequential preparation of balanced Dicke states?",
-    "answer": "For D=o(√n) memory levels, optimal squared fidelity drops from Θ(D/√n) to exp(−Θ(n/D²)) under conservation. The conserving optimum equals the fraction of balanced walks confined to a centered path with 2D vertices.",
-    "limits": "Even n, unconditional fidelity and no access to emitted qubits. The conserving model lacks an uncounted coherent charge reservoir.",
-    "evidence": "https://github.com/GoGoKo699/Dicke-Source-Memory/blob/b9d06ec7f104fb663a4cb1442e8614b533cf4b63/README.md#L3-L9"
+    "question": "How many memory levels suffice to emit a balanced Dicke state with error shrinking as a power of its length?",
+    "answer": "For infidelity n raised to −a, with fixed positive a, conserving and unrestricted sequential emitters both need asymptotically √(an ln n/2) levels. Their fidelities differ sharply below √n levels.",
+    "limits": "The source releases n qubits sequentially. Conservation applies to every emission with fresh systems of definite charge.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Source-Memory/blob/6cdad24863b6733941ca5679e31570594bc405e0/README.md#L3-L13"
   },
   "map": [
     "map/symmetry-information.json"

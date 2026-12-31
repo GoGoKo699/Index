@@ -22,28 +22,31 @@
     "slot redundancy"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/tree/3bde77f1867c9ea9fef4b272113e9189daa2ee18",
+  "readme": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/28999ad111a99fb99f2d506616b9889460507a11/README.md",
   "aliases": [
+    "diamond error",
     "frequency drift",
-    "Kerr nonlinearity"
+    "Kerr nonlinearity",
+    "uniform recovery"
   ],
   "scope": {
     "text": "The polynomial degree and entanglement error are fixed. Coefficients can vary over a joint uncertainty set in labelled slots.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L3-L32"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/28999ad111a99fb99f2d506616b9889460507a11/README.md#L3-L32"
   },
   "result": {
-    "text": "The cost in bits equals the base-two logarithm of the number of distinguishable coefficient vectors at block resolution, up to a bounded term.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L3-L32"
+    "text": "One encoder and decoder attain logical dimension Θ(2ⁿ/K) at fixed half-diamond tolerance uniformly over a nonempty drift set. K is its packing number in the block-scaled coefficient metric.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/28999ad111a99fb99f2d506616b9889460507a11/science/uniform-protection.md#L3-L9"
   },
   "open_question": {
     "text": "For affine Gaussian detuning of scale a n^(−3/2), what is the asymptotic dimension relative to the middle-weight dimension at fidelities above Λ(a)?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L40-L40"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/28999ad111a99fb99f2d506616b9889460507a11/README.md#L40-L40"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Kerr-Phase-Query-Thresholds.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L44-L44"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/28999ad111a99fb99f2d506616b9889460507a11/README.md#L44-L44"
     }
   ],
   "referenced_by": [
@@ -52,12 +55,12 @@
   "sisters": "sisters/affine-drift-kerr-query-threshold.json",
   "joint_result": {
     "text": "Quantifies the qubit redundancy for an unknown frequency offset and identifies the two occupation constraints used in the optical construction.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L36-L44"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/28999ad111a99fb99f2d506616b9889460507a11/README.md#L36-L44"
   },
   "summary": {
-    "question": "What redundancy does correlated uncertainty in polynomial phase drift require?",
-    "answer": "The cost in bits equals the base-two logarithm of the number of distinguishable coefficient vectors at block resolution, up to a bounded term.",
-    "limits": "The polynomial degree and entanglement error are fixed. Coefficients can vary over a joint uncertainty set in labelled slots.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L3-L32"
+    "question": "Can a single decoder protect every logical input against every allowed polynomial phase drift?",
+    "answer": "At fixed tolerance the worst-case diamond guarantee costs log₂ K qubits up to a bounded term, where K counts distinguishable drift patterns at block resolution.",
+    "limits": "The polynomial degree is fixed. The uncertainty set may have many separate clusters. The precise high-fidelity constant for critical affine Gaussian drift remains open.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/28999ad111a99fb99f2d506616b9889460507a11/README.md#L30-L48"
   }
 }

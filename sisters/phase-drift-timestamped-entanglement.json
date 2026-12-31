@@ -13,7 +13,7 @@
     "projects/Phase-Blind-Work-Extraction.json": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/blob/aab3771a337aa82b4661d1c05b19269ccfb819e8/science/local-discharge.md#L3-L20",
     "projects/Quantum-Phase-Drift-Capacity.json": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/05c18e27cb8de4e30282086613d6daefded0563c/README.md#L21-L68",
     "projects/Quantum-Phase-Noise-Readout.json": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L7-L11",
-    "projects/Quantum-Timestamped-Entanglement.json": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md#L37-L41",
+    "projects/Quantum-Timestamped-Entanglement.json": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md#L37-L41",
     "projects/Unknown-Axis-Ergotropy.json": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/0eba2bba8a37c526a0daff5809848b287d2b6e7d/science/local-discharge.md#L3-L30"
   },
   "readme_cross_references": {
@@ -29,7 +29,7 @@
     "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md": [
       "projects/Quantum-Phase-Drift-Capacity.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md": [
       "projects/Quantum-Phase-Drift-Capacity.json"
     ],
     "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/0eba2bba8a37c526a0daff5809848b287d2b6e7d/README.md": [

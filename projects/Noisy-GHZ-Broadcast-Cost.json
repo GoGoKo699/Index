@@ -15,8 +15,7 @@
   "resources": [
     "classical bits"
   ],
-  "release": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/tree/fc4df85bfcde385b01aa5620b4058c7bc7a2afaf",
+  "release": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/blob/054b1dc819eb4981978eb102ee6311b3647f6533/README.md",
   "aliases": [
     "Bell rate",

@@ -17,25 +17,28 @@
     "order coherence"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/blob/49a98c779aea3f32765a8d28b76efc97286b67ca/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/tree/49a98c779aea3f32765a8d28b76efc97286b67ca",
+  "readme": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/blob/e3e1da7f50735c3803c19001bf40ca77cdd8ced6/README.md",
   "aliases": [
+    "acceptance frontier",
     "coherent permutations",
+    "conditional fidelity",
     "depolarizing channels",
     "indefinite causal order"
   ],
   "scope": {
-    "text": "The receiver learns the cut positions, measures the controller and corrects the target by a unitary. The construction uses n! order labels.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/blob/49a98c779aea3f32765a8d28b76efc97286b67ca/README.md#L3-L11"
+    "text": "The cut locations are known. Cyclic symmetry tests on each segment attain the bound with n! order labels. A joint receiver acting on the controller and qubit satisfies the same limit.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/blob/e3e1da7f50735c3803c19001bf40ca77cdd8ced6/README.md#L3-L15"
   },
   "result": {
-    "text": "If completed sets are recorded independently at each boundary with probability c/n, the optimal asymptotic acceptance is exp(−3c/4)/4. A uniform order state and segmentwise cyclic tests attain it.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/blob/49a98c779aea3f32765a8d28b76efc97286b67ca/README.md#L3-L11"
+    "text": "The limiting unnormalized Bell overlap is piecewise linear in acceptance. The first segment has slope one and length exp(−3c/4)/4. The next slope is one third even with joint recovery.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/blob/e3e1da7f50735c3803c19001bf40ca77cdd8ced6/science/acceptance-frontier.md#L3-L23"
   },
   "summary": {
-    "question": "How often can a coherent switch of n completely depolarizing qubit channels transmit with conditional Bell fidelity tending to one?",
-    "answer": "If completed sets are recorded independently at each boundary with probability c/n, the optimal asymptotic acceptance is exp(−3c/4)/4. A uniform order state and segmentwise cyclic tests attain it.",
-    "limits": "The receiver learns the cut positions, measures the controller and corrects the target by a unitary. The construction uses n! order labels.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/blob/49a98c779aea3f32765a8d28b76efc97286b67ca/README.md#L3-L11"
+    "question": "How much Bell fidelity remains when a monitored quantum switch accepts more transmissions?",
+    "answer": "Near-perfect transmission allows acceptance up to exp(−3c/4)/4. The first additional accepted trials have Bell fidelity one third. Joint processing of the order register and output qubit cannot improve the limiting tradeoff.",
+    "limits": "The channels completely depolarize a qubit. A monitor records the completed set independently with probability c/n per boundary. The construction uses n! order labels.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Switch-Path-Records/blob/e3e1da7f50735c3803c19001bf40ca77cdd8ced6/README.md#L3-L15"
   },
   "map": [
     "map/quantum-access.json"

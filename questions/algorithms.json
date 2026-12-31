@@ -93,7 +93,7 @@
   },
   "projects/Quantum-Detuning-Coding.json": {
     "text": "For affine Gaussian detuning of scale a n^(−3/2), what is the asymptotic dimension relative to the middle-weight dimension at fidelities above Λ(a)?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L40-L40"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/28999ad111a99fb99f2d506616b9889460507a11/README.md#L40-L40"
   },
   "projects/Quantum-Echo-Memory-Cost.json": {
     "text": "What is the exact optimum for detecting a fresh inverse pair when the retained dimension lies strictly between the gate dimension and its square?",
