@@ -1,4 +1,10 @@
 {
+  "projects/Quantum-Drift-Readout.json": "Detecting the sign of phase drift between random resets",
+  "projects/Quantum-Echo-Memory-Cost.json": "Memory and confidence for detecting intermittent inverse pairs",
+  "projects/Quantum-Ergotropy-Copy-Cost.json": "Ergotropy testing with banded energy coherence",
+  "projects/Quantum-Example-Entropy.json": "Coherent learning examples with noisy labels",
+  "projects/Quantum-Exclusion-Multiplicativity.json": "Collective exclusion of independent labels",
+  "projects/Quantum-Exclusion-Noise-Limits.json": "Robust quantum state exclusion under preparation corruption",
   "projects/Quantum-Exponential-Update-Cost.json": "Can a small known exponential tilt of an unknown state be produced from few existing specimens?",
   "projects/Quantum-Fidelity-Coherence.json": "Fidelity estimation with bounded coherent runs",
   "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",
@@ -24,11 +30,5 @@
   "projects/Quantum-Learning-Readout.json": "Precision loss from measuring supplied unknown-unitary demonstrations within registers/pairs instead of retaining cross-example coherence.",
   "projects/Quantum-Learning-Repeatability.json": "How nonlinear conditional training risk makes passive same-context repetitions necessary as accuracy increases.",
   "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
-  "projects/Quantum-Learning-Without-Resets.json": "Purity-limited channel detection",
-  "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
-  "projects/Quantum-Mean-Replay.json": "Mean estimation with bounded replay",
-  "projects/Quantum-Mean-Variance-Threshold.json": "unbiased estimation with finite variance",
-  "projects/Quantum-Measurement-Retention.json": "Direction reports and whole-sample recovery",
-  "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
-  "projects/Quantum-Mpemba-Readout.json": "How the detector changes an ordering of thermal relaxation"
+  "projects/Quantum-Learning-Without-Resets.json": "Purity-limited channel detection"
 }

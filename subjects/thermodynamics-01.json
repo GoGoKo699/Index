@@ -11,6 +11,7 @@
   "projects/Collisional-Thermometer-Calibration.json": "Timing calibration of temperature with unknown bath and probe couplings",
   "projects/Dephased-Spin-Transport.json": "Transport under dephasing",
   "projects/Fermionic-Reset-Complexity.json": "Dissipative action for fermionic reset",
+  "projects/Fermionic-Work-Threshold.json": "Quartic interactions needed to extract work",
   "projects/Finite-Bath-Coherence-Frontier.json": "Exact coherence–relaxation frontier under finite bath resources",
   "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?",
   "projects/Gibbs-Locality-Obstruction.json": "High-temperature disturbance of a local Gibbs update",
@@ -20,6 +21,7 @@
   "projects/Hot-Quantum-Bus-Speed-Limit.json": "Hot mediator return",
   "projects/Landauer-Bath-Threshold.json": "Excess heat of erasure with a finite thermal bath",
   "projects/Landauer-Heat-Capacity-Gap.json": "Reservoir band spacing and erasure heat",
+  "projects/Linear-Depth-Spin-Cooling.json": "Endpoint cooling without initialized workspace",
   "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
   "projects/Locally-Thermal-Memory.json": "Information hidden from local tests",
   "projects/Locally-Thermal-Orthogonality.json": "orthogonality under local thermal constraints",
@@ -28,7 +30,5 @@
   "projects/Non-Clifford-Work-Extraction.json": "Reversible majority and T cost of parity-to-work conversion",
   "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
   "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge",
-  "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
-  "projects/Quantum-Clock-Calibration-Cost.json": "Finite-reference autonomous timing",
-  "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults"
+  "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout"
 }

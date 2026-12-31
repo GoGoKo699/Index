@@ -1,20 +1,26 @@
 {
-  "topic": "Coherent decoding after optimal direction estimation",
-  "shared": "An optimal direction report can coexist with a persistent whole-block fidelity advantage for coherent decoding from ⌊c√n⌋ physical spins at sufficiently small fixed positive c.",
-  "boundary": "The auditor alone receives the estimate. The encoder and decoder are rotation covariant, with neither a shared frame nor side information. The gap need not extend to all c.",
+  "topic": "Coherent memory for direction reports and later comparison",
+  "shared": "How much coherent memory preserves a sample when a direction must be reported or a comparison might be requested later?",
+  "boundary": "An optimal report for an auditor with physical spin storage differs from a choice after storage. The latter uses a shared frame, counts coherent levels, allows free classical records and imposes no direction report.",
   "members": {
-    "projects/Quantum-Measurement-Retention.json": "Uses the rank-one report constraint and bounds all measure-and-prepare decoders, including those preparing entangled outputs.",
-    "projects/Spin-Carrier-Compression.json": "Encodes a reported direction into angular momentum sectors and bounds the fidelity reached by coherent decoding."
+    "projects/Quantum-Measurement-Retention.json": "Refining the return decoder cannot compensate for a large leading filter weight. At bounded excess above log₂ log₂ n levels, near-optimal comparison forces persistent loss in whole-block fidelity.",
+    "projects/Spin-Carrier-Compression.json": "Encodes a reported direction into angular momentum sectors and bounds the fidelity reached by coherent decoding.",
+    "projects/Universal-Comparison-Memory.json": "A broad initial part and rapidly decreasing tail in the filter let a single encoder support either high-fidelity return or a comparison with deficit O(1/n) once D − log₂ log₂ n tends to positive infinity."
   },
   "evidence": {
-    "projects/Quantum-Measurement-Retention.json": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/science/direction-retention.md#L1-L23",
-    "projects/Spin-Carrier-Compression.json": "https://github.com/GoGoKo699/Spin-Carrier-Compression/blob/926a7f912a3a359379ed024c2aed036cb389dd5f/science/direction-retention.md#L1-L140"
+    "projects/Quantum-Measurement-Retention.json": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/a7f4be49111cf1f7e42b9588317a2ba7628aeb57/science/late-choice.md#L1-L99",
+    "projects/Spin-Carrier-Compression.json": "https://github.com/GoGoKo699/Spin-Carrier-Compression/blob/926a7f912a3a359379ed024c2aed036cb389dd5f/science/direction-retention.md#L1-L140",
+    "projects/Universal-Comparison-Memory.json": "https://github.com/GoGoKo699/Universal-Comparison-Memory/blob/67d39fedfab0c26971bf518bbd7cf4d90ceccf10/science/late-choice.md#L1-L164"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/README.md": [
-      "projects/Spin-Carrier-Compression.json"
+    "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/a7f4be49111cf1f7e42b9588317a2ba7628aeb57/README.md": [
+      "projects/Spin-Carrier-Compression.json",
+      "projects/Universal-Comparison-Memory.json"
     ],
     "https://github.com/GoGoKo699/Spin-Carrier-Compression/blob/926a7f912a3a359379ed024c2aed036cb389dd5f/README.md": [
+      "projects/Quantum-Measurement-Retention.json"
+    ],
+    "https://github.com/GoGoKo699/Universal-Comparison-Memory/blob/67d39fedfab0c26971bf518bbd7cf4d90ceccf10/README.md": [
       "projects/Quantum-Measurement-Retention.json"
     ]
   }

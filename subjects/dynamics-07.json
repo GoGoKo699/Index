@@ -1,0 +1,6 @@
+{
+  "projects/Two-Lag-Generator-Stability.json": "inverse stability at two lags",
+  "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration",
+  "projects/Typical-Bell-Activation.json": "Typical-state Bell activation under local measurement noise",
+  "projects/Vacancy-Chirality-Readout.json": "Readout of many-body spin chirality"
+}

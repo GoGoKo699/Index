@@ -1,4 +1,5 @@
 {
+  "projects/Adaptive-CHSH-Recycling.json": "Sequential Bell violations conditioned on the past",
   "projects/Ancilla-Free-Damping-Localization.json": "Locating a damping fault with fractional protected memory",
   "projects/Asynchronous-Photon-Storage.json": "Passive photon capture with unknown path delays",
   "projects/Autonomous-Entanglement-Noise-Floor.json": "Autonomous stabilization under a jump-locality budget",
@@ -29,6 +30,5 @@
   "projects/Compact-Spin-Pauli-Locality.json": "Compact representations of spin operators",
   "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
   "projects/Delayed-Erasure-Feedback.json": "Classical message transmission over delayed-feedback erasures",
-  "projects/Dephasing-Control-Geometry.json": "Optimal population transfer under dephasing",
-  "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter"
+  "projects/Dephasing-Control-Geometry.json": "Optimal population transfer under dephasing"
 }

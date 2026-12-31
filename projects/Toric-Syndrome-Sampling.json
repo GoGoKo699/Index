@@ -1,0 +1,45 @@
+{
+  "id": "Toric-Syndrome-Sampling",
+  "title": "Toric syndrome sampling",
+  "repository": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "Sparse syndrome measurements during toric storage",
+  "methods": [
+    "minimum-chain decoding",
+    "strip sampling"
+  ],
+  "platforms": [
+    "toric codes"
+  ],
+  "resources": [
+    "noisy stabilizer readings",
+    "trusted final syndrome"
+  ],
+  "release": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/4c587be7056495995d2a4108f1c26efb62aafee7/README.md",
+  "aliases": [
+    "sparse stabilizer readout",
+    "syndrome acquisition",
+    "toric code"
+  ],
+  "scope": {
+    "text": "Independent depolarization, fixed positive report noise, bounded check weight and a free perfect terminal syndrome are assumed. The matching rate requires log(dK/δ) at most a sufficiently small multiple of d.",
+    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/4c587be7056495995d2a4108f1c26efb62aafee7/README.md#L3-L29"
+  },
+  "result": {
+    "text": "At side length d and storage time proportional to K, four strips achieve the optimal expected count of order dK log(dK/δ) for entanglement infidelity δ. Adaptive timing and check choices obey the same lower bound.",
+    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/4c587be7056495995d2a4108f1c26efb62aafee7/README.md#L3-L29"
+  },
+  "summary": {
+    "question": "How many noisy stabilizer readings protect a toric memory until trusted final readout?",
+    "answer": "At side length d and storage time proportional to K, four strips achieve the optimal expected count of order dK log(dK/δ) for entanglement infidelity δ. Adaptive timing and check choices obey the same lower bound.",
+    "limits": "Independent depolarization, fixed positive report noise, bounded check weight and a free perfect terminal syndrome are assumed. The matching rate requires log(dK/δ) at most a sufficiently small multiple of d.",
+    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/4c587be7056495995d2a4108f1c26efb62aafee7/README.md#L3-L29"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

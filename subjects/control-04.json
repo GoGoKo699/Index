@@ -1,4 +1,8 @@
 {
+  "projects/Multimode-Dark-Memory.json": "Radiative-rank redundancy and paid encoding for passive vacuum dark memories",
+  "projects/Multiphoton-Distillation-Threshold.json": "Supply and certification of jointly interfering photons",
+  "projects/Multirail-Quantum-Transfer.json": "Cyclic lossy-bus transfer of an unknown multirail code",
+  "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?",
   "projects/Noise-Limited-Work-Extraction.json": "Work under local noise during extraction",
   "projects/Noisy-Environment-Feedback.json": "Coherent and classical reporting of environmental errors",
   "projects/Noisy-Ising-Defect-Floor.json": "Preparing an ordered magnet under noise",
@@ -26,9 +30,5 @@
   "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates",
   "projects/Quantum-Blind-Entanglement-Purification.json": "Blind same-target LOCC purification with heterogeneous inputs",
   "projects/Quantum-Borrowed-Ancilla-Cost.json": "Conserving gates with borrowed ancillas",
-  "projects/Quantum-Burst-Erasure-Exponents.json": "Geometry-dependent modular codes for correlated spatial erasures",
-  "projects/Quantum-Bus-Parallelism.json": "Parallel gates through shared buses",
-  "projects/Quantum-Capture-Limits.json": "Quantum capture interfaces",
-  "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel",
-  "projects/Quantum-Coherence-Reuse.json": "What initial mean energy must a reusable phase reference contain for globally accurate preparation of many independent coherent qubits?"
+  "projects/Quantum-Burst-Erasure-Exponents.json": "Geometry-dependent modular codes for correlated spatial erasures"
 }

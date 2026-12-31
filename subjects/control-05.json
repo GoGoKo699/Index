@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Bus-Parallelism.json": "Parallel gates through shared buses",
+  "projects/Quantum-Capture-Limits.json": "Quantum capture interfaces",
+  "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel",
+  "projects/Quantum-Coherence-Reuse.json": "What initial mean energy must a reusable phase reference contain for globally accurate preparation of many independent coherent qubits?",
   "projects/Quantum-Coherent-Collisions.json": "Copy-based nonlinear state transformation",
   "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process",
   "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources",
@@ -26,9 +30,5 @@
   "projects/Quantum-Gain-Robust-Speed-Limits.json": "Time-optimal correction of common gain",
   "projects/Quantum-Gate-Battery-Return.json": "Energy-conserving gates",
   "projects/Quantum-Gauge-Reconstruction.json": "How can temporary Gauss reconstruction preserve local simulation gates while reducing permanent gauge-register width?",
-  "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations",
-  "projects/Quantum-Hidden-Cycle-Filters.json": "Query complexity and coherent synthesis of hidden-cycle walk filters",
-  "projects/Quantum-Holonomy-Readout.json": "Photonic readout of non-Abelian loop relations",
-  "projects/Quantum-Illumination-Memory-Calibration.json": "Internal Gaussian illumination calibration",
-  "projects/Quantum-Local-Correlation-Energy.json": "What full scalar-energy cost follows from constant-normalized procedural LCCSD access, and can a matched classical residual calculation already meet the target?"
+  "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations"
 }

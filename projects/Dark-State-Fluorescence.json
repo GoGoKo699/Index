@@ -1,0 +1,44 @@
+{
+  "id": "Dark-State-Fluorescence",
+  "title": "Dark-state fluorescence",
+  "repository": "https://github.com/GoGoKo699/Dark-State-Fluorescence",
+  "subjects": [
+    "dynamics",
+    "learning"
+  ],
+  "focus": "Photon statistics after losing atoms from a dark ensemble",
+  "methods": [
+    "collective spin decomposition"
+  ],
+  "platforms": [
+    "two-level atoms"
+  ],
+  "resources": [
+    "initial excitation count",
+    "lost fraction"
+  ],
+  "release": "https://github.com/GoGoKo699/Dark-State-Fluorescence/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/16712dbd7f4be0d4f5ec36f8be90c9e977a8e870/README.md",
+  "aliases": [
+    "collective decay",
+    "singlet breaking",
+    "subradiance"
+  ],
+  "scope": {
+    "text": "Loss is instantaneous, the limiting lost fraction is strictly between zero and one, and the undriven survivors share one lowering channel.",
+    "evidence": "https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/16712dbd7f4be0d4f5ec36f8be90c9e977a8e870/README.md#L3-L27"
+  },
+  "result": {
+    "text": "At fixed filling the count law averaged over loss locations is independent of the initial dark state. Below half filling the count remains bounded in distribution. At half filling the count divided by √n converges to a half-normal law of scale √(α(1−α)) for lost fraction α.",
+    "evidence": "https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/16712dbd7f4be0d4f5ec36f8be90c9e977a8e870/README.md#L3-L27"
+  },
+  "summary": {
+    "question": "How many photons does a dark ensemble emit after losing a random fraction of its atoms?",
+    "answer": "At fixed filling the count law averaged over loss locations is independent of the initial dark state. Below half filling the count remains bounded in distribution. At half filling the count divided by √n converges to a half-normal law of scale √(α(1−α)) for lost fraction α.",
+    "limits": "Loss is instantaneous, the limiting lost fraction is strictly between zero and one, and the undriven survivors share one lowering channel.",
+    "evidence": "https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/16712dbd7f4be0d4f5ec36f8be90c9e977a8e870/README.md#L3-L27"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

@@ -1,4 +1,9 @@
 {
+  "projects/Remote-Gate-Entanglement-Cost.json": "Distributed quantum-gate implementation",
+  "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
+  "projects/Sequential-Bell-Limits.json": "Sequential nonlocality and evidence",
+  "projects/Sequential-Bell-Memory.json": "Nonlocality shared by successive observers",
+  "projects/Shamir-Network-Leakage.json": "Shamir Network Leakage",
   "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance",
   "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
   "projects/Single-Particle-Bell-Relay.json": "Relaying coherence through particle-conserving links",

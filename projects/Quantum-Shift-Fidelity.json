@@ -1,0 +1,46 @@
+{
+  "id": "Quantum-Shift-Fidelity",
+  "title": "Fidelity of a shallow quantum shift",
+  "repository": "https://github.com/GoGoKo699/Quantum-Shift-Fidelity",
+  "subjects": [
+    "control",
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Fidelity of a one-site shift at fixed circuit depth",
+  "methods": [
+    "cyclic tensor contraction",
+    "moving cuts"
+  ],
+  "platforms": [
+    "one-dimensional qudit rings"
+  ],
+  "resources": [
+    "entanglement fidelity",
+    "nearest-neighbor depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Shift-Fidelity/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Shift-Fidelity/blob/6b378818f9c0f3b7489a793ae6d28052573d95ab/README.md",
+  "aliases": [
+    "cyclic translation",
+    "moving cuts",
+    "quantum cellular automaton"
+  ],
+  "scope": {
+    "text": "Each layer uses disjoint neighboring gates without auxiliary wires or measurements. Other ring sizes have separate upper and lower bounds.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Shift-Fidelity/blob/6b378818f9c0f3b7489a793ae6d28052573d95ab/README.md#L3-L25"
+  },
+  "result": {
+    "text": "At depth d on n=K(d+1) sites of dimension q, block rotations attain the maximum entanglement fidelity q^(−2(K−1)). For K ≥ 3 every optimizer leaves one backward-moving factor per block after undoing the desired shift.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Shift-Fidelity/blob/6b378818f9c0f3b7489a793ae6d28052573d95ab/README.md#L3-L25"
+  },
+  "summary": {
+    "question": "How accurately can a shallow circuit shift a full quantum ring by one site?",
+    "answer": "At depth d on n=K(d+1) sites of dimension q, block rotations attain the maximum entanglement fidelity q^(−2(K−1)). For K ≥ 3 every optimizer leaves one backward-moving factor per block after undoing the desired shift.",
+    "limits": "Each layer uses disjoint neighboring gates without auxiliary wires or measurements. Other ring sizes have separate upper and lower bounds.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Shift-Fidelity/blob/6b378818f9c0f3b7489a793ae6d28052573d95ab/README.md#L3-L25"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

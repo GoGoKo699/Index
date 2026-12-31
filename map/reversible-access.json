@@ -7,13 +7,11 @@
     "map/quantum-access.json"
   ],
   "projects": {
-    "projects/Drifting-Quantum-Channel-Certification.json": "Coherent certification of block-drifting reflection faults",
     "projects/Floquet-Spectrum-Readout.json": "Testing spectral statistics of one drive",
     "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
     "projects/Pauli-Error-Certification.json": "testing Hamiltonian errors",
     "projects/Phase-Uncertain-Search-Tradeoff.json": "Directional query costs of phase-uncertain search",
     "projects/Quantum-Mean-Replay.json": "Mean estimation with bounded replay",
-    "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout",
     "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration"
   }
 }

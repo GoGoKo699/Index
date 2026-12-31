@@ -2,32 +2,32 @@
   "name": "Communication and entanglement",
   "pages": [
     {
-      "first": "Anonymous-Bell-Distillation",
-      "last": "Directed-Quantum-Transfer-Front",
+      "first": "Adaptive-CHSH-Recycling",
+      "last": "Dicke-Counting-Entanglement",
       "file": "subjects/communication-01.json"
     },
     {
-      "first": "Directional-Quantum-Relay-Limits",
-      "last": "Loop-Phase-Quantum-Transfer",
+      "first": "Diffusive-Quantum-Storage",
+      "last": "Heralded-Entanglement-Borrowing",
       "file": "subjects/communication-02.json"
     },
     {
-      "first": "Loss-Limited-Dark-Memory",
-      "last": "Quantum-Capture-Limits",
+      "first": "Histogram-Bell-Nonlocality",
+      "last": "Quantum-Atom-Array-Feedback",
       "file": "subjects/communication-03.json"
     },
     {
-      "first": "Quantum-Channel-Classical-Cost",
-      "last": "Quantum-Order-Distillation",
+      "first": "Quantum-Bandit-Certification",
+      "last": "Quantum-Multicopy-Teleportation",
       "file": "subjects/communication-04.json"
     },
     {
-      "first": "Quantum-Order-Entanglement",
-      "last": "Shamir-Network-Leakage",
+      "first": "Quantum-Noise-Masking",
+      "last": "Remote-Entanglement-Delay-Limits",
       "file": "subjects/communication-05.json"
     },
     {
-      "first": "Shareable-Remote-State-Preparation",
+      "first": "Remote-Gate-Entanglement-Cost",
       "last": "Werner-Parity-Readout",
       "file": "subjects/communication-06.json"
     }

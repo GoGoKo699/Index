@@ -9,6 +9,7 @@
   "projects/Chiral-Index-Under-Noise.json": "Local chiral-index reconstruction from noisy transfer measurements",
   "projects/Collective-Fluctuation-Work.json": "Work under symmetry constraints and the role of purity",
   "projects/Collective-Input-Blind-Extraction.json": "Collective screening of environment records",
+  "projects/Correlated-Entanglement-Dilution.json": "Cost of preparing correlated pairs at fixed global fidelity",
   "projects/Entanglement-Matching-Metadata.json": "Matching advice for repeated pure links and fresh noisy Bell pairs",
   "projects/Entanglement-Purification-Rigidity.json": "Rigidity of universal entanglement purification",
   "projects/Entanglement-Trajectories.json": "Entanglement trajectories and spectral geometry",
@@ -29,6 +30,5 @@
   "projects/Monster-Correlation-Rigidity.json": "Vertex-operator-algebra rigidity",
   "projects/Pauli-Comparison-Correlation-Cost.json": "Distributed axis comparisons with correlated real sources",
   "projects/Quantum-Bernoulli-Stopping-Cost.json": "Stopping costs of fractional-power Bernoulli factories",
-  "projects/Quantum-Burst-Erasure-Exponents.json": "Geometry-dependent modular codes for correlated spatial erasures",
-  "projects/Quantum-Channel-Classical-Cost.json": "Classical message cost of qubit-channel simulation"
+  "projects/Quantum-Burst-Erasure-Exponents.json": "Geometry-dependent modular codes for correlated spatial erasures"
 }

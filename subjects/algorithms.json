@@ -3,31 +3,31 @@
   "pages": [
     {
       "first": "Algebraic-Loop-Certificates",
-      "last": "Forward-Only-Oracle-Phase-Cleaning",
+      "last": "Floquet-Spectrum-Readout",
       "file": "subjects/algorithms-01.json"
     },
     {
-      "first": "Forward-Only-Quantum-Discrimination",
-      "last": "Quantum-Adaptivity-Frontier",
+      "first": "Forward-Only-Oracle-Phase-Cleaning",
+      "last": "QAOA-Disorder-Relaxation",
       "file": "subjects/algorithms-02.json"
     },
     {
-      "first": "Quantum-Backpropagation-Frames",
-      "last": "Quantum-Group-Escape",
+      "first": "QBM-Representation-Alignment",
+      "last": "Quantum-Fluorescence-Markov-Cost",
       "file": "subjects/algorithms-03.json"
     },
     {
-      "first": "Quantum-Hadamard-Powers",
-      "last": "Quantum-Reference-Coupon-Collection",
+      "first": "Quantum-Gauge-Reconstruction",
+      "last": "Quantum-Program-Composition",
       "file": "subjects/algorithms-04.json"
     },
     {
-      "first": "Quantum-Refocusing-Pulse-Cost",
-      "last": "Thermal-Dephasing-Resolution",
+      "first": "Quantum-Recurrence-Query-Depth",
+      "last": "Temporal-Parity-Memory",
       "file": "subjects/algorithms-05.json"
     },
     {
-      "first": "Thermal-Graph-State-Scheduling",
+      "first": "Temporal-Pauli-Correlations",
       "last": "Weak-Ising-Gate-Cost",
       "file": "subjects/algorithms-06.json"
     }

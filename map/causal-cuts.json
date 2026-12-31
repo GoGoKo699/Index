@@ -11,7 +11,6 @@
     "projects/Early-Quantum-Readout.json": "Coherent storage for a matching query after public prefix disclosure",
     "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",
     "projects/Late-Choice-Phase-Gates.json": "phase gate programming",
-    "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory",
     "projects/Majorana-Readout-Compression.json": "Coherent retention of Majorana observables",
     "projects/Measurement-Free-Memory-Cost.json": "Coherent error correction with noisy workspace",
     "projects/One-Qubit-Phase-Program.json": "Delayed exact retrieval of one phase operation",
@@ -27,6 +26,7 @@
     "projects/Quantum-Rotor-Memory.json": "Causal simulation of a quantum rotor",
     "projects/Quantum-Tracking-Latency.json": "Classical and quantum tracking with one tick of delay",
     "projects/Quantum-Trine-Flag-Capacity.json": "Trine error flags, syndrome timing and rates across multiple uses",
-    "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime"
+    "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime",
+    "projects/Universal-Comparison-Memory.json": "Storing a reference for a later error-free comparison"
   }
 }

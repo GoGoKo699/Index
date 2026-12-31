@@ -29,6 +29,6 @@
   "projects/Compact-Spin-Pauli-Locality.json": "Compact representations of spin operators",
   "projects/Current-Induced-Bound-Entanglement.json": "Currents and bound-entanglement decay",
   "projects/Cyclic-Order-Capacity-Limits.json": "Can high-quality heralded transmission through superposed cyclic orders imply unassisted capacity of the complete depolarizing device?",
-  "projects/Dephased-Spin-Transport.json": "Transport under dephasing",
-  "projects/Dephasing-Control-Geometry.json": "Optimal population transfer under dephasing"
+  "projects/Dark-State-Fluorescence.json": "Photon statistics after losing atoms from a dark ensemble",
+  "projects/Dephased-Spin-Transport.json": "Transport under dephasing"
 }

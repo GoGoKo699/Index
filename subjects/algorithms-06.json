@@ -1,4 +1,7 @@
 {
+  "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
+  "projects/Tensor-FE-Covariance.json": "Tensor FE Covariance",
+  "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing",
   "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation",
   "projects/Twist-Averaged-Quantum-Dynamics.json": "Use a small ring with a tunable seam and fixed periodic input to estimate one-site infinite-chain dynamics with controlled finite-size and circuit-step errors.",
   "projects/Weak-Ising-Gate-Cost.json": "Simulation of disjoint weak remote rotations"

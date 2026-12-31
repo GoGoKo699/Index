@@ -1,0 +1,46 @@
+{
+  "id": "Linear-Depth-Spin-Cooling",
+  "title": "Linear-depth spin cooling",
+  "repository": "https://github.com/GoGoKo699/Linear-Depth-Spin-Cooling",
+  "subjects": [
+    "thermodynamics",
+    "algorithms",
+    "control"
+  ],
+  "focus": "Endpoint cooling without initialized workspace",
+  "methods": [
+    "Fourier addition",
+    "reversible weight comparison"
+  ],
+  "platforms": [
+    "thermal spin chains"
+  ],
+  "resources": [
+    "borrowed counter",
+    "nearest-neighbor depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Linear-Depth-Spin-Cooling/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Linear-Depth-Spin-Cooling/blob/8c3203ba4acc8b42413f6c394c867b23b954bb2d/README.md",
+  "aliases": [
+    "algorithmic cooling",
+    "thermal spin compression",
+    "uninitialized counter"
+  ],
+  "scope": {
+    "text": "The spins are independent with common fixed bias toward the ground state. Exact neighboring gates are allowed. There are no clean bits, resets, baths or measurements. The depth coefficient may depend on the desired exponent accuracy.",
+    "evidence": "https://github.com/GoGoKo699/Linear-Depth-Spin-Cooling/blob/8c3203ba4acc8b42413f6c394c867b23b954bb2d/README.md#L3-L26"
+  },
+  "result": {
+    "text": "The supremum over constant multiples of linear depth of the asymptotic excitation error exponent is D(1/2∥p) for initial excitation probability p. Sublinear depth gives zero exponent.",
+    "evidence": "https://github.com/GoGoKo699/Linear-Depth-Spin-Cooling/blob/8c3203ba4acc8b42413f6c394c867b23b954bb2d/README.md#L3-L26"
+  },
+  "summary": {
+    "question": "Can a line of thermal spins cool one endpoint at the optimal exponential rate?",
+    "answer": "The supremum over constant multiples of linear depth of the asymptotic excitation error exponent is D(1/2∥p) for initial excitation probability p. Sublinear depth gives zero exponent.",
+    "limits": "The spins are independent with common fixed bias toward the ground state. Exact neighboring gates are allowed. There are no clean bits, resets, baths or measurements. The depth coefficient may depend on the desired exponent accuracy.",
+    "evidence": "https://github.com/GoGoKo699/Linear-Depth-Spin-Cooling/blob/8c3203ba4acc8b42413f6c394c867b23b954bb2d/README.md#L3-L26"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

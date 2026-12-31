@@ -9,7 +9,9 @@
     "map/reversible-access.json"
   ],
   "projects": {
+    "projects/Adaptive-CHSH-Recycling.json": "Sequential Bell violations conditioned on the past",
     "projects/Bell-Advantage-Budget.json": "Cumulative nonlocality with fresh inputs",
+    "projects/Correlated-Entanglement-Dilution.json": "Cost of preparing correlated pairs at fixed global fidelity",
     "projects/Noisy-GHZ-Broadcast-Cost.json": "Receiver reports before a broadcast",
     "projects/Quantum-Compression-Fluctuations.json": "Fluctuations in entanglement-preserving compression",
     "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded",

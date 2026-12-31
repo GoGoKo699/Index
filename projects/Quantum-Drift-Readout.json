@@ -1,0 +1,71 @@
+{
+  "id": "Quantum-Drift-Readout",
+  "title": "Reading the sign of a drifting phase",
+  "repository": "https://github.com/GoGoKo699/Quantum-Drift-Readout",
+  "subjects": [
+    "learning",
+    "dynamics",
+    "sensing"
+  ],
+  "focus": "Detecting the sign of phase drift between random resets",
+  "methods": [
+    "adaptive likelihood bounds",
+    "temporal Fourier measurements"
+  ],
+  "platforms": [
+    "weak qubit trains"
+  ],
+  "resources": [
+    "coherence length",
+    "excitation probability"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Drift-Readout/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Drift-Readout/tree/2d0056747324cfbbcf2f173f304373069bf70e21",
+  "readme": "https://github.com/GoGoKo699/Quantum-Drift-Readout/blob/64c66614576a90d4a9d69b2e2b0c1f27d270940d/README.md",
+  "aliases": [
+    "matched first harmonics",
+    "phase resets",
+    "temporal coherence",
+    "weak signal discrimination"
+  ],
+  "scope": {
+    "text": "Each pure qubit has excitation probability μ. The hidden phase resets uniformly with probability γ and otherwise moves by ±aγ for fixed positive a. Both γ and μ/γ tend to zero at fixed target error and equal priors.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Drift-Readout/blob/64c66614576a90d4a9d69b2e2b0c1f27d270940d/README.md#L3-L31"
+  },
+  "result": {
+    "text": "Joint readout needs order 1/μ slots. Immediate adaptive readout with arbitrary classical memory needs order γ/μ². At finite limiting total excitation the optimal joint test reduces to a Poisson number of Cauchy samples with opposite shifts.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Drift-Readout/blob/64c66614576a90d4a9d69b2e2b0c1f27d270940d/README.md#L3-L31"
+  },
+  "open_question": {
+    "text": "What happens at finite positive excitation per coherence interval?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Drift-Readout/blob/64c66614576a90d4a9d69b2e2b0c1f27d270940d/science/README.md#L16-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Phase-Noise-Readout.json",
+      "text": "The companion constructs joint and immediate quartet tests with equal one-block success and different costs under repetition.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Drift-Readout/blob/64c66614576a90d4a9d69b2e2b0c1f27d270940d/README.md#L55-L62"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Phase-Noise-Readout.json"
+  ],
+  "sisters": "sisters/phase-drift-timestamped-entanglement.json",
+  "joint_result": {
+    "text": "With a common reset probability of 3/4 and matched first harmonics, bounding the information in each run shows why joint and immediate adaptive readout require orders μ⁻² and μ⁻⁴ slots for the specified pure input laws.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Drift-Readout/blob/64c66614576a90d4a9d69b2e2b0c1f27d270940d/science/quartets.md#L1-L115"
+  },
+  "summary": {
+    "question": "How many weak qubits reveal the direction of phase drift between random resets?",
+    "answer": "Joint readout needs order 1/μ slots. Immediate adaptive readout with arbitrary classical memory needs order γ/μ². At finite limiting total excitation the optimal joint test reduces to a Poisson number of Cauchy samples with opposite shifts.",
+    "limits": "Each pure qubit has excitation probability μ. The hidden phase resets uniformly with probability γ and otherwise moves by ±aγ for fixed positive a. Both γ and μ/γ tend to zero at fixed target error and equal priors.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Drift-Readout/blob/64c66614576a90d4a9d69b2e2b0c1f27d270940d/README.md#L3-L31"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ],
+  "comparisons": [
+    "comparisons/weak-qubit-limit.json"
+  ]
+}

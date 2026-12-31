@@ -2,42 +2,42 @@
   "name": "Control, circuits and architecture",
   "pages": [
     {
-      "first": "Ancilla-Free-Damping-Localization",
-      "last": "Detector-Dead-Time-Metrology",
+      "first": "Adaptive-CHSH-Recycling",
+      "last": "Dephasing-Control-Geometry",
       "file": "subjects/control-01.json"
     },
     {
-      "first": "Dicke-Heralding-Limit",
-      "last": "GHZ-Stabilization-Speed-Limit",
+      "first": "Detector-Dead-Time-Metrology",
+      "last": "Frequency-Selective-Gate-Time",
       "file": "subjects/control-02.json"
     },
     {
-      "first": "Gibbs-Cancellation-Obstruction",
-      "last": "Noise-Assisted-Fermionic-Reset",
+      "first": "GHZ-Ground-State-Gap",
+      "last": "Monitored-Memory-Control",
       "file": "subjects/control-03.json"
     },
     {
-      "first": "Noise-Limited-Work-Extraction",
-      "last": "Quantum-Coherence-Reuse",
+      "first": "Multimode-Dark-Memory",
+      "last": "Quantum-Burst-Erasure-Exponents",
       "file": "subjects/control-04.json"
     },
     {
-      "first": "Quantum-Coherent-Collisions",
-      "last": "Quantum-Local-Correlation-Energy",
+      "first": "Quantum-Bus-Parallelism",
+      "last": "Quantum-Hadamard-Powers",
       "file": "subjects/control-05.json"
     },
     {
-      "first": "Quantum-Local-Syndrome-Compression",
-      "last": "Quantum-Shallow-Circuit-Certification",
+      "first": "Quantum-Hidden-Cycle-Filters",
+      "last": "Quantum-Routing-Bandwidth",
       "file": "subjects/control-06.json"
     },
     {
-      "first": "Quantum-Shift-Erasure-Depth",
-      "last": "Symmetry-Audit-Limits",
+      "first": "Quantum-Seed-Efficient-Decoupling",
+      "last": "Sparse-Fermion-Cooling",
       "file": "subjects/control-07.json"
     },
     {
-      "first": "Syndrome-Readout-Self-Calibration",
+      "first": "Spectator-Leakage-Phase-Threshold",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/control-08.json"
     }

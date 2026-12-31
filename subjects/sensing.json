@@ -3,21 +3,21 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Interaction-Free-Discrimination-Rates",
+      "last": "Hidden-Vacancy-Spectroscopy",
       "file": "subjects/sensing-01.json"
     },
     {
-      "first": "Kerr-Phase-Query-Thresholds",
-      "last": "Quantum-Endpoint-Drift-Calibration",
+      "first": "Interaction-Free-Discrimination-Rates",
+      "last": "Quantum-Dark-Direction-Receiver",
       "file": "subjects/sensing-02.json"
     },
     {
-      "first": "Quantum-Erasure-Budget-Metrology",
-      "last": "Quantum-Thermometry-Feedback",
+      "first": "Quantum-Detector-Memory",
+      "last": "Quantum-Telescope-Entanglement-Cost",
       "file": "subjects/sensing-03.json"
     },
     {
-      "first": "Quantum-Thermometry-Locality",
+      "first": "Quantum-Temporal-Readout",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/sensing-04.json"
     }

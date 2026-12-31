@@ -75,6 +75,7 @@
   },
   "comparisons": {
     "comparisons/block-kraus-purity-models.json": "Which channel tasks benefit from keeping quantum information between calls?",
+    "comparisons/capped-directed-transfer.json": "What does a bound on the population in transit do to state transfer?",
     "comparisons/causal-spectrum-memory.json": "How does the coherent memory requirement change between estimation, sampling and rare signal detection?",
     "comparisons/common-path-pair-budget.json": "When does a limit on group size leave a gap in optical discrimination?",
     "comparisons/dark-memory-loss-crossover.json": "If collective emission vanishes on the code, what can still limit dark memory?",
@@ -89,12 +90,14 @@
     "comparisons/one-qubit-purification-noise.json": "How does one retained qubit help with purification and binary readout?",
     "comparisons/parity-hidden-uniform-loss.json": "How do squeezing and a reference pulse change parity readout through uniform random loss?",
     "comparisons/positive-wall-mixing.json": "Can a small stationary error speed up preparation of a prescribed positive wall state?",
+    "comparisons/reference-comparison-after-storage.json": "How much does keeping the option to return a quantum reference cost?",
     "comparisons/shuffled-spin-purity.json": "When does retaining the slot labels let the yield grow with the batch size?",
     "comparisons/signed-slots-after-loss-models.json": "Can a classical phase estimate replace coherent storage when the data arrive later?",
     "comparisons/six-port-photon-mismatch.json": "How does keeping some photons change a Fourier test for mismatched photons?",
     "comparisons/terminal-reference-return.json": "How much charge must a receiver retain if it can restore the phase token at the end of a word?",
     "comparisons/two-bank-phase-exclusion.json": "When does a common unknown phase prevent success across an entire array?",
-    "comparisons/two-oscillator-dephasing-models.json": "How does a two-use quantum memory compare with the communication capacity of the same dephasing channel?"
+    "comparisons/two-oscillator-dephasing-models.json": "How does a two-use quantum memory compare with the communication capacity of the same dephasing channel?",
+    "comparisons/weak-qubit-limit.json": "Does matching the first phase harmonic fix the advantage of joint measurements?"
   },
   "sisters": "sisters/index.json",
   "routes": {

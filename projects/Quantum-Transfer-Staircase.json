@@ -1,0 +1,71 @@
+{
+  "id": "Quantum-Transfer-Staircase",
+  "title": "Quantum transfer staircase",
+  "repository": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase",
+  "subjects": [
+    "dynamics",
+    "communication",
+    "control"
+  ],
+  "focus": "Transfer time with a cap on total interior occupation",
+  "methods": [
+    "translating wave packets",
+    "weighted propagation bounds"
+  ],
+  "platforms": [
+    "single-excitation chains"
+  ],
+  "resources": [
+    "interior population",
+    "transfer time"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/tree/8e3d388209df3978472c22fbb03cb739bad04853",
+  "readme": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/blob/188833beb16bca0ad65405f24941364005269646/README.md",
+  "aliases": [
+    "capped directed transfer",
+    "coherent transport",
+    "interior occupation",
+    "state transfer speed"
+  ],
+  "scope": {
+    "text": "The coherent single-excitation dynamics allow time-dependent nearest-neighbor couplings of magnitude at most one. The cap applies to the entire interior at every instant.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/blob/188833beb16bca0ad65405f24941364005269646/README.md#L3-L26"
+  },
+  "result": {
+    "text": "For n links, fixed cap p and fixed target probability q, the least time is ⌈q/p⌉ n/2 + O(n^(1/3)). Lowering p from 0.5 to 0.49 raises the cost of perfect transfer from two traversals to three.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/blob/188833beb16bca0ad65405f24941364005269646/README.md#L3-L26"
+  },
+  "open_question": {
+    "text": "How wide is the finite-size transition when the cap varies with the chain length?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/blob/188833beb16bca0ad65405f24941364005269646/README.md#L13-L15"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Directed-Quantum-Transfer-Front.json",
+      "text": "The passive chain supplies a first-arrival profile. An interior cap of one half reduces its limiting half-arrival probability to one quarter.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/blob/188833beb16bca0ad65405f24941364005269646/README.md#L28-L36"
+    }
+  ],
+  "referenced_by": [
+    "projects/Directed-Quantum-Transfer-Front.json"
+  ],
+  "sisters": "sisters/capped-directed-transfer.json",
+  "joint_result": {
+    "text": "A weighted bound at one intermediate time limits the amount of the first directed pulse that can arrive under a cap on total interior population.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/blob/188833beb16bca0ad65405f24941364005269646/science/directed.md#L1-L84"
+  },
+  "summary": {
+    "question": "How fast can an excitation cross a chain under an instantaneous cap on its interior population?",
+    "answer": "For n links, fixed cap p and fixed target probability q, the least time is ⌈q/p⌉ n/2 + O(n^(1/3)). Lowering p from 0.5 to 0.49 raises the cost of perfect transfer from two traversals to three.",
+    "limits": "The coherent single-excitation dynamics allow time-dependent nearest-neighbor couplings of magnitude at most one. The cap applies to the entire interior at every instant.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/blob/188833beb16bca0ad65405f24941364005269646/README.md#L3-L26"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ],
+  "comparisons": [
+    "comparisons/capped-directed-transfer.json"
+  ]
+}

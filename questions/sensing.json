@@ -47,6 +47,10 @@
     "text": "At fixed nonzero neighbor overlap, what is the optimal shot cost of reading the cycle phase with general non-flat passive networks acting separately on each photon batch?",
     "evidence": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/d116cd207feccf818ebc79ae6ba23f77a0032a33/README.md#L28-L28"
   },
+  "projects/Quantum-Drift-Readout.json": {
+    "text": "What happens at finite positive excitation per coherence interval?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Drift-Readout/blob/64c66614576a90d4a9d69b2e2b0c1f27d270940d/science/README.md#L16-L19"
+  },
   "projects/Quantum-Feedback-Budget-Metrology.json": {
     "text": "With a hard budget on changes to the physical signal observables, what local frequency precision can general coherent controls attain under delayed or incomplete reports?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Feedback-Budget-Metrology/blob/d624d1522eb742b364f7ce6e3ac2abffb918dd1e/README.md#L48-L48"
@@ -61,7 +65,7 @@
   },
   "projects/Quantum-Phase-Noise-Readout.json": {
     "text": "What success probability can a receiver achieve by buffering qubits and measuring them individually after later arrivals?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L13-L17"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md#L13-L17"
   },
   "projects/Quantum-Superresolution-Memory.json": {
     "text": "In the 4-to-1 telescope experiment, what is the exact limiting success probability with only classical information retained between the two exposure halves?",

@@ -16,6 +16,7 @@
     "projects/Dicke-Rotation-Detection.json": "Repetition cost for lossy Dicke probes",
     "projects/Discrete-Phase-Loss-Capacity.json": "Assisted and unassisted capacities under cyclic phase noise and loss",
     "projects/Entanglement-Depth-Under-Erasure.json": "Certifying entanglement depth with missing outcomes",
+    "projects/Four-Quench-Calibration.json": "Hamiltonian and detector calibration at four detunings",
     "projects/Histogram-Bell-Nonlocality.json": "Bell nonlocality of exact counts",
     "projects/Hopf-QBP.json": "Full-gradient estimation from shared quantum records",
     "projects/Kerr-Revival-Entanglement.json": "Entanglement at imperfect fractional revivals",

@@ -1,18 +1,20 @@
 {
   "topic": "Phase drift, entanglement, readout and local work extraction",
-  "shared": "How much information about an unknown phase or spin direction survives in a sequence of probes, and what work can a local circuit extract?",
-  "boundary": "Heralded links, weak probes and pure equatorial trains use phase processes. Warm spins share a fixed direction at finite positive temperature. The local energy bounds address different ensembles.",
+  "shared": "How do hidden phases or unknown spin directions affect transmission, readout and work extraction?",
+  "boundary": "Weak mixed carriers show a constant readout ratio at fixed noise laws. For pure qubits near vacuum with matched first harmonics and a common reset probability of 3/4, rare quartet outcomes change the sample order. The energy comparisons involve other ensembles.",
   "members": {
     "projects/Phase-Blind-Work-Extraction.json": "A reverse light cone identifies the direction information left on each interval. A block can obtain its workspace from the same thermal input.",
+    "projects/Quantum-Drift-Readout.json": "With a common reset probability of 3/4 and matched first harmonics, bounding the information in each run shows why joint and immediate adaptive readout require orders μ⁻² and μ⁻⁴ slots for the specified pure input laws.",
     "projects/Quantum-Phase-Drift-Capacity.json": "For supplied pure equatorial spins under Brownian phase drift of variance κ, the unrestricted minimum energy per spin is asymptotic to (π/2)√κ divided by ln(1/κ). Separate comparisons address heralds and weak inputs.",
-    "projects/Quantum-Phase-Noise-Readout.json": "For visibility √κ and length ⌊T/κ⌋, shows a strict advantage of joint measurements at cubic order in T as κ tends to zero first.",
+    "projects/Quantum-Phase-Noise-Readout.json": "On four pure conditional qubits the coherent and immediate parity tests have equal success. The coherent test isolates rare informative events, whereas the parity score has second moment one.",
     "projects/Quantum-Timestamped-Entanglement.json": "For the matched three-herald example, shows that four heralds reveal different clocks and derives distinct long-stream distillation losses.",
     "projects/Unknown-Axis-Ergotropy.json": "For Gibbs spins along one common unknown axis, the minimax excess energy has order n ln(d)/(βd) at growing sublinear depth d."
   },
   "evidence": {
     "projects/Phase-Blind-Work-Extraction.json": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/blob/aab3771a337aa82b4661d1c05b19269ccfb819e8/science/local-discharge.md#L3-L20",
+    "projects/Quantum-Drift-Readout.json": "https://github.com/GoGoKo699/Quantum-Drift-Readout/blob/64c66614576a90d4a9d69b2e2b0c1f27d270940d/science/quartets.md#L1-L115",
     "projects/Quantum-Phase-Drift-Capacity.json": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/05c18e27cb8de4e30282086613d6daefded0563c/README.md#L21-L68",
-    "projects/Quantum-Phase-Noise-Readout.json": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L7-L11",
+    "projects/Quantum-Phase-Noise-Readout.json": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/science/quartets.md#L1-L96",
     "projects/Quantum-Timestamped-Entanglement.json": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md#L37-L41",
     "projects/Unknown-Axis-Ergotropy.json": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/0eba2bba8a37c526a0daff5809848b287d2b6e7d/science/local-discharge.md#L3-L30"
   },
@@ -21,12 +23,16 @@
       "projects/Quantum-Phase-Drift-Capacity.json",
       "projects/Unknown-Axis-Ergotropy.json"
     ],
+    "https://github.com/GoGoKo699/Quantum-Drift-Readout/blob/64c66614576a90d4a9d69b2e2b0c1f27d270940d/README.md": [
+      "projects/Quantum-Phase-Noise-Readout.json"
+    ],
     "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/05c18e27cb8de4e30282086613d6daefded0563c/README.md": [
       "projects/Phase-Blind-Work-Extraction.json",
       "projects/Quantum-Phase-Noise-Readout.json",
       "projects/Quantum-Timestamped-Entanglement.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md": [
+      "projects/Quantum-Drift-Readout.json",
       "projects/Quantum-Phase-Drift-Capacity.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md": [

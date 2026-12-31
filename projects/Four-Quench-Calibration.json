@@ -1,0 +1,46 @@
+{
+  "id": "Four-Quench-Calibration",
+  "title": "Four-quench calibration",
+  "repository": "https://github.com/GoGoKo699/Four-Quench-Calibration",
+  "subjects": [
+    "learning",
+    "dynamics",
+    "sensing"
+  ],
+  "focus": "Hamiltonian and detector calibration at four detunings",
+  "methods": [
+    "connected local series",
+    "covariance inversion"
+  ],
+  "platforms": [
+    "driven spin arrays"
+  ],
+  "resources": [
+    "detuning settings",
+    "occupation images"
+  ],
+  "release": "https://github.com/GoGoKo699/Four-Quench-Calibration/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Four-Quench-Calibration/blob/0260bf7ed7c07c561e7b5ce45aa140cc9b718ce0/README.md",
+  "aliases": [
+    "assignment error calibration",
+    "Hamiltonian learning",
+    "signed interactions"
+  ],
+  "scope": {
+    "text": "The array has bounded degree, known ground preparation and calibrated shifts. Drives and contrast have positive floors. Assignment errors are static and independent.",
+    "evidence": "https://github.com/GoGoKo699/Four-Quench-Calibration/blob/0260bf7ed7c07c561e7b5ce45aa140cc9b718ce0/README.md#L3-L22"
+  },
+  "result": {
+    "text": "Four detunings at one fixed short duration recover signed couplings, drives, local detunings and both assignment errors in order ε⁻² log(n/δ) full-array shots for uniform error ε and failure probability δ. Three fixed settings can fail even for one spin.",
+    "evidence": "https://github.com/GoGoKo699/Four-Quench-Calibration/blob/0260bf7ed7c07c561e7b5ce45aa140cc9b718ce0/README.md#L3-L22"
+  },
+  "summary": {
+    "question": "How many global shifts suffice to calibrate a driven spin array and its detectors from occupation images?",
+    "answer": "Four detunings at one fixed short duration recover signed couplings, drives, local detunings and both assignment errors in order ε⁻² log(n/δ) full-array shots for uniform error ε and failure probability δ. Three fixed settings can fail even for one spin.",
+    "limits": "The array has bounded degree, known ground preparation and calibrated shifts. Drives and contrast have positive floors. Assignment errors are static and independent.",
+    "evidence": "https://github.com/GoGoKo699/Four-Quench-Calibration/blob/0260bf7ed7c07c561e7b5ce45aa140cc9b718ce0/README.md#L3-L22"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

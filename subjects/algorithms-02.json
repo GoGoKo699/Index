@@ -1,4 +1,5 @@
 {
+  "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
   "projects/Forward-Only-Quantum-Discrimination.json": "Forward-only oracle discrimination",
   "projects/Forward-Only-Trace-Estimation.json": "Estimating trace magnitude with forward access",
   "projects/Gaussian-Loop-Sampling.json": "Classical simulation of Gaussian photon counts",
@@ -14,6 +15,7 @@
   "projects/Lattice-Hidden-Metrology.json": "Lattice Hidden Metrology",
   "projects/Lattice-Logical-Decoding.json": "Lattice Logical Decoding",
   "projects/Lindblad-Program-Cost.json": "Program-copy cost of dissipative simulation",
+  "projects/Linear-Depth-Spin-Cooling.json": "Endpoint cooling without initialized workspace",
   "projects/Local-Quantum-Complement-Sampling.json": "Complement sampling with retained quantum input",
   "projects/Low-Rank-Quantum-Symmetry.json": "Learning state symmetries",
   "projects/Moving-Target-Quantum-Search.json": "Identifying the current mark after random redraws",
@@ -28,7 +30,5 @@
   "projects/Phase-Uncertain-Search-Tradeoff.json": "Directional query costs of phase-uncertain search",
   "projects/Photonic-Cycle-Phase-Cost.json": "Cycle-phase Fisher information at optimal static threshold-detector density",
   "projects/Purity-Efficient-Trace-Estimation.json": "Few-clean-qubit trace estimation",
-  "projects/QAOA-Disorder-Relaxation.json": "Disorder-limited QAOA relaxation",
-  "projects/QBM-Representation-Alignment.json": "Representation alignment in Boltzmann models",
-  "projects/Quantum-Adaptivity-Frontier.json": "How do receiver dimension and simulation precision jointly bound the communication saved by message-adaptive quantum measurement?"
+  "projects/QAOA-Disorder-Relaxation.json": "Disorder-limited QAOA relaxation"
 }

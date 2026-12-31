@@ -183,6 +183,10 @@
     "text": "For a genuine herald probability of 0.8 and the specified phase drift, what is the maximum success probability with one stored qubit per node at Bell fidelity at least (1+exp(−0.1))/2?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md#L3-L14"
   },
+  "projects/Quantum-Transfer-Staircase.json": {
+    "text": "How wide is the finite-size transition when the cap varies with the chain length?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/blob/188833beb16bca0ad65405f24941364005269646/README.md#L13-L15"
+  },
   "projects/Quantum-Trine-Flag-Capacity.json": {
     "text": "What is the capacity with arbitrary encoded inputs for trine error flags when the retained quantum memory lies strictly between zero and one flag qubit per use?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Trine-Flag-Capacity/blob/6f710fd2d5ac41ceda6866ee352882632e7bc177/README.md#L24-L28"

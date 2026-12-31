@@ -19,6 +19,7 @@
     "projects/Moving-Target-Quantum-Search.json": "Identifying the current mark after random redraws",
     "projects/Photon-Feedback-Focusing.json": "Photon cost of wavefront feedback",
     "projects/Quantum-Bath-Memory-Gap.json": "Physical memory for a compressed bath model",
+    "projects/Quantum-Burst-Localization.json": "Error-free localization of a cyclic burst with unknown states",
     "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",
     "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations",
     "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system",

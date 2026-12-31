@@ -47,8 +47,5 @@
     "answer": "At fixed accuracy one call per run requires linearly many calls in qubit count. Sufficient coherent reuse reduces this to square-root growth.",
     "limits": "The unknown unitary has fixed depth and unknown layout. The alternative is separated from identity in unhalved diamond norm.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Shallow-Circuit-Certification/blob/def823a11b5af6be6ac877be2b6ba8339c75f16b/README.md#L3-L22"
-  },
-  "map": [
-    "map/reversible-access.json"
-  ]
+  }
 }

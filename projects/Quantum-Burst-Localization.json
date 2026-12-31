@@ -1,0 +1,45 @@
+{
+  "id": "Quantum-Burst-Localization",
+  "title": "Finding an unknown burst on a quantum ring",
+  "repository": "https://github.com/GoGoKo699/Quantum-Burst-Localization",
+  "subjects": [
+    "learning",
+    "sensing"
+  ],
+  "focus": "Error-free localization of a cyclic burst with unknown states",
+  "methods": [
+    "circulant Gram matrices",
+    "spin-sector measurements"
+  ],
+  "platforms": [
+    "qubit rings"
+  ],
+  "resources": [
+    "abstention probability",
+    "interval width"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Burst-Localization/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Burst-Localization/blob/f59e151714c188ec4712d0ab915912aec7b8f107/README.md",
+  "aliases": [
+    "cyclic interval",
+    "quantum change point",
+    "unambiguous localization"
+  ],
+  "scope": {
+    "text": "The ring size n is a multiple of six. The states are pure and the width is known. The receiver may abstain but must never report a wrong start.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Burst-Localization/blob/f59e151714c188ec4712d0ab915912aec7b8f107/README.md#L3-L28"
+  },
+  "result": {
+    "text": "At squared overlap 1−1/w the limiting success probability times width w is about 0.1853 for w=n/3 and 0.1417 for a diverging sublinear offset. Supplying both state directions gives about 0.3161 in either case.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Burst-Localization/blob/f59e151714c188ec4712d0ab915912aec7b8f107/README.md#L3-L28"
+  },
+  "summary": {
+    "question": "How does burst width affect error-free localization of an unknown interval on a qubit ring?",
+    "answer": "At squared overlap 1−1/w the limiting success probability times width w is about 0.1853 for w=n/3 and 0.1417 for a diverging sublinear offset. Supplying both state directions gives about 0.3161 in either case.",
+    "limits": "The ring size n is a multiple of six. The states are pure and the width is known. The receiver may abstain but must never report a wrong start.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Burst-Localization/blob/f59e151714c188ec4712d0ab915912aec7b8f107/README.md#L3-L28"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

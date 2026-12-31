@@ -1,0 +1,45 @@
+{
+  "id": "Quantum-Phase-Slip-Coding",
+  "title": "Quantum coding across hidden phase changes",
+  "repository": "https://github.com/GoGoKo699/Quantum-Phase-Slip-Coding",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Protecting a quantum message against hidden phase jumps",
+  "methods": [
+    "frame partitions",
+    "polar decomposition"
+  ],
+  "platforms": [
+    "labelled qubits"
+  ],
+  "resources": [
+    "adversarial cut count",
+    "worst-case error"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Phase-Slip-Coding/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Slip-Coding/blob/3343ca9c29dc742108ec566c10d8f7726b69dbb3/README.md",
+  "aliases": [
+    "phase jumps",
+    "piecewise constant dephasing",
+    "quantum coding"
+  ],
+  "scope": {
+    "text": "One code must handle every phase schedule at fixed positive worst-case half-diamond error below one. There is no pilot channel, shared entanglement or feedback.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Slip-Coding/blob/3343ca9c29dc742108ec566c10d8f7726b69dbb3/README.md#L3-L29"
+  },
+  "result": {
+    "text": "With n labelled qubits and at most s=o(n) jumps, the optimal redundancy is ((3s+1)/2) log₂(n/(s+1)) + O(s+1). Each hidden cut adds a full logarithm beyond the half logarithm per stretch.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Slip-Coding/blob/3343ca9c29dc742108ec566c10d8f7726b69dbb3/README.md#L3-L29"
+  },
+  "summary": {
+    "question": "How much redundancy protects quantum information against unknown phase jumps?",
+    "answer": "With n labelled qubits and at most s=o(n) jumps, the optimal redundancy is ((3s+1)/2) log₂(n/(s+1)) + O(s+1). Each hidden cut adds a full logarithm beyond the half logarithm per stretch.",
+    "limits": "One code must handle every phase schedule at fixed positive worst-case half-diamond error below one. There is no pilot channel, shared entanglement or feedback.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Slip-Coding/blob/3343ca9c29dc742108ec566c10d8f7726b69dbb3/README.md#L3-L29"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}
