@@ -23,27 +23,29 @@
     "two forward settings"
   ],
   "release": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/d16016d581e9db99d817d7c4d0da4ba7170538d3/README.md",
+  "release_source": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/tree/d16016d581e9db99d817d7c4d0da4ba7170538d3",
+  "readme": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/2c81673df1bde3dbb2f4e75c7ffff351e2ecc21a/README.md",
   "aliases": [
     "Hamiltonian learning",
     "local coefficient recovery",
-    "state preparation and measurement errors"
+    "state preparation and measurement errors",
+    "timing jitter"
   ],
   "result": {
-    "text": "For the static chain, trusted product measurements recover all couplings in O(ε⁻² log(n/δ)) shots. A separate patch result identifies gain ratios under a singular gap and confinement.",
-    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/d16016d581e9db99d817d7c4d0da4ba7170538d3/README.md#L3-L18"
+    "text": "On a bounded nearest-neighbor chain, O(ε⁻² log(n/δ)) trusted product Pauli shots still suffice with independent timing errors from one unknown law. This needs a sufficiently short known gap and small bounded jitter within the static evolution.",
+    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/2c81673df1bde3dbb2f4e75c7ffff351e2ecc21a/science/matched-jitter.md#L5-L7"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Noise-Limited-Hamiltonian-Learning.json",
-      "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/d16016d581e9db99d817d7c4d0da4ba7170538d3/README.md#L18-L18"
+      "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/2c81673df1bde3dbb2f4e75c7ffff351e2ecc21a/README.md#L18-L18"
     },
     {
       "kind": "uses_method",
       "project": "projects/Two-Lag-Generator-Stability.json",
       "text": "Uses the balanced comparison at two fixed times to estimate the local terms from product shots.",
-      "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/d16016d581e9db99d817d7c4d0da4ba7170538d3/README.md#L5-L5"
+      "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/2c81673df1bde3dbb2f4e75c7ffff351e2ecc21a/README.md#L5-L5"
     }
   ],
   "referenced_by": [
@@ -53,13 +55,13 @@
   "sisters": "sisters/two-snapshot-fixed-patch-spam.json",
   "joint_result": {
     "text": "For the static chain, trusted product measurements recover all couplings in O(ε⁻² log(n/δ)) shots. A separate patch result identifies gain ratios under a singular gap and confinement.",
-    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/d16016d581e9db99d817d7c4d0da4ba7170538d3/README.md#L3-L18"
+    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/2c81673df1bde3dbb2f4e75c7ffff351e2ecc21a/README.md#L3-L18"
   },
   "summary": {
     "question": "Can two fixed forward evolutions identify all local Hamiltonian couplings?",
     "answer": "Two settings recover the local short-time response even when a single long evolution aliases distinct Hamiltonians. Classical reconstruction cancels a shared unknown unitary prefix.",
     "limits": "The interaction pattern has known bounded degree. Product preparations and single-qubit readout are used with a calibrated time gap.",
-    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/d16016d581e9db99d817d7c4d0da4ba7170538d3/README.md#L3-L16"
+    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/2c81673df1bde3dbb2f4e75c7ffff351e2ecc21a/README.md#L3-L16"
   },
   "routes": [
     "routes/hamiltonian-access.json"

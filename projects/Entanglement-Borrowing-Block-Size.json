@@ -17,25 +17,27 @@
     "block width"
   ],
   "release": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/blob/1bfd072c3bc3faeb5f1ed673bb1edbc1fd3df0f6/README.md",
+  "release_source": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/tree/1bfd072c3bc3faeb5f1ed673bb1edbc1fd3df0f6",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/blob/91253439d78d5ab04f0ab9fd190340736b00507c/README.md",
   "aliases": [
     "Bell pair borrowing",
     "catalyst size",
-    "entanglement embezzlement"
+    "entanglement embezzlement",
+    "many Bell pairs"
   ],
   "scope": {
     "text": "Each party can operate across all its local blocks and use unrestricted classical communication. The width limitation applies only at preparation.",
-    "evidence": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/blob/1bfd072c3bc3faeb5f1ed673bb1edbc1fd3df0f6/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/blob/91253439d78d5ab04f0ab9fd190340736b00507c/README.md#L3-L11"
   },
   "result": {
-    "text": "For N qubits per side in independent pure blocks of width at most B, optimal joint infidelity has order 1/(NB). A coherent shift of rank labels attains this order.",
-    "evidence": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/blob/1bfd072c3bc3faeb5f1ed673bb1edbc1fd3df0f6/README.md#L3-L11"
+    "text": "For m borrowed Bell pairs and the full returned catalyst tested together, the negative logarithm of optimal squared fidelity has order m²/(NB), uniformly for 1 ≤ m ≤ N. Vanishing error therefore needs and admits m=o(√(NB)).",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/blob/91253439d78d5ab04f0ab9fd190340736b00507c/science/many-pairs.md#L5-L13"
   },
   "summary": {
     "question": "How does the width of independently prepared pure blocks limit borrowing one Bell pair?",
     "answer": "For N qubits per side in independent pure blocks of width at most B, optimal joint infidelity has order 1/(NB). A coherent shift of rank labels attains this order.",
     "limits": "Each party can operate across all its local blocks and use unrestricted classical communication. The width limitation applies only at preparation.",
-    "evidence": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/blob/1bfd072c3bc3faeb5f1ed673bb1edbc1fd3df0f6/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Borrowing-Block-Size/blob/91253439d78d5ab04f0ab9fd190340736b00507c/README.md#L3-L11"
   },
   "map": [
     "map/returned-resources.json"

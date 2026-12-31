@@ -19,26 +19,28 @@
     "excitations"
   ],
   "release": "https://github.com/GoGoKo699/Charge-Conserving-Communication/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/dc9b72cde1bc07fc79a2020d219d262560814e08/README.md",
+  "release_source": "https://github.com/GoGoKo699/Charge-Conserving-Communication/tree/dc9b72cde1bc07fc79a2020d219d262560814e08",
+  "readme": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/3c64800034ee199ef0ca1a50220d7bbf9e25efba/README.md",
   "aliases": [
     "charge allocation",
     "entanglement distribution",
     "excitation budget",
-    "Schmidt rank"
+    "Schmidt rank",
+    "square-root charge threshold"
   ],
   "scope": {
     "text": "For a fixed local-charge target sector and no shared entanglement, raising the total excitations from two to three reduces transmission cost from linear to logarithmic in Schmidt rank.",
-    "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/dc9b72cde1bc07fc79a2020d219d262560814e08/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/3c64800034ee199ef0ca1a50220d7bbf9e25efba/README.md#L3-L11"
   },
   "result": {
-    "text": "With K ≥ 3 excitations and a freely chosen initial allocation, every interior target charge permits the same optimal Schmidt rank. Computing it for q transmissions takes O(Kq) additions.",
-    "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/dc9b72cde1bc07fc79a2020d219d262560814e08/README.md#L17-L21"
+    "text": "For q transfers and a selectable initial split, optimal rank in any interior target sector approaches the unrestricted central binomial benchmark exactly when the excitation budget grows faster than √q. A fixed positive multiple of √q gives only a fraction of the benchmark.",
+    "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/3c64800034ee199ef0ca1a50220d7bbf9e25efba/science/charge-window.md#L5-L13"
   },
   "summary": {
     "question": "How does a third excitation change the cost of distributing entanglement?",
     "answer": "With two excitations, transmissions grow linearly with target Schmidt rank. Three reduce the cost to logarithmic growth.",
     "limits": "The target is maximally entangled in an interior sector of fixed local charge. The processors exchange occupancy qubits without a reservoir or prior entanglement, at fixed squared-fidelity error below one.",
-    "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/dc9b72cde1bc07fc79a2020d219d262560814e08/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Charge-Conserving-Communication/blob/3c64800034ee199ef0ca1a50220d7bbf9e25efba/README.md#L3-L11"
   },
   "map": [
     "map/symmetry-information.json"

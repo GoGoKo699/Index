@@ -19,25 +19,27 @@
     "trusted final syndrome"
   ],
   "release": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/4c587be7056495995d2a4108f1c26efb62aafee7/README.md",
+  "release_source": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/tree/4c587be7056495995d2a4108f1c26efb62aafee7",
+  "readme": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/2afd723103a2b63329a9086d45b3d31da2d52e9e/README.md",
   "aliases": [
+    "noisy terminal syndrome",
     "sparse stabilizer readout",
     "syndrome acquisition",
     "toric code"
   ],
   "scope": {
     "text": "Independent depolarization, fixed positive report noise, bounded check weight and a free perfect terminal syndrome are assumed. The matching rate requires log(dK/δ) at most a sufficiently small multiple of d.",
-    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/4c587be7056495995d2a4108f1c26efb62aafee7/README.md#L3-L29"
+    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/2afd723103a2b63329a9086d45b3d31da2d52e9e/README.md#L3-L29"
   },
   "result": {
-    "text": "At side length d and storage time proportional to K, four strips achieve the optimal expected count of order dK log(dK/δ) for entanglement infidelity δ. Adaptive timing and check choices obey the same lower bound.",
-    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/4c587be7056495995d2a4108f1c26efb62aafee7/README.md#L3-L29"
+    "text": "At a fixed positive storage time, restoring the encoded state with only a final Pauli chosen from noisy records costs order d² log(d/δ) expected readings. This counts terminal repeats, for infidelity δ up to 0.1 with log(d/δ) at most a sufficiently small multiple of d.",
+    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/2afd723103a2b63329a9086d45b3d31da2d52e9e/science/paid-endpoint.md#L5-L13"
   },
   "summary": {
     "question": "How many noisy stabilizer readings protect a toric memory until trusted final readout?",
     "answer": "At side length d and storage time proportional to K, four strips achieve the optimal expected count of order dK log(dK/δ) for entanglement infidelity δ. Adaptive timing and check choices obey the same lower bound.",
     "limits": "Independent depolarization, fixed positive report noise, bounded check weight and a free perfect terminal syndrome are assumed. The matching rate requires log(dK/δ) at most a sufficiently small multiple of d.",
-    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/4c587be7056495995d2a4108f1c26efb62aafee7/README.md#L3-L29"
+    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/2afd723103a2b63329a9086d45b3d31da2d52e9e/README.md#L3-L29"
   },
   "map": [
     "map/physical-realization.json"

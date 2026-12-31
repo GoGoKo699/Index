@@ -7,11 +7,11 @@
     "projects/Quantum-Hidden-Source-Pairing.json": "Decomposes the k qubits at each port into spin and multiplicity. Optimal acceptance equals the probability that no two links draw the same joint label."
   },
   "evidence": {
-    "projects/Bell-Wiring-Reliability.json": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/blob/548f97fd02a8848a50d04e6ae7d92a5612e27b53/science/fixed-frame-wiring.md#L5-L17",
+    "projects/Bell-Wiring-Reliability.json": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/blob/26edbd68243e0f86a13f01f0a260f238bc503fca/science/fixed-frame-wiring.md#L5-L17",
     "projects/Quantum-Hidden-Source-Pairing.json": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/2c44b3f2c8d22ce1a03f97dea40cdb7a867395b1/science/fixed-frame-wiring.md#L3-L22"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Bell-Wiring-Reliability/blob/548f97fd02a8848a50d04e6ae7d92a5612e27b53/README.md": [
+    "https://github.com/GoGoKo699/Bell-Wiring-Reliability/blob/26edbd68243e0f86a13f01f0a260f238bc503fca/README.md": [
       "projects/Quantum-Hidden-Source-Pairing.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/2c44b3f2c8d22ce1a03f97dea40cdb7a867395b1/README.md": [

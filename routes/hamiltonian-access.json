@@ -17,7 +17,7 @@
     {
       "project": "projects/Two-Snapshot-Hamiltonian-Learning.json",
       "why": "With a calibrated short gap the shared prefix cancels in an overlap. For a static nearest-neighbor chain at times one and the golden ratio, trusted product shots suffice without a short physical gap.",
-      "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/d16016d581e9db99d817d7c4d0da4ba7170538d3/README.md#L3-L18"
+      "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/2c81673df1bde3dbb2f4e75c7ffff351e2ecc21a/README.md#L3-L18"
     },
     {
       "project": "projects/Coherent-Replay-Hamiltonian-Learning.json",

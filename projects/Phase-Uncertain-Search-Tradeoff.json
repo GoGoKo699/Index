@@ -19,15 +19,21 @@
     "inverse price"
   ],
   "release": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/f942099a1d163dbc935fb521a86e25f0ce6ef4e6/README.md",
+  "release_source": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/tree/f942099a1d163dbc935fb521a86e25f0ce6ef4e6",
+  "readme": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/559770fa878691556b2ab8c3254a13b3f6e2a5b4/README.md",
   "aliases": [
+    "drifting marked phase",
     "phase oracle"
   ],
+  "result": {
+    "text": "If the phase changes around π with errors bounded by w ≤ 1 and fixed before the algorithm draws its coins, forward-only search costs order √d + dw calls. Using either direction reduces this to order √d + dw² for a fixed marked address or none.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/559770fa878691556b2ab8c3254a13b3f6e2a5b4/science/drifting-phases.md#L5-L9"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Forward-Only-Oracle-Phase-Cleaning.json",
-      "evidence": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/f942099a1d163dbc935fb521a86e25f0ce6ef4e6/README.md#L55-L55"
+      "evidence": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/559770fa878691556b2ab8c3254a13b3f6e2a5b4/README.md#L55-L55"
     }
   ],
   "referenced_by": [
@@ -36,13 +42,13 @@
   "sisters": "sisters/quadratic-phase-search.json",
   "joint_result": {
     "text": "Uses paid calibration and randomized resonance transport to attain the product frontier of order N for forward and inverse budgets, each augmented by one.",
-    "evidence": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/f942099a1d163dbc935fb521a86e25f0ce6ef4e6/README.md#L41-L55"
+    "evidence": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/559770fa878691556b2ab8c3254a13b3f6e2a5b4/README.md#L41-L55"
   },
   "summary": {
     "question": "How do forward and inverse queries trade off when a marked phase is unknown?",
     "answer": "The optimal product of the two call budgets, each increased by one, scales linearly with the address count. This order suffices to recover the address.",
     "limits": "The oracle is clean and fixed across calls, with at most one marked address and any marked phase separated from zero by at least a sixth of a turn.",
-    "evidence": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/f942099a1d163dbc935fb521a86e25f0ce6ef4e6/README.md#L3-L18"
+    "evidence": "https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/559770fa878691556b2ab8c3254a13b3f6e2a5b4/README.md#L3-L18"
   },
   "map": [
     "map/reversible-access.json"

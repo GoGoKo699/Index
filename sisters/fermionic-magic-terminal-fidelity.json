@@ -14,7 +14,7 @@
     "projects/Fermi-Sea-Phase-Readout.json": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/00297d44b993a492c67bc3ffb7064b8f570fb522/science/local-pairing.md#L3-L23",
     "projects/Fermionic-Correlation-Readout.json": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/928ff29a2fd04455799bd0b7f506aba0a6402cee/science/local-pairing.md#L3-L23",
     "projects/Majorana-Readout-Compression.json": "https://github.com/GoGoKo699/Majorana-Readout-Compression/blob/799e5f655498cb160532b5ea0b120d9c9031285e/science/crossing-visibility.md#L1-L91",
-    "projects/Quantum-Magic-Batch-Fidelity.json": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md#L7-L18"
+    "projects/Quantum-Magic-Batch-Fidelity.json": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/5222350172a0dd5348896ad45ffa776114c3c4b8/README.md#L7-L18"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/blob/1c77fde58ed502039bce3b453876f1fbb70bd33c/README.md": [
@@ -32,7 +32,7 @@
     "https://github.com/GoGoKo699/Majorana-Readout-Compression/blob/799e5f655498cb160532b5ea0b120d9c9031285e/README.md": [
       "projects/Fermionic-Correlation-Readout.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/5222350172a0dd5348896ad45ffa776114c3c4b8/README.md": [
       "projects/Fermionic-Correlation-Readout.json"
     ]
   }
