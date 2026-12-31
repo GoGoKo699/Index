@@ -19,8 +19,7 @@
     "payload size",
     "T gates"
   ],
-  "release": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/releases/tag/v1.5.0",
-  "release_source": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/tree/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657",
+  "release": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/releases/tag/v1.6.0",
   "readme": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f932f2bf51bd3c1a79827e02aa84cb69885d00cb/README.md",
   "aliases": [
     "delayed basis information",

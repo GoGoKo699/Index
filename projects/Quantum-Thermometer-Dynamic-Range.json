@@ -16,8 +16,7 @@
   "resources": [
     "temperature range"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/tree/6e121941d45d8eaea63aab1d2c74949dbdd2a2c7",
+  "release": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Thermometer-Dynamic-Range/blob/881c90656099bfe34b2da267bee106cfee343cde/README.md",
   "aliases": [
     "adaptive gap selection",

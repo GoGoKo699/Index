@@ -19,8 +19,7 @@
     "interior population",
     "transfer time"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/tree/8e3d388209df3978472c22fbb03cb739bad04853",
+  "release": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/blob/188833beb16bca0ad65405f24941364005269646/README.md",
   "aliases": [
     "capped directed transfer",

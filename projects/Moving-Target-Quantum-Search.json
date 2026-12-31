@@ -16,8 +16,7 @@
   "resources": [
     "calls between redraws"
   ],
-  "release": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/releases/tag/v1.1.0",
-  "release_source": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/tree/bf347b7c92a728721324e22b9d3b8bdde0831201",
+  "release": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Moving-Target-Quantum-Search/blob/a152324c6c1fa4e5a6f5ef92a4551ac2ff2491d8/README.md",
   "aliases": [
     "moving oracle",
