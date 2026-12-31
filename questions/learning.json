@@ -45,7 +45,7 @@
   },
   "projects/Quantum-Channel-Moment-Cost.json": {
     "text": "What polynomial factor multiplies the exponential sample cost at N parallel uses?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Moment-Cost/blob/12e8f45879823b6894cfd161386e7fa6b68828d9/README.md#L7-L33"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Channel-Moment-Cost/blob/c2e459cb4fa59dd0ec5667b45e456bf513861c8d/README.md#L7-L33"
   },
   "projects/Quantum-Context-Reuse.json": {
     "text": "For the learned cubic query, how many classical bits suffice and are necessary at intermediate answer counts with mean conditional total variation at most 1/64 on the whole batch?",

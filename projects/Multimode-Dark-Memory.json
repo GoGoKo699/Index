@@ -25,16 +25,22 @@
     "spatial coupling rank"
   ],
   "release": "https://github.com/GoGoKo699/Multimode-Dark-Memory/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/d03ce80cbc833b353fa97785b65008461fc87e67/README.md",
+  "release_source": "https://github.com/GoGoKo699/Multimode-Dark-Memory/tree/d03ce80cbc833b353fa97785b65008461fc87e67",
+  "readme": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/5e342730e587f1316f15f5f8fc70c83a0ea00352/README.md",
   "aliases": [
+    "collective absorption",
     "collective decay",
     "dark states"
   ],
+  "result": {
+    "text": "If every lowering operator and its adjoint must annihilate the code, group nonzero coupling columns equal up to phase. Any odd group size eliminates the common dark space. Even groups contribute singlets, with uncoupled sites free.",
+    "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/5e342730e587f1316f15f5f8fc70c83a0ea00352/science/two-sided-darkness.md#L5-L13"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Loss-Limited-Dark-Memory.json",
-      "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/d03ce80cbc833b353fa97785b65008461fc87e67/README.md#L16-L16"
+      "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/5e342730e587f1316f15f5f8fc70c83a0ea00352/README.md#L16-L16"
     }
   ],
   "referenced_by": [
@@ -43,13 +49,13 @@
   "sisters": "sisters/dark-memory-loss-crossover.json",
   "joint_result": {
     "text": "Bounds dark-code redundancy for arbitrary profiles and exhibits a finite extra penalty from overlapping modes.",
-    "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/d03ce80cbc833b353fa97785b65008461fc87e67/README.md#L5-L16"
+    "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/5e342730e587f1316f15f5f8fc70c83a0ea00352/README.md#L5-L16"
   },
   "summary": {
     "question": "How much quantum information can a dark space store under collective emission?",
     "answer": "With N emitters and r independent radiation profiles, the worst redundancy is asymptotic to half of r times the base-two logarithm of the ratio N to r.",
     "limits": "The ratio of emitter count to profile rank tends to infinity. Couplings may be uneven and rank may grow.",
-    "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/d03ce80cbc833b353fa97785b65008461fc87e67/README.md#L3-L12"
+    "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/5e342730e587f1316f15f5f8fc70c83a0ea00352/README.md#L3-L12"
   },
   "routes": [
     "routes/dark-state-storage.json"

@@ -20,24 +20,25 @@
   ],
   "release": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/releases/tag/v1.2.0",
   "release_source": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/tree/db947182222340acfba9bae743fa2645a7f60a4f",
-  "readme": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/blob/138256e165805583498550ff6537d9259252eb5a/README.md",
+  "readme": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/blob/a7dc9344ff151b1f9849bb85f342d40153220a81/README.md",
   "aliases": [
     "finite outcomes",
-    "phase resolution"
+    "phase resolution",
+    "uncalibrated binary readout"
   ],
   "scope": {
     "text": "With three ideal labels per shot and R independent repetitions on a fixed phase band, reaching the best worst-case precision requires order R calls per shot.",
-    "evidence": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/blob/138256e165805583498550ff6537d9259252eb5a/README.md#L3-L12"
+    "evidence": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/blob/a7dc9344ff151b1f9849bb85f342d40153220a81/README.md#L3-L12"
   },
   "result": {
-    "text": "With a fixed circuit chosen before calibration and a positive uniformly invertible detector with full-dimensional uncertainty, the smaller of the signal and calibration budgets sets the effective sample count.",
-    "evidence": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/blob/138256e165805583498550ff6537d9259252eb5a/README.md#L3-L20"
+    "text": "Two fixed binary settings with R repetitions each and n forward calls per shot give squared error of order 1/min(n,ln(eR))². The shared affine response has uncertain offset and positive contrast, bounded away from degeneracy on a fixed interior phase band.",
+    "evidence": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/blob/a7dc9344ff151b1f9849bb85f342d40153220a81/science/two-settings.md#L5-L9"
   },
   "summary": {
     "question": "How many phase calls per shot are useful when the detector reports only three labels?",
     "answer": "The full coherent gain lasts up to roughly the square root of the ratio of repetitions to their logarithm. Optimal precision requires calls per shot proportional to repetitions.",
     "limits": "The criterion is worst-case mean-square error on a fixed phase band with independent repetitions and ideal labels.",
-    "evidence": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/blob/138256e165805583498550ff6537d9259252eb5a/README.md#L3-L12"
+    "evidence": "https://github.com/GoGoKo699/Fixed-Alphabet-Quantum-Metrology/blob/a7dc9344ff151b1f9849bb85f342d40153220a81/README.md#L3-L12"
   },
   "map": [
     "map/fixed-readouts.json"

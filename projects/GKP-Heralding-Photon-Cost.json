@@ -17,24 +17,26 @@
     "detected photons"
   ],
   "release": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/blob/060958d6d4b849022ff3339408014c12cf6992dc/README.md",
+  "release_source": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/tree/060958d6d4b849022ff3339408014c12cf6992dc",
+  "readme": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/blob/d215958812364c703a3a3b228e4b299672f7d919/README.md",
   "aliases": [
     "Gottesman Kitaev Preskill",
     "grid code",
-    "photon heralding"
+    "photon heralding",
+    "photon-added grid"
   ],
   "scope": {
     "text": "All destructively measured photons count on each successful branch. Success probability can be arbitrarily small.",
-    "evidence": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/blob/060958d6d4b849022ff3339408014c12cf6992dc/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/blob/d215958812364c703a3a3b228e4b299672f7d919/README.md#L3-L11"
   },
   "result": {
-    "text": "For a fixed codeword damped in amplitude by exp(−τN), the optimal squared fidelity tends to 1−exp(−2c) as τ decreases to zero and kτ → c ≥ 0 finite. Fock truncation achieves the limit.",
-    "evidence": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/blob/060958d6d4b849022ff3339408014c12cf6992dc/README.md#L3-L11"
+    "text": "With ℓ ≥ 1 fixed photons added to the target after damping, the best Gaussian frame gives squared fidelity linear in the small scaled budget c. Plain centered Fock truncation gives order c^(ℓ+1). The grid limit comes first and there is no minimum heralding rate.",
+    "evidence": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/blob/d215958812364c703a3a3b228e4b299672f7d919/science/photon-added-grid.md#L5-L31"
   },
   "summary": {
     "question": "How many detected photons does Gaussian heralding need to approximate a square GKP codeword?",
     "answer": "For a fixed codeword damped in amplitude by exp(−τN), the optimal squared fidelity tends to 1−exp(−2c) as τ decreases to zero and kτ → c ≥ 0 finite. Fock truncation achieves the limit.",
     "limits": "All destructively measured photons count on each successful branch. Success probability can be arbitrarily small.",
-    "evidence": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/blob/060958d6d4b849022ff3339408014c12cf6992dc/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/GKP-Heralding-Photon-Cost/blob/d215958812364c703a3a3b228e4b299672f7d919/README.md#L3-L11"
   }
 }

@@ -7,11 +7,11 @@
     "projects/Weak-Ising-Gate-Cost.json": "A compressed supply of corrective rotations achieves log₂ D of order 1/ε. Encoding a fixed logical interaction and repeating it establishes necessity."
   },
   "evidence": {
-    "projects/Catalytic-Dense-Coding.json": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/8f2c4a271453efe17de5a3238b2b67a03d2b21a4/science/mixed-catalyst.md#L3-L17",
+    "projects/Catalytic-Dense-Coding.json": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/66ae9ce33cee618afc1caef73d7eb29094e7d9b5/science/mixed-catalyst.md#L3-L17",
     "projects/Weak-Ising-Gate-Cost.json": "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/blob/89c62989b53479aa9136d970759b747298847041/science/mixed-catalyst.md#L3-L73"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/8f2c4a271453efe17de5a3238b2b67a03d2b21a4/README.md": [
+    "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/66ae9ce33cee618afc1caef73d7eb29094e7d9b5/README.md": [
       "projects/Weak-Ising-Gate-Cost.json"
     ],
     "https://github.com/GoGoKo699/Weak-Ising-Gate-Cost/blob/89c62989b53479aa9136d970759b747298847041/README.md": [

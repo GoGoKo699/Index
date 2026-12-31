@@ -6,7 +6,7 @@
       "project": "projects/Multimode-Dark-Memory.json",
       "setting": "Vacuum reservoir and exact collective coupling",
       "finding": "The common kernel gives passive protection against collective emission. The dimension estimate quantifies the redundancy for ideal storage.",
-      "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/d03ce80cbc833b353fa97785b65008461fc87e67/README.md#L26-L37"
+      "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/5e342730e587f1316f15f5f8fc70c83a0ea00352/README.md#L26-L37"
     },
     {
       "project": "projects/Loss-Limited-Dark-Memory.json",

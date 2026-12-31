@@ -18,24 +18,25 @@
   ],
   "release": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/tree/ec4d96f001518360a413f00b510f97e85400186b",
-  "readme": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/0eba2bba8a37c526a0daff5809848b287d2b6e7d/README.md",
+  "readme": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/ec79efe9cc3fd826cc636dc26e1c4411da38013a/README.md",
   "aliases": [
+    "classical axis advice",
     "spin battery"
   ],
   "scope": {
     "text": "Unit-gap product Gibbs spins under a common rotation, without bath, measurement or ancilla. Mean regret gives no positive-work guarantee for every axis.",
-    "evidence": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/0eba2bba8a37c526a0daff5809848b287d2b6e7d/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/ec79efe9cc3fd826cc636dc26e1c4411da38013a/README.md#L3-L13"
   },
   "result": {
-    "text": "One unitary works for every spectrum within 1/(n+1) of minimax regret. At fixed positive finite inverse temperature β, worst-axis regret is (ln n)/β+O(1).",
-    "evidence": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/0eba2bba8a37c526a0daff5809848b287d2b6e7d/README.md#L3-L13"
+    "text": "A helper who knows the spin axis can choose among M global unitaries. At fixed known positive inverse temperature β, the optimal worst-axis mean regret is ln(max(1,n/M))/β up to bounded additive error, excluding the cost of acquiring and erasing the advice.",
+    "evidence": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/ec79efe9cc3fd826cc636dc26e1c4411da38013a/science/axis-advice.md#L5-L13"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Phase-Blind-Work-Extraction.json",
       "text": "For fixed positive finite temperature, depth d on a line incurs worst-axis mean energy regret of order n ln(d)/(βd) when d grows sublinearly. The circuit uses physical inputs for all its workspace.",
-      "evidence": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/0eba2bba8a37c526a0daff5809848b287d2b6e7d/README.md#L21-L25"
+      "evidence": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/ec79efe9cc3fd826cc636dc26e1c4411da38013a/README.md#L21-L25"
     }
   ],
   "referenced_by": [
@@ -44,13 +45,13 @@
   "sisters": "sisters/phase-drift-timestamped-entanglement.json",
   "joint_result": {
     "text": "For Gibbs spins along one common unknown axis, the minimax excess energy has order n ln(d)/(βd) at growing sublinear depth d.",
-    "evidence": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/0eba2bba8a37c526a0daff5809848b287d2b6e7d/science/local-discharge.md#L3-L30"
+    "evidence": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/ec79efe9cc3fd826cc636dc26e1c4411da38013a/science/local-discharge.md#L3-L30"
   },
   "summary": {
     "question": "How much mean work is lost when the discharge unitary does not know the common spin axis?",
     "answer": "One unitary works for every spectrum within 1/(n+1) of minimax regret. At fixed positive finite inverse temperature β, worst-axis regret is (ln n)/β+O(1).",
     "limits": "Unit-gap product Gibbs spins under a common rotation, without bath, measurement or ancilla. Mean regret gives no positive-work guarantee for every axis.",
-    "evidence": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/0eba2bba8a37c526a0daff5809848b287d2b6e7d/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/ec79efe9cc3fd826cc636dc26e1c4411da38013a/README.md#L3-L13"
   },
   "map": [
     "map/collective-processing.json"

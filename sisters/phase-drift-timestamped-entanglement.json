@@ -15,8 +15,8 @@
     "projects/Quantum-Drift-Readout.json": "https://github.com/GoGoKo699/Quantum-Drift-Readout/blob/64c66614576a90d4a9d69b2e2b0c1f27d270940d/science/quartets.md#L1-L115",
     "projects/Quantum-Phase-Drift-Capacity.json": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/05c18e27cb8de4e30282086613d6daefded0563c/README.md#L21-L68",
     "projects/Quantum-Phase-Noise-Readout.json": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/science/quartets.md#L1-L96",
-    "projects/Quantum-Timestamped-Entanglement.json": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md#L37-L41",
-    "projects/Unknown-Axis-Ergotropy.json": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/0eba2bba8a37c526a0daff5809848b287d2b6e7d/science/local-discharge.md#L3-L30"
+    "projects/Quantum-Timestamped-Entanglement.json": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/859d97f0943bd1396ee0c3b388c253ccda9d43f2/README.md#L37-L41",
+    "projects/Unknown-Axis-Ergotropy.json": "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/ec79efe9cc3fd826cc636dc26e1c4411da38013a/science/local-discharge.md#L3-L30"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/blob/aab3771a337aa82b4661d1c05b19269ccfb819e8/README.md": [
@@ -35,10 +35,10 @@
       "projects/Quantum-Drift-Readout.json",
       "projects/Quantum-Phase-Drift-Capacity.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/859d97f0943bd1396ee0c3b388c253ccda9d43f2/README.md": [
       "projects/Quantum-Phase-Drift-Capacity.json"
     ],
-    "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/0eba2bba8a37c526a0daff5809848b287d2b6e7d/README.md": [
+    "https://github.com/GoGoKo699/Unknown-Axis-Ergotropy/blob/ec79efe9cc3fd826cc636dc26e1c4411da38013a/README.md": [
       "projects/Phase-Blind-Work-Extraction.json"
     ]
   }

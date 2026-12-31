@@ -18,24 +18,25 @@
   ],
   "release": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/tree/0891c568802655ac38c2da0165c178cffeff5287",
-  "readme": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/8f2c4a271453efe17de5a3238b2b67a03d2b21a4/README.md",
+  "readme": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/66ae9ce33cee618afc1caef73d7eb29094e7d9b5/README.md",
   "aliases": [
-    "mixed entanglement catalyst"
+    "mixed entanglement catalyst",
+    "purified catalyst return"
   ],
   "scope": {
     "text": "D levels per side and no additional shared quantum system or signal. The test excludes inaccessible purifications and gives no guarantee of repeated exact reuse.",
-    "evidence": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/8f2c4a271453efe17de5a3238b2b67a03d2b21a4/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/66ae9ce33cee618afc1caef73d7eb29094e7d9b5/README.md#L3-L7"
   },
   "result": {
-    "text": "For two classical bits sent via one qubit, the smallest worst-message trace distance on return is asymptotic to 1/log₂ D. An unlabelled mixed stack attains this cost.",
-    "evidence": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/8f2c4a271453efe17de5a3238b2b67a03d2b21a4/README.md#L3-L7"
+    "text": "When an inaccessible reference purifies the catalyst, the least worst-message infidelity for exact dense coding with a fixed k-level carrier and D catalyst levels per side is asymptotic to π²/(logₖ D)². A pure catalyst attains it.",
+    "evidence": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/66ae9ce33cee618afc1caef73d7eb29094e7d9b5/science/purified-return.md#L5-L13"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Weak-Ising-Gate-Cost.json",
       "text": "A layer of n remote ZZ rotations of angle 1/n has optimal mixed catalyst log dimension of order 1/ε. The bound charges the joint return with the output and its reference.",
-      "evidence": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/8f2c4a271453efe17de5a3238b2b67a03d2b21a4/README.md#L17-L21"
+      "evidence": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/66ae9ce33cee618afc1caef73d7eb29094e7d9b5/README.md#L17-L21"
     }
   ],
   "referenced_by": [
@@ -44,13 +45,13 @@
   "sisters": "sisters/mixed-catalyst-weak-gates.json",
   "joint_result": {
     "text": "A mixture over residual supply states tolerates variable consumption while controlling the joint return error.",
-    "evidence": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/8f2c4a271453efe17de5a3238b2b67a03d2b21a4/science/mixed-catalyst.md#L3-L17"
+    "evidence": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/66ae9ce33cee618afc1caef73d7eb29094e7d9b5/science/mixed-catalyst.md#L3-L17"
   },
   "summary": {
     "question": "How little can exact dense coding disturb a finite shared catalyst?",
     "answer": "For two classical bits sent via one qubit, the smallest worst-message trace distance on return is asymptotic to 1/log₂ D. An unlabelled mixed stack attains this cost.",
     "limits": "D levels per side and no additional shared quantum system or signal. The test excludes inaccessible purifications and gives no guarantee of repeated exact reuse.",
-    "evidence": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/8f2c4a271453efe17de5a3238b2b67a03d2b21a4/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Catalytic-Dense-Coding/blob/66ae9ce33cee618afc1caef73d7eb29094e7d9b5/README.md#L3-L7"
   },
   "map": [
     "map/returned-resources.json"
