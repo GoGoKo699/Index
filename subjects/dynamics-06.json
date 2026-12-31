@@ -1,4 +1,9 @@
 {
+  "projects/Quantum-Unraveling-Cost.json": "Shared entanglement needed to simulate a diffusive recorded instrument despite free unread parity dephasing.",
+  "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
+  "projects/Reciprocal-Lossy-Quantum-Transfer.json": "State transfer through reciprocal chains with lossy intermediate sites",
+  "projects/Remote-Entanglement-Delay-Limits.json": "Receiver-universal stationary entanglement frontier under propagation delay",
+  "projects/Resonant-Dimer-Transport.json": "Bound-pair transport on fractional lattices",
   "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
   "projects/Rydberg-GHZ-Loss-Limit.json": "Excitation price of GHZ preparation",
   "projects/Sequential-Bell-Memory.json": "Nonlocality shared by successive observers",
@@ -7,6 +12,7 @@
   "projects/Spectator-Leakage-Phase-Threshold.json": "Coherent spectator leakage and phase",
   "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion",
   "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget",
+  "projects/Spin-Wave-Dark-Codes.json": "Passive codes in a dark spin band",
   "projects/Squeezing-Simulation-Cutoffs.json": "Finite Fock cutoffs for squeezing",
   "projects/Sublattice-Disorder-Quantum-Walks.json": "Whether prescribed hidden-graph quantum traversal survives microscopic symmetry-breaking onsite disorder.",
   "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",

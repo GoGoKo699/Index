@@ -1,4 +1,9 @@
 {
+  "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
+  "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
+  "projects/Random-Matching-Bilocality.json": "Private matching in entanglement-swapping tests",
+  "projects/Raw-Bell-Erasure-Activation.json": "Encoder-free CHSH activation under flagged erasure",
+  "projects/Sequential-Bell-Limits.json": "Sequential nonlocality and evidence",
   "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
   "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": "Hamiltonian testing under a spectral moment promise",
   "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",

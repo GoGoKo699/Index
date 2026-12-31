@@ -1,0 +1,58 @@
+{
+  "id": "Spin-Wave-Dark-Codes",
+  "title": "Dark codes in a band of spin waves",
+  "repository": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes",
+  "subjects": [
+    "storage",
+    "dynamics"
+  ],
+  "focus": "Passive codes in a dark spin band",
+  "methods": [
+    "collision zeros"
+  ],
+  "platforms": [
+    "emitter arrays"
+  ],
+  "resources": [
+    "protected dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/tree/7c2f035a75a1cb5b2934c49769465d7a4d82a411",
+  "readme": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/README.md",
+  "aliases": [
+    "collision zeros"
+  ],
+  "scope": {
+    "text": "At least 2d two-level emitters, Fourier band, equal rates on its complement and no drive, absorption or exchange.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/README.md#L3-L19"
+  },
+  "result": {
+    "text": "A contiguous dark band of d modes supports exactly Fibonacci F_(d+2) states including the vacuum. At six sites and d = 3, a generic small perturbation lowers five to four.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Dicke-Heralding-Limit.json",
+      "text": "For N ≥ 4k−2 and k ≥ 2, exactly 2k−2 quantum memory levels across the first photon delay suffice and are necessary for the full dark-state heralding yield 1/binom(N,k).",
+      "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/science/first-photon-memory.md#L3-L26"
+    }
+  ],
+  "referenced_by": [
+    "projects/Dicke-Heralding-Limit.json"
+  ],
+  "sisters": "sisters/first-photon-dark-memory.json",
+  "joint_result": {
+    "text": "Uses the double zeros of the dark-state polynomial to constrain compressed effects to affine diagonals.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/science/first-photon-memory.md#L1-L26"
+  },
+  "summary": {
+    "question": "How many states of the emitter array are invisible to all bright modes on a ring?",
+    "answer": "A contiguous dark band of d modes supports exactly Fibonacci F_(d+2) states including the vacuum. At six sites and d = 3, a generic small perturbation lowers five to four.",
+    "limits": "At least 2d two-level emitters, Fourier band, equal rates on its complement and no drive, absorption or exchange.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/README.md#L3-L19"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

@@ -6,6 +6,7 @@
   "projects/Lossy-Bosonic-Tomography.json": "Recovering an optical state from attenuated copies",
   "projects/Lossy-Oscillator-Readout.json": "Detector settings after bosonic attenuation",
   "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
+  "projects/Magnetic-Edge-Resolution.json": "Resolving close magnetic edges",
   "projects/Markovian-Resolution-Limit.json": "Operational resolution of Markovian dynamics",
   "projects/Monitored-Phase-Estimation.json": "Global angle estimation with a bounded monitor",
   "projects/Monitored-Sensing-Communication.json": "Communicating the timing of monitored flips",
@@ -16,6 +17,7 @@
   "projects/NOON-Threshold-Readout.json": "Passive threshold-detector NOON sign sensitivity and cycle-score comparison",
   "projects/One-Bit-Phase-Discrimination.json": "distributed phase discrimination",
   "projects/Parallel-Rydberg-Phase-Crosstalk.json": "Joint phase from simultaneous Rydberg gates",
+  "projects/Photon-Feedback-Focusing.json": "Photon cost of wavefront feedback",
   "projects/Photon-Loss-Certification.json": "Wigner-negativity certification with known or uncertain photon loss",
   "projects/Photon-Mismatch-Under-Loss.json": "Photon distinguishability",
   "projects/Photonic-Cycle-Phase-Cost.json": "Cycle-phase Fisher information at optimal static threshold-detector density",
@@ -28,7 +30,5 @@
   "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process",
   "projects/Quantum-Dark-Direction-Receiver.json": "Minimax missing-ray estimation and the finite-copy measurement hierarchy",
   "projects/Quantum-Detector-Memory.json": "Simultaneous detector calibration with delayed settings and bounded memory",
-  "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency",
-  "projects/Quantum-Erasure-Budget-Metrology.json": "Compatibility of local sensitivity and global phase estimation after erasure",
-  "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget"
+  "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency"
 }

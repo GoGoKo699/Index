@@ -1,0 +1,58 @@
+{
+  "id": "Magnetic-Edge-Resolution",
+  "title": "Resolving two magnetic edges",
+  "repository": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution",
+  "subjects": [
+    "sensing",
+    "control"
+  ],
+  "focus": "Resolving close magnetic edges",
+  "methods": [
+    "protected spatial differences"
+  ],
+  "platforms": [
+    "spin magnetometers"
+  ],
+  "resources": [
+    "simultaneous probes"
+  ],
+  "release": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution/tree/5c5d7581f0d6580f358a0f5271e3dccf0f808812",
+  "readme": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution/blob/1bf59aab50bbb24548bf3cf47af88abf36ef7269/README.md",
+  "aliases": [
+    "protected spatial differences"
+  ],
+  "scope": {
+    "text": "Four known spatial harmonics, two equal edges and nuisance width, amplitude, height and center. The improvement depends on the spatial noise modes.",
+    "evidence": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution/blob/1bf59aab50bbb24548bf3cf47af88abf36ef7269/README.md#L3-L19"
+  },
+  "result": {
+    "text": "With only common offset noise, one spin resolves separation of order T^(−1/8), whereas two simultaneous spins reach T^(−1/4) without independent dephasing. A protected spatial difference exposes the fourth-order residual.",
+    "evidence": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution/blob/1bf59aab50bbb24548bf3cf47af88abf36ef7269/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Finite-Cadence-Quantum-Metrology.json",
+      "text": "With shared Brownian offset and slope noise, three spins achieve resolution Θ(max(T^(−1/4), M^(−1/8))) in time T and M ≥ ⌈T⌉ cells. A fourth spin reaches Θ(T^(−1/4)) with the linear cell budget.",
+      "evidence": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution/blob/1bf59aab50bbb24548bf3cf47af88abf36ef7269/science/edge-cadence.md#L3-L82"
+    }
+  ],
+  "referenced_by": [
+    "projects/Finite-Cadence-Quantum-Metrology.json"
+  ],
+  "sisters": "sisters/delayed-swap-interventions.json",
+  "joint_result": {
+    "text": "Constructs a protected four-site contrast and resolves its four harmonics.",
+    "evidence": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution/blob/1bf59aab50bbb24548bf3cf47af88abf36ef7269/science/edge-cadence.md#L1-L82"
+  },
+  "summary": {
+    "question": "Can a second probe separate a split edge from a broad single edge?",
+    "answer": "With only common offset noise, one spin resolves separation of order T^(−1/8), whereas two simultaneous spins reach T^(−1/4) without independent dephasing. A protected spatial difference exposes the fourth-order residual.",
+    "limits": "Four known spatial harmonics, two equal edges and nuisance width, amplitude, height and center. The improvement depends on the spatial noise modes.",
+    "evidence": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution/blob/1bf59aab50bbb24548bf3cf47af88abf36ef7269/README.md#L3-L19"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

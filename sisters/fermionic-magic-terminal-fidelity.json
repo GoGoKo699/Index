@@ -1,24 +1,36 @@
 {
-  "topic": "Fermionic correlations, local phase readout and fidelity",
-  "shared": "Terminal measurements recover information from separated parts of a line using local basis changes, products of outcomes and, where needed, links across the cut.",
-  "boundary": "The fidelity protocols use entangling links. The phase receiver uses none across the two windows and requires a calibrated pairing phase. It retains a global π ambiguity.",
+  "topic": "Fermionic pair extraction, phase sensitivity and delayed readout",
+  "shared": "Terminal measurements recover information from separated parts of a line using local basis changes, products of outcomes and, where needed, links across the cut. In a separate model, two length-L windows of a half-filled nearest-neighbor fermion chain separated by R discarded sites yield Θ((ln(L/R))^(2/3)) balanced fermion pairs at joint squared fidelity 0.9 as L/R grows. With n modes per lab, g early crossing gates and q modes retained per lab, the optimal common visibility for one late crossing observable is Θ(min(1,(√g+q)/n)).",
+  "boundary": "The fidelity protocols use entangling links. The phase receiver uses none across the two windows and requires a calibrated pairing phase. It retains a global π ambiguity. Local Gaussian channels are deterministic, with no communication or postselection. The yield concerns fermionic orbitals. Its optimal constant remains open. Preprocessing is a randomized fixed Gaussian circuit, followed by occupations and arbitrary joint binary decoding. The bound applies to one later question.",
   "members": {
+    "projects/Fermi-Sea-Pair-Yield.json": "Converts the sum of deficits near the spectral edge to a joint fidelity bound for both parity rectangles.",
     "projects/Fermi-Sea-Phase-Readout.json": "Selecting opposite sublattices of two separated windows factors the mixed Gaussian state into mode pairs with measurable phase information.",
     "projects/Fermionic-Correlation-Readout.json": "A terminal fourth moment varies with twice the phase even when every cross-cut bilinear response of the receiver vanishes.",
+    "projects/Majorana-Readout-Compression.json": "Separates fixed occupations from the mixed modes of a conditional Gaussian effect and counts the latter using retained dimension.",
     "projects/Quantum-Magic-Batch-Fidelity.json": "Uses the Bell-path construction to estimate global magic-product fidelity with one layer of neighboring CNOTs and terminal measurements."
   },
   "evidence": {
-    "projects/Fermi-Sea-Phase-Readout.json": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/641b581499130f82fedb640df1f8be786087f323/science/local-pairing.md#L3-L23",
-    "projects/Fermionic-Correlation-Readout.json": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/e2c9c49194b8deca0d805f6a1cefe88ef561fd04/science/local-pairing.md#L3-L23",
+    "projects/Fermi-Sea-Pair-Yield.json": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/blob/1c77fde58ed502039bce3b453876f1fbb70bd33c/science/separated-windows.md#L1-L81",
+    "projects/Fermi-Sea-Phase-Readout.json": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/00297d44b993a492c67bc3ffb7064b8f570fb522/science/local-pairing.md#L3-L23",
+    "projects/Fermionic-Correlation-Readout.json": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/928ff29a2fd04455799bd0b7f506aba0a6402cee/science/local-pairing.md#L3-L23",
+    "projects/Majorana-Readout-Compression.json": "https://github.com/GoGoKo699/Majorana-Readout-Compression/blob/799e5f655498cb160532b5ea0b120d9c9031285e/science/crossing-visibility.md#L1-L91",
     "projects/Quantum-Magic-Batch-Fidelity.json": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md#L7-L18"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/641b581499130f82fedb640df1f8be786087f323/README.md": [
+    "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/blob/1c77fde58ed502039bce3b453876f1fbb70bd33c/README.md": [
+      "projects/Fermi-Sea-Phase-Readout.json"
+    ],
+    "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/00297d44b993a492c67bc3ffb7064b8f570fb522/README.md": [
+      "projects/Fermi-Sea-Pair-Yield.json",
       "projects/Fermionic-Correlation-Readout.json"
     ],
-    "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/e2c9c49194b8deca0d805f6a1cefe88ef561fd04/README.md": [
+    "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/928ff29a2fd04455799bd0b7f506aba0a6402cee/README.md": [
       "projects/Fermi-Sea-Phase-Readout.json",
+      "projects/Majorana-Readout-Compression.json",
       "projects/Quantum-Magic-Batch-Fidelity.json"
+    ],
+    "https://github.com/GoGoKo699/Majorana-Readout-Compression/blob/799e5f655498cb160532b5ea0b120d9c9031285e/README.md": [
+      "projects/Fermionic-Correlation-Readout.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/d24a1a22aed1444781a9997d435a1f075ae6fe7c/README.md": [
       "projects/Fermionic-Correlation-Readout.json"

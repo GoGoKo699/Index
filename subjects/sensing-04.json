@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Thermometry-Locality.json": "Temperature precision from a finite contact along an XX chain",
+  "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
   "projects/Quantum-Trajectory-Reference-Threshold.json": "Unambiguous unknown-angle location sensing with paid bypass reference",
   "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
   "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",

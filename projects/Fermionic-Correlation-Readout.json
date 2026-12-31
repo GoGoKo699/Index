@@ -23,45 +23,52 @@
   ],
   "release": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/releases/tag/v1.3.0",
   "release_source": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/tree/5097334e34b824f41a12ce05d7b8ed45316249cf",
-  "readme": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/e2c9c49194b8deca0d805f6a1cefe88ef561fd04/README.md",
+  "readme": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/928ff29a2fd04455799bd0b7f506aba0a6402cee/README.md",
   "aliases": [
     "joint fidelity"
   ],
   "scope": {
     "text": "The Gaussian circuit acts on a line, one copy at a time. Reports flip independently at a fixed known rate p below one half.",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/e2c9c49194b8deca0d805f6a1cefe88ef561fd04/README.md#L3-L21"
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/928ff29a2fd04455799bd0b7f506aba0a6402cee/README.md#L3-L25"
   },
   "result": {
     "text": "Weight each requested pair by (1−2p) to the power −2k, with k the larger of one and its distance divided by twice the depth, rounded up. Weighted Majorana and link loads determine copy cost up to logarithms.",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/e2c9c49194b8deca0d805f6a1cefe88ef561fd04/README.md#L3-L21"
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/928ff29a2fd04455799bd0b7f506aba0a6402cee/README.md#L3-L25"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Fermi-Sea-Phase-Readout.json",
       "text": "Two separated Gaussian receivers with a common pairing phase recover a positive fraction of the logarithmic phase information. Each uses only local gates and a terminal occupation measurement.",
-      "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/e2c9c49194b8deca0d805f6a1cefe88ef561fd04/README.md#L80-L84"
+      "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/928ff29a2fd04455799bd0b7f506aba0a6402cee/README.md#L84-L88"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Majorana-Readout-Compression.json",
+      "text": "With n modes per lab, g early crossing gates and q modes retained per lab, the optimal common visibility for one late crossing observable is Θ(min(1,(√g+q)/n)).",
+      "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/928ff29a2fd04455799bd0b7f506aba0a6402cee/science/crossing-visibility.md#L3-L25"
     },
     {
       "kind": "cites",
       "project": "projects/Quantum-Magic-Batch-Fidelity.json",
-      "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/e2c9c49194b8deca0d805f6a1cefe88ef561fd04/README.md#L45-L45"
+      "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/928ff29a2fd04455799bd0b7f506aba0a6402cee/README.md#L49-L49"
     }
   ],
   "referenced_by": [
     "projects/Fermi-Sea-Phase-Readout.json",
+    "projects/Majorana-Readout-Compression.json",
     "projects/Quantum-Magic-Batch-Fidelity.json"
   ],
   "sisters": "sisters/fermionic-magic-terminal-fidelity.json",
   "joint_result": {
     "text": "A terminal fourth moment varies with twice the phase even when every cross-cut bilinear response of the receiver vanishes.",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/e2c9c49194b8deca0d805f6a1cefe88ef561fd04/science/local-pairing.md#L3-L23"
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/928ff29a2fd04455799bd0b7f506aba0a6402cee/science/local-pairing.md#L3-L23"
   },
   "summary": {
     "question": "How do noisy occupation reports affect simultaneous readout of fermionic correlations?",
     "answer": "Weight each requested pair by (1−2p) to the power −2k, with k the larger of one and its distance divided by twice the depth, rounded up. Weighted Majorana and link loads determine copy cost up to logarithms.",
     "limits": "The Gaussian circuit acts on a line, one copy at a time. Reports flip independently at a fixed known rate p below one half.",
-    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/e2c9c49194b8deca0d805f6a1cefe88ef561fd04/README.md#L3-L21"
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout/blob/928ff29a2fd04455799bd0b7f506aba0a6402cee/README.md#L3-L25"
   },
   "map": [
     "map/collective-processing.json"

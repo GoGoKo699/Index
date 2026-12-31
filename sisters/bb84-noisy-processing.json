@@ -1,17 +1,25 @@
 {
-  "topic": "Finite storage deficit and noisy-memory processing",
-  "shared": "A device stores quantum challenges while their preparation bases are withheld and tries to recover the whole string after the reveal.",
-  "boundary": "The guessing bound allows unlimited classical records. Inferring internal gate counts also requires the specified noise and controller assumptions.",
+  "topic": "Finite storage deficit, noisy processing and weak reset pairs",
+  "shared": "A device stores quantum challenges while their preparation bases are withheld and tries to recover the whole string after the reveal. In a separate model, storing order √B qubits on 2B spins for B² rounds with depolarization probability 1/B and at most one weak pair per round requires Ω(B²) T or inverse T gates in a fixed Clifford+T circuit.",
+  "boundary": "The guessing bound allows unlimited classical records. Inferring internal gate counts also requires the specified noise and controller assumptions. Each pair has polarization B^(−1/8) on a shared unknown axis that can vary by round. The error is at most 0.1 in half diamond distance. No matching gate upper bound is established.",
   "members": {
     "projects/Lattice-Memory-Certification.json": "Bounds exact delayed-basis recovery in terms of the retained quantum dimension, even with unlimited classical storage.",
-    "projects/Measurement-Free-Memory-Cost.json": "Applies delayed-basis guessing as an external test of the processing needed during noisy storage."
+    "projects/Measurement-Free-Memory-Cost.json": "Applies delayed-basis guessing as an external test of the processing needed during noisy storage.",
+    "projects/Quantum-Memory-Reset-Polarization.json": "Averages over the hidden direction and bounds the entropy deficit supplied by one reset pair."
   },
   "evidence": {
     "projects/Lattice-Memory-Certification.json": "https://github.com/GoGoKo699/Lattice-Memory-Certification/blob/3206ce9d7ae4d0573dfb53904b4fc62ed827ec9f/README.md#L3-L9",
-    "projects/Measurement-Free-Memory-Cost.json": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md#L89-L94"
+    "projects/Measurement-Free-Memory-Cost.json": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f932f2bf51bd3c1a79827e02aa84cb69885d00cb/README.md#L93-L98",
+    "projects/Quantum-Memory-Reset-Polarization.json": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/blob/226bdfda43028df2e99f3ba45023968a44793579/science/weak-pair-gates.md#L1-L61"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Lattice-Memory-Certification/blob/3206ce9d7ae4d0573dfb53904b4fc62ed827ec9f/README.md": [
+      "projects/Measurement-Free-Memory-Cost.json"
+    ],
+    "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f932f2bf51bd3c1a79827e02aa84cb69885d00cb/README.md": [
+      "projects/Quantum-Memory-Reset-Polarization.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/blob/226bdfda43028df2e99f3ba45023968a44793579/README.md": [
       "projects/Measurement-Free-Memory-Cost.json"
     ]
   }

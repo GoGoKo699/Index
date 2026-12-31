@@ -34,9 +34,6 @@
     "limits": "The other unitary columns are arbitrary. Matching bounds apply in sufficiently large dimension at constant success.",
     "evidence": "https://github.com/GoGoKo699/Inverse-Query-Tradeoffs/blob/98e469c172d7104a1ec6ae6d437d928c272fcfc8/README.md#L3-L21"
   },
-  "map": [
-    "map/reversible-access.json"
-  ],
   "comparisons": [
     "comparisons/inverse-access.json"
   ]

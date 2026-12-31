@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Erasure-Budget-Metrology.json": "Compatibility of local sensitivity and global phase estimation after erasure",
+  "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget",
   "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness",
   "projects/Quantum-First-Detection-Cadence.json": "Detector footprint and time-resolved first detection on an anisotropic torus",
   "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks",
@@ -28,7 +30,5 @@
   "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
   "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
   "projects/Quantum-Thermometer-Dynamic-Range.json": "thermometer dynamic range",
-  "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry",
-  "projects/Quantum-Thermometry-Locality.json": "Temperature precision from a finite contact along an XX chain",
-  "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision."
+  "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry"
 }

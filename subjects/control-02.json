@@ -1,4 +1,5 @@
 {
+  "projects/Dicke-Heralding-Limit.json": "Fluorescence heralding with balanced detectors",
   "projects/Dicke-Source-Memory.json": "Sequential preparation under charge conservation",
   "projects/Directed-Quantum-Transfer-Front.json": "A timed transfer front in a passive chain",
   "projects/Directional-Quantum-Relay-Limits.json": "Passive directional relay transfer frontier",
@@ -29,6 +30,5 @@
   "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
   "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy",
   "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
-  "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
-  "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?"
+  "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation"
 }

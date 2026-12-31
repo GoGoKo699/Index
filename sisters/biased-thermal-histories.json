@@ -1,0 +1,21 @@
+{
+  "topic": "Thermal simulation of biased phase histories",
+  "shared": "At A = H/2 and commutator tolerance 2^(−A), the adaptive error for ⌊(2H−A)/h₂(1/4)⌋ independent phase flips of probability 1/4 equals the largest one-sided CDF gap between S+(S−A)₊ and the history information I, up to o(1).",
+  "boundary": "The bath has independent uniform gaps between 1 and 2 at fixed positive inverse temperature. H and S are the realized Gibbs entropy and surprisal in bits. The almost-sure result allows no refresh and requires no catalytic return.",
+  "members": {
+    "projects/Quantum-Bath-Reliability.json": "Uses two incompatible bath bases to schedule lists of biased histories while returning each qubit immediately.",
+    "projects/Thermal-Dephasing-Resolution.json": "Counts ordered near-energy pairs using the realized Gibbs spectrum and derives the information bound with Bell probes."
+  },
+  "evidence": {
+    "projects/Quantum-Bath-Reliability.json": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/0a49a857723f491479a3b470e6c86d7c6940bdfe/science/biased-histories.md#L1-L23",
+    "projects/Thermal-Dephasing-Resolution.json": "https://github.com/GoGoKo699/Thermal-Dephasing-Resolution/blob/44a94ab90623ddd1f9ac1fe7a032fa5c64af745c/science/biased-histories.md#L1-L71"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/0a49a857723f491479a3b470e6c86d7c6940bdfe/README.md": [
+      "projects/Thermal-Dephasing-Resolution.json"
+    ],
+    "https://github.com/GoGoKo699/Thermal-Dephasing-Resolution/blob/44a94ab90623ddd1f9ac1fe7a032fa5c64af745c/README.md": [
+      "projects/Quantum-Bath-Reliability.json"
+    ]
+  }
+}

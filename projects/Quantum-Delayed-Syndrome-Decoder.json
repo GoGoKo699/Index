@@ -63,8 +63,5 @@
   },
   "routes": [
     "routes/quantum-memory-lower-bounds.json"
-  ],
-  "map": [
-    "map/quantum-access.json"
   ]
 }

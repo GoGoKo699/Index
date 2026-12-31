@@ -1,4 +1,9 @@
 {
+  "projects/Quantum-Observer-Redundancy.json": "Simultaneous accuracy of isolated observers of a driven source",
+  "projects/Quantum-Orientation-Test.json": "Known-real determinant testing and a matched unknown-frame inverse-gate case",
+  "projects/Quantum-Paired-Ramsey-Calibration.json": "Native rotation calibration from two shared-fringe Ramsey shots",
+  "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
+  "projects/Quantum-Phase-Noise-Readout.json": "Distinguishing weak streams with matched phase noise",
   "projects/Quantum-Pilot-Wigner-Readout.json": "Estimating optical parity through fluctuating loss",
   "projects/Quantum-Precision-Limits.json": "Computable multiparameter precision certificates",
   "projects/Quantum-Predictive-Work-Hierarchy.json": "Predictive work with finite memory and causal reporting deadlines",
@@ -25,10 +30,5 @@
   "projects/Quantum-Training-Robustness.json": "Channel certification from training probes",
   "projects/Quantum-Trajectory-Cloning-Cost.json": "Labeled trajectory replication and copy complexity",
   "projects/Quantum-Transient-Detection.json": "Finding a transient change in a qubit stream",
-  "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
-  "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
-  "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
-  "projects/Random-Matching-Bilocality.json": "Private matching in entanglement-swapping tests",
-  "projects/Raw-Bell-Erasure-Activation.json": "Encoder-free CHSH activation under flagged erasure",
-  "projects/Sequential-Bell-Limits.json": "Sequential nonlocality and evidence"
+  "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames"
 }

@@ -3,26 +3,26 @@
   "pages": [
     {
       "first": "Anonymous-Bell-Distillation",
-      "last": "Gentle-Spectrum-Estimation",
+      "last": "Gaussian-Entanglement-Transfer",
       "file": "subjects/storage-01.json"
     },
     {
-      "first": "GHZ-Stabilization-Speed-Limit",
-      "last": "Quantum-Battery-Recoverability",
+      "first": "Gentle-Spectrum-Estimation",
+      "last": "Quantum-Bath-Memory-Gap",
       "file": "subjects/storage-02.json"
     },
     {
-      "first": "Quantum-Burst-Erasure-Exponents",
-      "last": "Quantum-Phase-Gate-Erasure",
+      "first": "Quantum-Bath-Reliability",
+      "last": "Quantum-Oracle-Noise-Rank",
       "file": "subjects/storage-03.json"
     },
     {
-      "first": "Quantum-Polarization-Loss-Coding",
-      "last": "Tetrahedral-Environment-Erasure",
+      "first": "Quantum-Parallel-Marked-Set",
+      "last": "Spin-Wave-Dark-Codes",
       "file": "subjects/storage-04.json"
     },
     {
-      "first": "Thermal-Syndrome-Decoding",
+      "first": "Spontaneous-Emission-Record-Cost",
       "last": "Werner-Parity-Readout",
       "file": "subjects/storage-05.json"
     }

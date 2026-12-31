@@ -1,0 +1,58 @@
+{
+  "id": "Spin-Carrier-Compression",
+  "title": "Compressing a direction into physical spins",
+  "repository": "https://github.com/GoGoKo699/Spin-Carrier-Compression",
+  "subjects": [
+    "storage",
+    "communication"
+  ],
+  "focus": "Rotation-covariant compression with physical spins",
+  "methods": [
+    "angular momentum filtering"
+  ],
+  "platforms": [
+    "identical spin halves"
+  ],
+  "resources": [
+    "carrier count"
+  ],
+  "release": "https://github.com/GoGoKo699/Spin-Carrier-Compression/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Spin-Carrier-Compression/tree/a24d0cc553679da5b71493b8e3e7de520576f699",
+  "readme": "https://github.com/GoGoKo699/Spin-Carrier-Compression/blob/926a7f912a3a359379ed024c2aed036cb389dd5f/README.md",
+  "aliases": [
+    "angular momentum filtering"
+  ],
+  "scope": {
+    "text": "Rotation-covariant encoder and decoder, physical tensor rotations and no shared frame or classical communication between the two stages.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Carrier-Compression/blob/926a7f912a3a359379ed024c2aed036cb389dd5f/README.md#L3-L19"
+  },
+  "result": {
+    "text": "For n identical pure spins, whole-block infidelity can vanish exactly when the number of stored spin halves grows faster than √n. At n^(2/3) carriers the optimal infidelity is of order n^(−1/3).",
+    "evidence": "https://github.com/GoGoKo699/Spin-Carrier-Compression/blob/926a7f912a3a359379ed024c2aed036cb389dd5f/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Measurement-Retention.json",
+      "text": "An optimal direction report can coexist with a persistent whole-block fidelity advantage for coherent decoding from ⌊c√n⌋ physical spins at sufficiently small fixed positive c.",
+      "evidence": "https://github.com/GoGoKo699/Spin-Carrier-Compression/blob/926a7f912a3a359379ed024c2aed036cb389dd5f/science/direction-retention.md#L3-L140"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Measurement-Retention.json"
+  ],
+  "sisters": "sisters/coherent-direction-decoding.json",
+  "joint_result": {
+    "text": "Encodes a reported direction into angular momentum sectors and bounds the fidelity reached by coherent decoding.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Carrier-Compression/blob/926a7f912a3a359379ed024c2aed036cb389dd5f/science/direction-retention.md#L1-L140"
+  },
+  "summary": {
+    "question": "How many physical spins preserve an unknown pure direction and its full sample?",
+    "answer": "For n identical pure spins, whole-block infidelity can vanish exactly when the number of stored spin halves grows faster than √n. At n^(2/3) carriers the optimal infidelity is of order n^(−1/3).",
+    "limits": "Rotation-covariant encoder and decoder, physical tensor rotations and no shared frame or classical communication between the two stages.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Carrier-Compression/blob/926a7f912a3a359379ed024c2aed036cb389dd5f/README.md#L3-L19"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

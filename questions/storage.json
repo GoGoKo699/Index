@@ -65,7 +65,7 @@
   },
   "projects/Measurement-Free-Memory-Cost.json": {
     "text": "With 40% loss per wait and a 50% alarm rate, what detector sensitivity suffices for arbitrarily accurate finite-duration storage using zero internal T gates?",
-    "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md#L55-L57"
+    "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f932f2bf51bd3c1a79827e02aa84cb69885d00cb/README.md#L59-L61"
   },
   "projects/Mixed-Bath-Feedback-Recovery.json": {
     "text": "For the qubit partial-SWAP collision with hidden report replacement, what is the optimum entanglement fidelity attainable with separable effects on the bath and purifier?",
@@ -117,7 +117,7 @@
   },
   "projects/Quantum-Logical-Y-Readout.json": {
     "text": "What is the minimum one-layer two-qubit gate count for logical Y readout at terminal bit distance r when the decoder need not use disjoint logical parity reports?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/6eef96442e80a417e9190179c7d2303d6c28d9e4/README.md#L12-L19"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/3d4bce789b6fd3399db7d05d3ddb7db6dcef2005/README.md#L12-L19"
   },
   "projects/Quantum-Parallel-Marked-Set.json": {
     "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
@@ -137,7 +137,7 @@
   },
   "projects/Quantum-Recurrence-Query-Depth.json": {
     "text": "In dimension eight, do three retained coherent levels suffice to distinguish the two recurrence promises with two forward calls and worst-case success at least two thirds?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md#L32-L47"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/README.md#L36-L51"
   },
   "projects/Quantum-Repeater-Memory-Limits.json": {
     "text": "For depolarizing memory lifetime growing linearly with chain length, where is the transition out of exponential rate suppression across all allowed repeater scheduling policies?",

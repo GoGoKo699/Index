@@ -33,9 +33,6 @@
     "limits": "Testing distinguishes zero from a promised transition magnitude between known pure states. The matching converse requires sufficiently large dimension.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Inverse-Query-Tradeoff/blob/8c1b14f3291758d8b6816632b6e84f93bddce063/README.md#L3-L22"
   },
-  "map": [
-    "map/reversible-access.json"
-  ],
   "comparisons": [
     "comparisons/inverse-access.json"
   ]

@@ -1,0 +1,58 @@
+{
+  "id": "Quantum-Memory-Reset-Polarization",
+  "title": "Quantum memory powered by uncalibrated resets",
+  "repository": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization",
+  "subjects": [
+    "storage",
+    "thermodynamics"
+  ],
+  "focus": "Reset banks without a known polarization axis",
+  "methods": [
+    "total-spin purity concentration"
+  ],
+  "platforms": [
+    "depolarizing spin memory"
+  ],
+  "resources": [
+    "reset supply"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/tree/0b330a259ebd6c7833afc7feec2c962977910dd8",
+  "readme": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/blob/226bdfda43028df2e99f3ba45023968a44793579/README.md",
+  "aliases": [
+    "total-spin purity concentration"
+  ],
+  "scope": {
+    "text": "The width W given by effective supply divided by p must be large. The guarantee extends to exp(Ω(W))/p ticks with independent noise, ideal global control and space for a bank of order b/p spins. Each batch shares one unknown direction.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/blob/226bdfda43028df2e99f3ba45023968a44793579/README.md#L3-L19"
+  },
+  "result": {
+    "text": "For batches of b ≥ 2 reset spins with polarization η, the effective supply is of order bη² min(1,bη²). After the initial purity fades, sustainable width scales as this supply divided by the depolarization probability p. One spin supplies no guaranteed purity.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/blob/226bdfda43028df2e99f3ba45023968a44793579/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Measurement-Free-Memory-Cost.json",
+      "text": "Storing order √B qubits on 2B spins for B² rounds with depolarization probability 1/B and at most one weak pair per round requires Ω(B²) T or inverse T gates in a fixed Clifford+T circuit.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/blob/226bdfda43028df2e99f3ba45023968a44793579/science/weak-pair-gates.md#L3-L61"
+    }
+  ],
+  "referenced_by": [
+    "projects/Measurement-Free-Memory-Cost.json"
+  ],
+  "sisters": "sisters/bb84-noisy-processing.json",
+  "joint_result": {
+    "text": "Averages over the hidden direction and bounds the entropy deficit supplied by one reset pair.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/blob/226bdfda43028df2e99f3ba45023968a44793579/science/weak-pair-gates.md#L1-L61"
+  },
+  "summary": {
+    "question": "How much quantum information can resets with a new unknown direction each tick sustain?",
+    "answer": "For batches of b ≥ 2 reset spins with polarization η, the effective supply is of order bη² min(1,bη²). After the initial purity fades, sustainable width scales as this supply divided by the depolarization probability p. One spin supplies no guaranteed purity.",
+    "limits": "The width W given by effective supply divided by p must be large. The guarantee extends to exp(Ω(W))/p ticks with independent noise, ideal global control and space for a bank of order b/p spins. Each batch shares one unknown direction.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Memory-Reset-Polarization/blob/226bdfda43028df2e99f3ba45023968a44793579/README.md#L3-L19"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

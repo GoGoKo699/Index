@@ -1,0 +1,59 @@
+{
+  "id": "Floquet-Spectrum-Readout",
+  "title": "How many periods reveal level repulsion in a Floquet spectrum?",
+  "repository": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout",
+  "subjects": [
+    "learning",
+    "algorithms",
+    "dynamics"
+  ],
+  "focus": "Testing spectral statistics of one drive",
+  "methods": [
+    "amplified Bell return"
+  ],
+  "platforms": [
+    "Floquet unitaries"
+  ],
+  "resources": [
+    "period queries"
+  ],
+  "release": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/tree/c65007ef09298fe26849980949932cf3377cb85e",
+  "readme": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/blob/610380541c7c0364f95e57273e4e9e1f9e51af83/README.md",
+  "aliases": [
+    "amplified Bell return"
+  ],
+  "scope": {
+    "text": "Only classical records pass between experiments. Mean success is at least two thirds under equal priors with one fixed draw, Haar eigenvectors and forward or backward periods.",
+    "evidence": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/blob/610380541c7c0364f95e57273e4e9e1f9e51af83/README.md#L3-L19"
+  },
+  "result": {
+    "text": "In dimension d with coherent horizon L the cost is order max(√d, d/L) periods. A single return probability suffices.",
+    "evidence": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/blob/610380541c7c0364f95e57273e4e9e1f9e51af83/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Recurrence-Query-Depth.json",
+      "text": "Distinguishing independent uniform phases from circular-unitary eigenvalues of one fixed random drive with mean success 2/3 requires at least (d+1)/3 forward calls at any depth. One layer of d Bell probes reaches limiting success 3/4.",
+      "evidence": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/blob/610380541c7c0364f95e57273e4e9e1f9e51af83/science/two-layer-spectrum.md#L3-L109"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Recurrence-Query-Depth.json"
+  ],
+  "sisters": "sisters/block-kraus-purity.json",
+  "joint_result": {
+    "text": "Uses a norm comparison for analytic query amplitudes to bound discrimination at arbitrary depth.",
+    "evidence": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/blob/610380541c7c0364f95e57273e4e9e1f9e51af83/science/two-layer-spectrum.md#L1-L109"
+  },
+  "summary": {
+    "question": "How many periods distinguish independent eigenphases from circular-unitary correlations?",
+    "answer": "In dimension d with coherent horizon L the cost is order max(√d, d/L) periods. A single return probability suffices.",
+    "limits": "Only classical records pass between experiments. Mean success is at least two thirds under equal priors with one fixed draw, Haar eigenvectors and forward or backward periods.",
+    "evidence": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/blob/610380541c7c0364f95e57273e4e9e1f9e51af83/README.md#L3-L19"
+  },
+  "map": [
+    "map/reversible-access.json"
+  ]
+}

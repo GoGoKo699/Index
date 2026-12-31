@@ -1,0 +1,59 @@
+{
+  "id": "Photon-Feedback-Focusing",
+  "title": "Photon budgets for focusing with limited feedback",
+  "repository": "https://github.com/GoGoKo699/Photon-Feedback-Focusing",
+  "subjects": [
+    "control",
+    "learning",
+    "sensing"
+  ],
+  "focus": "Photon cost of wavefront feedback",
+  "methods": [
+    "interference with a learned reference"
+  ],
+  "platforms": [
+    "multimode illumination"
+  ],
+  "resources": [
+    "incident photons"
+  ],
+  "release": "https://github.com/GoGoKo699/Photon-Feedback-Focusing/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Photon-Feedback-Focusing/tree/892b068ac1b02577764d591c2397e6025abe4679",
+  "readme": "https://github.com/GoGoKo699/Photon-Feedback-Focusing/blob/dc25dac94085a583242f3e228861ad6643f9bb99/README.md",
+  "aliases": [
+    "interference with a learned reference"
+  ],
+  "scope": {
+    "text": "The target is squared overlap at least one half with probability at least 0.9. One fixed target, known background, full complex amplitude control and all incident photons counted.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Feedback-Focusing/blob/dc25dac94085a583242f3e228861ad6643f9bb99/README.md#L3-L19"
+  },
+  "result": {
+    "text": "At fixed positive background, one batch costs order d³, two cost d^(5/2) and order log d batches reach order d² log d. Zero background allows order d² with one batch.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Feedback-Focusing/blob/dc25dac94085a583242f3e228861ad6643f9bb99/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Dark-Direction-Receiver.json",
+      "text": "For complementary states with 2 ≤ m ≤ d labels per copy, the optimal copy costs are Θ(d⁴/m) for one batch and Θ(d^(7/2)/√m) for two. At ⌈√d⌉ labels the exponent drops from 7/2 to 13/4.",
+      "evidence": "https://github.com/GoGoKo699/Photon-Feedback-Focusing/blob/dc25dac94085a583242f3e228861ad6643f9bb99/science/pooled-feedback.md#L3-L19"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Dark-Direction-Receiver.json"
+  ],
+  "sisters": "sisters/dark-direction-feedback.json",
+  "joint_result": {
+    "text": "Bounds the information summed over all ports and balances a first estimate with binary interference measurements.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Feedback-Focusing/blob/dc25dac94085a583242f3e228861ad6643f9bb99/science/pooled-feedback.md#L1-L19"
+  },
+  "summary": {
+    "question": "How many one-bit photon trials does focusing require as the number of feedback rounds changes?",
+    "answer": "At fixed positive background, one batch costs order d³, two cost d^(5/2) and order log d batches reach order d² log d. Zero background allows order d² with one batch.",
+    "limits": "The target is squared overlap at least one half with probability at least 0.9. One fixed target, known background, full complex amplitude control and all incident photons counted.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Feedback-Focusing/blob/dc25dac94085a583242f3e228861ad6643f9bb99/README.md#L3-L19"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

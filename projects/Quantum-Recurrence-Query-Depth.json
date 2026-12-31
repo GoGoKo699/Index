@@ -20,50 +20,58 @@
     "parallel calls"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/tree/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77",
+  "readme": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/README.md",
   "aliases": [
     "unitary recurrence"
   ],
   "result": {
     "text": "At error 0.1 and confidence two thirds, estimating the two-step return of a memoryless channel takes order d simultaneous calls. With one call per experiment and classical feedback, o(d) calls suffice.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md#L11-L89"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/README.md#L15-L93"
   },
   "open_question": {
     "text": "In dimension eight, do three retained coherent levels suffice to distinguish the two recurrence promises with two forward calls and worst-case success at least two thirds?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md#L32-L47"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/README.md#L36-L51"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Coherent-Block-Process-Tomography.json",
       "text": "One forward call per experiment and only classical memory suffice for o(d) calls at additive error 0.1 and confidence two thirds. The optimal sublinear rate remains open.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md#L85-L89"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/README.md#L89-L93"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Floquet-Spectrum-Readout.json",
+      "text": "Distinguishing independent uniform phases from circular-unitary eigenvalues of one fixed random drive with mean success 2/3 requires at least (d+1)/3 forward calls at any depth. One layer of d Bell probes reaches limiting success 3/4.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/science/two-layer-spectrum.md#L3-L19"
     },
     {
       "kind": "cites",
       "project": "projects/Quantum-Echo-Memory-Cost.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md#L49-L49"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/README.md#L53-L53"
     }
   ],
   "referenced_by": [
     "projects/Coherent-Block-Process-Tomography.json",
+    "projects/Floquet-Spectrum-Readout.json",
     "projects/Quantum-Echo-Memory-Cost.json"
   ],
   "sisters": "sisters/block-kraus-purity.json",
   "joint_result": {
     "text": "The two-call Bell return of a memoryless d-level channel can be estimated to error 0.1 with confidence two thirds using o(d) single-call experiments.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/science/return-estimation.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/science/return-estimation.md#L3-L13"
   },
   "summary": {
     "question": "How much query depth reveals recurrence of an uncalibrated quantum evolution?",
     "answer": "Two serial calls decide exactly, while simultaneous calls require a number linear in dimension for constant worst-case error.",
     "limits": "A fixed unknown eigenbasis has balanced second or fourth roots of unity as eigenvalues up to common phase.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/README.md#L3-L7"
   },
   "map": [
     "map/causal-cuts.json"
   ],
   "comparisons": [
-    "comparisons/block-kraus-purity.json"
+    "comparisons/block-kraus-purity-models.json"
   ]
 }

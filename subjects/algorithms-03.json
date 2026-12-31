@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
+  "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
   "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
   "projects/Quantum-Bernoulli-Stopping-Cost.json": "Stopping costs of fractional-power Bernoulli factories",
   "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel",
@@ -28,7 +30,5 @@
   "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",
   "projects/Quantum-Fluorescence-Markov-Cost.json": "Classical memory needed to reproduce photon arrival times",
   "projects/Quantum-Gauge-Reconstruction.json": "How can temporary Gauss reconstruction preserve local simulation gates while reducing permanent gauge-register width?",
-  "projects/Quantum-Group-Escape.json": "How do known algebraic cancellations control optimal calls to unknown unitary generators for random-unitary simulation?",
-  "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations",
-  "projects/Quantum-Hamming-Weight-Query-Depth.json": "Weight and string recovery from parallel queries after two flagged port losses"
+  "projects/Quantum-Group-Escape.json": "How do known algebraic cancellations control optimal calls to unknown unitary generators for random-unitary simulation?"
 }

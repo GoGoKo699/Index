@@ -20,28 +20,38 @@
     "T gates"
   ],
   "release": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/releases/tag/v1.5.0",
-  "readme": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md",
+  "release_source": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/tree/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657",
+  "readme": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f932f2bf51bd3c1a79827e02aa84cb69885d00cb/README.md",
   "aliases": [
     "delayed basis information",
     "noisy quantum storage"
   ],
   "open_question": {
     "text": "With 40% loss per wait and a 50% alarm rate, what detector sensitivity suffices for arbitrarily accurate finite-duration storage using zero internal T gates?",
-    "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md#L55-L57"
+    "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f932f2bf51bd3c1a79827e02aa84cb69885d00cb/README.md#L59-L61"
   },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Memory-Reset-Polarization.json",
+      "text": "Storing order √B qubits on 2B spins for B² rounds with depolarization probability 1/B and at most one weak pair per round requires Ω(B²) T or inverse T gates in a fixed Clifford+T circuit.",
+      "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f932f2bf51bd3c1a79827e02aa84cb69885d00cb/science/weak-pair-gates.md#L3-L25"
+    }
+  ],
   "referenced_by": [
-    "projects/Lattice-Memory-Certification.json"
+    "projects/Lattice-Memory-Certification.json",
+    "projects/Quantum-Memory-Reset-Polarization.json"
   ],
   "sisters": "sisters/bb84-noisy-processing.json",
   "joint_result": {
     "text": "Applies delayed-basis guessing as an external test of the processing needed during noisy storage.",
-    "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md#L89-L94"
+    "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f932f2bf51bd3c1a79827e02aa84cb69885d00cb/README.md#L93-L98"
   },
   "summary": {
     "question": "Can a quantum memory defer nonlinear correction until the final readout?",
     "answer": "Replacing a lost qubit with the ground state permits zero internal T gates. Maximally mixed replacements require order D log D internal T gates over D waits.",
     "limits": "Both models store one qubit in at most D² live qubits with independent replacement probability 1/256 and half-diamond error at most 0.1.",
-    "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f07ab1b53cf3f550ef2a52b8eb9b4174fa177657/README.md#L28-L39"
+    "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f932f2bf51bd3c1a79827e02aa84cb69885d00cb/README.md#L32-L43"
   },
   "map": [
     "map/causal-cuts.json"

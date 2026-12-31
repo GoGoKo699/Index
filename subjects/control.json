@@ -7,37 +7,37 @@
       "file": "subjects/control-01.json"
     },
     {
-      "first": "Dicke-Source-Memory",
-      "last": "Gibbs-Cancellation-Obstruction",
+      "first": "Dicke-Heralding-Limit",
+      "last": "GHZ-Stabilization-Speed-Limit",
       "file": "subjects/control-02.json"
     },
     {
-      "first": "GKP-Heralding-Photon-Cost",
-      "last": "Noisy-Ising-Defect-Floor",
+      "first": "Gibbs-Cancellation-Obstruction",
+      "last": "Noise-Assisted-Fermionic-Reset",
       "file": "subjects/control-03.json"
     },
     {
-      "first": "Noisy-Readout-Depth",
-      "last": "Quantum-Conjugation-Hierarchy",
+      "first": "Noise-Limited-Work-Extraction",
+      "last": "Quantum-Coherence-Reuse",
       "file": "subjects/control-04.json"
     },
     {
-      "first": "Quantum-Control-Coherence",
-      "last": "Quantum-Magic-Burst-Routing",
+      "first": "Quantum-Coherent-Collisions",
+      "last": "Quantum-Local-Correlation-Energy",
       "file": "subjects/control-05.json"
     },
     {
-      "first": "Quantum-Measurement-Lifting",
-      "last": "Quantum-Spectral-Memory",
+      "first": "Quantum-Local-Syndrome-Compression",
+      "last": "Quantum-Shallow-Circuit-Certification",
       "file": "subjects/control-06.json"
     },
     {
-      "first": "Quantum-Star-GHZ-Heralding",
-      "last": "Thermal-Graph-State-Scheduling",
+      "first": "Quantum-Shift-Erasure-Depth",
+      "last": "Symmetry-Audit-Limits",
       "file": "subjects/control-07.json"
     },
     {
-      "first": "Thermal-Output-Phase-Recovery",
+      "first": "Syndrome-Readout-Self-Calibration",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/control-08.json"
     }

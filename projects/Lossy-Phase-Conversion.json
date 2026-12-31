@@ -60,6 +60,6 @@
     "map/quantum-access.json"
   ],
   "comparisons": [
-    "comparisons/signed-slots-after-loss.json"
+    "comparisons/signed-slots-after-loss-models.json"
   ]
 }

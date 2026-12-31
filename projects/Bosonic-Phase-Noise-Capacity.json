@@ -21,7 +21,8 @@
     "mean photon number"
   ],
   "release": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/90b1a1c8a4c5cef5940f7d7841cefaa3114196c3/README.md",
+  "release_source": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/tree/90b1a1c8a4c5cef5940f7d7841cefaa3114196c3",
+  "readme": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/ff677190099a0932f0fa6bd6c1391d22f17dcd99/README.md",
   "aliases": [
     "capacity shortfall",
     "hard cutoff",
@@ -32,30 +33,37 @@
   ],
   "result": {
     "text": "For a phase density bounded above and away from zero, capacity approaches its ceiling with a gap of order 1/E² for smooth nonconstant densities and 1/E for finitely many Lipschitz arcs with a jump. The same tapered photon distribution attains both orders.",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/90b1a1c8a4c5cef5940f7d7841cefaa3114196c3/README.md#L25-L40"
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/ff677190099a0932f0fa6bd6c1391d22f17dcd99/README.md#L29-L44"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Bosonic-Phase-Memory.json",
-      "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/90b1a1c8a4c5cef5940f7d7841cefaa3114196c3/README.md#L61-L61"
+      "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/ff677190099a0932f0fa6bd6c1391d22f17dcd99/README.md#L65-L65"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Kerr-Revival-Entanglement.json",
+      "text": "For fresh rotations with independent fair ternary digits 0 and 2, increasing the Kerr branch count q from 3ʳ to 3ʳ+1 raises the distillation rate by r/2+O(1) ebits per shot at brightness q⁴.",
+      "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/ff677190099a0932f0fa6bd6c1391d22f17dcd99/science/ternary-revivals.md#L3-L23"
     }
   ],
   "referenced_by": [
-    "projects/Bosonic-Phase-Memory.json"
+    "projects/Bosonic-Phase-Memory.json",
+    "projects/Kerr-Revival-Entanglement.json"
   ],
   "sisters": "sisters/two-oscillator-dephasing.json",
   "joint_result": {
     "text": "The exact cutoff capacity shows that the two-use bits per use approach half the ordinary capacity in ratio as N grows.",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/90b1a1c8a4c5cef5940f7d7841cefaa3114196c3/README.md#L59-L69"
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/ff677190099a0932f0fa6bd6c1391d22f17dcd99/README.md#L63-L73"
   },
   "summary": {
     "question": "What sets oscillator capacity under arbitrary random phase rotations?",
     "answer": "Unassisted capacity equals the base-two logarithm of the mean photon budget minus the phase histogram entropy up to a universal additive constant.",
     "limits": "For a mean photon budget of at least one, divide the circle into as many equal bins as the budget rounded up. Each use has independent noise.",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/90b1a1c8a4c5cef5940f7d7841cefaa3114196c3/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/ff677190099a0932f0fa6bd6c1391d22f17dcd99/README.md#L3-L13"
   },
   "comparisons": [
-    "comparisons/two-oscillator-dephasing.json"
+    "comparisons/two-oscillator-dephasing-models.json"
   ]
 }

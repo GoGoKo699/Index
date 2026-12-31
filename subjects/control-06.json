@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Local-Syndrome-Compression.json": "Local syndrome extraction and sparse-report compression",
+  "projects/Quantum-Logical-Y-Readout.json": "Terminal logical Y computation with a fixed-fold report-noise threshold",
+  "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
+  "projects/Quantum-Magic-Burst-Routing.json": "Source-aware magic-state factory routing",
   "projects/Quantum-Measurement-Lifting.json": "Coherent measurement instruments from destructive detector calls",
   "projects/Quantum-Memory-Circuit-Cutting.json": "Memory-limited circuit reconstruction",
   "projects/Quantum-Mixing-Depth.json": "Controlled noisy mixing",
@@ -26,9 +30,5 @@
   "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling",
   "projects/Quantum-Sensing-Beyond-Stabilizers.json": "Global phase estimation after correlated erasure",
   "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath",
-  "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout",
-  "projects/Quantum-Shift-Erasure-Depth.json": "Circuit depth for a lossy shift",
-  "projects/Quantum-Single-Sink-Reset.json": "Static and switched reset through a single vacuum sink",
-  "projects/Quantum-Spanning-Tree-Preparation.json": "Clean positive coherent preparation of a graph's uniform spanning-tree state from implicit local graph access.",
-  "projects/Quantum-Spectral-Memory.json": "Finite-time spectral occupancy, reversible encoders and matched commuting calibration"
+  "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout"
 }

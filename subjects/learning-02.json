@@ -1,5 +1,7 @@
 {
+  "projects/Fixed-Alphabet-Quantum-Metrology.json": "Global phase risk at fixed detector rank across repetition budgets",
   "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning",
+  "projects/Floquet-Spectrum-Readout.json": "Testing spectral statistics of one drive",
   "projects/Forward-Only-Quantum-Discrimination.json": "Forward-only oracle discrimination",
   "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
   "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates",
@@ -19,6 +21,7 @@
   "projects/Lossy-SWAP-Entanglement-Certification.json": "Entanglement certification",
   "projects/Low-Rank-Quantum-Symmetry.json": "Learning state symmetries",
   "projects/LWE-Noise-Geometry.json": "Learning under correlated quantum noise",
+  "projects/Majorana-Readout-Compression.json": "Coherent retention of Majorana observables",
   "projects/Moving-Source-Superresolution.json": "Resolution with bounded centroid motion",
   "projects/Moving-Target-Quantum-Search.json": "Identifying the current mark after random redraws",
   "projects/Multiphoton-Distillation-Threshold.json": "Supply and certification of jointly interfering photons",
@@ -27,8 +30,5 @@
   "projects/NOON-Threshold-Readout.json": "Passive threshold-detector NOON sign sensitivity and cycle-score comparison",
   "projects/One-Qubit-Spectrum-Sampling.json": "Streaming spectrum counts and total spin",
   "projects/Online-Quantum-Readout.json": "Online observable estimation",
-  "projects/Optical-Bell-Measurement-Error.json": "Minimum error for a passive optical Bell analyzer",
-  "projects/Pauli-Comparison-Correlation-Cost.json": "Distributed axis comparisons with correlated real sources",
-  "projects/Pauli-Error-Certification.json": "testing Hamiltonian errors",
-  "projects/Pauli-Learning-Memory-Thresholds.json": "Memory thresholds for Pauli-channel learning"
+  "projects/Optical-Bell-Measurement-Error.json": "Minimum error for a passive optical Bell analyzer"
 }

@@ -1,4 +1,9 @@
 {
+  "projects/Quantum-Gyroscope-Backaction.json": "Conserving directional readout with quartic reference backaction",
+  "projects/Quantum-Heat-Current-Reconstruction.json": "Steady currents inferred from sampled thermal channels",
+  "projects/Quantum-Hidden-Cycle-Filters.json": "Query complexity and coherent synthesis of hidden-cycle walk filters",
+  "projects/Quantum-Impurity-Feedback.json": "Can a scalar self-consistent impurity response retain conditional quantum computational advantage after all costs and classical shortcuts are counted?",
+  "projects/Quantum-Learning-Anisotropy.json": "Quantum classifier trainability",
   "projects/Quantum-Local-Correlation-Energy.json": "What full scalar-energy cost follows from constant-normalized procedural LCCSD access, and can a matched classical residual calculation already meet the target?",
   "projects/Quantum-Markov-Rank-Limits.json": "Quantum Markov-length instability with faithful marginals",
   "projects/Quantum-Markov-Stability.json": "Many-body conditional correlations",
@@ -25,10 +30,5 @@
   "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
   "projects/Quantum-Thermometry-Locality.json": "Temperature precision from a finite contact along an XX chain",
   "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
-  "projects/Quantum-Transport-Precision.json": "Precision and throughput in quantum transport",
-  "projects/Quantum-Unraveling-Cost.json": "Shared entanglement needed to simulate a diffusive recorded instrument despite free unread parity dephasing.",
-  "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
-  "projects/Reciprocal-Lossy-Quantum-Transfer.json": "State transfer through reciprocal chains with lossy intermediate sites",
-  "projects/Remote-Entanglement-Delay-Limits.json": "Receiver-universal stationary entanglement frontier under propagation delay",
-  "projects/Resonant-Dimer-Transport.json": "Bound-pair transport on fractional lattices"
+  "projects/Quantum-Transport-Precision.json": "Precision and throughput in quantum transport"
 }

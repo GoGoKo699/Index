@@ -1,0 +1,21 @@
+{
+  "topic": "Logical Y readout with weak terminal detectors",
+  "shared": "On an odd rotated surface-code patch the optimal nearest-neighbor Clifford depth for logical Y success 3/4 is Θ(1/η) as detector bias η vanishes and Lη diverges.",
+  "boundary": "The gates are ideal, no extra qubits are available and the only measurements are independent terminal reports. A fixed prefactor need not give vanishing error.",
+  "members": {
+    "projects/Quantum-Logical-Y-Readout.json": "Identifies four vulnerable corner reports and uses two coarsened wedges for the complementary parity checks.",
+    "projects/Toric-Logical-Readout.json": "Uses a logical perturbation and its light cone to lower-bound the depth needed to amplify detector bias."
+  },
+  "evidence": {
+    "projects/Quantum-Logical-Y-Readout.json": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/3d4bce789b6fd3399db7d05d3ddb7db6dcef2005/science/weak-logical-y.md#L1-L25",
+    "projects/Toric-Logical-Readout.json": "https://github.com/GoGoKo699/Toric-Logical-Readout/blob/887fe524b6c293ce0843782626bb49dff5f62deb/science/weak-logical-y.md#L1-L77"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/3d4bce789b6fd3399db7d05d3ddb7db6dcef2005/README.md": [
+      "projects/Toric-Logical-Readout.json"
+    ],
+    "https://github.com/GoGoKo699/Toric-Logical-Readout/blob/887fe524b6c293ce0843782626bb49dff5f62deb/README.md": [
+      "projects/Quantum-Logical-Y-Readout.json"
+    ]
+  }
+}

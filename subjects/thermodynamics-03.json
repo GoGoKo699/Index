@@ -1,4 +1,6 @@
 {
+  "projects/Thermal-Syndrome-Decoding.json": "Quantum syndrome recovery with a finite Gibbs bath",
+  "projects/Thermal-Teleportation-Limits.json": "When collective thermal entanglement yields fixed one-copy teleportation advantage under different helper access.",
   "projects/Thermalization-Deadline-Limits.json": "How does a common deterministic deadline change the time needed to thermalize an unknown qubit Hamiltonian across a continuous energy interval?",
   "projects/Universal-Quantum-Work.json": "Universal work extraction from unknown unbounded quantum sources",
   "projects/Unknown-Axis-Ergotropy.json": "Discharging uncalibrated thermal spins",

@@ -19,7 +19,8 @@
     "number of calls"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/3ca892fce304c011f7a3ff66ae286e36155f8489/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/tree/3ca892fce304c011f7a3ff66ae286e36155f8489",
+  "readme": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/0a49a857723f491479a3b470e6c86d7c6940bdfe/README.md",
   "aliases": [
     "channel simulation",
     "entropy variance",
@@ -27,16 +28,32 @@
   ],
   "scope": {
     "text": "The channel is known and fixed. One repeated unitary operates with a pure initial bath. Its clock and workspace count toward memory.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/3ca892fce304c011f7a3ff66ae286e36155f8489/README.md#L3-L32"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/0a49a857723f491479a3b470e6c86d7c6940bdfe/README.md#L3-L36"
   },
   "result": {
     "text": "At fixed error the logarithm of bath dimension has a leading entropy term and a Gaussian correction governed by a maximizing complementary output. Above that entropy rate, a Rényi optimization gives the decay exponent up to the log Kraus rank.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/3ca892fce304c011f7a3ff66ae286e36155f8489/README.md#L3-L32"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/0a49a857723f491479a3b470e6c86d7c6940bdfe/README.md#L3-L36"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Thermal-Dephasing-Resolution.json",
+      "text": "At A = H/2 and commutator tolerance 2^(−A), the adaptive error for ⌊(2H−A)/h₂(1/4)⌋ independent phase flips of probability 1/4 equals the largest one-sided CDF gap between S+(S−A)₊ and the history information I, up to o(1).",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/0a49a857723f491479a3b470e6c86d7c6940bdfe/science/biased-histories.md#L3-L23"
+    }
+  ],
+  "referenced_by": [
+    "projects/Thermal-Dephasing-Resolution.json"
+  ],
+  "sisters": "sisters/biased-thermal-histories.json",
+  "joint_result": {
+    "text": "Uses two incompatible bath bases to schedule lists of biased histories while returning each qubit immediately.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/0a49a857723f491479a3b470e6c86d7c6940bdfe/science/biased-histories.md#L1-L23"
   },
   "summary": {
     "question": "What bath size simulates repeated independent uses of a quantum channel against adaptive tests?",
     "answer": "At fixed error the logarithm of bath dimension has a leading entropy term and a Gaussian correction governed by a maximizing complementary output. Above that entropy rate, a Rényi optimization gives the decay exponent up to the log Kraus rank.",
     "limits": "The channel is known and fixed. One repeated unitary operates with a pure initial bath. Its clock and workspace count toward memory.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/3ca892fce304c011f7a3ff66ae286e36155f8489/README.md#L3-L32"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Bath-Reliability/blob/0a49a857723f491479a3b470e6c86d7c6940bdfe/README.md#L3-L36"
   }
 }

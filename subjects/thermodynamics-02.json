@@ -11,6 +11,7 @@
   "projects/Quantum-Gibbs-Testing.json": "Optimal two-source testing of local high-temperature Gibbs states",
   "projects/Quantum-Heat-Current-Reconstruction.json": "Steady currents inferred from sampled thermal channels",
   "projects/Quantum-Learning-Dissipation.json": "Causal state learning and work extraction",
+  "projects/Quantum-Memory-Reset-Polarization.json": "Reset banks without a known polarization axis",
   "projects/Quantum-Mpemba-Readout.json": "How the detector changes an ordering of thermal relaxation",
   "projects/Quantum-Precision-Heat-Tradeoff.json": "Heat cost of accurate transformations",
   "projects/Quantum-Predictive-Work-Hierarchy.json": "Predictive work with finite memory and causal reporting deadlines",
@@ -25,10 +26,9 @@
   "projects/Sparse-Fermion-Cooling.json": "Emptying a chain with fixed losses",
   "projects/Spin-Bath-Purity-Threshold.json": "Bath dimension for a rotation-invariant register reset",
   "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
+  "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing",
   "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
   "projects/Thermal-Marginal-Rank.json": "Global rank under thermal subsystem tests",
   "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions",
-  "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy",
-  "projects/Thermal-Syndrome-Decoding.json": "Quantum syndrome recovery with a finite Gibbs bath",
-  "projects/Thermal-Teleportation-Limits.json": "When collective thermal entanglement yields fixed one-copy teleportation advantage under different helper access."
+  "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy"
 }

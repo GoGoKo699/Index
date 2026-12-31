@@ -1,0 +1,21 @@
+{
+  "topic": "First-photon memory for exact dark-state heralding",
+  "shared": "For N ≥ 4k−2 and k ≥ 2, exactly 2k−2 quantum memory levels across the first photon delay suffice and are necessary for the full dark-state heralding yield 1/binom(N,k).",
+  "boundary": "Readout after the first delay is unrestricted. The result allows classical records but excludes an optical bypass, conditional emitter corrections and an approximation to full yield.",
+  "members": {
+    "projects/Dicke-Heralding-Limit.json": "Compresses the success effect to the symmetric distinct-emitter support and constructs two complementary first instruments.",
+    "projects/Spin-Wave-Dark-Codes.json": "Uses the double zeros of the dark-state polynomial to constrain compressed effects to affine diagonals."
+  },
+  "evidence": {
+    "projects/Dicke-Heralding-Limit.json": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/a52784bb40e6e58063575013b56509320a3f939c/science/first-photon-memory.md#L1-L61",
+    "projects/Spin-Wave-Dark-Codes.json": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/science/first-photon-memory.md#L1-L26"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/a52784bb40e6e58063575013b56509320a3f939c/README.md": [
+      "projects/Spin-Wave-Dark-Codes.json"
+    ],
+    "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/README.md": [
+      "projects/Dicke-Heralding-Limit.json"
+    ]
+  }
+}

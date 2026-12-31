@@ -1,0 +1,58 @@
+{
+  "id": "Toric-Logical-Readout",
+  "title": "Reading a toric logical bit with weak detectors",
+  "repository": "https://github.com/GoGoKo699/Toric-Logical-Readout",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "Logical readout with weak final detectors",
+  "methods": [
+    "coarse parity circuits"
+  ],
+  "platforms": [
+    "toric code"
+  ],
+  "resources": [
+    "nearest-neighbor depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Toric-Logical-Readout/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Toric-Logical-Readout/tree/4babc71ed519d2941ece79a5287756ad59e0967c",
+  "readme": "https://github.com/GoGoKo699/Toric-Logical-Readout/blob/887fe524b6c293ce0843782626bb49dff5f62deb/README.md",
+  "aliases": [
+    "coarse parity circuits"
+  ],
+  "scope": {
+    "text": "Assume d+1 ≤ L and detector contrast η positive and at most one half. The other sign is fixed. Gates are ideal, with no ancillas or intermediate measurements and independent assignment errors. The crossover constant is open.",
+    "evidence": "https://github.com/GoGoKo699/Toric-Logical-Readout/blob/887fe524b6c293ce0843782626bb49dff5f62deb/README.md#L3-L19"
+  },
+  "result": {
+    "text": "The crossover scale is η(d+1) for contrast η and depth d. Sufficiently far above it the optimal error is exponentially small with exponent of order η²L(d+1). Below a sufficiently small constant the bias is exponentially small.",
+    "evidence": "https://github.com/GoGoKo699/Toric-Logical-Readout/blob/887fe524b6c293ce0843782626bb49dff5f62deb/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Logical-Y-Readout.json",
+      "text": "On an odd rotated surface-code patch the optimal nearest-neighbor Clifford depth for logical Y success 3/4 is Θ(1/η) as detector bias η vanishes and Lη diverges.",
+      "evidence": "https://github.com/GoGoKo699/Toric-Logical-Readout/blob/887fe524b6c293ce0843782626bb49dff5f62deb/science/weak-logical-y.md#L3-L77"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Logical-Y-Readout.json"
+  ],
+  "sisters": "sisters/weak-planar-logical-y.json",
+  "joint_result": {
+    "text": "Uses a logical perturbation and its light cone to lower-bound the depth needed to amplify detector bias.",
+    "evidence": "https://github.com/GoGoKo699/Toric-Logical-Readout/blob/887fe524b6c293ce0843782626bb49dff5f62deb/science/weak-logical-y.md#L1-L77"
+  },
+  "summary": {
+    "question": "What depth rescues a toric logical sign from one noisy readout?",
+    "answer": "The crossover scale is η(d+1) for contrast η and depth d. Sufficiently far above it the optimal error is exponentially small with exponent of order η²L(d+1). Below a sufficiently small constant the bias is exponentially small.",
+    "limits": "Assume d+1 ≤ L and detector contrast η positive and at most one half. The other sign is fixed. Gates are ideal, with no ancillas or intermediate measurements and independent assignment errors. The crossover constant is open.",
+    "evidence": "https://github.com/GoGoKo699/Toric-Logical-Readout/blob/887fe524b6c293ce0843782626bb49dff5f62deb/README.md#L3-L19"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

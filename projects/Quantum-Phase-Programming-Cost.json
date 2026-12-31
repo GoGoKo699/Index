@@ -18,7 +18,7 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/tree/48f3ca320adbb823df5d8cb730acbc3f12b55252",
-  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/03e53a79cac32ddb3cb085494d0824e3636bf024/README.md",
+  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/6ab9ebe35260bb6c3fedcb5b8f0d4c44e8cd2aba/README.md",
   "aliases": [
     "absolute weight",
     "clock qubits",
@@ -30,38 +30,45 @@
   ],
   "scope": {
     "text": "N identical equatorial qubits encode one unknown phase. Exact statistics use signed weights over repeated adaptive experiments and include entangled inputs.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/03e53a79cac32ddb3cb085494d0824e3636bf024/README.md#L3-L14"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/6ab9ebe35260bb6c3fedcb5b8f0d4c44e8cd2aba/README.md#L3-L14"
   },
   "result": {
     "text": "A phase measurement and a common signed offset attain the coherent optimum. For M slots it equals the inverse overlap of square roots of a fair binomial law and its M-step shift. More than N slots are impossible.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/03e53a79cac32ddb3cb085494d0824e3636bf024/README.md#L3-L14"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/6ab9ebe35260bb6c3fedcb5b8f0d4c44e8cd2aba/README.md#L3-L14"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Lossy-Phase-Conversion.json",
       "text": "The highest harmonic tests signed simulation and the offset grid restores the lower modes. A Dicke weight tag resolves loss counts without giving the receiver erased strings.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/03e53a79cac32ddb3cb085494d0824e3636bf024/README.md#L24-L26"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/6ab9ebe35260bb6c3fedcb5b8f0d4c44e8cd2aba/README.md#L28-L30"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Rotor-Memory.json",
+      "text": "Exact simulation of r³ rotor visits at 1/(2r²) turns by signed combinations of classical-memory processors has ln Γ = Θ(r³). A late parity test exceeds the disjoint-loop estimate.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/6ab9ebe35260bb6c3fedcb5b8f0d4c44e8cd2aba/science/rotor-parity.md#L3-L21"
     }
   ],
   "referenced_by": [
-    "projects/Lossy-Phase-Conversion.json"
+    "projects/Lossy-Phase-Conversion.json",
+    "projects/Quantum-Rotor-Memory.json"
   ],
   "sisters": "sisters/signed-slots-after-loss.json",
   "joint_result": {
     "text": "The minimum weight tends to √e for ⌊√N⌋ slots. A single signed offset used across the entire experiment attains it.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/03e53a79cac32ddb3cb085494d0824e3636bf024/science/signed-loss.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/6ab9ebe35260bb6c3fedcb5b8f0d4c44e8cd2aba/science/signed-loss.md#L3-L5"
   },
   "summary": {
     "question": "Can measuring the clock before any data arrive minimize the cost of exact phase programming?",
     "answer": "A phase measurement and a common signed offset attain the coherent optimum. For M slots it equals the inverse overlap of square roots of a fair binomial law and its M-step shift. More than N slots are impossible.",
     "limits": "N identical equatorial qubits encode one unknown phase. Exact statistics use signed weights over repeated adaptive experiments and include entangled inputs.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/03e53a79cac32ddb3cb085494d0824e3636bf024/README.md#L3-L14"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/6ab9ebe35260bb6c3fedcb5b8f0d4c44e8cd2aba/README.md#L3-L14"
   },
   "map": [
     "map/composition-reuse.json"
   ],
   "comparisons": [
-    "comparisons/signed-slots-after-loss.json"
+    "comparisons/signed-slots-after-loss-models.json"
   ]
 }

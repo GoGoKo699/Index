@@ -1,0 +1,55 @@
+{
+  "id": "Fermi-Sea-Pair-Yield",
+  "title": "How many Bell pairs can a Fermi sea deliver?",
+  "repository": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield",
+  "subjects": [
+    "communication",
+    "dynamics"
+  ],
+  "focus": "Extraction of balanced fermion mode pairs",
+  "methods": [
+    "orbital selection"
+  ],
+  "resources": [
+    "joint pair fidelity"
+  ],
+  "release": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/tree/b62a548e236b9cb34706e7bec4c36ef500b61dc7",
+  "readme": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/blob/1c77fde58ed502039bce3b453876f1fbb70bd33c/README.md",
+  "aliases": [
+    "orbital selection"
+  ],
+  "scope": {
+    "text": "Half-filled infinite chain, L consecutive sites against the full complement, independent local Gaussian ancillas and discards. No selection or communication.",
+    "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/blob/1c77fde58ed502039bce3b453876f1fbb70bd33c/README.md#L3-L19"
+  },
+  "result": {
+    "text": "At fixed joint fidelity the deterministic Gaussian yield scales as (log L)^(2/3) despite logarithmic entropy. Choosing the most entangled orbitals is optimal.",
+    "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/blob/1c77fde58ed502039bce3b453876f1fbb70bd33c/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Fermi-Sea-Phase-Readout.json",
+      "text": "Two length-L windows of a half-filled nearest-neighbor fermion chain separated by R discarded sites yield Θ((ln(L/R))^(2/3)) balanced fermion pairs at joint squared fidelity 0.9 as L/R grows.",
+      "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/blob/1c77fde58ed502039bce3b453876f1fbb70bd33c/science/separated-windows.md#L3-L81"
+    }
+  ],
+  "referenced_by": [
+    "projects/Fermi-Sea-Phase-Readout.json"
+  ],
+  "sisters": "sisters/fermionic-magic-terminal-fidelity.json",
+  "joint_result": {
+    "text": "Converts the sum of deficits near the spectral edge to a joint fidelity bound for both parity rectangles.",
+    "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/blob/1c77fde58ed502039bce3b453876f1fbb70bd33c/science/separated-windows.md#L1-L81"
+  },
+  "summary": {
+    "question": "How many near-perfect mode pairs can a block of a Fermi sea deliver?",
+    "answer": "At fixed joint fidelity the deterministic Gaussian yield scales as (log L)^(2/3) despite logarithmic entropy. Choosing the most entangled orbitals is optimal.",
+    "limits": "Half-filled infinite chain, L consecutive sites against the full complement, independent local Gaussian ancillas and discards. No selection or communication.",
+    "evidence": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/blob/1c77fde58ed502039bce3b453876f1fbb70bd33c/README.md#L3-L19"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

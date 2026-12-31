@@ -3,31 +3,31 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Fixed-Alphabet-Quantum-Metrology",
+      "last": "Finite-Clock-Coherence-Testing",
       "file": "subjects/learning-01.json"
     },
     {
-      "first": "Fixed-Order-Quantum-Switch",
-      "last": "Pauli-Learning-Memory-Thresholds",
+      "first": "Fixed-Alphabet-Quantum-Metrology",
+      "last": "Optical-Bell-Measurement-Error",
       "file": "subjects/learning-02.json"
     },
     {
-      "first": "Photon-Counting-Moment-Threshold",
-      "last": "Quantum-Gibbs-Testing",
+      "first": "Pauli-Comparison-Correlation-Cost",
+      "last": "Quantum-Exclusion-Noise-Limits",
       "file": "subjects/learning-03.json"
     },
     {
-      "first": "Quantum-Gyroscope-Backaction",
-      "last": "Quantum-Phase-Noise-Readout",
+      "first": "Quantum-Exponential-Update-Cost",
+      "last": "Quantum-Mpemba-Readout",
       "file": "subjects/learning-04.json"
     },
     {
-      "first": "Quantum-Pilot-Wigner-Readout",
-      "last": "Sequential-Bell-Limits",
+      "first": "Quantum-Observer-Redundancy",
+      "last": "Qubit-Channel-Handedness",
       "file": "subjects/learning-05.json"
     },
     {
-      "first": "Single-Time-Ising-Calibration",
+      "first": "Qudit-Stabilizer-Learning-Cost",
       "last": "Werner-Parity-Readout",
       "file": "subjects/learning-06.json"
     }

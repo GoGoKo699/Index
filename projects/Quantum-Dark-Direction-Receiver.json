@@ -22,20 +22,37 @@
     "supplied specimens"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/de69bb7eb6f3c2da8e1e1bb8e9a15764b93c96b8/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/tree/de69bb7eb6f3c2da8e1e1bb8e9a15764b93c96b8",
+  "readme": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/bb777ee286df0d6ec99d975ea0a30b652a5a3740/README.md",
   "aliases": [
     "empty direction",
     "ray estimation"
   ],
   "scope": {
     "text": "For states uniform on the complement of an unknown ray in dimension d of at least three, separate measurements suffice through d − 1 specimens but optimal estimation at d specimens requires a joint measurement across all d.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/de69bb7eb6f3c2da8e1e1bb8e9a15764b93c96b8/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/bb777ee286df0d6ec99d975ea0a30b652a5a3740/README.md#L3-L5"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Photon-Feedback-Focusing.json",
+      "text": "For complementary states with 2 ≤ m ≤ d labels per copy, the optimal copy costs are Θ(d⁴/m) for one batch and Θ(d^(7/2)/√m) for two. At ⌈√d⌉ labels the exponent drops from 7/2 to 13/4.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/bb777ee286df0d6ec99d975ea0a30b652a5a3740/science/pooled-feedback.md#L3-L88"
+    }
+  ],
+  "referenced_by": [
+    "projects/Photon-Feedback-Focusing.json"
+  ],
+  "sisters": "sisters/dark-direction-feedback.json",
+  "joint_result": {
+    "text": "Finds the lowest eigenvector of a pooled random-frame estimate from a limited number of labels.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/bb777ee286df0d6ec99d975ea0a30b652a5a3740/science/pooled-feedback.md#L1-L88"
   },
   "summary": {
     "question": "When do collective measurements become necessary to locate an empty direction in a quantum state?",
     "answer": "In dimension d, separate measurements are optimal through d minus one specimens. At d specimens the optimum requires measuring all d together.",
     "limits": "The dimension is at least three and independent specimens uniformly occupy the complement of an unknown ray.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/de69bb7eb6f3c2da8e1e1bb8e9a15764b93c96b8/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/bb777ee286df0d6ec99d975ea0a30b652a5a3740/README.md#L3-L5"
   },
   "map": [
     "map/fixed-readouts.json"

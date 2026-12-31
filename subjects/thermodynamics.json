@@ -8,11 +8,11 @@
     },
     {
       "first": "Quantum-Clock-Thermal-Reset",
-      "last": "Thermal-Teleportation-Limits",
+      "last": "Thermal-Reservoir-Rate-Flatness",
       "file": "subjects/thermodynamics-02.json"
     },
     {
-      "first": "Thermalization-Deadline-Limits",
+      "first": "Thermal-Syndrome-Decoding",
       "last": "Weak-Drive-Work-Readout",
       "file": "subjects/thermodynamics-03.json"
     }

@@ -3,28 +3,33 @@
   "pages": [
     {
       "first": "Algebraic-Loop-Certificates",
-      "last": "Forward-Only-Trace-Estimation",
+      "last": "Forward-Only-Oracle-Phase-Cleaning",
       "file": "subjects/algorithms-01.json"
     },
     {
-      "first": "Gaussian-Loop-Sampling",
-      "last": "Quantum-Bargmann-Memory",
+      "first": "Forward-Only-Quantum-Discrimination",
+      "last": "Quantum-Adaptivity-Frontier",
       "file": "subjects/algorithms-02.json"
     },
     {
-      "first": "Quantum-Bath-Reliability",
-      "last": "Quantum-Hamming-Weight-Query-Depth",
+      "first": "Quantum-Backpropagation-Frames",
+      "last": "Quantum-Group-Escape",
       "file": "subjects/algorithms-03.json"
     },
     {
-      "first": "Quantum-Heavy-Tail-Debiasing",
-      "last": "Quantum-Sample-Index-Erasure",
+      "first": "Quantum-Hadamard-Powers",
+      "last": "Quantum-Reference-Coupon-Collection",
       "file": "subjects/algorithms-04.json"
     },
     {
-      "first": "Quantum-Search-Memory-Laws",
-      "last": "Weak-Ising-Gate-Cost",
+      "first": "Quantum-Refocusing-Pulse-Cost",
+      "last": "Thermal-Dephasing-Resolution",
       "file": "subjects/algorithms-05.json"
+    },
+    {
+      "first": "Thermal-Graph-State-Scheduling",
+      "last": "Weak-Ising-Gate-Cost",
+      "file": "subjects/algorithms-06.json"
     }
   ]
 }

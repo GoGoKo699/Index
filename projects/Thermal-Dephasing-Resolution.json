@@ -1,0 +1,59 @@
+{
+  "id": "Thermal-Dephasing-Resolution",
+  "title": "How accurately must a thermal bath conserve energy?",
+  "repository": "https://github.com/GoGoKo699/Thermal-Dephasing-Resolution",
+  "subjects": [
+    "thermodynamics",
+    "algorithms",
+    "storage"
+  ],
+  "focus": "Energy resolution of thermal dephasing",
+  "methods": [
+    "near-resonant block allocation"
+  ],
+  "platforms": [
+    "spin baths"
+  ],
+  "resources": [
+    "dephasing calls"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Dephasing-Resolution/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Thermal-Dephasing-Resolution/tree/fce2d2268bf200667d675e7f4715e5fffdbeba56",
+  "readme": "https://github.com/GoGoKo699/Thermal-Dephasing-Resolution/blob/44a94ab90623ddd1f9ac1fe7a032fa5c64af745c/README.md",
+  "aliases": [
+    "near-resonant block allocation"
+  ],
+  "scope": {
+    "text": "Almost every sequence of independent uniform gaps between 1 and 2, finite positive inverse temperature, sequential qubits and an independent ideal dephasing target.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Dephasing-Resolution/blob/44a94ab90623ddd1f9ac1fe7a032fa5c64af745c/README.md#L3-L19"
+  },
+  "result": {
+    "text": "At mismatch 2^(−am)/m³ on m spins the limiting calls per spin are h + max(h−a,0), with h the entropy per spin. Exact conservation gives h.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Dephasing-Resolution/blob/44a94ab90623ddd1f9ac1fe7a032fa5c64af745c/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Bath-Reliability.json",
+      "text": "At A = H/2 and commutator tolerance 2^(−A), the adaptive error for ⌊(2H−A)/h₂(1/4)⌋ independent phase flips of probability 1/4 equals the largest one-sided CDF gap between S+(S−A)₊ and the history information I, up to o(1).",
+      "evidence": "https://github.com/GoGoKo699/Thermal-Dephasing-Resolution/blob/44a94ab90623ddd1f9ac1fe7a032fa5c64af745c/science/biased-histories.md#L3-L71"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Bath-Reliability.json"
+  ],
+  "sisters": "sisters/biased-thermal-histories.json",
+  "joint_result": {
+    "text": "Counts ordered near-energy pairs using the realized Gibbs spectrum and derives the information bound with Bell probes.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Dephasing-Resolution/blob/44a94ab90623ddd1f9ac1fe7a032fa5c64af745c/science/biased-histories.md#L1-L71"
+  },
+  "summary": {
+    "question": "What dephasing rate survives a shrinking per-gate energy tolerance?",
+    "answer": "At mismatch 2^(−am)/m³ on m spins the limiting calls per spin are h + max(h−a,0), with h the entropy per spin. Exact conservation gives h.",
+    "limits": "Almost every sequence of independent uniform gaps between 1 and 2, finite positive inverse temperature, sequential qubits and an independent ideal dephasing target.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Dephasing-Resolution/blob/44a94ab90623ddd1f9ac1fe7a032fa5c64af745c/README.md#L3-L19"
+  },
+  "map": [
+    "map/composition-reuse.json"
+  ]
+}
