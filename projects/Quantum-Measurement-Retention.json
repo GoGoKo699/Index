@@ -16,8 +16,7 @@
   "resources": [
     "coherent memory levels"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/tree/231373d9f1e265a93c9a7f48b137f2061244fe1f",
+  "release": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/a7f4be49111cf1f7e42b9588317a2ba7628aeb57/README.md",
   "aliases": [
     "ordered spin filter",
