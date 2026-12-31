@@ -2,10 +2,12 @@
   "question": "Can I determine absolute temperature without calibrating every coupling?",
   "aliases": [
     "quantum thermometry",
+    "temperature estimation",
     "temperature identifiability",
     "thermal probes",
     "timing control",
-    "uncalibrated thermometer"
+    "uncalibrated thermometer",
+    "unknown coupling strength"
   ],
   "distinction": "First identify which unknown parameters give identical data. An energy reference or a change of timing can break an ambiguity. Precision bounds with calibrated controls address a different question.",
   "cases": [

@@ -20,8 +20,11 @@
   "release": "https://github.com/GoGoKo699/Hopf-ansatz/releases/tag/v2.0.0",
   "readme": "https://github.com/GoGoKo699/Hopf-ansatz/blob/e118a7cd7b4e7f84d3aa569259e261dfff2ecc14/README.md",
   "aliases": [
+    "amplitude-to-angle inverse",
+    "diagonal pullback metric",
     "Hopf tree",
-    "tangent frame"
+    "tangent frame",
+    "universal state-preparation circuit"
   ],
   "references": [
     {
@@ -39,6 +42,11 @@
   "joint_result": {
     "text": "Constructs real and complex charts with an amplitude-to-angle inverse, diagonal metric and preparable normalized tangents.",
     "evidence": "https://github.com/GoGoKo699/Hopf-ansatz/blob/e118a7cd7b4e7f84d3aa569259e261dfff2ecc14/README.md#L3-L13"
+  },
+  "publication": {
+    "title": "A Compass on the Quantum State Sphere: The Hopf Ansatz for Arbitrary Pure-State Optimization",
+    "arxiv": "2607.14231",
+    "evidence": "https://github.com/GoGoKo699/Hopf-ansatz/blob/e118a7cd7b4e7f84d3aa569259e261dfff2ecc14/README.md#L3-L11"
   },
   "summary": {
     "question": "Can one circuit family prepare arbitrary pure states and their optimization directions?",

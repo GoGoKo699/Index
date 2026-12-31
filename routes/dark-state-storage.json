@@ -1,10 +1,13 @@
 {
   "question": "Does a dark state guarantee a reliable quantum memory?",
   "aliases": [
+    "atom-only readout",
     "collective emission",
     "decoherence free subspace",
+    "independent amplitude damping",
     "local damping",
     "subradiance",
+    "subradiant quantum memory",
     "waveguide delay"
   ],
   "distinction": "The dimension of a subspace protected against collective emission measures only one part of storage. Check independent losses and whether the receiver can retrieve excitations in the field.",

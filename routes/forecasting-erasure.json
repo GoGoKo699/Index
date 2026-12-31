@@ -1,6 +1,8 @@
 {
   "question": "How many bits of advance warning about losses can improve a quantum memory?",
   "aliases": [
+    "advance loss information",
+    "adversarial erasures",
     "erasure channel",
     "erasure preview",
     "forecast rate",

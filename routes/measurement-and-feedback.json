@@ -1,10 +1,12 @@
 {
   "question": "Can measurement and feedback outperform coherent control?",
   "aliases": [
+    "causal syndrome feedback",
     "coherent feedback",
     "feedback delay",
     "measurement based feedback",
     "open loop control",
+    "open-loop pulse schedules",
     "syndrome feedback"
   ],
   "distinction": "Check which records and actions each controller can use. A gain over a predetermined pulse schedule leaves the comparison with general coherent control undecided.",

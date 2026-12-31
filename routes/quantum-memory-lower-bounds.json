@@ -4,7 +4,9 @@
     "classical side information",
     "coherent storage",
     "lower bound on quantum memory",
-    "streaming quantum algorithms"
+    "quantum streaming space",
+    "streaming quantum algorithms",
+    "total spin sampling"
   ],
   "distinction": "Specify the observable or output and the allowed error. A lower bound on retained levels converts to qubits by taking a base-two logarithm.",
   "cases": [

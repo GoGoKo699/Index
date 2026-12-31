@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "open_questions": {
     "algorithms": "questions/algorithms.json",
     "communication": "questions/communication.json",
@@ -17,43 +17,53 @@
   "subjects": {
     "algorithms": {
       "name": "Algorithms, complexity and simulation",
-      "file": "subjects/algorithms.json"
+      "file": "subjects/algorithms.json",
+      "guide": "subjects/algorithms.md"
     },
     "communication": {
       "name": "Communication and entanglement",
-      "file": "subjects/communication.json"
+      "file": "subjects/communication.json",
+      "guide": "subjects/communication.md"
     },
     "control": {
       "name": "Control, circuits and architecture",
-      "file": "subjects/control.json"
+      "file": "subjects/control.json",
+      "guide": "subjects/control.md"
     },
     "cryptography": {
       "name": "Cryptography and security",
-      "file": "subjects/cryptography.json"
+      "file": "subjects/cryptography.json",
+      "guide": "subjects/cryptography.md"
     },
     "dynamics": {
       "name": "Dynamics and many-body physics",
-      "file": "subjects/dynamics.json"
+      "file": "subjects/dynamics.json",
+      "guide": "subjects/dynamics.md"
     },
     "learning": {
       "name": "Learning, inference and certification",
-      "file": "subjects/learning.json"
+      "file": "subjects/learning.json",
+      "guide": "subjects/learning.md"
     },
     "mathematics": {
       "name": "Mathematics and mathematical physics",
-      "file": "subjects/mathematics.json"
+      "file": "subjects/mathematics.json",
+      "guide": "subjects/mathematics.md"
     },
     "sensing": {
       "name": "Sensing, metrology and imaging",
-      "file": "subjects/sensing.json"
+      "file": "subjects/sensing.json",
+      "guide": "subjects/sensing.md"
     },
     "storage": {
       "name": "Storage, error correction and fault tolerance",
-      "file": "subjects/storage.json"
+      "file": "subjects/storage.json",
+      "guide": "subjects/storage.md"
     },
     "thermodynamics": {
       "name": "Thermodynamics and energetic resources",
-      "file": "subjects/thermodynamics.json"
+      "file": "subjects/thermodynamics.json",
+      "guide": "subjects/thermodynamics.md"
     }
   },
   "themes": {
@@ -140,5 +150,9 @@
     "methods/photon-count-reduction.json": "Can I replace an optimization over quantum codes by an optimization over photon-number distributions?",
     "methods/residual-flag-instrument.json": "Can a receiver improve recovery by keeping both a classical record and a quantum flag until a syndrome arrives?",
     "methods/stationary-jump-balance.json": "Can a small steady-state error speed up local dissipative GHZ preparation?"
+  },
+  "reading": {
+    "questions": "guide.md",
+    "answer_paths": "answers/index.json"
   }
 }

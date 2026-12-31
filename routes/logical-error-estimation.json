@@ -2,6 +2,8 @@
   "question": "If the syndrome detectors are calibrated, is it easy to estimate the logical error rate?",
   "aliases": [
     "logical failure probability",
+    "logical majority failure",
+    "parity detector errors",
     "readout calibration",
     "Shor code",
     "shot complexity",
