@@ -2,8 +2,10 @@
   "question": "How many photons must interfere to resolve two moving light sources?",
   "aliases": [
     "Brownian motion",
+    "Brownian source motion",
     "collective optical measurement",
     "moving point sources",
+    "optical resolution limit",
     "photon pairs",
     "superresolution"
   ],

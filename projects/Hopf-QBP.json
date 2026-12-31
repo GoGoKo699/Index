@@ -21,6 +21,9 @@
   "release": "https://github.com/GoGoKo699/Hopf-QBP/releases/tag/v2.0.0",
   "readme": "https://github.com/GoGoKo699/Hopf-QBP/blob/bcc7333c94cd6bd5f1c4abeb559594b7777b6b0b/README.md",
   "aliases": [
+    "addressed frame",
+    "complex phase derivatives",
+    "coordinate tangents",
     "Hopf tree",
     "tangent frame"
   ],
@@ -41,6 +44,11 @@
   "joint_result": {
     "text": "Inverts the addressed tangent frame to reuse each global magnitude outcome across coordinates, with a separate leaf record for phase derivatives.",
     "evidence": "https://github.com/GoGoKo699/Hopf-QBP/blob/bcc7333c94cd6bd5f1c4abeb559594b7777b6b0b/README.md#L3-L7"
+  },
+  "publication": {
+    "title": "Compass in the Mirror: Quantum Backpropagation with the Hopf Ansatz",
+    "arxiv": "2610.14177",
+    "evidence": "https://github.com/GoGoKo699/Hopf-QBP/blob/bcc7333c94cd6bd5f1c4abeb559594b7777b6b0b/README.md#L3-L5"
   },
   "summary": {
     "question": "Can one quantum measurement record inform an entire variational gradient?",

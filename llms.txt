@@ -13,12 +13,19 @@ Start with index.json. Paths are relative to this directory. Read only the recor
 
 Scope, joint results and open questions are selective. Missing entries mean no conclusion. Follow evidence links to the public source, reopen the proof at that revision and check subsequent versions and independent literature. Check each premise before reusing a method. Credit the original result once. Cite the scientific owners.
 
+## Reading by question
+
+For short reading paths use guide.md or the guide in each subject. Follow answers/index.json from a project path to its answer and limits. A subject entry can refer to an answer in another subject. A project has one answer location. Read citations in their stated direction. Follow source pointers directly.
+
+Where a card lists a publication, check its title, arXiv version and any DOI against the cited revision. The paper and the implementation can have different versions. Search by identifier or scientific aliases. Give credit to the original work and state what you actually used.
+
 ## Local lookup
 
 Use Python 3.9 or newer. No installation or network access is required.
 
 - python3 lookup.py --ask "Does a Hamiltonian gap determine GHZ mixing time?"
 - python3 lookup.py --ask "What does returning a phase reference cost?" --limit 3
+- python3 lookup.py --explain "arXiv:2607.14231"
 - python3 lookup.py --project Diffusive-Quantum-Storage
 - python3 lookup.py --explain "cat state" "mixing"
 - python3 lookup.py --subject sensing "time bin"

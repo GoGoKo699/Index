@@ -28,10 +28,22 @@ def fragments(record):
             yield from fragments(value)
 
 
+def publication_terms(card):
+    pub = card.get('publication')
+    if not pub:
+        return []
+    identifier = pub['arxiv']
+    base = identifier.split('v')[0]
+    terms = [pub['title'], identifier, base, 'arXiv ' + identifier, 'arXiv ' + base]
+    if 'doi' in pub:
+        terms.extend([pub['doi'], 'doi ' + pub['doi']])
+    return terms
+
+
 def project_text(card):
     # Do not count paths to related works as direct evidence.
     relations = [edge['text'] for edge in card.get('references', []) if 'text' in edge]
-    return list(fragments(relations + [card.get(k, []) for k in (
+    return list(fragments(publication_terms(card) + relations + [card.get(k, []) for k in (
         'id', 'title', 'subjects', 'focus', 'methods', 'resources', 'platforms',
         'aliases', 'summary', 'scope', 'result', 'joint_result', 'open_question')]))
 
@@ -88,6 +100,8 @@ def search(phrases, subject=None, *, explain=False, open_only=False):
                            if k in card and hits(list(fragments(card[k]['text'])))]
                 support += [e for e in card.get('references', [])
                             if 'text' in e and hits(list(fragments(e['text'])))]
+                if hits(list(fragments(publication_terms(card)))):
+                    support.append(card['publication'])
                 if 'summary' in card and (not support or hits(list(fragments(card['summary'])))):
                     support.append(card['summary'])
                 if not support:
@@ -156,6 +170,10 @@ def ask(text, subject=None, limit=6):
             continue
         name = path.relative_to(ROOT).as_posix()
         cards.add(name)
+        if 'publication' in card:
+            pub = card['publication']
+            add(name, pub['title'], publication_terms(card), {'publication': pub},
+                pub['evidence'], name)
         s = card.get('summary')
         if s:
             # Score each passage on its own. An open question or method reuse

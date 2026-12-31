@@ -19,11 +19,19 @@
   "release": "https://github.com/GoGoKo699/Quantum-Training-Robustness/releases/tag/v2.0.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Training-Robustness/blob/b5015e347fb916e38445939133d1801ff703d999/README.md",
   "aliases": [
-    "gate certification"
+    "gate certification",
+    "operator variance gap",
+    "pure-state probes",
+    "weak dissipative error"
   ],
   "scope": {
     "text": "A common right-eigenoperator criterion separates linear and square-root robustness for probe menus that identify a quantum gate.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Training-Robustness/blob/b5015e347fb916e38445939133d1801ff703d999/README.md#L13-L17"
+  },
+  "publication": {
+    "title": "Probe Geometry and the Cost of Quantum Gate Certification",
+    "arxiv": "2611.40682v1",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Training-Robustness/blob/b5015e347fb916e38445939133d1801ff703d999/README.md#L1-L13"
   },
   "summary": {
     "question": "Does exact gate identification by pure probes ensure linear sensitivity to weak noise?",

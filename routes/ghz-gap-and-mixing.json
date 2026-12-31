@@ -5,7 +5,9 @@
     "dissipative state preparation",
     "domain wall",
     "GHZ stabilization",
-    "inverse gap"
+    "Greenberger–Horne–Zeilinger state",
+    "inverse gap",
+    "local dissipative mixing time"
   ],
   "distinction": "For the prescribed near-GHZ wall, distinguish the absolute gap from the gap divided by spectral width. Then check whether the Hamiltonian and the range of allowed jumps are fixed.",
   "cases": [

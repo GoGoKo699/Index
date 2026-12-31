@@ -5,7 +5,9 @@
     "clean ancillas",
     "dirty ancillas",
     "exact ancilla return",
-    "T depth"
+    "T depth",
+    "uninitialized ancillas",
+    "workspace initialization"
   ],
   "distinction": "Check whether the helper must return exactly for every input or whether its joint error is charged. State preparation, unitary compilation and excitation-conserving gates impose different constraints.",
   "cases": [
