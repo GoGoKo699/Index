@@ -16,8 +16,7 @@
   "resources": [
     "simultaneous probes"
   ],
-  "release": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution/tree/5c5d7581f0d6580f358a0f5271e3dccf0f808812",
+  "release": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution/blob/1bf59aab50bbb24548bf3cf47af88abf36ef7269/README.md",
   "aliases": [
     "protected spatial differences"

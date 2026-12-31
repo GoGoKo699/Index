@@ -6,7 +6,7 @@
       "project": "projects/Quantum-Kraus-Rank-Testing.json",
       "setting": "Decide between depolarization and Kraus rank at most d with blocks of up to ⌊√d⌋ calls in dimension d.",
       "finding": "O(d^(11/8)) calls suffice at worst-case error one third.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/README.md#L21-L25"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/686ef4ed668940ebd8492e0584f8a216355319d0/README.md#L21-L25"
     },
     {
       "project": "projects/Coherent-Block-Process-Tomography.json",
@@ -18,7 +18,7 @@
       "project": "projects/Quantum-Echo-Memory-Cost.json",
       "setting": "Distinguish two fixed balanced root spectra with exactly two calls to one hidden unitary. Charge the dimension kept coherently between them.",
       "finding": "For d a power of two at least four, the required dimension at success two thirds lies between d/2 − 5 and d/2.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L76-L84"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/e1928745bfa96b57c401de266df58d28c2960d99/README.md#L76-L84"
     },
     {
       "project": "projects/Quantum-Recurrence-Query-Depth.json",

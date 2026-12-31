@@ -31,7 +31,7 @@
     {
       "project": "projects/Quantum-Transient-Detection.json",
       "why": "For a specific pair of full-rank states, a verifier with any fixed quantum dimension loses exponentially in acceptance at the rare false alarm threshold.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md#L21-L25"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/20be9a01f364c6c94a032eb5a7f5192b54016cf1/README.md#L21-L25"
     }
   ]
 }

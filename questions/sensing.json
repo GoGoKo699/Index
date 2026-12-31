@@ -77,7 +77,7 @@
   },
   "projects/Ramsey-Pattern-Readout.json": {
     "text": "Are the two-exposure upper bounds attainable for sites partitioned into groups of bounded size?",
-    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/fc22920c25ebf123879ab2f0eaf9d8462b250d26/README.md#L10-L10"
+    "evidence": "https://github.com/GoGoKo699/Ramsey-Pattern-Readout/blob/c6f7c495cc5d7e18bb7d96dc3fa730ae3d735b9b/README.md#L10-L10"
   },
   "projects/Shuffled-Dimer-Thermometry.json": {
     "text": "What is the sharp constant in the logarithmic preparation threshold for the one-bit thermometer with access to k intact pairs?",

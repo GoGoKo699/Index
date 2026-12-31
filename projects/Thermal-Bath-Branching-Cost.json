@@ -21,25 +21,27 @@
   ],
   "release": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/releases/tag/v1.2.0",
   "release_source": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/tree/68418716642974fe974f1f8540361355a223f179",
-  "readme": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/637c82833eb7b5dcb9f498fd018649a62cdb8a37/README.md",
+  "readme": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/bcd825512a7061ecfd6c56485430d0f0b2376aff/README.md",
   "aliases": [
     "angular momentum",
+    "bath allocation",
     "critical window",
+    "resonant spin species",
     "temperature offset"
   ],
   "scope": {
-    "text": "The critical weights sum to one. The bath spectrum can be designed for one energy-conserving interaction with the multilevel system.",
-    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/637c82833eb7b5dcb9f498fd018649a62cdb8a37/README.md#L3-L27"
+    "text": "In the baseline design the critical weights sum to one. The bath spectrum can be chosen for one energy-conserving interaction with the multilevel system.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/bcd825512a7061ecfd6c56485430d0f0b2376aff/README.md#L3-L27"
   },
   "result": {
-    "text": "When the Boltzmann excitation weights sum to 1−λε+o(ε), the limit of ε ln D is the critical entropy in nats times ln(1+λ)/λ, interpreted continuously at zero.",
-    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/637c82833eb7b5dcb9f498fd018649a62cdb8a37/science/critical-window.md#L3-L18"
+    "text": "At criticality with rationally independent gaps, the optimal proportions of resonant bath spins are proportional to bᵢ/√vᵢ, where bᵢ is each excitation weight and vᵢ its matching spin variance. Half-diamond error decays as the inverse square root of the spin count.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/bcd825512a7061ecfd6c56485430d0f0b2376aff/science/resonant-species.md#L5-L9"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Noncommuting-Charge-Cooling.json",
-      "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/637c82833eb7b5dcb9f498fd018649a62cdb8a37/README.md#L50-L50"
+      "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/bcd825512a7061ecfd6c56485430d0f0b2376aff/README.md#L50-L50"
     }
   ],
   "referenced_by": [
@@ -48,13 +50,13 @@
   "sisters": "sisters/critical-spin-one-branching.json",
   "joint_result": {
     "text": "Compares optimized thermal log dimension of order 1/ε with the order 1/ε² required by independent spins.",
-    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/637c82833eb7b5dcb9f498fd018649a62cdb8a37/README.md#L50-L59"
+    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/bcd825512a7061ecfd6c56485430d0f0b2376aff/README.md#L50-L59"
   },
   "summary": {
     "question": "How does a small temperature offset change the bath dimension needed to cool a multilevel system?",
     "answer": "At criticality the leading natural log dimension equals the excitation-weight entropy divided by error. If the missing total excitation weight approaches λ times the error, the coefficient is multiplied by ln(1+λ)/λ, with value one at zero.",
     "limits": "The gaps are fixed, the bath spectrum may be designed and one energy-conserving interaction approximates the channel in half-diamond distance.",
-    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/637c82833eb7b5dcb9f498fd018649a62cdb8a37/README.md#L3-L73"
+    "evidence": "https://github.com/GoGoKo699/Thermal-Bath-Branching-Cost/blob/bcd825512a7061ecfd6c56485430d0f0b2376aff/README.md#L3-L73"
   },
   "map": [
     "map/physical-realization.json"

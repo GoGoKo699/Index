@@ -25,19 +25,26 @@
     "photon-tail-promise"
   ],
   "release": "https://github.com/GoGoKo699/Photon-Loss-Certification/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Photon-Loss-Certification/blob/37e26c5b3702ca73c660e5d501d7baf77a66c4de/README.md",
+  "release_source": "https://github.com/GoGoKo699/Photon-Loss-Certification/tree/37e26c5b3702ca73c660e5d501d7baf77a66c4de",
+  "readme": "https://github.com/GoGoKo699/Photon-Loss-Certification/blob/83e0ce8c387ae35904d882a1b4ad26df6ab8a6a6/README.md",
   "aliases": [
     "displaced parity",
+    "loss calibration",
+    "pilot photon budget",
     "Wigner negativity"
   ],
   "scope": {
-    "text": "With only received copies of an energy-limited optical mode, uncertain transmission can make Wigner-positive and Wigner-negative sources produce identical states.",
-    "evidence": "https://github.com/GoGoKo699/Photon-Loss-Certification/blob/37e26c5b3702ca73c660e5d501d7baf77a66c4de/README.md#L3-L5"
+    "text": "Without calibration pilots, received copies of one energy-limited optical mode can be identical for Wigner-positive and Wigner-negative sources under uncertain transmission.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Loss-Certification/blob/83e0ce8c387ae35904d882a1b4ad26df6ab8a6a6/README.md#L3-L5"
+  },
+  "result": {
+    "text": "For negativity depth δ and fixed source energy cap E, write w=δ² log(1/δ)/(2E). With transmission bounded away from zero and loss bounded by u exceeding w by a fixed factor, the optimal calibration cost is of order u/w² photons even for adaptive pilots.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Loss-Certification/blob/83e0ce8c387ae35904d882a1b4ad26df6ab8a6a6/science/pilot-energy.md#L5-L13"
   },
   "summary": {
     "question": "Can uncertain optical loss hide a negative Wigner function?",
     "answer": "A Wigner-positive source and a Wigner-negative source can yield exactly the same received state, so even collective measurements cannot always distinguish them.",
     "limits": "Only received copies of one optical mode are available under a mean photon budget and uncertain transmission.",
-    "evidence": "https://github.com/GoGoKo699/Photon-Loss-Certification/blob/37e26c5b3702ca73c660e5d501d7baf77a66c4de/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Photon-Loss-Certification/blob/83e0ce8c387ae35904d882a1b4ad26df6ab8a6a6/README.md#L3-L5"
   }
 }

@@ -24,7 +24,7 @@
       "project": "projects/Quantum-Transient-Detection.json",
       "setting": "A trigger supplies m background copies of ρ = diag(0.8,0.2) or m signal copies of σ = (I+0.4X)/2. False alarms may occur with probability at most exp(−mD(σ‖ρ)−m^(1/3)).",
       "finding": "Signal acceptance decays exponentially for every fixed quantum memory dimension. A retained qubit already loses information over four arrivals.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md#L21-L25"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/20be9a01f364c6c94a032eb5a7f5192b54016cf1/README.md#L21-L25"
     }
   ],
   "boundary": "The ten-level result is a construction for the return task. Simulating a total-spin distribution gives no fidelity guarantee for returned copies. The burst result concerns one pair of states and a vanishing false alarm budget."

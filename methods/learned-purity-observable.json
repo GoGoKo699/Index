@@ -13,7 +13,7 @@
     {
       "project": "projects/Quantum-Kraus-Rank-Testing.json",
       "use": "Controls both the classical variation of the learned direction and the variance measured on independent outputs.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/science/adaptive-purity.md#L28-L46"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/686ef4ed668940ebd8492e0584f8a216355319d0/science/adaptive-purity.md#L28-L46"
     },
     {
       "project": "projects/Coherent-Block-Process-Tomography.json",

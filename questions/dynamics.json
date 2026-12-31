@@ -9,7 +9,7 @@
   },
   "projects/Classical-Cost-of-Quantum-Clicks.json": {
     "text": "At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?",
-    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/35118d5069fb2a503d9ca0c5d7ea0be58a92fde3/README.md#L21-L34"
+    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/3b7511248faa91bf698253f73f653732a1081044/README.md#L21-L34"
   },
   "projects/Collective-Input-Blind-Extraction.json": {
     "text": "What is the exact regularized success base for the ternary example of collective input-blind extraction?",

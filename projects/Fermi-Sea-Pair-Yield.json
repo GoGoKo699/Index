@@ -13,8 +13,7 @@
   "resources": [
     "joint pair fidelity"
   ],
-  "release": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/tree/b62a548e236b9cb34706e7bec4c36ef500b61dc7",
+  "release": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Fermi-Sea-Pair-Yield/blob/1c77fde58ed502039bce3b453876f1fbb70bd33c/README.md",
   "aliases": [
     "orbital selection"

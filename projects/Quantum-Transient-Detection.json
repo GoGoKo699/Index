@@ -17,30 +17,33 @@
     "quantum memory"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Transient-Detection/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Transient-Detection/tree/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9",
+  "readme": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/20be9a01f364c6c94a032eb5a7f5192b54016cf1/README.md",
   "aliases": [
     "false alarm",
     "fixed quantum register",
+    "multiple transient signals",
     "quantum burst verification",
     "quantum change point",
     "qubit burst detection",
     "sandwiched Rényi divergence",
+    "separated bursts",
     "transient signal"
   ],
   "scope": {
-    "text": "The background state and length m of a single possible burst are known. The detector makes one binary decision.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md#L3-L7"
+    "text": "The background and single-burst length m are known. The receiver decides whether the signal occurred, without locating it.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/20be9a01f364c6c94a032eb5a7f5192b54016cf1/README.md#L3-L7"
   },
   "result": {
-    "text": "A classical trigger and logarithmic quantum memory attain the collective Gaussian error curve, even for an unknown burst state. Immediate measurement of every qubit loses at leading order for distinct full-rank noncommuting states.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md#L3-L7"
+    "text": "For fixed b bursts of length m with a common signal state and at least 3m background sites between them, the limiting optimal error sum is the single-burst Gaussian error raised to power b. One pass with O(log m) coherent qubits suffices for a binary verdict.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/20be9a01f364c6c94a032eb5a7f5192b54016cf1/science/several-bursts.md#L5-L9"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Schur-Sampling-Memory.json",
       "text": "The rare-event test fixes the divergence per arrival needed to accept a burst with appreciable probability. The symmetric subspace reveals what an instrument with a small quantum output loses, even when its classical labels are unrestricted.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md#L23-L25"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/20be9a01f364c6c94a032eb5a7f5192b54016cf1/README.md#L23-L25"
     }
   ],
   "referenced_by": [
@@ -49,13 +52,13 @@
   "sisters": "sisters/causal-spectrum-memory.json",
   "joint_result": {
     "text": "With every fixed quantum register the probability of accepting the signal decays exponentially under the stated false alarm constraint, even with unlimited classical records.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/science/fixed-memory-bursts.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/20be9a01f364c6c94a032eb5a7f5192b54016cf1/science/fixed-memory-bursts.md#L3-L7"
   },
   "summary": {
     "question": "Can a one-pass detector match a joint measurement for a short burst at an unknown time?",
     "answer": "A classical trigger and logarithmic quantum memory attain the collective Gaussian error curve, even for an unknown burst state. Immediate measurement of every qubit loses at leading order for distinct full-rank noncommuting states.",
     "limits": "The background state and length m of a single possible burst are known. The detector makes one binary decision.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/87ac15376628ad8dc22ef58ea2dcd34bfbda26c9/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transient-Detection/blob/20be9a01f364c6c94a032eb5a7f5192b54016cf1/README.md#L3-L7"
   },
   "routes": [
     "routes/quantum-memory-lower-bounds.json"

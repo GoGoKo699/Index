@@ -20,20 +20,27 @@
     "training specimens"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Training-Contamination/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Training-Contamination/tree/201e56ec4cf55125ff04d4432e5eb722532d09cc",
+  "readme": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/486d0e48a4c009cccbda728ff37712e806fb4e3d/README.md",
   "aliases": [
-    "quantum classifiers"
+    "quantum classifiers",
+    "training purity",
+    "vanishing contamination"
   ],
+  "result": {
+    "text": "With N training specimens in dimension d and known contaminant fraction h up to 1/4, the total minimax recognition error has order 1/N + 1/d + min(h², h max(N^(−1/3), d^(−1/2))). This compares total risks up to constants.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/486d0e48a4c009cccbda728ff37712e806fb4e3d/science/vanishing-contamination.md#L5-L9"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Collective-Quantum-Programming.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md#L82-L82"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/486d0e48a4c009cccbda728ff37712e806fb4e3d/README.md#L82-L82"
     },
     {
       "kind": "cites",
       "project": "projects/Quantum-Classification-Rank-Limits.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md#L82-L82"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/486d0e48a4c009cccbda728ff37712e806fb4e3d/README.md#L82-L82"
     }
   ],
   "referenced_by": [
@@ -43,12 +50,12 @@
   "sisters": "sisters/classification-reflection.json",
   "joint_result": {
     "text": "Analyzes recognition from contaminated training and quantifies the quadratic response of balanced recognition cost to weak contamination.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md#L80-L90"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/486d0e48a4c009cccbda728ff37712e806fb4e3d/README.md#L80-L90"
   },
   "summary": {
     "question": "How many contaminated training specimens identify a clean quantum source?",
     "answer": "At a fixed nonzero contamination fraction below one and sufficiently large dimension, the optimal training count grows as the inverse cube of target risk.",
     "limits": "Each mixture contains a known fraction of one unknown pure state. The clean test is equally likely to be that state or the maximally mixed background.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/201e56ec4cf55125ff04d4432e5eb722532d09cc/README.md#L3-L25"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/486d0e48a4c009cccbda728ff37712e806fb4e3d/README.md#L3-L25"
   }
 }

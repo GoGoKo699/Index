@@ -18,26 +18,28 @@
   ],
   "release": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/tree/a7ad7959b20e83d7e5000de24f0f30e384d14844",
-  "readme": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/blob/d808c81c4f428bbaeb163279880b3ab107ba1f7a/README.md",
+  "readme": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/blob/d047d6a76d66b07675b2f0431a5401530b59cbb6/README.md",
   "aliases": [
     "calibrated subset",
+    "charge matching",
     "dephased Bell pairs",
     "distributed phase test",
+    "Gaussian transport",
     "one-way communication",
     "unequal coherence"
   ],
   "scope": {
-    "text": "Equal priors, calibrated phase axes and collective local operations. The one-way message limit applies after encoding.",
-    "evidence": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/blob/d808c81c4f428bbaeb163279880b3ab107ba1f7a/README.md#L3-L7"
+    "text": "The crossover uses phase separation a/√n and equal coherence exp(−b/√n). One supplied pair serves as a marker for the exchange measurement.",
+    "evidence": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/blob/d047d6a76d66b07675b2f0431a5401530b59cbb6/README.md#L31-L35"
   },
   "result": {
-    "text": "For known coherences sorted from cleanest to noisiest, maximize the smaller of √j and the reciprocal coherence loss of pair j over prefixes. This gives the optimal one-bit sensitivity scale up to constants.",
-    "evidence": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/blob/d808c81c4f428bbaeb163279880b3ab107ba1f7a/science/unequal-coherence.md#L3-L13"
+    "text": "The limiting advantage over guessing equals half the largest mean of exp(−b|X−Y|) |sin(a(X−Y)/2)| over couplings of centered normal variables X and Y with variance 1/4.",
+    "evidence": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/blob/d047d6a76d66b07675b2f0431a5401530b59cbb6/science/critical-transport.md#L5-L9"
   },
   "summary": {
     "question": "Which noisy Bell pairs determine phase sensitivity when Alice can send only one classical bit?",
     "answer": "A gain of order k is possible precisely when there are order k² pairs with coherence loss of order 1/k or less, up to constants. Selecting the cleanest qualifying subset achieves this sensitivity.",
     "limits": "The parties know the coherences, share calibrated phase axes and may use collective local operations. One message bit is allowed after encoding.",
-    "evidence": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/blob/d808c81c4f428bbaeb163279880b3ab107ba1f7a/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/One-Bit-Phase-Discrimination/blob/d047d6a76d66b07675b2f0431a5401530b59cbb6/README.md#L3-L11"
   }
 }

@@ -17,8 +17,7 @@
   "resources": [
     "period queries"
   ],
-  "release": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/tree/c65007ef09298fe26849980949932cf3377cb85e",
+  "release": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/blob/610380541c7c0364f95e57273e4e9e1f9e51af83/README.md",
   "aliases": [
     "amplified Bell return"

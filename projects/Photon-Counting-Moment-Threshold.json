@@ -17,23 +17,26 @@
     "photon-count moments"
   ],
   "release": "https://github.com/GoGoKo699/Photon-Counting-Moment-Threshold/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Photon-Counting-Moment-Threshold/blob/2cfeaa628e05b60ee06f5ac44ca266ceb4407fa8/README.md",
+  "release_source": "https://github.com/GoGoKo699/Photon-Counting-Moment-Threshold/tree/2cfeaa628e05b60ee06f5ac44ca266ceb4407fa8",
+  "readme": "https://github.com/GoGoKo699/Photon-Counting-Moment-Threshold/blob/c3902a4aaac3d549a2423c8710bbebbf68c4a0b8/README.md",
   "aliases": [
-    "fourth factorial moment"
+    "brightness window",
+    "fourth factorial moment",
+    "Walsh eigenvector"
   ],
   "scope": {
-    "text": "Power-of-two n≥32, total input mean √n, uniform vacuum loss and ideal number resolution. Shot costs can increase with loss.",
-    "evidence": "https://github.com/GoGoKo699/Photon-Counting-Moment-Threshold/blob/2cfeaa628e05b60ee06f5ac44ca266ceb4407fa8/README.md#L3-L14"
+    "text": "The original two-shift test assumes a power of two n ≥ 32, total mean √n, uniform vacuum loss and ideal number resolution. Shot costs can increase with loss.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Counting-Moment-Threshold/blob/c3902a4aaac3d549a2423c8710bbebbf68c4a0b8/README.md#L3-L14"
   },
   "result": {
-    "text": "A single classical mixture matches all moments through degree three. A normalized fourth-order factorial statistic equals −4/n+8/n², violating classical positivity at every positive uniform transmission.",
-    "evidence": "https://github.com/GoGoKo699/Photon-Counting-Moment-Threshold/blob/2cfeaa628e05b60ee06f5ac44ca266ceb4407fa8/README.md#L3-L14"
+    "text": "With uniform positive transmission and total mean c n^(3/4) for fixed positive c below 2^(−1/4), a collective fourth factorial moment rules out classical light at large n while a classical mixture still matches every lower moment. This is a population result.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Counting-Moment-Threshold/blob/c3902a4aaac3d549a2423c8710bbebbf68c4a0b8/science/walsh-contrast.md#L5-L21"
   },
   "summary": {
     "question": "Which photon-count moment first distinguishes a Walsh-paired squeezed source from all coherent-state mixtures?",
     "answer": "A single classical mixture matches all moments through degree three. A normalized fourth-order factorial statistic equals −4/n+8/n², violating classical positivity at every positive uniform transmission.",
     "limits": "Power-of-two n≥32, total input mean √n, uniform vacuum loss and ideal number resolution. Shot costs can increase with loss.",
-    "evidence": "https://github.com/GoGoKo699/Photon-Counting-Moment-Threshold/blob/2cfeaa628e05b60ee06f5ac44ca266ceb4407fa8/README.md#L3-L14"
+    "evidence": "https://github.com/GoGoKo699/Photon-Counting-Moment-Threshold/blob/c3902a4aaac3d549a2423c8710bbebbf68c4a0b8/README.md#L3-L14"
   },
   "map": [
     "map/observations-guarantees.json"

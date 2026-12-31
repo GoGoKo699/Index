@@ -16,8 +16,7 @@
   "resources": [
     "defect density"
   ],
-  "release": "https://github.com/GoGoKo699/Ising-Quench-Calibration/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Ising-Quench-Calibration/tree/da60af5ea2ecfa8f423a8589cf46eb3a69b738f9",
+  "release": "https://github.com/GoGoKo699/Ising-Quench-Calibration/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Ising-Quench-Calibration/blob/2bac9f3f34fa40c9996bc1797aeb365d7dec4b09/README.md",
   "aliases": [
     "offset-averaged transition bound"
