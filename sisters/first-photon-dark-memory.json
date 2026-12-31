@@ -1,18 +1,24 @@
 {
-  "topic": "First-photon memory for exact dark-state heralding",
-  "shared": "For N ≥ 4k−2 and k ≥ 2, exactly 2k−2 quantum memory levels across the first photon delay suffice and are necessary for the full dark-state heralding yield 1/binom(N,k).",
-  "boundary": "Readout after the first delay is unrestricted. The result allows classical records but excludes an optical bypass, conditional emitter corrections and an approximation to full yield.",
+  "topic": "Photon records for Dicke and dark-state preparation",
+  "shared": "How do photon records constrain state preparation on an emitter array? One comparison charges storage of the first photon for a dark state. Another counts every two-click outcome for a symmetric two-hole target.",
+  "boundary": "The dark-state task requires full heralding yield with coherent storage across the first delay. The two-hole task uses immediate balanced measurements, powers of two and conditional site phases. A global optical mode escapes a local propagation limit.",
   "members": {
-    "projects/Dicke-Heralding-Limit.json": "Compresses the success effect to the symmetric distinct-emitter support and constructs two complementary first instruments.",
+    "projects/Dicke-Heralding-Limit.json": "Bounds all adaptive balanced second measurements. Their optimal mean squared overlap tends to one half, with a strict improvement over fixed Walsh mixing at finite size.",
+    "projects/Dicke-Preparation-Fidelity.json": "Counts all two-click outcomes under fixed Walsh mixing, obtaining n/(2(n−1)). A local grid with sublinear depth instead reaches the limiting squared overlap 2 exp(−2).",
     "projects/Spin-Wave-Dark-Codes.json": "Uses the double zeros of the dark-state polynomial to constrain compressed effects to affine diagonals."
   },
   "evidence": {
-    "projects/Dicke-Heralding-Limit.json": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/a52784bb40e6e58063575013b56509320a3f939c/science/first-photon-memory.md#L1-L61",
+    "projects/Dicke-Heralding-Limit.json": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/science/mean-fidelity.md#L1-L71",
+    "projects/Dicke-Preparation-Fidelity.json": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/science/two-click-comparison.md#L1-L42",
     "projects/Spin-Wave-Dark-Codes.json": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/science/first-photon-memory.md#L1-L26"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/a52784bb40e6e58063575013b56509320a3f939c/README.md": [
+    "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/README.md": [
+      "projects/Dicke-Preparation-Fidelity.json",
       "projects/Spin-Wave-Dark-Codes.json"
+    ],
+    "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/README.md": [
+      "projects/Dicke-Heralding-Limit.json"
     ],
     "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/README.md": [
       "projects/Dicke-Heralding-Limit.json"

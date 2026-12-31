@@ -1,0 +1,19 @@
+{
+  "question": "When can one compression instrument optimize two different recovery promises?",
+  "common_model": "One qubit occupies a two-dimensional support named after compression into two quantum levels in four dimensions. A classical record is free. Test exact return or deterministic Bell fidelity.",
+  "cases": [
+    {
+      "project": "projects/Late-Support-Quantum-Compression.json",
+      "setting": "The possible supports are the six coordinate pairs.",
+      "finding": "Exact success 2/3 and optimal deterministic fidelity require different instruments.",
+      "evidence": "https://github.com/GoGoKo699/Late-Support-Quantum-Compression/blob/617ad80f995d30af74f43a6e0b4fc5047c8e5566/README.md#L3-L20"
+    },
+    {
+      "project": "projects/Delayed-Subspace-Readout.json",
+      "setting": "The input plane is arbitrary and must be protected in the worst case.",
+      "finding": "One random projection instrument attains both optima with different decoders. No countable record attains either value.",
+      "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/2e51ed708a149ee58dca81e32f6ae7509274a750/README.md#L19-L21"
+    }
+  ],
+  "boundary": "Finite records suffice for optimal average scores on uniformly drawn planes. Uniform approximation leaves open the record cost for a given tolerance."
+}

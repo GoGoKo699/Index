@@ -1,0 +1,41 @@
+{
+  "id": "Heralded-GHZ-Allocation",
+  "title": "Which GHZ triples should a hub use?",
+  "repository": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Allocating a broadcast across lossy GHZ triples",
+  "methods": [
+    "distributed source coding",
+    "posterior selection"
+  ],
+  "platforms": [
+    "three-party GHZ states"
+  ],
+  "resources": [
+    "broadcast bits",
+    "classical loss reports"
+  ],
+  "release": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/0fcd967de9031dc40d81a717456fcb7209830dac/README.md",
+  "aliases": [
+    "Bell pair allocation",
+    "GHZ loss flags",
+    "joint versus separate reports"
+  ],
+  "result": {
+    "text": "With independent half survival and a quarter broadcast bit per slot, full yield needs one report bit per receiver per slot separately, or about 0.8113 bits total jointly.",
+    "evidence": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/0fcd967de9031dc40d81a717456fcb7209830dac/README.md#L7-L14"
+  },
+  "summary": {
+    "question": "Which GHZ slots should a hub use under a broadcast budget after receiving loss reports?",
+    "answer": "Spend one bit on each slot with the highest conditional probability of both arrivals. For fixed reporting rules and an integer budget, no collective hub measurement improves the expected number of exact Bell pairs.",
+    "limits": "The hub sends a single broadcast. The uplinks carry classical loss information only. All supplied triples count.",
+    "evidence": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/0fcd967de9031dc40d81a717456fcb7209830dac/README.md#L3-L14"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

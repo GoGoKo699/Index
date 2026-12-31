@@ -24,11 +24,11 @@
   "projects/Quantum-Thermometry-Locality.json": "Temperature precision from a finite contact along an XX chain",
   "projects/Quantum-Tracking-Latency.json": "Classical and quantum tracking with one tick of delay",
   "projects/Quantum-Work-Activation.json": "Arithmetic and calibration in collective work extraction",
+  "projects/Quantum-Work-Page-Transition.json": "Work extraction near an equal cut of a random fixed-charge state",
   "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels",
   "projects/Sparse-Fermion-Cooling.json": "Emptying a chain with fixed losses",
   "projects/Spin-Bath-Purity-Threshold.json": "Bath dimension for a rotation-invariant register reset",
   "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
   "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing",
-  "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
-  "projects/Thermal-Marginal-Rank.json": "Global rank under thermal subsystem tests"
+  "projects/Thermal-Exchange-Without-Calibration.json": "Heat exchange under unknown temperature ordering"
 }

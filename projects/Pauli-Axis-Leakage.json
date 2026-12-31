@@ -1,0 +1,42 @@
+{
+  "id": "Pauli-Axis-Leakage",
+  "title": "How much axis information can fake a Pauli comparison?",
+  "repository": "https://github.com/GoGoKo699/Pauli-Axis-Leakage",
+  "subjects": [
+    "learning",
+    "communication"
+  ],
+  "focus": "Pauli-axis comparisons with imperfect source independence",
+  "methods": [
+    "graph contraction",
+    "parity tests",
+    "positive covers"
+  ],
+  "platforms": [
+    "real and complex quantum signals"
+  ],
+  "resources": [
+    "axis guessing probability",
+    "prior correlations"
+  ],
+  "release": "https://github.com/GoGoKo699/Pauli-Axis-Leakage/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Pauli-Axis-Leakage/blob/f87a4d6688f33020067f320f0a5c1c66a3c83b7b/README.md",
+  "aliases": [
+    "axis guessing",
+    "Pauli comparison",
+    "real quantum theory"
+  ],
+  "result": {
+    "text": "The network extension allows both leakage and initial correlations and prices their tradeoff up to constant factors.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Axis-Leakage/blob/f87a4d6688f33020067f320f0a5c1c66a3c83b7b/README.md#L9-L15"
+  },
+  "summary": {
+    "question": "How much information about a hidden Pauli axis lets a real source pass two perfect sign comparisons?",
+    "answer": "The sharp guessing probability is 1/2, compared with chance 1/3. A classical hint naming one unused axis attains it. Independent complex qubits need no such hint.",
+    "limits": "Three sources are independent. The two reference sources conceal the axis and pass their mutual comparison perfectly. Only the third source can leak the axis.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Axis-Leakage/blob/f87a4d6688f33020067f320f0a5c1c66a3c83b7b/README.md#L3-L15"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

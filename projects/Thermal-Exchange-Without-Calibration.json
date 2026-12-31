@@ -1,0 +1,41 @@
+{
+  "id": "Thermal-Exchange-Without-Calibration",
+  "title": "Heat exchange without knowing the hotter side",
+  "repository": "https://github.com/GoGoKo699/Thermal-Exchange-Without-Calibration",
+  "subjects": [
+    "thermodynamics",
+    "control"
+  ],
+  "focus": "Heat exchange under unknown temperature ordering",
+  "methods": [
+    "energy-shell permutations",
+    "rank packing"
+  ],
+  "platforms": [
+    "thermal spin banks"
+  ],
+  "resources": [
+    "heat threshold",
+    "orientation uncertainty"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Exchange-Without-Calibration/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Exchange-Without-Calibration/blob/d7c8d312e13d531ab960464fa7c2bc78b8ea9896/README.md",
+  "aliases": [
+    "energy shell permutation",
+    "thermal spin exchange",
+    "unknown temperature ordering"
+  ],
+  "result": {
+    "text": "Near equal temperatures, output multiplicity starts limiting success at a request of about 0.954 times the equilibrium count standard deviation.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Exchange-Without-Calibration/blob/d7c8d312e13d531ab960464fa7c2bc78b8ea9896/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "How should two spin banks exchange heat when neither temperature nor the hotter side is known?",
+    "answer": "A permutation of ranks in each energy shell maximizes the worst-case probability of transferring the requested heat from the hotter bank. A fair coin chooses the orientation in odd shells.",
+    "limits": "The banks have equal sizes and unit gaps. One randomized energy-conserving collision is allowed, without an external work store or feedback.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Exchange-Without-Calibration/blob/d7c8d312e13d531ab960464fa7c2bc78b8ea9896/README.md#L3-L7"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

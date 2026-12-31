@@ -8,11 +8,11 @@
     },
     {
       "first": "Quantum-Clock-Calibration-Cost",
-      "last": "Thermal-Marginal-Rank",
+      "last": "Thermal-Exchange-Without-Calibration",
       "file": "subjects/thermodynamics-02.json"
     },
     {
-      "first": "Thermal-Markovian-Resolution",
+      "first": "Thermal-Fisher-Time-Resolution",
       "last": "Weak-Drive-Work-Readout",
       "file": "subjects/thermodynamics-03.json"
     }

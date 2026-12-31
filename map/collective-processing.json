@@ -30,6 +30,8 @@
     "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
     "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
     "projects/Superresolution-Block-Size.json": "Group size for moving-source discrimination",
+    "projects/Thermal-Spectral-Detection.json": "Detection of an unknown spectral line in thermal radiation",
+    "projects/Thermal-Spin-Dimer-Entanglement.json": "Relative entropy of entanglement of a thermal spin dimer",
     "projects/Unknown-Axis-Ergotropy.json": "Discharging uncalibrated thermal spins"
   }
 }

@@ -1,4 +1,5 @@
 {
+  "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
   "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
   "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
   "projects/GKP-Heralding-Photon-Cost.json": "heralding a square grid state",
@@ -7,6 +8,7 @@
   "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",
   "projects/Inhomogeneous-Collective-Memory.json": "Passive common-field storage with class-wise rotations and endpoint recovery",
   "projects/Late-Choice-Phase-Gates.json": "phase gate programming",
+  "projects/Late-Support-Quantum-Compression.json": "Qubit storage before disclosure of its two-dimensional support",
   "projects/Lattice-Logical-Decoding.json": "Lattice Logical Decoding",
   "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory",
   "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
@@ -28,7 +30,5 @@
   "projects/Partial-Shuffle-Entanglement.json": "Entanglement distribution with hidden routing",
   "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number",
   "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
-  "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
-  "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
-  "projects/Quantum-Bath-Memory-Gap.json": "Physical memory for a compressed bath model"
+  "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection"
 }

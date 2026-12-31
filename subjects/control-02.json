@@ -1,6 +1,8 @@
 {
+  "projects/Dephasing-Control-Geometry.json": "Optimal population transfer under dephasing",
   "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter",
   "projects/Dicke-Heralding-Limit.json": "Fluorescence heralding with balanced detectors",
+  "projects/Dicke-Preparation-Fidelity.json": "Dicke preparation by local propagation or collective photon detection",
   "projects/Dicke-Source-Memory.json": "Sequential preparation under charge conservation",
   "projects/Directed-Quantum-Transfer-Front.json": "A timed transfer front in a passive chain",
   "projects/Directional-Quantum-Relay-Limits.json": "Passive directional relay transfer frontier",
@@ -28,7 +30,5 @@
   "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
   "projects/Fock-Coherence-Readout.json": "Fock coherence under loss",
   "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
-  "projects/Forward-Only-Trace-Estimation.json": "Estimating trace magnitude with forward access",
-  "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
-  "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy"
+  "projects/Forward-Only-Trace-Estimation.json": "Estimating trace magnitude with forward access"
 }

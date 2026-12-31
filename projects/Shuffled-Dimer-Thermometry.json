@@ -40,8 +40,5 @@
     "answer": "With enough preparations and coherent visits, saving one bit after inspecting a fixed fraction of the pairs restores the labeled precision rate. With known dephasing γ per visit, the effective visit count is min(k, 1+1/γ).",
     "limits": "The magnetic field is known and exchange energy is unknown. Each preparation undergoes a fresh uniform permutation and the receiver keeps every spin.",
     "evidence": "https://github.com/GoGoKo699/Shuffled-Dimer-Thermometry/blob/d077e5e0c9be6993351ebff6871ad2eac4f6ac66/README.md#L3-L22"
-  },
-  "map": [
-    "map/observations-guarantees.json"
-  ]
+  }
 }

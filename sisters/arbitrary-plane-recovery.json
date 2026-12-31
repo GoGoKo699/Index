@@ -1,0 +1,22 @@
+{
+  "topic": "Quantum recovery on a later-disclosed plane",
+  "shared": "Returning a qubit on any complex two-plane disclosed after compression admits one minimax encoder for exact heralded success and deterministic Bell fidelity.",
+  "boundary": "Only the decoder changes. The worst-plane guarantee counts persistent shared randomness in the record. Coordinate pairs have different optima. Binary label discrimination alone needs no quantum return.",
+  "members": {
+    "projects/Delayed-Subspace-Readout.json": "Shows why finite records can approach both worst-plane guarantees uniformly. In four dimensions with two memory levels even a countable record cannot attain either optimum.",
+    "projects/Late-Support-Quantum-Compression.json": "Computes the sharp Haar projection scores for returning an arbitrary qubit. In four dimensions with two memory levels one encoder gives exact success 2/5 or deterministic Bell fidelity 303/350."
+  },
+  "evidence": {
+    "projects/Delayed-Subspace-Readout.json": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/2e51ed708a149ee58dca81e32f6ae7509274a750/science/record-size.md#L1-L48",
+    "projects/Late-Support-Quantum-Compression.json": "https://github.com/GoGoKo699/Late-Support-Quantum-Compression/blob/617ad80f995d30af74f43a6e0b4fc5047c8e5566/science/arbitrary-planes.md#L1-L54"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/2e51ed708a149ee58dca81e32f6ae7509274a750/README.md": [
+      "projects/Late-Support-Quantum-Compression.json"
+    ],
+    "https://github.com/GoGoKo699/Late-Support-Quantum-Compression/blob/617ad80f995d30af74f43a6e0b4fc5047c8e5566/README.md": [
+      "projects/Delayed-Subspace-Readout.json"
+    ]
+  },
+  "comparison": "comparisons/arbitrary-plane-recovery.json"
+}

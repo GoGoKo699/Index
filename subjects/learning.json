@@ -3,36 +3,36 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Fermionic-Interaction-Readout",
+      "last": "Erasure-Hedged-Quantum-Readout",
       "file": "subjects/learning-01.json"
     },
     {
-      "first": "Finite-Clock-Coherence-Testing",
-      "last": "Noisy-Local-Certification",
+      "first": "Fermionic-Correlation-Readout",
+      "last": "Multiphoton-Distillation-Threshold",
       "file": "subjects/learning-02.json"
     },
     {
-      "first": "NOON-Threshold-Readout",
-      "last": "Quantum-Detector-Memory",
+      "first": "Noise-Limited-Hamiltonian-Learning",
+      "last": "Quantum-Counting-Time-Arrow",
       "file": "subjects/learning-03.json"
     },
     {
-      "first": "Quantum-Drift-Readout",
-      "last": "Quantum-Learning-Without-Resets",
+      "first": "Quantum-Dark-Direction-Receiver",
+      "last": "Quantum-Learning-Privacy",
       "file": "subjects/learning-04.json"
     },
     {
-      "first": "Quantum-Magic-Batch-Fidelity",
-      "last": "Quantum-Tomography-Disturbance",
+      "first": "Quantum-Learning-Readout",
+      "last": "Quantum-Superresolution-Memory",
       "file": "subjects/learning-05.json"
     },
     {
-      "first": "Quantum-Tracking-Latency",
-      "last": "Universal-Quantum-Work",
+      "first": "Quantum-Syndrome-Feedback",
+      "last": "Trine-Pulse-Memory-Benchmark",
       "file": "subjects/learning-06.json"
     },
     {
-      "first": "Weak-Drive-Work-Readout",
+      "first": "Two-Lag-Generator-Stability",
       "last": "Werner-Parity-Readout",
       "file": "subjects/learning-07.json"
     }

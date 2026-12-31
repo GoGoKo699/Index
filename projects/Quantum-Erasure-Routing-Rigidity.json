@@ -1,0 +1,41 @@
+{
+  "id": "Quantum-Erasure-Routing-Rigidity",
+  "title": "What near-optimal quantum recovery reveals",
+  "repository": "https://github.com/GoGoKo699/Quantum-Erasure-Routing-Rigidity",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "What nearly optimal erasure recovery reveals about routing",
+  "methods": [
+    "biased Fourier analysis",
+    "disjoint survival masks"
+  ],
+  "platforms": [
+    "flagged quantum carriers"
+  ],
+  "resources": [
+    "conditional error",
+    "survival probability"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Erasure-Routing-Rigidity/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Erasure-Routing-Rigidity/blob/a481ca8050f56f2f1c7c920e9920bb8252e0dd19/README.md",
+  "aliases": [
+    "flagged erasures",
+    "probabilistic recovery",
+    "single-carrier routing"
+  ],
+  "result": {
+    "text": "Exact optimality exposes the message by local changes of coordinates on successful singleton branches.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Routing-Rigidity/blob/a481ca8050f56f2f1c7c920e9920bb8252e0dd19/README.md#L7-L13"
+  },
+  "summary": {
+    "question": "Does nearly optimal recovery under heavy independent erasure reveal how a quantum message was routed?",
+    "answer": "The success probabilities over survivor sets are close in mean square to those of randomly placing the message on one carrier. Even an exponentially small deficit can coexist with zero exact recovery from every singleton.",
+    "limits": "Each carrier survives independently with fixed probability strictly between zero and one half. The receiver sees the survivors and may reject. Success and error use a maximally entangled input.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Erasure-Routing-Rigidity/blob/a481ca8050f56f2f1c7c920e9920bb8252e0dd19/README.md#L3-L13"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

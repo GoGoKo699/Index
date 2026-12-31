@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Memory-Reset-Polarization.json": "Reset banks without a known polarization axis",
+  "projects/Quantum-Monitoring-Thresholds.json": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?",
+  "projects/Quantum-Oracle-Noise-Rank.json": "Coherent query compilation under low-rank address noise",
   "projects/Quantum-Parallel-Marked-Set.json": "Exact parallel search under flagged port losses",
   "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
   "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
@@ -27,8 +30,5 @@
   "projects/Reference-Free-Erasure-Coding.json": "Frame-independent quantum communication through flagged erasures",
   "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
   "projects/Schur-Sampling-Memory.json": "Memory for Schur labels on arbitrary and identical inputs",
-  "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance",
-  "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
-  "projects/Spin-Carrier-Compression.json": "Rotation-covariant compression with physical spins",
-  "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget"
+  "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance"
 }

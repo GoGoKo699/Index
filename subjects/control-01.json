@@ -26,9 +26,9 @@
   "projects/Collective-Homodyne-Metrology.json": "Frequency sensing with one collective homodyne current",
   "projects/Collective-Photon-Fidelity.json": "Single-mode photon-state preparation",
   "projects/Collective-Quantum-Programming.json": "Reflection programming from clean and contaminated specimens",
+  "projects/Collective-Spin-Readout.json": "Nondemolition readout of every spin through collective optical modes",
   "projects/Collective-Spin-Repair-Cost.json": "What local repair strength can replenish collective-phase probe QFI under persistent independent depolarization despite unrestricted sector-preserving control?",
   "projects/Compact-Spin-Pauli-Locality.json": "Compact representations of spin operators",
   "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
-  "projects/Delayed-Erasure-Feedback.json": "Classical message transmission over delayed-feedback erasures",
-  "projects/Dephasing-Control-Geometry.json": "Optimal population transfer under dephasing"
+  "projects/Delayed-Erasure-Feedback.json": "Classical message transmission over delayed-feedback erasures"
 }

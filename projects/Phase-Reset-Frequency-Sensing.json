@@ -1,0 +1,41 @@
+{
+  "id": "Phase-Reset-Frequency-Sensing",
+  "title": "Frequency sensing across hidden phase resets",
+  "repository": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing",
+  "subjects": [
+    "sensing",
+    "dynamics"
+  ],
+  "focus": "Frequency information under resets and matched phase diffusion",
+  "methods": [
+    "opposite excitation patterns",
+    "quantum Fisher information"
+  ],
+  "platforms": [
+    "qubit trains"
+  ],
+  "resources": [
+    "probe ticks",
+    "reset probability"
+  ],
+  "release": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/blob/195819a89a62882596225f890f2a8d50b4d4cfa8/README.md",
+  "aliases": [
+    "frequency estimation",
+    "Gaussian phase diffusion",
+    "phase reset"
+  ],
+  "result": {
+    "text": "Opposite excitation patterns on adjacent half blocks attain both orders by changing the block length.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/blob/195819a89a62882596225f890f2a8d50b4d4cfa8/README.md#L5-L12"
+  },
+  "summary": {
+    "question": "Can phase noise models that agree on every three probe times give different frequency precision?",
+    "answer": "Optimal local quantum Fisher information has order n min(n,1/p)³ for uniform resets and n min(n³,1/p) for matched Gaussian drift. For np ≥ 1 the ratio has order p⁻².",
+    "limits": "The initial phase is uniform, reset probability p is positive and at most one half, and the Gaussian increment variance is −2 ln(1−p). This is local estimation with a designed parallel probe.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/blob/195819a89a62882596225f890f2a8d50b4d4cfa8/README.md#L3-L12"
+  },
+  "map": [
+    "map/noise-diagnostics.json"
+  ]
+}

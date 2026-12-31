@@ -13,6 +13,7 @@
     "projects/Partial-Shuffle-Entanglement.json": "Entanglement distribution with hidden routing",
     "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number",
     "projects/Photon-Entanglement-Percolation.json": "Recovering entanglement after vertex phase loss",
+    "projects/Quantum-Curvature-Readout.json": "Estimating the second phase difference with unknown slope and offset",
     "projects/Quantum-Memory-Reset-Polarization.json": "Reset banks without a known polarization axis",
     "projects/Quantum-Phase-Reference-Lifetime.json": "Charge span and tolerated errors in repeated phase readout",
     "projects/Quantum-Phase-Slip-Coding.json": "Protecting a quantum message against hidden phase jumps",
@@ -22,8 +23,10 @@
     "projects/Spin-Carrier-Compression.json": "Rotation-covariant compression with physical spins",
     "projects/Spin-Wave-Dark-Codes.json": "Passive codes in a dark spin band",
     "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout",
+    "projects/Superradiant-Pulse-Entanglement.json": "Extracting entanglement across a time cut in a superradiant burst",
     "projects/Transversal-Phase-Resolution.json": "transversal phase resolution",
     "projects/Transversal-Rotation-Erasure.json": "Heralded erasure recovery under transversal rotations",
+    "projects/Unordered-Quantum-Kicks.json": "Effective noise after losing the order of unitary kicks",
     "projects/Unordered-Quantum-Packets.json": "unordered packet transmission"
   }
 }

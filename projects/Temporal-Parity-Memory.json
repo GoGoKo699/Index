@@ -47,8 +47,5 @@
     "answer": "For three weak rotations per block, retaining one qubit long enough reduces the optimal block count from inverse fourth power to inverse cube of rotation angle.",
     "limits": "The two hidden sign laws agree on every proper subset. The comparison counts all attempted blocks at fixed decision error.",
     "evidence": "https://github.com/GoGoKo699/Temporal-Parity-Memory/blob/225b1b037bbca486dae1867c5abf390e2a758389/README.md#L3-L22"
-  },
-  "map": [
-    "map/causal-cuts.json"
-  ]
+  }
 }

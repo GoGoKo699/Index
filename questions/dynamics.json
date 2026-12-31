@@ -27,6 +27,10 @@
     "text": "How do noisy storage and finite gate speeds change the frequency information available from delayed detector records?",
     "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L16-L18"
   },
+  "projects/Dicke-Heralding-Limit.json": {
+    "text": "What is the exact optimal mean two-hole fidelity at a fixed power-of-two array size under adaptive balanced optics?",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/science/mean-fidelity.md#L1-L71"
+  },
   "projects/Diffusive-Quantum-Storage.json": {
     "text": "At fixed error, how many logical qubits can be stored optimally at intermediate times under unobserved adjacent random swaps on a path?",
     "evidence": "https://github.com/GoGoKo699/Diffusive-Quantum-Storage/blob/f6feda65d8ffc4a6e5c3ebcbd73698a74102e6ce/README.md#L15-L24"

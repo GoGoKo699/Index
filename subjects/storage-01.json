@@ -14,6 +14,7 @@
   "projects/Correlated-Erasure-Capacity.json": "Capacity limits under restricted mask entropy and helper messages",
   "projects/Covariant-Erasure-Yield.json": "Covariant recovery after extensive erasure",
   "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
+  "projects/Delayed-Subspace-Readout.json": "Reading a random subspace label after disclosure",
   "projects/Dephasing-Code-Sensing.json": "Estimating dephasing while decoding",
   "projects/Dicke-Heralding-Limit.json": "Fluorescence heralding with balanced detectors",
   "projects/Dicke-Source-Memory.json": "Sequential preparation under charge conservation",
@@ -29,6 +30,5 @@
   "projects/Exact-Heralded-Loss-Capacity.json": "Exact accepted quantum communication through loss",
   "projects/Finite-Cadence-Quantum-Metrology.json": "Frequency precision with a finite menu of correction schedules",
   "projects/Flag-Equivariant-Phantom-Codes.json": "Growing-distance CSS codes with logical permutations",
-  "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
-  "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement"
+  "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths"
 }

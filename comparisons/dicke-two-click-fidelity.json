@@ -1,0 +1,19 @@
+{
+  "question": "How much overlap with a two-hole Dicke state is possible when every record counts?",
+  "common_model": "Compare unconditional squared fidelity with the symmetric state on all unordered pairs of sites, along powers of two.",
+  "cases": [
+    {
+      "project": "projects/Dicke-Preparation-Fidelity.json",
+      "setting": "An open rectangular grid with local communication over a sublinear number of rounds in its longest side.",
+      "finding": "The product-state constant gives a limiting fidelity of 2 exp(−2).",
+      "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/README.md#L3-L27"
+    },
+    {
+      "project": "projects/Dicke-Heralding-Limit.json",
+      "setting": "Two emissions with complete balanced optics and site phases chosen from the record.",
+      "finding": "The optimal mean fidelity approaches one half, although exact success is at most 2/n.",
+      "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/README.md#L3-L13"
+    }
+  ],
+  "boundary": "Acting on a global optical mode and distributing the outcome are extra resources. The comparison supplies no bound on the time needed for that apparatus."
+}

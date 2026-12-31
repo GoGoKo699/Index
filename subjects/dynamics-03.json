@@ -1,4 +1,5 @@
 {
+  "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates",
   "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
   "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
   "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?",
@@ -29,6 +30,5 @@
   "projects/Multimode-Dark-Memory.json": "Radiative-rank redundancy and paid encoding for passive vacuum dark memories",
   "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?",
   "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM",
-  "projects/Noise-Rate-Activated-Sensing.json": "Noise-rate control for sensing",
-  "projects/Noisy-Ising-Defect-Floor.json": "Preparing an ordered magnet under noise"
+  "projects/Noise-Rate-Activated-Sensing.json": "Noise-rate control for sensing"
 }

@@ -11,6 +11,7 @@
     "projects/Canonical-Purification-Cost.json": "Canonical purification and joint return of unused specimens",
     "projects/Collective-Quantum-Programming.json": "Reflection programming from clean and contaminated specimens",
     "projects/Lindblad-Program-Cost.json": "Program-copy cost of dissipative simulation",
+    "projects/Noisy-Measurement-Recovery.json": "Exact recovery of a phase-shifted measurement from noisy calibration reports",
     "projects/Quantum-Sample-Index-Erasure.json": "Fidelity from coherent injection examples across all range sizes"
   }
 }

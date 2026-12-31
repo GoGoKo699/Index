@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
+  "projects/Quantum-Syndrome-Memory.json": "Retained information under early syndrome advice",
+  "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
+  "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
   "projects/Quantum-Tracking-Latency.json": "Classical and quantum tracking with one tick of delay",
   "projects/Quantum-Training-Contamination.json": "Prediction and reflection ambiguity from contaminated quantum training",
   "projects/Quantum-Training-Robustness.json": "Channel certification from training probes",
@@ -25,10 +29,6 @@
   "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing",
   "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
   "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions",
-  "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses",
-  "projects/Two-Lag-Generator-Stability.json": "inverse stability at two lags",
-  "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration",
-  "projects/Universal-Comparison-Memory.json": "Storing a reference for a later error-free comparison",
-  "projects/Universal-Entanglement-Readout.json": "Universal entanglement certification",
-  "projects/Universal-Quantum-Work.json": "Universal work extraction from unknown unbounded quantum sources"
+  "projects/Thermal-Spectral-Detection.json": "Detection of an unknown spectral line in thermal radiation",
+  "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses"
 }

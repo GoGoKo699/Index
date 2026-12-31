@@ -1,4 +1,6 @@
 {
+  "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
+  "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
   "projects/Finite-Clock-Coherence-Testing.json": "Clock alignment, span and mean energy in coherence testing",
   "projects/Fixed-Alphabet-Quantum-Metrology.json": "Global phase risk at fixed detector rank across repetition budgets",
   "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning",
@@ -28,7 +30,5 @@
   "projects/Majorana-Readout-Compression.json": "Coherent retention of Majorana observables",
   "projects/Moving-Source-Superresolution.json": "Resolution with bounded centroid motion",
   "projects/Moving-Target-Quantum-Search.json": "Identifying the current mark after random redraws",
-  "projects/Multiphoton-Distillation-Threshold.json": "Supply and certification of jointly interfering photons",
-  "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM",
-  "projects/Noisy-Local-Certification.json": "Certification through noisy local reports"
+  "projects/Multiphoton-Distillation-Threshold.json": "Supply and certification of jointly interfering photons"
 }
