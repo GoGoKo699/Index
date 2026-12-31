@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations",
+  "projects/Quantum-Hamming-Weight-Query-Depth.json": "Weight and string recovery from parallel queries after two flagged port losses",
   "projects/Quantum-Heavy-Tail-Debiasing.json": "Unbiased heavy-tail mean estimation",
   "projects/Quantum-Hidden-Cycle-Filters.json": "Query complexity and coherent synthesis of hidden-cycle walk filters",
   "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime",
@@ -28,7 +30,5 @@
   "projects/Quantum-Precision-Limits.json": "Computable multiparameter precision certificates",
   "projects/Quantum-Program-Composition.json": "Computational composition of unknown Choi programs with heralded exact return",
   "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
-  "projects/Quantum-Reference-Coupon-Collection.json": "Growing sets of missing labels with imperfect phase alignment",
-  "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
-  "projects/Quantum-Sample-Index-Erasure.json": "Fidelity from coherent injection examples across all range sizes"
+  "projects/Quantum-Reference-Coupon-Collection.json": "Growing sets of missing labels with imperfect phase alignment"
 }

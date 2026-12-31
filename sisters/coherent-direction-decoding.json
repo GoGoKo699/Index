@@ -1,0 +1,21 @@
+{
+  "topic": "Coherent decoding after optimal direction estimation",
+  "shared": "An optimal direction report can coexist with a persistent whole-block fidelity advantage for coherent decoding from ⌊c√n⌋ physical spins at sufficiently small fixed positive c.",
+  "boundary": "The auditor alone receives the estimate. The encoder and decoder are rotation covariant, with neither a shared frame nor side information. The gap need not extend to all c.",
+  "members": {
+    "projects/Quantum-Measurement-Retention.json": "Uses the rank-one report constraint and bounds all measure-and-prepare decoders, including those preparing entangled outputs.",
+    "projects/Spin-Carrier-Compression.json": "Encodes a reported direction into angular momentum sectors and bounds the fidelity reached by coherent decoding."
+  },
+  "evidence": {
+    "projects/Quantum-Measurement-Retention.json": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/science/direction-retention.md#L1-L23",
+    "projects/Spin-Carrier-Compression.json": "https://github.com/GoGoKo699/Spin-Carrier-Compression/blob/926a7f912a3a359379ed024c2aed036cb389dd5f/science/direction-retention.md#L1-L140"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/README.md": [
+      "projects/Spin-Carrier-Compression.json"
+    ],
+    "https://github.com/GoGoKo699/Spin-Carrier-Compression/blob/926a7f912a3a359379ed024c2aed036cb389dd5f/README.md": [
+      "projects/Quantum-Measurement-Retention.json"
+    ]
+  }
+}

@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
+  "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates",
   "projects/Quantum-Burst-Erasure-Exponents.json": "Geometry-dependent modular codes for correlated spatial erasures",
   "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals",
   "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources",
@@ -23,12 +25,10 @@
   "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
   "projects/Quantum-Magic-Burst-Routing.json": "Source-aware magic-state factory routing",
   "projects/Quantum-Majority-Recovery.json": "Recovery from correlated orthogonal faults",
+  "projects/Quantum-Measurement-Retention.json": "Direction reports and whole-sample recovery",
   "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
   "projects/Quantum-Memory-Record-Capacity.json": "Quantum storage with delayed records and previews",
+  "projects/Quantum-Memory-Reset-Polarization.json": "Reset banks without a known polarization axis",
   "projects/Quantum-Monitoring-Thresholds.json": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?",
-  "projects/Quantum-Oracle-Noise-Rank.json": "Coherent query compilation under low-rank address noise",
-  "projects/Quantum-Parallel-Marked-Set.json": "Exact parallel search under flagged port losses",
-  "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
-  "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
-  "projects/Quantum-Phase-Gate-Erasure.json": "Exact delayed phase gates after flagged losses"
+  "projects/Quantum-Oracle-Noise-Rank.json": "Coherent query compilation under low-rank address noise"
 }

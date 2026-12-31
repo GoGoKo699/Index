@@ -22,33 +22,46 @@
     "transpose entanglers"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/6eef96442e80a417e9190179c7d2303d6c28d9e4/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/tree/6eef96442e80a417e9190179c7d2303d6c28d9e4",
+  "readme": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/3d4bce789b6fd3399db7d05d3ddb7db6dcef2005/README.md",
   "aliases": [
     "surface code"
   ],
   "scope": {
     "text": "On an odd rotated surface-code patch, even disjoint nearest-neighbor Clifford gates leave a one-fault ambiguity if one fault can affect both gate outputs.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/6eef96442e80a417e9190179c7d2303d6c28d9e4/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/3d4bce789b6fd3399db7d05d3ddb7db6dcef2005/README.md#L3-L5"
   },
   "open_question": {
     "text": "What is the minimum one-layer two-qubit gate count for logical Y readout at terminal bit distance r when the decoder need not use disjoint logical parity reports?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/6eef96442e80a417e9190179c7d2303d6c28d9e4/README.md#L12-L19"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/3d4bce789b6fd3399db7d05d3ddb7db6dcef2005/README.md#L12-L19"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Parity-Ancilla-Tradeoff.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/6eef96442e80a417e9190179c7d2303d6c28d9e4/README.md#L25-L25"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/3d4bce789b6fd3399db7d05d3ddb7db6dcef2005/README.md#L29-L29"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Toric-Logical-Readout.json",
+      "text": "On an odd rotated surface-code patch the optimal nearest-neighbor Clifford depth for logical Y success 3/4 is Θ(1/η) as detector bias η vanishes and Lη diverges.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/3d4bce789b6fd3399db7d05d3ddb7db6dcef2005/science/weak-logical-y.md#L3-L25"
     }
   ],
   "referenced_by": [
-    "projects/Quantum-Parity-Ancilla-Tradeoff.json"
+    "projects/Quantum-Parity-Ancilla-Tradeoff.json",
+    "projects/Toric-Logical-Readout.json"
   ],
+  "sisters": "sisters/weak-planar-logical-y.json",
+  "joint_result": {
+    "text": "Identifies four vulnerable corner reports and uses two coarsened wedges for the complementary parity checks.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/3d4bce789b6fd3399db7d05d3ddb7db6dcef2005/science/weak-logical-y.md#L1-L25"
+  },
   "summary": {
     "question": "How far must a single two-qubit gate reach to improve final logical Y readout?",
     "answer": "One Bell gate spanning two grid edges achieves distance two. A disjoint nearest-neighbor layer still leaves a one-location ambiguity.",
     "limits": "An odd rotated surface-code patch starts ideally encoded and one gate fault may affect both outputs.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/6eef96442e80a417e9190179c7d2303d6c28d9e4/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/3d4bce789b6fd3399db7d05d3ddb7db6dcef2005/README.md#L3-L5"
   },
   "map": [
     "map/observations-guarantees.json"

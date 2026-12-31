@@ -1,22 +1,27 @@
 {
-  "topic": "One recovery for two independently dephasing oscillators",
-  "shared": "Each oscillator has N number levels and independently undergoes identity or full number dephasing with equal probabilities and no flag.",
-  "boundary": "Two uses at entanglement fidelity 3/4 measure total register dimension. Many uses at vanishing error measure rate per use at the same hard cutoff.",
+  "topic": "Oscillator dephasing and entanglement in Kerr revivals",
+  "shared": "Each oscillator has N number levels and independently undergoes identity or full number dephasing with equal probabilities and no flag. In a separate model for fresh rotations with independent fair ternary digits 0 and 2, increasing the Kerr branch count q from 3ʳ to 3ʳ+1 raises the distillation rate by r/2+O(1) ebits per shot at brightness q⁴.",
+  "boundary": "Two uses at entanglement fidelity 3/4 measure total register dimension. Many uses at vanishing error measure rate per use at the same hard cutoff. The optical split is balanced with vacuum, without loss or timing jitter. The two receivers share a phase convention. The many-copy limit comes first.",
   "members": {
     "projects/Bosonic-Phase-Memory.json": "A balanced encoding and a converse for deterministic joint codes give optimal two-oscillator dimension √(2N) + O(1).",
-    "projects/Bosonic-Phase-Noise-Capacity.json": "The exact cutoff capacity shows that the two-use bits per use approach half the ordinary capacity in ratio as N grows."
+    "projects/Bosonic-Phase-Noise-Capacity.json": "The exact cutoff capacity shows that the two-use bits per use approach half the ordinary capacity in ratio as N grows.",
+    "projects/Kerr-Revival-Entanglement.json": "Uses the Poisson residue of one beam and a separable phase average to bound distillable entanglement."
   },
   "evidence": {
     "projects/Bosonic-Phase-Memory.json": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L30-L38",
-    "projects/Bosonic-Phase-Noise-Capacity.json": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/90b1a1c8a4c5cef5940f7d7841cefaa3114196c3/README.md#L59-L69"
+    "projects/Bosonic-Phase-Noise-Capacity.json": "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/ff677190099a0932f0fa6bd6c1391d22f17dcd99/README.md#L63-L73",
+    "projects/Kerr-Revival-Entanglement.json": "https://github.com/GoGoKo699/Kerr-Revival-Entanglement/blob/5c86637ce2be75848d50972a8bbd0fd45c7c1dcf/science/ternary-revivals.md#L1-L54"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md": [
       "projects/Bosonic-Phase-Noise-Capacity.json"
     ],
-    "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/90b1a1c8a4c5cef5940f7d7841cefaa3114196c3/README.md": [
-      "projects/Bosonic-Phase-Memory.json"
+    "https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/ff677190099a0932f0fa6bd6c1391d22f17dcd99/README.md": [
+      "projects/Bosonic-Phase-Memory.json",
+      "projects/Kerr-Revival-Entanglement.json"
+    ],
+    "https://github.com/GoGoKo699/Kerr-Revival-Entanglement/blob/5c86637ce2be75848d50972a8bbd0fd45c7c1dcf/README.md": [
+      "projects/Bosonic-Phase-Noise-Capacity.json"
     ]
-  },
-  "comparison": "comparisons/two-oscillator-dephasing.json"
+  }
 }

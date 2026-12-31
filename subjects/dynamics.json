@@ -8,26 +8,26 @@
     },
     {
       "first": "Detector-Dead-Time-Metrology",
-      "last": "Hamiltonian-Quantum-Memory",
+      "last": "GHZ-Stabilization-Speed-Limit",
       "file": "subjects/dynamics-02.json"
     },
     {
-      "first": "Histogram-Bell-Nonlocality",
-      "last": "QAOA-Disorder-Relaxation",
+      "first": "Gibbs-Cancellation-Obstruction",
+      "last": "Nonlinear-Diffusion-Entanglement",
       "file": "subjects/dynamics-03.json"
     },
     {
-      "first": "Quantum-Bath-Memory-Gap",
-      "last": "Quantum-Learning-Anisotropy",
+      "first": "Odd-Cycle-Trotter-Processing",
+      "last": "Quantum-Group-Memory-Laws",
       "file": "subjects/dynamics-04.json"
     },
     {
-      "first": "Quantum-Local-Correlation-Energy",
-      "last": "Resonant-Dimer-Transport",
+      "first": "Quantum-Gyroscope-Backaction",
+      "last": "Quantum-Transport-Precision",
       "file": "subjects/dynamics-05.json"
     },
     {
-      "first": "Retarded-Waveguide-Memory",
+      "first": "Quantum-Unraveling-Cost",
       "last": "Vacancy-Chirality-Readout",
       "file": "subjects/dynamics-06.json"
     }

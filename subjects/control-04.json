@@ -1,4 +1,7 @@
 {
+  "projects/Noise-Limited-Work-Extraction.json": "Work under local noise during extraction",
+  "projects/Noisy-Environment-Feedback.json": "Coherent and classical reporting of environmental errors",
+  "projects/Noisy-Ising-Defect-Floor.json": "Preparing an ordered magnet under noise",
   "projects/Noisy-Readout-Depth.json": "Metrological readout with noise after each layer",
   "projects/Non-Clifford-Work-Extraction.json": "Reversible majority and T cost of parity-to-work conversion",
   "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
@@ -14,6 +17,7 @@
   "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge",
   "projects/Phase-Uncertain-Search-Tradeoff.json": "Directional query costs of phase-uncertain search",
   "projects/Photon-Distillation-Yield-Limits.json": "Photonic resource-state purification",
+  "projects/Photon-Feedback-Focusing.json": "Photon cost of wavefront feedback",
   "projects/Photonic-Swapping-Fidelity.json": "Resource-resolved hidden-mode-blind swapping and qutrit relay restriction",
   "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
   "projects/QAOA-Disorder-Relaxation.json": "Disorder-limited QAOA relaxation",
@@ -26,9 +30,5 @@
   "projects/Quantum-Bus-Parallelism.json": "Parallel gates through shared buses",
   "projects/Quantum-Capture-Limits.json": "Quantum capture interfaces",
   "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel",
-  "projects/Quantum-Coherence-Reuse.json": "What initial mean energy must a reusable phase reference contain for globally accurate preparation of many independent coherent qubits?",
-  "projects/Quantum-Coherent-Collisions.json": "Copy-based nonlinear state transformation",
-  "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process",
-  "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources",
-  "projects/Quantum-Conjugation-Hierarchy.json": "Query and storage costs for delayed direct and conjugate outputs"
+  "projects/Quantum-Coherence-Reuse.json": "What initial mean energy must a reusable phase reference contain for globally accurate preparation of many independent coherent qubits?"
 }

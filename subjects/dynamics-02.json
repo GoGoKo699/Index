@@ -1,6 +1,7 @@
 {
   "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter",
   "projects/Dicke-Counting-Entanglement.json": "Entanglement after a partial photon record",
+  "projects/Dicke-Heralding-Limit.json": "Fluorescence heralding with balanced detectors",
   "projects/Dicke-Rotation-Detection.json": "Repetition cost for lossy Dicke probes",
   "projects/Dicke-Source-Memory.json": "Sequential preparation under charge conservation",
   "projects/Diffusive-Quantum-Storage.json": "How much quantum information survives finite-time unobserved local random swaps on a path without interventions?",
@@ -15,6 +16,7 @@
   "projects/Entanglement-Trajectories.json": "Entanglement trajectories and spectral geometry",
   "projects/Entanglement-Valence-Threshold.json": "What graph valence sustains extensive color-cut entanglement after complete independent node-number dephasing of single-excitation Bell links?",
   "projects/Entropy-Controlled-Quantum-Simulation.json": "Entropy resources for noisy-oracle simulation",
+  "projects/Fermi-Sea-Pair-Yield.json": "Extraction of balanced fermion mode pairs",
   "projects/Fermi-Sea-Phase-Readout.json": "Reading phase across an inaccessible interval",
   "projects/Fermi-Sea-Preparation-Time.json": "Fermi-sea preparation with autonomous reservoirs or scheduled controls",
   "projects/Fermi-Sea-Reservoir-Locality.json": "Jump-only range for stationary Fermi-sea preparation",
@@ -23,12 +25,10 @@
   "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
   "projects/Fermionic-Nonunitarity-Thresholds.json": "How does the unknown pure-Slater promise change success of approximate non-Hermitian many-fermion propagation?",
   "projects/Fermionic-Reset-Complexity.json": "Dissipative action for fermionic reset",
+  "projects/Floquet-Spectrum-Readout.json": "Testing spectral statistics of one drive",
   "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
   "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy",
   "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates",
   "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
-  "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
-  "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?",
-  "projects/Gibbs-Locality-Obstruction.json": "High-temperature disturbance of a local Gibbs update",
-  "projects/Hamiltonian-Quantum-Memory.json": "Which controlled bath degrees of freedom must remain coherent in a physical emulator under arbitrary interventions?"
+  "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation"
 }

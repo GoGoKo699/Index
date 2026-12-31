@@ -1,4 +1,5 @@
 {
+  "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
   "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
   "projects/GKP-Heralding-Photon-Cost.json": "heralding a square grid state",
   "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
@@ -16,6 +17,7 @@
   "projects/Loss-Resilient-Bell-Routing.json": "Bell routing with an absent hub",
   "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
   "projects/Magic-State-Feedforward-Width.json": "Early classical bits for magic-state corrections",
+  "projects/Majorana-Readout-Compression.json": "Coherent retention of Majorana observables",
   "projects/Measurement-Free-Memory-Cost.json": "Coherent error correction with noisy workspace",
   "projects/Mixed-Bath-Feedback-Recovery.json": "Recovery with partial access to a mixed bath",
   "projects/Monitored-Memory-Control.json": "Capacity-optimal control of a rank-one monitored memory",
@@ -28,7 +30,5 @@
   "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
   "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
-  "projects/Quantum-Bath-Memory-Gap.json": "Physical memory for a compressed bath model",
-  "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
-  "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates"
+  "projects/Quantum-Bath-Memory-Gap.json": "Physical memory for a compressed bath model"
 }

@@ -129,7 +129,7 @@
   },
   "projects/Quantum-Logical-Y-Readout.json": {
     "text": "What is the minimum one-layer two-qubit gate count for logical Y readout at terminal bit distance r when the decoder need not use disjoint logical parity reports?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/6eef96442e80a417e9190179c7d2303d6c28d9e4/README.md#L12-L19"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/3d4bce789b6fd3399db7d05d3ddb7db6dcef2005/README.md#L12-L19"
   },
   "projects/Quantum-Measurement-Lifting.json": {
     "text": "With d destructive calls in dimension d and known degenerate projector ranks, what is the optimal adaptive success probability for exact heralded Lüders recovery?",
@@ -145,7 +145,7 @@
   },
   "projects/Quantum-Recurrence-Query-Depth.json": {
     "text": "In dimension eight, do three retained coherent levels suffice to distinguish the two recurrence promises with two forward calls and worst-case success at least two thirds?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md#L32-L47"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/README.md#L36-L51"
   },
   "projects/Quantum-Reference-Coupon-Collection.json": {
     "text": "For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?",

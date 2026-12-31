@@ -1,5 +1,9 @@
 {
+  "projects/Pauli-Comparison-Correlation-Cost.json": "Distributed axis comparisons with correlated real sources",
+  "projects/Pauli-Error-Certification.json": "testing Hamiltonian errors",
+  "projects/Pauli-Learning-Memory-Thresholds.json": "Memory thresholds for Pauli-channel learning",
   "projects/Photon-Counting-Moment-Threshold.json": "First moment order witnessing nonclassical light",
+  "projects/Photon-Feedback-Focusing.json": "Photon cost of wavefront feedback",
   "projects/Photon-Indistinguishability-Certification.json": "Testing photonic symmetry and certifying an untouched remainder",
   "projects/Photon-Loss-Certification.json": "Wigner-negativity certification with known or uncertain photon loss",
   "projects/Photon-Mismatch-Under-Loss.json": "Photon distinguishability",
@@ -26,9 +30,5 @@
   "projects/Quantum-Ergotropy-Copy-Cost.json": "Ergotropy testing with banded energy coherence",
   "projects/Quantum-Example-Entropy.json": "Coherent learning examples with noisy labels",
   "projects/Quantum-Exclusion-Multiplicativity.json": "Collective exclusion of independent labels",
-  "projects/Quantum-Exclusion-Noise-Limits.json": "Robust quantum state exclusion under preparation corruption",
-  "projects/Quantum-Exponential-Update-Cost.json": "Can a small known exponential tilt of an unknown state be produced from few existing specimens?",
-  "projects/Quantum-Fidelity-Coherence.json": "Fidelity estimation with bounded coherent runs",
-  "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",
-  "projects/Quantum-Gibbs-Testing.json": "Optimal two-source testing of local high-temperature Gibbs states"
+  "projects/Quantum-Exclusion-Noise-Limits.json": "Robust quantum state exclusion under preparation corruption"
 }

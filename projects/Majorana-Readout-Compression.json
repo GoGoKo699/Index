@@ -1,0 +1,58 @@
+{
+  "id": "Majorana-Readout-Compression",
+  "title": "Saving qubits before a Majorana measurement",
+  "repository": "https://github.com/GoGoKo699/Majorana-Readout-Compression",
+  "subjects": [
+    "storage",
+    "learning"
+  ],
+  "focus": "Coherent retention of Majorana observables",
+  "methods": [
+    "parity compression"
+  ],
+  "platforms": [
+    "fermionic modes"
+  ],
+  "resources": [
+    "retained qubits"
+  ],
+  "release": "https://github.com/GoGoKo699/Majorana-Readout-Compression/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Majorana-Readout-Compression/tree/de74a2f48146e44fd4eb7b7b69421c00ea9e9f2c",
+  "readme": "https://github.com/GoGoKo699/Majorana-Readout-Compression/blob/799e5f655498cb160532b5ea0b120d9c9031285e/README.md",
+  "aliases": [
+    "parity compression"
+  ],
+  "scope": {
+    "text": "One state on n modes, even 2 ≤ k ≤ n, free classical storage and worst-case contrast. This does not optimize tomography.",
+    "evidence": "https://github.com/GoGoKo699/Majorana-Readout-Compression/blob/799e5f655498cb160532b5ea0b120d9c9031285e/README.md#L3-L19"
+  },
+  "result": {
+    "text": "Constant visibility allows savings of order n/k qubits. Measuring total parity saves one qubit exactly. Keeping at least half the modes, extra savings cost exponentially in k times the extra discarded fraction.",
+    "evidence": "https://github.com/GoGoKo699/Majorana-Readout-Compression/blob/799e5f655498cb160532b5ea0b120d9c9031285e/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Fermionic-Correlation-Readout.json",
+      "text": "With n modes per lab, g early crossing gates and q modes retained per lab, the optimal common visibility for one late crossing observable is Θ(min(1,(√g+q)/n)).",
+      "evidence": "https://github.com/GoGoKo699/Majorana-Readout-Compression/blob/799e5f655498cb160532b5ea0b120d9c9031285e/science/crossing-visibility.md#L3-L91"
+    }
+  ],
+  "referenced_by": [
+    "projects/Fermionic-Correlation-Readout.json"
+  ],
+  "sisters": "sisters/fermionic-magic-terminal-fidelity.json",
+  "joint_result": {
+    "text": "Separates fixed occupations from the mixed modes of a conditional Gaussian effect and counts the latter using retained dimension.",
+    "evidence": "https://github.com/GoGoKo699/Majorana-Readout-Compression/blob/799e5f655498cb160532b5ea0b120d9c9031285e/science/crossing-visibility.md#L1-L91"
+  },
+  "summary": {
+    "question": "How many qubits can be discarded before a degree-k Majorana observable is named?",
+    "answer": "Constant visibility allows savings of order n/k qubits. Measuring total parity saves one qubit exactly. Keeping at least half the modes, extra savings cost exponentially in k times the extra discarded fraction.",
+    "limits": "One state on n modes, even 2 ≤ k ≤ n, free classical storage and worst-case contrast. This does not optimize tomography.",
+    "evidence": "https://github.com/GoGoKo699/Majorana-Readout-Compression/blob/799e5f655498cb160532b5ea0b120d9c9031285e/README.md#L3-L19"
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

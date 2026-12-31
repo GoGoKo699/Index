@@ -1,0 +1,58 @@
+{
+  "id": "Quantum-Measurement-Retention",
+  "title": "Keeping a quantum sample while reporting its direction",
+  "repository": "https://github.com/GoGoKo699/Quantum-Measurement-Retention",
+  "subjects": [
+    "storage",
+    "learning"
+  ],
+  "focus": "Direction reports and whole-sample recovery",
+  "methods": [
+    "ordered spin filter"
+  ],
+  "platforms": [
+    "identical qubit ensembles"
+  ],
+  "resources": [
+    "coherent memory levels"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/tree/231373d9f1e265a93c9a7f48b137f2061244fe1f",
+  "readme": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/README.md",
+  "aliases": [
+    "ordered spin filter"
+  ],
+  "scope": {
+    "text": "Uniform pure inputs, whole-block overlap, unlimited classical records, no preshared entanglement and a possible laboratory frame.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/README.md#L3-L19"
+  },
+  "result": {
+    "text": "A spectral optimization gives the tradeoff. With two copies and two memory levels the unconstrained recovery fidelity is about 81.62%. Optimal direction estimation forces 60% even with unlimited quantum storage.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Spin-Carrier-Compression.json",
+      "text": "An optimal direction report can coexist with a persistent whole-block fidelity advantage for coherent decoding from ⌊c√n⌋ physical spins at sufficiently small fixed positive c.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/science/direction-retention.md#L3-L23"
+    }
+  ],
+  "referenced_by": [
+    "projects/Spin-Carrier-Compression.json"
+  ],
+  "sisters": "sisters/coherent-direction-decoding.json",
+  "joint_result": {
+    "text": "Uses the rank-one report constraint and bounds all measure-and-prepare decoders, including those preparing entangled outputs.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/science/direction-retention.md#L1-L23"
+  },
+  "summary": {
+    "question": "What is the cost of reporting a direction while returning a sample of identical qubits?",
+    "answer": "A spectral optimization gives the tradeoff. With two copies and two memory levels the unconstrained recovery fidelity is about 81.62%. Optimal direction estimation forces 60% even with unlimited quantum storage.",
+    "limits": "Uniform pure inputs, whole-block overlap, unlimited classical records, no preshared entanglement and a possible laboratory frame.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/README.md#L3-L19"
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

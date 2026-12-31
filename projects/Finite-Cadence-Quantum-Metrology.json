@@ -25,7 +25,8 @@
     "sensing-time"
   ],
   "release": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/937a0a12b1620a954d112e01f12bb1935d23e730/README.md",
+  "release_source": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/tree/937a0a12b1620a954d112e01f12bb1935d23e730",
+  "readme": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/fa35186860fa4f4ab2e22c65f8c2d2f2138f5a6f/README.md",
   "aliases": [
     "correction budget",
     "delayed timestamp",
@@ -36,32 +37,39 @@
   ],
   "scope": {
     "text": "For the four-level cubic sensor with known commuting dephasing, order T² correction cells are needed for inverse-square mean-squared frequency error over time T.",
-    "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/937a0a12b1620a954d112e01f12bb1935d23e730/README.md#L21-L29"
+    "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/fa35186860fa4f4ab2e22c65f8c2d2f2138f5a6f/README.md#L25-L33"
   },
   "result": {
     "text": "For a transverse bit-flip sensor with a known positive flip rate and narrow frequency band, one message choosing among K field schedules gives minimax squared error of order 1/N² + 1/(NK)^(4/3) in N cells. A menu of order √N reaches inverse-square precision.",
-    "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/937a0a12b1620a954d112e01f12bb1935d23e730/README.md#L11-L19"
+    "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/fa35186860fa4f4ab2e22c65f8c2d2f2138f5a6f/README.md#L15-L23"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Detector-Dead-Time-Metrology.json",
       "text": "Retrieval uses the first reported slot to choose the stored qubit.",
-      "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/937a0a12b1620a954d112e01f12bb1935d23e730/README.md#L5-L9"
+      "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/fa35186860fa4f4ab2e22c65f8c2d2f2138f5a6f/README.md#L9-L13"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Magnetic-Edge-Resolution.json",
+      "text": "With shared Brownian offset and slope noise, three spins achieve resolution Θ(max(T^(−1/4), M^(−1/8))) in time T and M ≥ ⌈T⌉ cells. A fourth spin reaches Θ(T^(−1/4)) with the linear cell budget.",
+      "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/fa35186860fa4f4ab2e22c65f8c2d2f2138f5a6f/science/edge-cadence.md#L3-L19"
     }
   ],
   "referenced_by": [
-    "projects/Detector-Dead-Time-Metrology.json"
+    "projects/Detector-Dead-Time-Metrology.json",
+    "projects/Magnetic-Edge-Resolution.json"
   ],
   "sisters": "sisters/delayed-swap-interventions.json",
   "joint_result": {
     "text": "Bounding each adaptive gap while retaining the detector clock gives the intervention ceiling. The optimum scales as the smaller of the intervention count and elapsed time squared.",
-    "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/937a0a12b1620a954d112e01f12bb1935d23e730/README.md#L5-L9"
+    "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/fa35186860fa4f4ab2e22c65f8c2d2f2138f5a6f/README.md#L9-L13"
   },
   "summary": {
     "question": "How many correction intervals preserve Heisenberg precision in noisy sensing?",
     "answer": "The four-level cubic sensor needs a quadratic number of cells in sensing time. The six-level quintic sensor needs the three-halves power.",
     "limits": "The dephasing jumps are known and commuting. The budget counts localization and measurement cells and permits feedback-selected intervals.",
-    "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/937a0a12b1620a954d112e01f12bb1935d23e730/README.md#L21-L29"
+    "evidence": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/fa35186860fa4f4ab2e22c65f8c2d2f2138f5a6f/README.md#L25-L33"
   }
 }

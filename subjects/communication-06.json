@@ -1,5 +1,8 @@
 {
+  "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance",
+  "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
   "projects/Single-Particle-Bell-Relay.json": "Relaying coherence through particle-conserving links",
+  "projects/Spin-Carrier-Compression.json": "Rotation-covariant compression with physical spins",
   "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion",
   "projects/Spontaneous-Emission-Record-Cost.json": "Coherent affine two-hole decoding and the cost of a detector message",
   "projects/Stabilizer-Bell-Copy-Cost.json": "Exact distributed stabilizer Bell localization and copy compiler",

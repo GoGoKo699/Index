@@ -1,0 +1,21 @@
+{
+  "topic": "Ising sweeps with noise and an uncertain crossing",
+  "shared": "At independent spin replacement rate p and fixed unknown offset between −1/8 and 1/8, the minimax excitation density scales as p^(1/3). A linear ramp lasting p^(−2/3) attains this order.",
+  "boundary": "The field is spatially uniform and open loop. Preparation and scoring use the actual endpoint fields. Other noise mechanisms and optimal coefficients remain outside the claim.",
+  "members": {
+    "projects/Ising-Quench-Calibration.json": "Averages the pulse bound over one fixed offset and gives a moving momentum cutoff for the linear ramp.",
+    "projects/Noisy-Ising-Defect-Floor.json": "Translates length-dependent string decay under spin replacement into a momentum convolution for the noisy trajectory."
+  },
+  "evidence": {
+    "projects/Ising-Quench-Calibration.json": "https://github.com/GoGoKo699/Ising-Quench-Calibration/blob/2bac9f3f34fa40c9996bc1797aeb365d7dec4b09/science/noisy-sweep.md#L1-L81",
+    "projects/Noisy-Ising-Defect-Floor.json": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/facb9e0e85ed23d05488350b66da1f53ff13a946/science/noisy-sweep.md#L1-L23"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Ising-Quench-Calibration/blob/2bac9f3f34fa40c9996bc1797aeb365d7dec4b09/README.md": [
+      "projects/Noisy-Ising-Defect-Floor.json"
+    ],
+    "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/facb9e0e85ed23d05488350b66da1f53ff13a946/README.md": [
+      "projects/Ising-Quench-Calibration.json"
+    ]
+  }
+}

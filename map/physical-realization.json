@@ -7,17 +7,19 @@
     "map/returned-resources.json"
   ],
   "projects": {
-    "projects/Autonomous-Entanglement-Noise-Floor.json": "Autonomous stabilization under a jump-locality budget",
     "projects/Bosonic-Displacement-Area.json": "Phase-space area for simultaneous displacement sensing and storage",
     "projects/Bosonic-Sensor-Memory-Limit.json": "Displacement precision with quantum data in the sensing mode",
     "projects/Causal-Threshold-Backaction.json": "Causal measurement backaction",
     "projects/Dephased-Spin-Transport.json": "Transport under dephasing",
+    "projects/Dicke-Heralding-Limit.json": "Fluorescence heralding with balanced detectors",
     "projects/Directed-Quantum-Transfer-Front.json": "A timed transfer front in a passive chain",
     "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy",
     "projects/Gaussian-Gain-Parity-Readout.json": "Amplification before parity readout",
     "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
     "projects/Hot-Quantum-Bus-Speed-Limit.json": "Hot mediator return",
+    "projects/Ising-Quench-Calibration.json": "Calibration of a critical sweep",
     "projects/Landauer-Heat-Capacity-Gap.json": "Reservoir band spacing and erasure heat",
+    "projects/Magnetic-Edge-Resolution.json": "Resolving close magnetic edges",
     "projects/Monitored-Sensing-Communication.json": "Communicating the timing of monitored flips",
     "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?",
     "projects/Noisy-Ising-Defect-Floor.json": "Preparing an ordered magnet under noise",
@@ -27,10 +29,10 @@
     "projects/Quantum-Gain-Robust-Speed-Limits.json": "Time-optimal correction of common gain",
     "projects/Quantum-Mixing-Depth.json": "Controlled noisy mixing",
     "projects/Quantum-Shift-Erasure-Depth.json": "Circuit depth for a lossy shift",
-    "projects/Quantum-Tree-Phase-Compilation.json": "Native modular-tree synthesis of collective and addressed phases",
     "projects/Rydberg-GHZ-Loss-Limit.json": "Excitation price of GHZ preparation",
     "projects/Sparse-Fermion-Cooling.json": "Emptying a chain with fixed losses",
     "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
-    "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation"
+    "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation",
+    "projects/Toric-Logical-Readout.json": "Logical readout with weak final detectors"
   }
 }

@@ -1,0 +1,58 @@
+{
+  "id": "Quantum-Rotor-Memory",
+  "title": "How much quantum memory does a rotor need?",
+  "repository": "https://github.com/GoGoKo699/Quantum-Rotor-Memory",
+  "subjects": [
+    "storage",
+    "algorithms"
+  ],
+  "focus": "Causal simulation of a quantum rotor",
+  "methods": [
+    "angle packet truncation"
+  ],
+  "platforms": [
+    "controlled rotor"
+  ],
+  "resources": [
+    "coherent memory dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Rotor-Memory/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Rotor-Memory/tree/51da1d6f22c228c40f523039761148227faa4618",
+  "readme": "https://github.com/GoGoKo699/Quantum-Rotor-Memory/blob/b24ca9e29e76a9255f1d71a4b47ede65c3a3de73/README.md",
+  "aliases": [
+    "angle packet truncation"
+  ],
+  "scope": {
+    "text": "Known rotation, zero initial momentum, fixed small simulation error and no other coherent storage. Classical records are free.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Rotor-Memory/blob/b24ca9e29e76a9255f1d71a4b47ede65c3a3de73/README.md#L3-L19"
+  },
+  "result": {
+    "text": "Rational angles require bounded dimension. Badly approximable irrational angles need linear dimension in visit count. At N^(−3/2) turns the N-visit cost is of order √N.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Rotor-Memory/blob/b24ca9e29e76a9255f1d71a4b47ede65c3a3de73/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Phase-Programming-Cost.json",
+      "text": "Exact simulation of r³ rotor visits at 1/(2r²) turns by signed combinations of classical-memory processors has ln Γ = Θ(r³). A late parity test exceeds the disjoint-loop estimate.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Rotor-Memory/blob/b24ca9e29e76a9255f1d71a4b47ede65c3a3de73/science/rotor-parity.md#L3-L75"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Phase-Programming-Cost.json"
+  ],
+  "sisters": "sisters/signed-slots-after-loss.json",
+  "joint_result": {
+    "text": "Groups early probe strings by final momentum and reads their parity with one late qubit.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Rotor-Memory/blob/b24ca9e29e76a9255f1d71a4b47ede65c3a3de73/science/rotor-parity.md#L1-L75"
+  },
+  "summary": {
+    "question": "How many quantum levels reproduce all adaptive visits to a controlled rotor?",
+    "answer": "Rational angles require bounded dimension. Badly approximable irrational angles need linear dimension in visit count. At N^(−3/2) turns the N-visit cost is of order √N.",
+    "limits": "Known rotation, zero initial momentum, fixed small simulation error and no other coherent storage. Classical records are free.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Rotor-Memory/blob/b24ca9e29e76a9255f1d71a4b47ede65c3a3de73/README.md#L3-L19"
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

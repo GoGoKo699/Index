@@ -1,10 +1,15 @@
 {
+  "projects/Quantum-Parallel-Marked-Set.json": "Exact parallel search under flagged port losses",
+  "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
+  "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
+  "projects/Quantum-Phase-Gate-Erasure.json": "Exact delayed phase gates after flagged losses",
   "projects/Quantum-Polarization-Loss-Coding.json": "Orientation-independent coding under polarization-selective loss",
   "projects/Quantum-Predictive-Work-Hierarchy.json": "Predictive work with finite memory and causal reporting deadlines",
   "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system",
   "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
   "projects/Quantum-Repeater-Memory-Limits.json": "How much can arbitrary causal scheduling, noisy buffering and collective endpoint distillation improve the rate of an unencoded Bell-swap repeater chain?",
   "projects/Quantum-Repeater-Purification.json": "Finite-chain purification with phase errors",
+  "projects/Quantum-Rotor-Memory.json": "Causal simulation of a quantum rotor",
   "projects/Quantum-Sensing-Beyond-Stabilizers.json": "Global phase estimation after correlated erasure",
   "projects/Quantum-Singleton-Metadata-Cost.json": "Metadata at the quantum Singleton bound",
   "projects/Quantum-Spectral-Memory.json": "Finite-time spectral occupancy, reversible encoders and matched commuting calibration",
@@ -23,12 +28,7 @@
   "projects/Schur-Sampling-Memory.json": "Memory for Schur labels on arbitrary and identical inputs",
   "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance",
   "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
+  "projects/Spin-Carrier-Compression.json": "Rotation-covariant compression with physical spins",
   "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget",
-  "projects/Spontaneous-Emission-Record-Cost.json": "Coherent affine two-hole decoding and the cost of a detector message",
-  "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout",
-  "projects/Syndrome-Only-Loss-Localization.json": "Unflagged loss localization from CSS checks",
-  "projects/Syndrome-Readout-Self-Calibration.json": "Self-calibrate both directional face-detector assignment rates from ordinary single-round 3D stabilizer toric-code syndrome records.",
-  "projects/Syndrome-Reversibility-Distance.json": "Logical disclosure from syndrome readout",
-  "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime",
-  "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records"
+  "projects/Spin-Wave-Dark-Codes.json": "Passive codes in a dark spin band"
 }

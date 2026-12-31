@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
+  "projects/Quantum-Rotor-Memory.json": "Causal simulation of a quantum rotor",
+  "projects/Quantum-Sample-Index-Erasure.json": "Fidelity from coherent injection examples across all range sizes",
   "projects/Quantum-Search-Memory-Laws.json": "Search under temporally correlated faults",
   "projects/Quantum-Search-Noise-Clocks.json": "Search with renewal-clock dephasing",
   "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling",
@@ -27,7 +30,5 @@
   "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime",
   "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
   "projects/Tensor-FE-Covariance.json": "Tensor FE Covariance",
-  "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation",
-  "projects/Twist-Averaged-Quantum-Dynamics.json": "Use a small ring with a tunable seam and fixed periodic input to estimate one-site infinite-chain dynamics with controlled finite-size and circuit-step errors.",
-  "projects/Weak-Ising-Gate-Cost.json": "Simulation of disjoint weak remote rotations"
+  "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing"
 }

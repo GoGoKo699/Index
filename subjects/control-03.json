@@ -1,4 +1,5 @@
 {
+  "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?",
   "projects/GKP-Heralding-Photon-Cost.json": "heralding a square grid state",
   "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
   "projects/Heralded-Gate-Battery.json": "Exact heralded gates with finite coherent batteries",
@@ -13,6 +14,7 @@
   "projects/Ising-Annealing-Control-Threshold.json": "Inhomogeneous annealing",
   "projects/Ising-Evolution-Reversal.json": "unknown Ising evolution reversal",
   "projects/Ising-Ground-State-Accuracy.json": "Spectral gap versus accuracy of a coherent Ising ground state",
+  "projects/Ising-Quench-Calibration.json": "Calibration of a critical sweep",
   "projects/Landauer-Bath-Threshold.json": "Excess heat of erasure with a finite thermal bath",
   "projects/Late-Choice-Phase-Gates.json": "phase gate programming",
   "projects/Leakage-Limited-Gate-Speed.json": "Gate time under peak leakage and bandwidth constraints",
@@ -20,6 +22,7 @@
   "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
   "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer",
   "projects/Magic-State-Feedforward-Width.json": "Early classical bits for magic-state corrections",
+  "projects/Magnetic-Edge-Resolution.json": "Resolving close magnetic edges",
   "projects/Measurement-Free-Memory-Cost.json": "Coherent error correction with noisy workspace",
   "projects/Mixed-Bath-Feedback-Recovery.json": "Recovery with partial access to a mixed bath",
   "projects/Mixed-State-Order-Entropy.json": "Local preparation depth and mixed-state fidelity order",
@@ -27,8 +30,5 @@
   "projects/Multimode-Dark-Memory.json": "Radiative-rank redundancy and paid encoding for passive vacuum dark memories",
   "projects/Multiphoton-Distillation-Threshold.json": "Supply and certification of jointly interfering photons",
   "projects/Multirail-Quantum-Transfer.json": "Cyclic lossy-bus transfer of an unknown multirail code",
-  "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?",
-  "projects/Noise-Limited-Work-Extraction.json": "Work under local noise during extraction",
-  "projects/Noisy-Environment-Feedback.json": "Coherent and classical reporting of environmental errors",
-  "projects/Noisy-Ising-Defect-Floor.json": "Preparing an ordered magnet under noise"
+  "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?"
 }

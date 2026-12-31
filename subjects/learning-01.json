@@ -26,9 +26,9 @@
   "projects/Entanglement-Assisted-Swap-Test.json": "Distributed SWAP statistics and overlap estimation with a finite shared pair",
   "projects/Entanglement-Breaking-Query-Threshold.json": "Unknown-frame entanglement-breaking channel testing threshold",
   "projects/Entanglement-Depth-Under-Erasure.json": "Certifying entanglement depth with missing outcomes",
+  "projects/Erased-Bell-Sampling.json": "Learning Pauli symmetries with incomplete Bell reports",
   "projects/Erasure-Hedged-Quantum-Readout.json": "Haar-state comparison with visible or hidden memory resets",
   "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
   "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
-  "projects/Finite-Clock-Coherence-Testing.json": "Clock alignment, span and mean energy in coherence testing",
-  "projects/Fixed-Alphabet-Quantum-Metrology.json": "Global phase risk at fixed detector rank across repetition budgets"
+  "projects/Finite-Clock-Coherence-Testing.json": "Clock alignment, span and mean energy in coherence testing"
 }

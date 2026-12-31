@@ -1,4 +1,6 @@
 {
+  "projects/Forward-Only-Quantum-Discrimination.json": "Forward-only oracle discrimination",
+  "projects/Forward-Only-Trace-Estimation.json": "Estimating trace magnitude with forward access",
   "projects/Gaussian-Loop-Sampling.json": "Classical simulation of Gaussian photon counts",
   "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
   "projects/Hopf-ansatz.json": "Geometric state-preparation ansatz",
@@ -28,7 +30,5 @@
   "projects/Purity-Efficient-Trace-Estimation.json": "Few-clean-qubit trace estimation",
   "projects/QAOA-Disorder-Relaxation.json": "Disorder-limited QAOA relaxation",
   "projects/QBM-Representation-Alignment.json": "Representation alignment in Boltzmann models",
-  "projects/Quantum-Adaptivity-Frontier.json": "How do receiver dimension and simulation precision jointly bound the communication saved by message-adaptive quantum measurement?",
-  "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
-  "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps"
+  "projects/Quantum-Adaptivity-Frontier.json": "How do receiver dimension and simulation precision jointly bound the communication saved by message-adaptive quantum measurement?"
 }

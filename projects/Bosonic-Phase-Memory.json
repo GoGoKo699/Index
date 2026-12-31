@@ -55,6 +55,6 @@
     "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L3-L16"
   },
   "comparisons": [
-    "comparisons/two-oscillator-dephasing.json"
+    "comparisons/two-oscillator-dephasing-models.json"
   ]
 }

@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Channel-Classical-Cost.json": "Classical message cost of qubit-channel simulation",
+  "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel",
   "projects/Quantum-Channel-Moment-Cost.json": "Cost of predicting repeated channel outputs",
   "projects/Quantum-Clustering-Early-Readout.json": "What classical partition information can be released before all native quantum data arrive without reducing optimal final clustering?",
   "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
@@ -28,7 +30,5 @@
   "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return",
   "projects/Quantum-Noise-Masking.json": "Exact and approximate two-share channel masking",
   "projects/Quantum-Observer-Redundancy.json": "Simultaneous accuracy of isolated observers of a driven source",
-  "projects/Quantum-Order-Distillation.json": "Channel recovery through coherent order",
-  "projects/Quantum-Order-Entanglement.json": "Entanglement from coherent channel order",
-  "projects/Quantum-Permutation-Noise-Limits.json": "Communication without positional labels"
+  "projects/Quantum-Order-Distillation.json": "Channel recovery through coherent order"
 }

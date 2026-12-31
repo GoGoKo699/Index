@@ -1,4 +1,6 @@
 {
+  "projects/Loss-Limited-Dark-Memory.json": "What finite-local-loss capacity penalty survives restricting storage to common collective dark inputs?",
+  "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference",
   "projects/Loss-Resilient-Bell-Routing.json": "Bell routing with an absent hub",
   "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
   "projects/Lossy-SWAP-Entanglement-Certification.json": "Entanglement certification",
@@ -28,7 +30,5 @@
   "projects/Quantum-Atom-Array-Feedback.json": "Atom-array assembly with limited optical feedback",
   "projects/Quantum-Bandit-Certification.json": "Can arbitrary collective tests certify a known state against every state with reward at least r more efficiently?",
   "projects/Quantum-Blind-Entanglement-Purification.json": "Blind same-target LOCC purification with heterogeneous inputs",
-  "projects/Quantum-Capture-Limits.json": "Quantum capture interfaces",
-  "projects/Quantum-Channel-Classical-Cost.json": "Classical message cost of qubit-channel simulation",
-  "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel"
+  "projects/Quantum-Capture-Limits.json": "Quantum capture interfaces"
 }

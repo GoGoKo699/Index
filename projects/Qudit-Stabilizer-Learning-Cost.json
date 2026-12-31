@@ -20,30 +20,38 @@
     "copy count"
   ],
   "release": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/README.md",
+  "release_source": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/tree/3b328d54e73be794c61cba83ffa0c17cf839923b",
+  "readme": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/28835c353be950022070d103a53f1170f6e4bccd/README.md",
   "aliases": [
     "stabilizer learning"
   ],
   "references": [
     {
       "kind": "cites",
+      "project": "projects/Erased-Bell-Sampling.json",
+      "text": "Recovering all ℓ prime components from fixed tensor-character measurements under a common site mask costs Θ(p^(−n) ln(ℓ/δ)/ε) shots at fixed detection yield p strictly between zero and one.",
+      "evidence": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/28835c353be950022070d103a53f1170f6e4bccd/science/shared-erasures.md#L3-L25"
+    },
+    {
+      "kind": "cites",
       "project": "projects/Stabilizer-Generator-Copy-Threshold.json",
-      "evidence": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/README.md#L35-L35"
+      "evidence": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/28835c353be950022070d103a53f1170f6e4bccd/README.md#L39-L39"
     }
   ],
   "referenced_by": [
+    "projects/Erased-Bell-Sampling.json",
     "projects/Stabilizer-Generator-Copy-Threshold.json"
   ],
   "sisters": "sisters/primitive-stabilizer-extraction.json",
   "joint_result": {
     "text": "Gives an optimal copy bound for learning all unsigned Weyl symmetries of a gapped pure-state input while measuring at most five copies together.",
-    "evidence": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/28835c353be950022070d103a53f1170f6e4bccd/README.md#L3-L11"
   },
   "summary": {
     "question": "How many specimens reveal every exact unsigned Weyl symmetry of a qudit state?",
     "answer": "At fixed gap, confidence and local dimension, optimal copy cost grows linearly with the number of qudits. Measuring at most five copies together suffices.",
     "limits": "The source provides independent copies of a pure state. All nonsymmetries have expectation magnitude separated from one by a promised gap.",
-    "evidence": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/README.md#L3-L22"
+    "evidence": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/28835c353be950022070d103a53f1170f6e4bccd/README.md#L3-L26"
   },
   "map": [
     "map/collective-processing.json"

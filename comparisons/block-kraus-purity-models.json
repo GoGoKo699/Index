@@ -24,7 +24,7 @@
       "project": "projects/Quantum-Recurrence-Query-Depth.json",
       "setting": "Estimate a two-call return with fresh single-call experiments and classical feedback.",
       "finding": "At additive error 0.1 with confidence two thirds, o(d) calls suffice. The best sublinear rate is open.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md#L85-L89"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/README.md#L89-L93"
     }
   ],
   "boundary": "Reconstruction, a rank decision, a two-call spectral test and scalar estimation use different promises and success criteria. The two-call memory bound leaves open what can be done with more calls and less memory."

@@ -36,8 +36,5 @@
     "answer": "Above dimension two, the minimum is the larger of three and the smallest prime divisor of the dimension. Two labels suffice in dimension two.",
     "limits": "The bases come from a finite abelian group. Every trial must report a label and cost counts the larger output alphabet.",
     "evidence": "https://github.com/GoGoKo699/Fourier-Measurement-Compression/blob/b7d9f2646744c838da9a9d3715bd6c18d8952889/README.md#L3-L11"
-  },
-  "map": [
-    "map/observations-guarantees.json"
-  ]
+  }
 }

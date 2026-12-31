@@ -1,22 +1,27 @@
 {
-  "topic": "Channel purity, return tests and memory between calls",
-  "shared": "How do coherent memory and classical feedback affect the cost of testing a fixed channel or estimating the return probability of a Bell pair?",
-  "boundary": "Kraus-rank testing uses parallel blocks. The recurrence memory bound concerns exactly two forward calls. The adaptive return estimator uses many fresh experiments and gives no sharp sublinear rate.",
+  "topic": "Purity, recurrence and forward access to a fixed drive",
+  "shared": "How do coherent memory and classical feedback affect the cost of testing a fixed channel or estimating the return probability of a Bell pair? In a separate model, distinguishing independent uniform phases from circular-unitary eigenvalues of one fixed random drive with mean success 2/3 requires at least (d+1)/3 forward calls at any depth. One layer of d Bell probes reaches limiting success 3/4.",
+  "boundary": "Kraus-rank testing uses parallel blocks. The recurrence memory bound concerns exactly two forward calls. The adaptive return estimator uses many fresh experiments and gives no sharp sublinear rate. The draw is reused with equal priors and an independent Haar eigenbasis. The lower bound concerns forward access. The optimal constant is open.",
   "members": {
     "projects/Coherent-Block-Process-Tomography.json": "Classical outcomes choose later single-call probes. Repeated labels of a Gaussian measurement implement a bias toward leading directions without preserving a quantum register.",
+    "projects/Floquet-Spectrum-Readout.json": "Uses a norm comparison for analytic query amplitudes to bound discrimination at arbitrary depth.",
     "projects/Quantum-Echo-Memory-Cost.json": "Supplies the charged memory cut and block compression method transferred from echo detection to forward recurrence.",
     "projects/Quantum-Kraus-Rank-Testing.json": "A random pure input exposes a purity gap with constant probability. The adaptive test uses O(d^(11/8)) calls at error one third.",
     "projects/Quantum-Recurrence-Query-Depth.json": "The two-call Bell return of a memoryless d-level channel can be estimated to error 0.1 with confidence two thirds using o(d) single-call experiments."
   },
   "evidence": {
     "projects/Coherent-Block-Process-Tomography.json": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/science/return-estimation.md#L3-L34",
+    "projects/Floquet-Spectrum-Readout.json": "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/blob/610380541c7c0364f95e57273e4e9e1f9e51af83/science/two-layer-spectrum.md#L1-L109",
     "projects/Quantum-Echo-Memory-Cost.json": "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md#L76-L84",
     "projects/Quantum-Kraus-Rank-Testing.json": "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/science/adaptive-purity.md#L3-L7",
-    "projects/Quantum-Recurrence-Query-Depth.json": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/science/return-estimation.md#L3-L13"
+    "projects/Quantum-Recurrence-Query-Depth.json": "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/science/return-estimation.md#L3-L13"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/README.md": [
       "projects/Quantum-Kraus-Rank-Testing.json",
+      "projects/Quantum-Recurrence-Query-Depth.json"
+    ],
+    "https://github.com/GoGoKo699/Floquet-Spectrum-Readout/blob/610380541c7c0364f95e57273e4e9e1f9e51af83/README.md": [
       "projects/Quantum-Recurrence-Query-Depth.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Echo-Memory-Cost/blob/51a9803bbd2d36623b83f045b9596aca28ec9860/README.md": [
@@ -25,10 +30,10 @@
     "https://github.com/GoGoKo699/Quantum-Kraus-Rank-Testing/blob/1e06520f6be7f995c617e7d07368b5be85a79bce/README.md": [
       "projects/Coherent-Block-Process-Tomography.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/130d2c8dde89aaf50fb3a7c19fa2908c6f1d8e77/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth/blob/4746f5d8167f43b285fc060175e73731b5b36cd3/README.md": [
       "projects/Coherent-Block-Process-Tomography.json",
+      "projects/Floquet-Spectrum-Readout.json",
       "projects/Quantum-Echo-Memory-Cost.json"
     ]
-  },
-  "comparison": "comparisons/block-kraus-purity.json"
+  }
 }

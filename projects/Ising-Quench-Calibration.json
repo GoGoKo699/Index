@@ -1,0 +1,58 @@
+{
+  "id": "Ising-Quench-Calibration",
+  "title": "Calibration limits for Ising quenches",
+  "repository": "https://github.com/GoGoKo699/Ising-Quench-Calibration",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Calibration of a critical sweep",
+  "methods": [
+    "offset-averaged transition bound"
+  ],
+  "platforms": [
+    "transverse-field Ising chain"
+  ],
+  "resources": [
+    "defect density"
+  ],
+  "release": "https://github.com/GoGoKo699/Ising-Quench-Calibration/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Ising-Quench-Calibration/tree/da60af5ea2ecfa8f423a8589cf46eb3a69b738f9",
+  "readme": "https://github.com/GoGoKo699/Ising-Quench-Calibration/blob/2bac9f3f34fa40c9996bc1797aeb365d7dec4b09/README.md",
+  "aliases": [
+    "offset-averaged transition bound"
+  ],
+  "scope": {
+    "text": "Homogeneous chain in the thermodynamic limit with an offset fixed during the sweep in an interval of width w ≤ 1/2. The cost uses the actual endpoints.",
+    "evidence": "https://github.com/GoGoKo699/Ising-Quench-Calibration/blob/2bac9f3f34fa40c9996bc1797aeb365d7dec4b09/README.md#L3-L19"
+  },
+  "result": {
+    "text": "Optimal worst-case quasiparticle density scales as max(1/T, √(w/T)). When wT diverges the sharp multiplier of the second term is about 0.11254 and a monotone sweep attains it.",
+    "evidence": "https://github.com/GoGoKo699/Ising-Quench-Calibration/blob/2bac9f3f34fa40c9996bc1797aeb365d7dec4b09/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Noisy-Ising-Defect-Floor.json",
+      "text": "At independent spin replacement rate p and fixed unknown offset between −1/8 and 1/8, the minimax excitation density scales as p^(1/3). A linear ramp lasting p^(−2/3) attains this order.",
+      "evidence": "https://github.com/GoGoKo699/Ising-Quench-Calibration/blob/2bac9f3f34fa40c9996bc1797aeb365d7dec4b09/science/noisy-sweep.md#L3-L81"
+    }
+  ],
+  "referenced_by": [
+    "projects/Noisy-Ising-Defect-Floor.json"
+  ],
+  "sisters": "sisters/noisy-offset-sweep.json",
+  "joint_result": {
+    "text": "Averages the pulse bound over one fixed offset and gives a moving momentum cutoff for the linear ramp.",
+    "evidence": "https://github.com/GoGoKo699/Ising-Quench-Calibration/blob/2bac9f3f34fa40c9996bc1797aeb365d7dec4b09/science/noisy-sweep.md#L1-L81"
+  },
+  "summary": {
+    "question": "How much does an unknown common field offset cost in an Ising quench?",
+    "answer": "Optimal worst-case quasiparticle density scales as max(1/T, √(w/T)). When wT diverges the sharp multiplier of the second term is about 0.11254 and a monotone sweep attains it.",
+    "limits": "Homogeneous chain in the thermodynamic limit with an offset fixed during the sweep in an interval of width w ≤ 1/2. The cost uses the actual endpoints.",
+    "evidence": "https://github.com/GoGoKo699/Ising-Quench-Calibration/blob/2bac9f3f34fa40c9996bc1797aeb365d7dec4b09/README.md#L3-L19"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

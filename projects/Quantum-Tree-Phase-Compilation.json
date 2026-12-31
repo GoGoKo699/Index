@@ -48,8 +48,5 @@
     "answer": "One compiler simultaneously attains every link minimum. For a phase of order eight with at least fourteen data qubits, saving one link CNOT forces half-diamond error of at least one fifth.",
     "limits": "Each cut cost depends on its smaller data count and the phase order. The model permits local scratch and charges classical cleanup messages.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Tree-Phase-Compilation/blob/f9eef554ca745d706126c68263c9e7a761baf9b0/README.md#L3-L11"
-  },
-  "map": [
-    "map/physical-realization.json"
-  ]
+  }
 }

@@ -1,0 +1,21 @@
+{
+  "topic": "Finding a dark direction with one feedback pause",
+  "shared": "For complementary states with 2 ≤ m ≤ d labels per copy, the optimal copy costs are Θ(d⁴/m) for one batch and Θ(d^(7/2)/√m) for two. At ⌈√d⌉ labels the exponent drops from 7/2 to 13/4.",
+  "boundary": "The target is squared overlap at least one half with probability at least 0.9. Only classical information persists between one-copy measurements. The comparison covers one or two batches.",
+  "members": {
+    "projects/Photon-Feedback-Focusing.json": "Bounds the information summed over all ports and balances a first estimate with binary interference measurements.",
+    "projects/Quantum-Dark-Direction-Receiver.json": "Finds the lowest eigenvector of a pooled random-frame estimate from a limited number of labels."
+  },
+  "evidence": {
+    "projects/Photon-Feedback-Focusing.json": "https://github.com/GoGoKo699/Photon-Feedback-Focusing/blob/dc25dac94085a583242f3e228861ad6643f9bb99/science/pooled-feedback.md#L1-L19",
+    "projects/Quantum-Dark-Direction-Receiver.json": "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/bb777ee286df0d6ec99d975ea0a30b652a5a3740/science/pooled-feedback.md#L1-L88"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Photon-Feedback-Focusing/blob/dc25dac94085a583242f3e228861ad6643f9bb99/README.md": [
+      "projects/Quantum-Dark-Direction-Receiver.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/bb777ee286df0d6ec99d975ea0a30b652a5a3740/README.md": [
+      "projects/Photon-Feedback-Focusing.json"
+    ]
+  }
+}

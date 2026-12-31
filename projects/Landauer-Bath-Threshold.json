@@ -34,7 +34,7 @@
     "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/b583249b27b28253705d2813068dba490414aea3/README.md#L9-L17"
   },
   "result": {
-    "text": "With n identical thermal qubits at dimensionless gap ln 2, erasing ⌊c√n⌋ memory qubits at half-diamond error at most n⁻² has limiting excess heat strictly above 9c²/4 in thermal units for fixed c positive.",
+    "text": "With n identical thermal qubits at dimensionless gap ln 2, erasing ⌊c√n⌋ memory qubits at half-diamond error at most n⁻² has limiting excess heat strictly above 9c²/4 in thermal units for fixed positive c.",
     "evidence": "https://github.com/GoGoKo699/Landauer-Bath-Threshold/blob/b583249b27b28253705d2813068dba490414aea3/README.md#L23-L27"
   },
   "references": [

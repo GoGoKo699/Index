@@ -21,6 +21,7 @@
   "projects/Entanglement-Valence-Threshold.json": "What graph valence sustains extensive color-cut entanglement after complete independent node-number dephasing of single-excitation Bell links?",
   "projects/Erasure-Hedged-Quantum-Readout.json": "Haar-state comparison with visible or hidden memory resets",
   "projects/Exact-Heralded-Loss-Capacity.json": "Exact accepted quantum communication through loss",
+  "projects/Fermi-Sea-Pair-Yield.json": "Extraction of balanced fermion mode pairs",
   "projects/Finite-Phase-Reference-Tradeoff.json": "Binary phase reading with disposable and exactly returned finite references",
   "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
   "projects/Gaussian-Entanglement-Borrowing.json": "Gaussian joint return at finite mode and photon budgets",
@@ -28,7 +29,6 @@
   "projects/GHZ-Communication-Cost.json": "Classical coordination for multipartite entanglement",
   "projects/Heralded-Entanglement-Borrowing.json": "Schmidt-spectrum threshold for borrowing entanglement with a returned catalyst",
   "projects/Histogram-Bell-Nonlocality.json": "Bell nonlocality of exact counts",
-  "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer",
-  "projects/Loss-Limited-Dark-Memory.json": "What finite-local-loss capacity penalty survives restricting storage to common collective dark inputs?",
-  "projects/Loss-Limited-Quantum-Phase-Reference.json": "Sharp phase-information loss for a distributed optical reference"
+  "projects/Kerr-Revival-Entanglement.json": "Entanglement at imperfect fractional revivals",
+  "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer"
 }

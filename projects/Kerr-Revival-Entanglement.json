@@ -1,0 +1,58 @@
+{
+  "id": "Kerr-Revival-Entanglement",
+  "title": "Entanglement survives a blurred Kerr revival",
+  "repository": "https://github.com/GoGoKo699/Kerr-Revival-Entanglement",
+  "subjects": [
+    "communication",
+    "dynamics"
+  ],
+  "focus": "Entanglement at imperfect fractional revivals",
+  "methods": [
+    "local orientation recovery"
+  ],
+  "platforms": [
+    "split Kerr pulses"
+  ],
+  "resources": [
+    "distillable entanglement"
+  ],
+  "release": "https://github.com/GoGoKo699/Kerr-Revival-Entanglement/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Kerr-Revival-Entanglement/tree/f61fa257dd9c98fde11a8d178beb7fd07029b94a",
+  "readme": "https://github.com/GoGoKo699/Kerr-Revival-Entanglement/blob/5c86637ce2be75848d50972a8bbd0fd45c7c1dcf/README.md",
+  "aliases": [
+    "local orientation recovery"
+  ],
+  "scope": {
+    "text": "Take the many-copy rate before the bright limit. Independent Gaussian jitter, balanced splitting, shared phase convention and no photon loss.",
+    "evidence": "https://github.com/GoGoKo699/Kerr-Revival-Entanglement/blob/5c86637ce2be75848d50972a8bbd0fd45c7c1dcf/README.md#L3-L19"
+  },
+  "result": {
+    "text": "At fixed q the bright-limit yield is log₂ q minus conditional uncertainty of the branch given the orientation. For two branches a jitter width between scales N^(−3/2) and N^(−1) can preserve one ebit while the target fidelity vanishes.",
+    "evidence": "https://github.com/GoGoKo699/Kerr-Revival-Entanglement/blob/5c86637ce2be75848d50972a8bbd0fd45c7c1dcf/README.md#L3-L19"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Bosonic-Phase-Noise-Capacity.json",
+      "text": "For fresh rotations with independent fair ternary digits 0 and 2, increasing the Kerr branch count q from 3ʳ to 3ʳ+1 raises the distillation rate by r/2+O(1) ebits per shot at brightness q⁴.",
+      "evidence": "https://github.com/GoGoKo699/Kerr-Revival-Entanglement/blob/5c86637ce2be75848d50972a8bbd0fd45c7c1dcf/science/ternary-revivals.md#L3-L54"
+    }
+  ],
+  "referenced_by": [
+    "projects/Bosonic-Phase-Noise-Capacity.json"
+  ],
+  "sisters": "sisters/two-oscillator-dephasing.json",
+  "joint_result": {
+    "text": "Uses the Poisson residue of one beam and a separable phase average to bound distillable entanglement.",
+    "evidence": "https://github.com/GoGoKo699/Kerr-Revival-Entanglement/blob/5c86637ce2be75848d50972a8bbd0fd45c7c1dcf/science/ternary-revivals.md#L1-L54"
+  },
+  "summary": {
+    "question": "Does low fidelity to the ideal state rule out entanglement at a fractional Kerr revival?",
+    "answer": "At fixed q the bright-limit yield is log₂ q minus conditional uncertainty of the branch given the orientation. For two branches a jitter width between scales N^(−3/2) and N^(−1) can preserve one ebit while the target fidelity vanishes.",
+    "limits": "Take the many-copy rate before the bright limit. Independent Gaussian jitter, balanced splitting, shared phase convention and no photon loss.",
+    "evidence": "https://github.com/GoGoKo699/Kerr-Revival-Entanglement/blob/5c86637ce2be75848d50972a8bbd0fd45c7c1dcf/README.md#L3-L19"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

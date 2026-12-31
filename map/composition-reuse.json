@@ -19,6 +19,7 @@
     "projects/Quantum-Memory-Record-Capacity.json": "Quantum storage with delayed records and previews",
     "projects/Quantum-Phase-Programming-Cost.json": "Programming adaptive phase gates",
     "projects/Quantum-Repeater-Memory-Limits.json": "How much can arbitrary causal scheduling, noisy buffering and collective endpoint distillation improve the rate of an unencoded Bell-swap repeater chain?",
-    "projects/Sequential-Bell-Memory.json": "Nonlocality shared by successive observers"
+    "projects/Sequential-Bell-Memory.json": "Nonlocality shared by successive observers",
+    "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing"
   }
 }

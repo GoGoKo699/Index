@@ -68,6 +68,6 @@
     "map/collective-processing.json"
   ],
   "comparisons": [
-    "comparisons/block-kraus-purity.json"
+    "comparisons/block-kraus-purity-models.json"
   ]
 }
