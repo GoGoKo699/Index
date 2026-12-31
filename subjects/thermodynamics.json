@@ -3,16 +3,16 @@
   "pages": [
     {
       "first": "Bath-Interference-Bound-Entanglement",
-      "last": "Quantum-Clock-Entropy-Limits",
+      "last": "Purity-Limited-Quantum-Readout",
       "file": "subjects/thermodynamics-01.json"
     },
     {
-      "first": "Quantum-Clock-Thermal-Reset",
-      "last": "Thermal-Reservoir-Rate-Flatness",
+      "first": "Quantum-Clock-Calibration-Cost",
+      "last": "Thermal-Marginal-Rank",
       "file": "subjects/thermodynamics-02.json"
     },
     {
-      "first": "Thermal-Syndrome-Decoding",
+      "first": "Thermal-Markovian-Resolution",
       "last": "Weak-Drive-Work-Readout",
       "file": "subjects/thermodynamics-03.json"
     }

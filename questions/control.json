@@ -99,6 +99,10 @@
     "text": "What is the optimal mixing time for near-GHZ stabilization when the pair controls can be redesigned?",
     "evidence": "https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/83c7a879e263d949be622d6fec2a1fe4b27953ed/README.md#L36-L36"
   },
+  "projects/Lossy-Measurement-Compatibility.json": {
+    "text": "Does the generalized measurement threshold equal the projective threshold exactly at finite dimension?",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/44b198d83973baa006262fce50a57b8ed639ddb2/README.md#L18-L20"
+  },
   "projects/Measurement-Free-Memory-Cost.json": {
     "text": "With 40% loss per wait and a 50% alarm rate, what detector sensitivity suffices for arbitrarily accurate finite-duration storage using zero internal T gates?",
     "evidence": "https://github.com/GoGoKo699/Measurement-Free-Memory-Cost/blob/f932f2bf51bd3c1a79827e02aa84cb69885d00cb/README.md#L59-L61"
@@ -194,6 +198,10 @@
   "projects/Quantum-Thermometry-Feedback.json": {
     "text": "For a fixed number of Gibbs preparation batches and a pathwise budget of thermalized qubits, what are the optimal leading constants in worst-case squared log-temperature risk?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Thermometry-Feedback/blob/6e1753171c1a235449fc7e7a60650cf5011849fb/README.md#L55-L59"
+  },
+  "projects/Quantum-Transfer-Staircase.json": {
+    "text": "How wide is the finite-size transition when the cap varies with the chain length?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/blob/188833beb16bca0ad65405f24941364005269646/README.md#L13-L15"
   },
   "projects/Remote-Gate-Entanglement-Cost.json": {
     "text": "What is the exact minimum entanglement of formation for a remote controlled phase gradient at finite half-diamond error with one simultaneous classical exchange?",

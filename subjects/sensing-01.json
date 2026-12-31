@@ -26,9 +26,9 @@
   "projects/Finite-Phase-Reference-Tradeoff.json": "Binary phase reading with disposable and exactly returned finite references",
   "projects/Fixed-Alphabet-Quantum-Metrology.json": "Global phase risk at fixed detector rank across repetition budgets",
   "projects/Fock-Coherence-Readout.json": "Fock coherence under loss",
+  "projects/Four-Quench-Calibration.json": "Hamiltonian and detector calibration at four detunings",
   "projects/Fourier-Measurement-Compression.json": "Preserving measurement incompatibility",
   "projects/Gaussian-Gain-Parity-Readout.json": "Amplification before parity readout",
   "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations",
-  "projects/Hidden-Vacancy-Spectroscopy.json": "Inference from hidden vacancies",
-  "projects/Interaction-Free-Discrimination-Rates.json": "Can a fixed pair of known lossy devices be discriminated with exponentially falling absorption, and what safe-input/output geometry controls inverse-query bounds?"
+  "projects/Hidden-Vacancy-Spectroscopy.json": "Inference from hidden vacancies"
 }

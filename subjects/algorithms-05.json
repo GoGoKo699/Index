@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
+  "projects/Quantum-Reference-Coupon-Collection.json": "Growing sets of missing labels with imperfect phase alignment",
   "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
   "projects/Quantum-Rotor-Memory.json": "Causal simulation of a quantum rotor",
   "projects/Quantum-Sample-Index-Erasure.json": "Fidelity from coherent injection examples across all range sizes",
@@ -6,6 +8,7 @@
   "projects/Quantum-Search-Noise-Clocks.json": "Search with renewal-clock dephasing",
   "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling",
   "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout",
+  "projects/Quantum-Shift-Fidelity.json": "Fidelity of a one-site shift at fixed circuit depth",
   "projects/Quantum-Simplex-Estimation.json": "Whether quantum probability variance reduction can preserve positivity, normalization and exact unbiasedness on every output.",
   "projects/Quantum-Spanning-Tree-Preparation.json": "Clean positive coherent preparation of a graph's uniform spanning-tree state from implicit local graph access.",
   "projects/Quantum-Spectral-Handedness.json": "Inverse unitary query invariants and exact causal gain in an unknown real frame",
@@ -27,8 +30,5 @@
   "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
   "projects/Sublattice-Disorder-Quantum-Walks.json": "Whether prescribed hidden-graph quantum traversal survives microscopic symmetry-breaking onsite disorder.",
   "projects/SWAP-Measurement-Feedback.json": "Reverse communication for distributed SWAP measurements",
-  "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime",
-  "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
-  "projects/Tensor-FE-Covariance.json": "Tensor FE Covariance",
-  "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing"
+  "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime"
 }

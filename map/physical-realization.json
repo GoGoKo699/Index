@@ -13,12 +13,14 @@
     "projects/Dephased-Spin-Transport.json": "Transport under dephasing",
     "projects/Dicke-Heralding-Limit.json": "Fluorescence heralding with balanced detectors",
     "projects/Directed-Quantum-Transfer-Front.json": "A timed transfer front in a passive chain",
+    "projects/Fermionic-Work-Threshold.json": "Quartic interactions needed to extract work",
     "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy",
     "projects/Gaussian-Gain-Parity-Readout.json": "Amplification before parity readout",
     "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
     "projects/Hot-Quantum-Bus-Speed-Limit.json": "Hot mediator return",
     "projects/Ising-Quench-Calibration.json": "Calibration of a critical sweep",
     "projects/Landauer-Heat-Capacity-Gap.json": "Reservoir band spacing and erasure heat",
+    "projects/Linear-Depth-Spin-Cooling.json": "Endpoint cooling without initialized workspace",
     "projects/Magnetic-Edge-Resolution.json": "Resolving close magnetic edges",
     "projects/Monitored-Sensing-Communication.json": "Communicating the timing of monitored flips",
     "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?",
@@ -29,10 +31,14 @@
     "projects/Quantum-Gain-Robust-Speed-Limits.json": "Time-optimal correction of common gain",
     "projects/Quantum-Mixing-Depth.json": "Controlled noisy mixing",
     "projects/Quantum-Shift-Erasure-Depth.json": "Circuit depth for a lossy shift",
+    "projects/Quantum-Shift-Fidelity.json": "Fidelity of a one-site shift at fixed circuit depth",
+    "projects/Quantum-Tick-Window.json": "First-tick probability in a prescribed time window",
+    "projects/Quantum-Transfer-Staircase.json": "Transfer time with a cap on total interior occupation",
     "projects/Rydberg-GHZ-Loss-Limit.json": "Excitation price of GHZ preparation",
     "projects/Sparse-Fermion-Cooling.json": "Emptying a chain with fixed losses",
     "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
     "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation",
-    "projects/Toric-Logical-Readout.json": "Logical readout with weak final detectors"
+    "projects/Toric-Logical-Readout.json": "Logical readout with weak final detectors",
+    "projects/Toric-Syndrome-Sampling.json": "Sparse syndrome measurements during toric storage"
   }
 }

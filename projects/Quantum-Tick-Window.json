@@ -1,0 +1,46 @@
+{
+  "id": "Quantum-Tick-Window",
+  "title": "A quantum clock with a target window",
+  "repository": "https://github.com/GoGoKo699/Quantum-Tick-Window",
+  "subjects": [
+    "sensing",
+    "control",
+    "dynamics"
+  ],
+  "focus": "First-tick probability in a prescribed time window",
+  "methods": [
+    "Fourier concentration",
+    "no-click evolution"
+  ],
+  "platforms": [
+    "autonomous quantum clocks"
+  ],
+  "resources": [
+    "initial rank",
+    "monitored rate"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Tick-Window/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Tick-Window/blob/83de817760c0340e61f63c89f58eb36c5272b0d7/README.md",
+  "aliases": [
+    "autonomous clock",
+    "first passage time",
+    "time concentration"
+  ],
+  "scope": {
+    "text": "The initial state is uniform on a chosen subspace. Hidden noise is unital. The budget bounds the trace of the monitoring effect. There is no feedback or bandwidth cap.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tick-Window/blob/83de817760c0340e61f63c89f58eb36c5272b0d7/README.md#L3-L27"
+  },
+  "result": {
+    "text": "For dimension d, initial rank r, window w, deadline L and monitoring budget Γ, put c=dw/(rL) and g=ΓL/d. The maximum tends to min(c(1−exp(−g)), 1−exp(−gc)) as r grows with positive finite limiting ratios. One monitored port suffices.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tick-Window/blob/83de817760c0340e61f63c89f58eb36c5272b0d7/README.md#L3-L27"
+  },
+  "summary": {
+    "question": "How reliably can a static clock put its first tick in the last window before a deadline?",
+    "answer": "For dimension d, initial rank r, window w, deadline L and monitoring budget Γ, put c=dw/(rL) and g=ΓL/d. The maximum tends to min(c(1−exp(−g)), 1−exp(−gc)) as r grows with positive finite limiting ratios. One monitored port suffices.",
+    "limits": "The initial state is uniform on a chosen subspace. Hidden noise is unital. The budget bounds the trace of the monitoring effect. There is no feedback or bandwidth cap.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tick-Window/blob/83de817760c0340e61f63c89f58eb36c5272b0d7/README.md#L3-L27"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

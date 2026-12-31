@@ -3,6 +3,7 @@
   "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
   "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
   "projects/Quantum-Phase-Gate-Erasure.json": "Exact delayed phase gates after flagged losses",
+  "projects/Quantum-Phase-Slip-Coding.json": "Protecting a quantum message against hidden phase jumps",
   "projects/Quantum-Polarization-Loss-Coding.json": "Orientation-independent coding under polarization-selective loss",
   "projects/Quantum-Predictive-Work-Hierarchy.json": "Predictive work with finite memory and causal reporting deadlines",
   "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system",
@@ -29,6 +30,5 @@
   "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance",
   "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
   "projects/Spin-Carrier-Compression.json": "Rotation-covariant compression with physical spins",
-  "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget",
-  "projects/Spin-Wave-Dark-Codes.json": "Passive codes in a dark spin band"
+  "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget"
 }

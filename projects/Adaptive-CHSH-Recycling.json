@@ -1,0 +1,45 @@
+{
+  "id": "Adaptive-CHSH-Recycling",
+  "title": "Reusing one Bell pair after every answer",
+  "repository": "https://github.com/GoGoKo699/Adaptive-CHSH-Recycling",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Sequential Bell violations conditioned on the past",
+  "methods": [
+    "full-rank local filters",
+    "Schmidt dilution"
+  ],
+  "platforms": [
+    "entangled qubits"
+  ],
+  "resources": [
+    "one Bell pair",
+    "public and private records"
+  ],
+  "release": "https://github.com/GoGoKo699/Adaptive-CHSH-Recycling/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Adaptive-CHSH-Recycling/blob/bff9c819edaffdff244092ce5e0c6cb852721c51/README.md",
+  "aliases": [
+    "conditional Bell violation",
+    "sequential CHSH",
+    "weak measurements"
+  ],
+  "scope": {
+    "text": "Both sides receive fresh uniform questions. Every run counts and the laboratories may communicate only between rounds.",
+    "evidence": "https://github.com/GoGoKo699/Adaptive-CHSH-Recycling/blob/bff9c819edaffdff244092ce5e0c6cb852721c51/README.md#L3-L24"
+  },
+  "result": {
+    "text": "The optimal number of rounds has order 1/ε given public questions and answers, but only log(1/ε) when internal schedules and branches are also disclosed. Full-rank weak tests preserve entanglement on every branch.",
+    "evidence": "https://github.com/GoGoKo699/Adaptive-CHSH-Recycling/blob/bff9c819edaffdff244092ce5e0c6cb852721c51/README.md#L3-L24"
+  },
+  "summary": {
+    "question": "How long can one Bell pair sustain a CHSH excess ε after every history?",
+    "answer": "The optimal number of rounds has order 1/ε given public questions and answers, but only log(1/ε) when internal schedules and branches are also disclosed. Full-rank weak tests preserve entanglement on every branch.",
+    "limits": "Both sides receive fresh uniform questions. Every run counts and the laboratories may communicate only between rounds.",
+    "evidence": "https://github.com/GoGoKo699/Adaptive-CHSH-Recycling/blob/bff9c819edaffdff244092ce5e0c6cb852721c51/README.md#L3-L24"
+  },
+  "map": [
+    "map/composition-reuse.json"
+  ]
+}

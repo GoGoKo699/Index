@@ -1,9 +1,12 @@
 {
+  "projects/Finite-Clock-Coherence-Testing.json": "Clock alignment, span and mean energy in coherence testing",
   "projects/Fixed-Alphabet-Quantum-Metrology.json": "Global phase risk at fixed detector rank across repetition budgets",
   "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning",
   "projects/Floquet-Spectrum-Readout.json": "Testing spectral statistics of one drive",
+  "projects/Forced-Quantum-Capacity.json": "Quantum transmission certified by two marginal channels",
   "projects/Forward-Only-Quantum-Discrimination.json": "Forward-only oracle discrimination",
   "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
+  "projects/Four-Quench-Calibration.json": "Hamiltonian and detector calibration at four detunings",
   "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates",
   "projects/Gaussian-Gain-Parity-Readout.json": "Amplification before parity readout",
   "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
@@ -17,6 +20,7 @@
   "projects/Logical-Error-Calibration-Threshold.json": "Logical error estimation",
   "projects/Loss-Aware-Optical-Reading.json": "Loss-aware optical reading",
   "projects/Lossy-Bosonic-Tomography.json": "Recovering an optical state from attenuated copies",
+  "projects/Lossy-Measurement-Compatibility.json": "One detector for all later measurement choices",
   "projects/Lossy-Oscillator-Readout.json": "Detector settings after bosonic attenuation",
   "projects/Lossy-SWAP-Entanglement-Certification.json": "Entanglement certification",
   "projects/Low-Rank-Quantum-Symmetry.json": "Learning state symmetries",
@@ -26,9 +30,5 @@
   "projects/Moving-Target-Quantum-Search.json": "Identifying the current mark after random redraws",
   "projects/Multiphoton-Distillation-Threshold.json": "Supply and certification of jointly interfering photons",
   "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM",
-  "projects/Noisy-Local-Certification.json": "Certification through noisy local reports",
-  "projects/NOON-Threshold-Readout.json": "Passive threshold-detector NOON sign sensitivity and cycle-score comparison",
-  "projects/One-Qubit-Spectrum-Sampling.json": "Streaming spectrum counts and total spin",
-  "projects/Online-Quantum-Readout.json": "Online observable estimation",
-  "projects/Optical-Bell-Measurement-Error.json": "Minimum error for a passive optical Bell analyzer"
+  "projects/Noisy-Local-Certification.json": "Certification through noisy local reports"
 }

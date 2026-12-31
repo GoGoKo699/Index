@@ -1,4 +1,5 @@
 {
+  "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter",
   "projects/Dicke-Heralding-Limit.json": "Fluorescence heralding with balanced detectors",
   "projects/Dicke-Source-Memory.json": "Sequential preparation under charge conservation",
   "projects/Directed-Quantum-Transfer-Front.json": "A timed transfer front in a passive chain",
@@ -18,6 +19,7 @@
   "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
   "projects/Fermionic-Nonunitarity-Thresholds.json": "How does the unknown pure-Slater promise change success of approximate non-Hermitian many-fermion propagation?",
   "projects/Fermionic-Reset-Complexity.json": "Dissipative action for fermionic reset",
+  "projects/Fermionic-Work-Threshold.json": "Quartic interactions needed to extract work",
   "projects/Finite-Bath-Coherence-Frontier.json": "Exact coherence–relaxation frontier under finite bath resources",
   "projects/Finite-Cadence-Quantum-Metrology.json": "Frequency precision with a finite menu of correction schedules",
   "projects/Finite-Clock-Coherence-Testing.json": "Clock alignment, span and mean energy in coherence testing",
@@ -28,7 +30,5 @@
   "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
   "projects/Forward-Only-Trace-Estimation.json": "Estimating trace magnitude with forward access",
   "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
-  "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy",
-  "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
-  "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation"
+  "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy"
 }

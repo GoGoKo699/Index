@@ -1,5 +1,10 @@
 {
+  "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling",
+  "projects/Quantum-Sensing-Beyond-Stabilizers.json": "Global phase estimation after correlated erasure",
+  "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath",
+  "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout",
   "projects/Quantum-Shift-Erasure-Depth.json": "Circuit depth for a lossy shift",
+  "projects/Quantum-Shift-Fidelity.json": "Fidelity of a one-site shift at fixed circuit depth",
   "projects/Quantum-Single-Sink-Reset.json": "Static and switched reset through a single vacuum sink",
   "projects/Quantum-Spanning-Tree-Preparation.json": "Clean positive coherent preparation of a graph's uniform spanning-tree state from implicit local graph access.",
   "projects/Quantum-Spectral-Memory.json": "Finite-time spectral occupancy, reversible encoders and matched commuting calibration",
@@ -11,8 +16,10 @@
   "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
   "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
   "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry",
+  "projects/Quantum-Tick-Window.json": "First-tick probability in a prescribed time window",
   "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
   "projects/Quantum-Trajectory-Reference-Threshold.json": "Unambiguous unknown-angle location sensing with paid bypass reference",
+  "projects/Quantum-Transfer-Staircase.json": "Transfer time with a cap on total interior occupation",
   "projects/Quantum-Transport-Precision.json": "Precision and throughput in quantum transport",
   "projects/Quantum-Tree-Phase-Compilation.json": "Native modular-tree synthesis of collective and addressed phases",
   "projects/Quantum-Weak-Swap-Purification.json": "One-register streaming purity amplification",
@@ -23,12 +30,5 @@
   "projects/Rydberg-GHZ-Loss-Limit.json": "Excitation price of GHZ preparation",
   "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
   "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
-  "projects/Sparse-Fermion-Cooling.json": "Emptying a chain with fixed losses",
-  "projects/Spectator-Leakage-Phase-Threshold.json": "Coherent spectator leakage and phase",
-  "projects/Spin-Bath-Purity-Threshold.json": "Bath dimension for a rotation-invariant register reset",
-  "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget",
-  "projects/Spontaneous-Emission-Record-Cost.json": "Coherent affine two-hole decoding and the cost of a detector message",
-  "projects/Stabilizer-Bell-Copy-Cost.json": "Exact distributed stabilizer Bell localization and copy compiler",
-  "projects/Stabilizer-Purification-Thresholds.json": "What minimum number of noisy copies allows universal fidelity improvement of an unknown pure qubit with stabilizer processing, with and without heralding?",
-  "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions."
+  "projects/Sparse-Fermion-Cooling.json": "Emptying a chain with fixed losses"
 }

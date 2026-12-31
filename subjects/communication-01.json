@@ -1,4 +1,5 @@
 {
+  "projects/Adaptive-CHSH-Recycling.json": "Sequential Bell violations conditioned on the past",
   "projects/Anonymous-Bell-Distillation.json": "Anonymous noisy Bell pairs",
   "projects/Approximate-Degradability-Separation.json": "Stability of channel simulation",
   "projects/Asynchronous-Photon-Storage.json": "Passive photon capture with unknown path delays",
@@ -22,13 +23,12 @@
   "projects/Collective-CHSH-Limit.json": "Collective Bell tests on maximally correlated states",
   "projects/Collective-Emission-Interface-Limits.json": "Collective-emission quantum interfaces",
   "projects/Collective-Input-Blind-Extraction.json": "Collective screening of environment records",
+  "projects/Correlated-Entanglement-Dilution.json": "Cost of preparing correlated pairs at fixed global fidelity",
   "projects/Correlated-Erasure-Capacity.json": "Capacity limits under restricted mask entropy and helper messages",
   "projects/Current-Induced-Bound-Entanglement.json": "Currents and bound-entanglement decay",
   "projects/Cyclic-Order-Capacity-Limits.json": "Can high-quality heralded transmission through superposed cyclic orders imply unassisted capacity of the complete depolarizing device?",
   "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
   "projects/Delayed-Erasure-Feedback.json": "Classical message transmission over delayed-feedback erasures",
   "projects/Dephasing-Code-Sensing.json": "Estimating dephasing while decoding",
-  "projects/Dicke-Counting-Entanglement.json": "Entanglement after a partial photon record",
-  "projects/Diffusive-Quantum-Storage.json": "How much quantum information survives finite-time unobserved local random swaps on a path without interventions?",
-  "projects/Directed-Quantum-Transfer-Front.json": "A timed transfer front in a passive chain"
+  "projects/Dicke-Counting-Entanglement.json": "Entanglement after a partial photon record"
 }

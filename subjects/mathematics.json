@@ -3,16 +3,16 @@
   "pages": [
     {
       "first": "Algebraic-Loop-Certificates",
-      "last": "Quantum-Channel-Classical-Cost",
+      "last": "Quantum-Burst-Erasure-Exponents",
       "file": "subjects/mathematics-01.json"
     },
     {
-      "first": "Quantum-Common-Mode-Magic-Distillation",
-      "last": "Sparse-Weil-Reconstruction",
+      "first": "Quantum-Channel-Classical-Cost",
+      "last": "Qudit-Stabilizer-Learning-Cost",
       "file": "subjects/mathematics-02.json"
     },
     {
-      "first": "Spin-Bath-Purity-Threshold",
+      "first": "Sparse-Weil-Reconstruction",
       "last": "Transversal-Rotation-Erasure",
       "file": "subjects/mathematics-03.json"
     }

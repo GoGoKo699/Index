@@ -1,0 +1,46 @@
+{
+  "id": "Fermionic-Work-Threshold",
+  "title": "The interaction threshold for fermionic work",
+  "repository": "https://github.com/GoGoKo699/Fermionic-Work-Threshold",
+  "subjects": [
+    "thermodynamics",
+    "algorithms",
+    "control"
+  ],
+  "focus": "Quartic interactions needed to extract work",
+  "methods": [
+    "Majorana degree reduction",
+    "reversible XOR networks"
+  ],
+  "platforms": [
+    "fermionic modes"
+  ],
+  "resources": [
+    "parallel depth",
+    "quartic gate count"
+  ],
+  "release": "https://github.com/GoGoKo699/Fermionic-Work-Threshold/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Fermionic-Work-Threshold/blob/24070258dcecace71e78b15a3467239cf729ceef/README.md",
+  "aliases": [
+    "fermionic battery",
+    "Gaussian passivity",
+    "Majorana correlation degree"
+  ],
+  "scope": {
+    "text": "Work counts the mean drop in unit-gap occupation energy. Gaussian controls and all-to-all access are free. Simultaneous rotations use disjoint quartets.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Work-Threshold/blob/24070258dcecace71e78b15a3467239cf729ceef/README.md#L3-L27"
+  },
+  "result": {
+    "text": "For a first nonzero Majorana moment of degree 2m with 4 ≤ 2m ≤ N, the exact cost is m−1 rotations in ⌈log₃ m⌉ parallel layers. One circuit attains both minima.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Work-Threshold/blob/24070258dcecace71e78b15a3467239cf729ceef/README.md#L3-L27"
+  },
+  "summary": {
+    "question": "How many quartic interactions first unlock positive mean work from a fermionic battery?",
+    "answer": "For a first nonzero Majorana moment of degree 2m with 4 ≤ 2m ≤ N, the exact cost is m−1 rotations in ⌈log₃ m⌉ parallel layers. One circuit attains both minima.",
+    "limits": "Work counts the mean drop in unit-gap occupation energy. Gaussian controls and all-to-all access are free. Simultaneous rotations use disjoint quartets.",
+    "evidence": "https://github.com/GoGoKo699/Fermionic-Work-Threshold/blob/24070258dcecace71e78b15a3467239cf729ceef/README.md#L3-L27"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

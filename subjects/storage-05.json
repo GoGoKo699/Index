@@ -1,4 +1,5 @@
 {
+  "projects/Spin-Wave-Dark-Codes.json": "Passive codes in a dark spin band",
   "projects/Spontaneous-Emission-Record-Cost.json": "Coherent affine two-hole decoding and the cost of a detector message",
   "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout",
   "projects/Syndrome-Only-Loss-Localization.json": "Unflagged loss localization from CSS checks",
@@ -9,9 +10,11 @@
   "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing",
   "projects/Thermal-Syndrome-Decoding.json": "Quantum syndrome recovery with a finite Gibbs bath",
   "projects/Toric-Logical-Readout.json": "Logical readout with weak final detectors",
+  "projects/Toric-Syndrome-Sampling.json": "Sparse syndrome measurements during toric storage",
   "projects/Transversal-Phase-Resolution.json": "transversal phase resolution",
   "projects/Transversal-Rotation-Erasure.json": "Heralded erasure recovery under transversal rotations",
   "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses",
+  "projects/Universal-Comparison-Memory.json": "Storing a reference for a later error-free comparison",
   "projects/Universal-Magic-Noise-Cost.json": "Fault-tolerant magic-state distillation",
   "projects/Unordered-Quantum-Packets.json": "unordered packet transmission",
   "projects/Werner-Parity-Readout.json": "Werner-sector parity decisions under an explicit coherent carry cap"

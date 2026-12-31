@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Channel-Classical-Cost.json": "Classical message cost of qubit-channel simulation",
   "projects/Quantum-Common-Mode-Magic-Distillation.json": "Exact magic-state recovery from correlated phase sources",
   "projects/Quantum-Dirty-Bus-Phase-Compilation.json": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return",
   "projects/Quantum-Erasure-Flag-Compression.json": "Quantum flags for exact correlated-erasure recovery",
@@ -29,6 +30,5 @@
   "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
   "projects/Quantum-Work-Activation.json": "Arithmetic and calibration in collective work extraction",
   "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
-  "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries",
-  "projects/Sparse-Weil-Reconstruction.json": "Reconstruction of Weil polynomials"
+  "projects/Qudit-Stabilizer-Learning-Cost.json": "Learning exact Weyl symmetries"
 }

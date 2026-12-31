@@ -32,8 +32,5 @@
     "answer": "Two outcomes suffice and are necessary for two qubits. Arbitrary qubit–qutrit states require four outcomes, attainable using six copies.",
     "limits": "The same fixed collective measurement runs on independent copies. Exact classification allows arbitrary processing of the true probabilities.",
     "evidence": "https://github.com/GoGoKo699/Universal-Entanglement-Readout/blob/b29a9d73a886bffb940fe3020330ab4b165fde95/README.md#L3-L13"
-  },
-  "map": [
-    "map/fixed-readouts.json"
-  ]
+  }
 }

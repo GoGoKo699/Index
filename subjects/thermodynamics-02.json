@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Clock-Calibration-Cost.json": "Finite-reference autonomous timing",
+  "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults",
   "projects/Quantum-Clock-Thermal-Reset.json": "Does a finite-rate thermal reset preserve useful quantum clock accuracy under a whole-device activity budget?",
   "projects/Quantum-Coherence-Reuse.json": "What initial mean energy must a reusable phase reference contain for globally accurate preparation of many independent coherent qubits?",
   "projects/Quantum-Control-Coherence.json": "Coherence resources for conserving gates",
@@ -28,7 +30,5 @@
   "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
   "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing",
   "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
-  "projects/Thermal-Marginal-Rank.json": "Global rank under thermal subsystem tests",
-  "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions",
-  "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy"
+  "projects/Thermal-Marginal-Rank.json": "Global rank under thermal subsystem tests"
 }

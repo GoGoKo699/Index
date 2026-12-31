@@ -54,8 +54,5 @@
     "answer": "At retention 1/3+c/d the optimal bias gain times d³ tends to max(3c−2,0). Above onset, storing part of one pair gives the leading gain. At retention 19/20 joint encoding beats every one-pair allocation for d≥5000.",
     "limits": "The two sector labels are independent and fair. One unflagged depolarizing memory and classical records bridge the arrivals. The crossover holds for fixed c≥0 as local dimension d grows.",
     "evidence": "https://github.com/GoGoKo699/Werner-Parity-Readout/blob/96dd88c6b35ac9e3510cada17d3ed56ccf964546/README.md#L31-L52"
-  },
-  "map": [
-    "map/collective-processing.json"
-  ]
+  }
 }

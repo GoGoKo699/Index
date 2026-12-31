@@ -10,6 +10,7 @@
     "projects/Collective-Homodyne-Metrology.json": "Frequency sensing with one collective homodyne current",
     "projects/Correlated-Erasure-Capacity.json": "Capacity limits under restricted mask entropy and helper messages",
     "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter",
+    "projects/Forced-Quantum-Capacity.json": "Quantum transmission certified by two marginal channels",
     "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
     "projects/Quantum-Phase-Drift-Capacity.json": "Capacity limits and weak-signal diagnostics for matched phase laws",
     "projects/Quantum-Phase-Noise-Readout.json": "Distinguishing weak streams with matched phase noise",

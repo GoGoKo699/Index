@@ -3,33 +3,38 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Finite-Clock-Coherence-Testing",
+      "last": "Fermionic-Interaction-Readout",
       "file": "subjects/learning-01.json"
     },
     {
-      "first": "Fixed-Alphabet-Quantum-Metrology",
-      "last": "Optical-Bell-Measurement-Error",
+      "first": "Finite-Clock-Coherence-Testing",
+      "last": "Noisy-Local-Certification",
       "file": "subjects/learning-02.json"
     },
     {
-      "first": "Pauli-Comparison-Correlation-Cost",
-      "last": "Quantum-Exclusion-Noise-Limits",
+      "first": "NOON-Threshold-Readout",
+      "last": "Quantum-Detector-Memory",
       "file": "subjects/learning-03.json"
     },
     {
-      "first": "Quantum-Exponential-Update-Cost",
-      "last": "Quantum-Mpemba-Readout",
+      "first": "Quantum-Drift-Readout",
+      "last": "Quantum-Learning-Without-Resets",
       "file": "subjects/learning-04.json"
     },
     {
-      "first": "Quantum-Observer-Redundancy",
-      "last": "Qubit-Channel-Handedness",
+      "first": "Quantum-Magic-Batch-Fidelity",
+      "last": "Quantum-Tomography-Disturbance",
       "file": "subjects/learning-05.json"
     },
     {
-      "first": "Qudit-Stabilizer-Learning-Cost",
-      "last": "Werner-Parity-Readout",
+      "first": "Quantum-Tracking-Latency",
+      "last": "Universal-Quantum-Work",
       "file": "subjects/learning-06.json"
+    },
+    {
+      "first": "Weak-Drive-Work-Readout",
+      "last": "Werner-Parity-Readout",
+      "file": "subjects/learning-07.json"
     }
   ]
 }

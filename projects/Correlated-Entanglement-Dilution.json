@@ -1,0 +1,45 @@
+{
+  "id": "Correlated-Entanglement-Dilution",
+  "title": "Correlated entanglement dilution",
+  "repository": "https://github.com/GoGoKo699/Correlated-Entanglement-Dilution",
+  "subjects": [
+    "communication",
+    "mathematics"
+  ],
+  "focus": "Cost of preparing correlated pairs at fixed global fidelity",
+  "methods": [
+    "binary state decompositions",
+    "total correlation"
+  ],
+  "platforms": [
+    "bipartite states"
+  ],
+  "resources": [
+    "Bell pairs",
+    "squared fidelity"
+  ],
+  "release": "https://github.com/GoGoKo699/Correlated-Entanglement-Dilution/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Correlated-Entanglement-Dilution/blob/af9f06c308ac3a4ed5be3eba9a8277cc923db38d/README.md",
+  "aliases": [
+    "Bell pair dilution",
+    "correlated targets",
+    "LOCC entanglement cost"
+  ],
+  "scope": {
+    "text": "Every target marginal is prescribed exactly. The prepared block is constrained only by its global fidelity to that target.",
+    "evidence": "https://github.com/GoGoKo699/Correlated-Entanglement-Dilution/blob/af9f06c308ac3a4ed5be3eba9a8277cc923db38d/README.md#L3-L23"
+  },
+  "result": {
+    "text": "Sublinear total correlation preserves the ordinary cost per pair. With a linear budget a binary mixture gives the exact rate. For a flagged Bell fraction of 0.6 and squared fidelity 0.8, about 0.170951 correlation bits per pair suffice to lower the rate to 0.5 ebits.",
+    "evidence": "https://github.com/GoGoKo699/Correlated-Entanglement-Dilution/blob/af9f06c308ac3a4ed5be3eba9a8277cc923db38d/README.md#L3-L23"
+  },
+  "summary": {
+    "question": "Can correlations between target pairs reduce entanglement cost at fixed global fidelity?",
+    "answer": "Sublinear total correlation preserves the ordinary cost per pair. With a linear budget a binary mixture gives the exact rate. For a flagged Bell fraction of 0.6 and squared fidelity 0.8, about 0.170951 correlation bits per pair suffice to lower the rate to 0.5 ebits.",
+    "limits": "Every target marginal is prescribed exactly. The prepared block is constrained only by its global fidelity to that target.",
+    "evidence": "https://github.com/GoGoKo699/Correlated-Entanglement-Dilution/blob/af9f06c308ac3a4ed5be3eba9a8277cc923db38d/README.md#L3-L23"
+  },
+  "map": [
+    "map/composition-reuse.json"
+  ]
+}

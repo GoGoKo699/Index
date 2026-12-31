@@ -5,6 +5,7 @@
   "projects": {
     "projects/Anonymous-Bell-Distillation.json": "Anonymous noisy Bell pairs",
     "projects/Charge-Conserving-Communication.json": "Entanglement transfer with fixed excitations and a finite number of crossings",
+    "projects/Dark-State-Fluorescence.json": "Photon statistics after losing atoms from a dark ensemble",
     "projects/Dicke-Source-Memory.json": "Sequential preparation under charge conservation",
     "projects/Entanglement-Matching-Metadata.json": "Matching advice for repeated pure links and fresh noisy Bell pairs",
     "projects/Locally-Thermal-Memory.json": "Information hidden from local tests",
@@ -14,6 +15,7 @@
     "projects/Photon-Entanglement-Percolation.json": "Recovering entanglement after vertex phase loss",
     "projects/Quantum-Memory-Reset-Polarization.json": "Reset banks without a known polarization axis",
     "projects/Quantum-Phase-Reference-Lifetime.json": "Charge span and tolerated errors in repeated phase readout",
+    "projects/Quantum-Phase-Slip-Coding.json": "Protecting a quantum message against hidden phase jumps",
     "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
     "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
     "projects/Single-Particle-Bell-Relay.json": "Relaying coherence through particle-conserving links",

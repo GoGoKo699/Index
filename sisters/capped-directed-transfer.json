@@ -1,0 +1,22 @@
+{
+  "topic": "First arrival on a directed chain with a population cap",
+  "shared": "For a passive directed chain with n links and unit amplitude decay caps, the maximum arrival probability at n + x√n tends to p exp(−min(x,0)²) under a fixed bound p on the total interior population.",
+  "boundary": "One initial excitation, vacuum baths, fixed p and x, no gain, bypass or feedback. The bound applies at every instant. The limiting profile describes the first arrival.",
+  "members": {
+    "projects/Directed-Quantum-Transfer-Front.json": "Leaving the unused amplitude at the sender implements a partial launch. It scales any uncapped pulse to obey the population cap and attains the asymptotic profile.",
+    "projects/Quantum-Transfer-Staircase.json": "A weighted bound at one intermediate time limits the amount of the first directed pulse that can arrive under a cap on total interior population."
+  },
+  "evidence": {
+    "projects/Directed-Quantum-Transfer-Front.json": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/78cd6f204ac68b11a692c3098fc94f32ba0620e9/science/capped-front.md#L1-L120",
+    "projects/Quantum-Transfer-Staircase.json": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/blob/188833beb16bca0ad65405f24941364005269646/science/directed.md#L1-L84"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/78cd6f204ac68b11a692c3098fc94f32ba0620e9/README.md": [
+      "projects/Quantum-Transfer-Staircase.json"
+    ],
+    "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/blob/188833beb16bca0ad65405f24941364005269646/README.md": [
+      "projects/Directed-Quantum-Transfer-Front.json"
+    ]
+  },
+  "comparison": "comparisons/capped-directed-transfer.json"
+}

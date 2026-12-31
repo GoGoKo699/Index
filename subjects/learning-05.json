@@ -1,4 +1,10 @@
 {
+  "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
+  "projects/Quantum-Mean-Replay.json": "Mean estimation with bounded replay",
+  "projects/Quantum-Mean-Variance-Threshold.json": "unbiased estimation with finite variance",
+  "projects/Quantum-Measurement-Retention.json": "Direction reports and whole-sample recovery",
+  "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
+  "projects/Quantum-Mpemba-Readout.json": "How the detector changes an ordering of thermal relaxation",
   "projects/Quantum-Observer-Redundancy.json": "Simultaneous accuracy of isolated observers of a driven source",
   "projects/Quantum-Orientation-Test.json": "Known-real determinant testing and a matched unknown-frame inverse-gate case",
   "projects/Quantum-Paired-Ramsey-Calibration.json": "Native rotation calibration from two shared-fringe Ramsey shots",
@@ -24,11 +30,5 @@
   "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
   "projects/Quantum-Syndrome-Memory.json": "Retained information under early syndrome advice",
   "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
-  "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
-  "projects/Quantum-Tracking-Latency.json": "Classical and quantum tracking with one tick of delay",
-  "projects/Quantum-Training-Contamination.json": "Prediction and reflection ambiguity from contaminated quantum training",
-  "projects/Quantum-Training-Robustness.json": "Channel certification from training probes",
-  "projects/Quantum-Trajectory-Cloning-Cost.json": "Labeled trajectory replication and copy complexity",
-  "projects/Quantum-Transient-Detection.json": "Finding a transient change in a qubit stream",
-  "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames"
+  "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision."
 }

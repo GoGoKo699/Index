@@ -17,6 +17,7 @@
   "projects/Collective-Purity-Advantage.json": "For a fixed Haar-random pure source versus maximally mixed input, how much does collective measurement improve copy complexity after known local depolarization?",
   "projects/Compositional-Quantum-Readout.json": "Learning the signed Pauli action of composed gates from separate specimens",
   "projects/Correlated-Quantum-Mixedness-Testing.json": "Mixedness with grouped dependence",
+  "projects/Dark-State-Fluorescence.json": "Photon statistics after losing atoms from a dark ensemble",
   "projects/DCP-challenge.json": "Collective-measurement capability certification",
   "projects/Dissipative-Topology-Readout.json": "Inferring a winding transition from first-loss records",
   "projects/Distributed-SWAP-Search.json": "Entanglement cost of searching for an antisymmetric pair",
@@ -29,6 +30,5 @@
   "projects/Erased-Bell-Sampling.json": "Learning Pauli symmetries with incomplete Bell reports",
   "projects/Erasure-Hedged-Quantum-Readout.json": "Haar-state comparison with visible or hidden memory resets",
   "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
-  "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
-  "projects/Finite-Clock-Coherence-Testing.json": "Clock alignment, span and mean energy in coherence testing"
+  "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame"
 }

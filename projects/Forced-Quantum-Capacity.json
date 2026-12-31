@@ -1,0 +1,44 @@
+{
+  "id": "Forced-Quantum-Capacity",
+  "title": "Forced quantum capacity",
+  "repository": "https://github.com/GoGoKo699/Forced-Quantum-Capacity",
+  "subjects": [
+    "communication",
+    "learning"
+  ],
+  "focus": "Quantum transmission certified by two marginal channels",
+  "methods": [
+    "channel compatibility",
+    "coherent information"
+  ],
+  "platforms": [
+    "two qubit outputs"
+  ],
+  "resources": [
+    "marginal calibration error"
+  ],
+  "release": "https://github.com/GoGoKo699/Forced-Quantum-Capacity/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Forced-Quantum-Capacity/blob/a78ac38f467d0a67101be6d79dd46618a4699ada/README.md",
+  "aliases": [
+    "capacity certification",
+    "channel compatibility",
+    "entanglement-breaking marginals"
+  ],
+  "scope": {
+    "text": "One receiver has both outputs. Codes may depend on the actual memoryless channel. Capacity is unassisted.",
+    "evidence": "https://github.com/GoGoKo699/Forced-Quantum-Capacity/blob/a78ac38f467d0a67101be6d79dd46618a4699ada/README.md#L3-L28"
+  },
+  "result": {
+    "text": "In this qubit family the minimum is h₂((1+s)/2) qubits per use at exact calibration and positive overlap s. With marginal half-diamond tolerance c s², the small-overlap guarantee tends to 1−h₂(min(1/2,4c/(1+4c))) and vanishes from c=1/4 onward.",
+    "evidence": "https://github.com/GoGoKo699/Forced-Quantum-Capacity/blob/a78ac38f467d0a67101be6d79dd46618a4699ada/README.md#L3-L28"
+  },
+  "summary": {
+    "question": "How much quantum capacity can two entanglement-breaking marginal channels force jointly?",
+    "answer": "In this qubit family the minimum is h₂((1+s)/2) qubits per use at exact calibration and positive overlap s. With marginal half-diamond tolerance c s², the small-overlap guarantee tends to 1−h₂(min(1/2,4c/(1+4c))) and vanishes from c=1/4 onward.",
+    "limits": "One receiver has both outputs. Codes may depend on the actual memoryless channel. Capacity is unassisted.",
+    "evidence": "https://github.com/GoGoKo699/Forced-Quantum-Capacity/blob/a78ac38f467d0a67101be6d79dd46618a4699ada/README.md#L3-L28"
+  },
+  "map": [
+    "map/noise-diagnostics.json"
+  ]
+}

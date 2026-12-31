@@ -28,7 +28,7 @@
   "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
   "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
   "projects/Fermionic-Nonunitarity-Thresholds.json": "How does the unknown pure-Slater promise change success of approximate non-Hermitian many-fermion propagation?",
+  "projects/Fermionic-Work-Threshold.json": "Quartic interactions needed to extract work",
   "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning",
-  "projects/Floquet-Spectrum-Readout.json": "Testing spectral statistics of one drive",
-  "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases"
+  "projects/Floquet-Spectrum-Readout.json": "Testing spectral statistics of one drive"
 }

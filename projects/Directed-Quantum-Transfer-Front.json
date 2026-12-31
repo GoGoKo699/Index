@@ -18,27 +18,48 @@
     "decay-rate cap"
   ],
   "release": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/829b4349f2af6d5f8dd4dd0f0fe97e863140f3a3/README.md",
+  "release_source": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/tree/829b4349f2af6d5f8dd4dd0f0fe97e863140f3a3",
+  "readme": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/78cd6f204ac68b11a692c3098fc94f32ba0620e9/README.md",
   "aliases": [
     "arrival width",
     "inhomogeneous decay",
-    "one-way state transfer"
+    "one-way state transfer",
+    "partial launch"
   ],
   "scope": {
     "text": "Strict nearest-neighbor directionality, programmed controls and vacuum baths. No gain, extra relay modes or feedback. Unit transfer is asymptotic.",
-    "evidence": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/829b4349f2af6d5f8dd4dd0f0fe97e863140f3a3/README.md#L3-L17"
+    "evidence": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/78cd6f204ac68b11a692c3098fc94f32ba0620e9/README.md#L3-L17"
   },
   "result": {
     "text": "For known decay caps, center the deadline at the sum of the reciprocal caps and scale the offset x by the square root of the sum of their squares. Give each endpoint half weight in both sums. The optimal transfer probability tends to exp(−min(x,0)²).",
-    "evidence": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/829b4349f2af6d5f8dd4dd0f0fe97e863140f3a3/science/unequal-rates.md#L3-L10"
+    "evidence": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/78cd6f204ac68b11a692c3098fc94f32ba0620e9/science/unequal-rates.md#L3-L10"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Quantum-Transfer-Staircase.json",
+      "text": "Separating the sender from the population in transit at one intermediate time controls how much of the passive pulse can reach the receiver.",
+      "evidence": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/78cd6f204ac68b11a692c3098fc94f32ba0620e9/README.md#L23-L34"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Transfer-Staircase.json"
+  ],
+  "sisters": "sisters/capped-directed-transfer.json",
+  "joint_result": {
+    "text": "Leaving the unused amplitude at the sender implements a partial launch. It scales any uncapped pulse to obey the population cap and attains the asymptotic profile.",
+    "evidence": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/78cd6f204ac68b11a692c3098fc94f32ba0620e9/science/capped-front.md#L1-L120"
   },
   "summary": {
     "question": "How do unequal local decay limits affect the arrival time of a quantum state on a passive directed chain?",
     "answer": "The mean reciprocal rate cap sets the propagation time per link. The root mean square of those reciprocals sets the scale of the arrival width, so two chains with the same mean delay can have different widths.",
     "limits": "The local caps are calibrated and bounded away from zero and infinity. The model allows programmed nearest-neighbor couplings and vacuum loss ports.",
-    "evidence": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/829b4349f2af6d5f8dd4dd0f0fe97e863140f3a3/README.md#L3-L21"
+    "evidence": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/78cd6f204ac68b11a692c3098fc94f32ba0620e9/README.md#L3-L21"
   },
   "map": [
     "map/physical-realization.json"
+  ],
+  "comparisons": [
+    "comparisons/capped-directed-transfer.json"
   ]
 }

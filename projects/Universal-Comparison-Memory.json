@@ -1,0 +1,66 @@
+{
+  "id": "Universal-Comparison-Memory",
+  "title": "Storing a reference for a later qubit comparison",
+  "repository": "https://github.com/GoGoKo699/Universal-Comparison-Memory",
+  "subjects": [
+    "storage",
+    "learning"
+  ],
+  "focus": "Storing a reference for a later error-free comparison",
+  "methods": [
+    "ordered Dicke filters",
+    "symmetric subspaces"
+  ],
+  "platforms": [
+    "pure qubit references"
+  ],
+  "resources": [
+    "classical records",
+    "coherent levels"
+  ],
+  "release": "https://github.com/GoGoKo699/Universal-Comparison-Memory/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Universal-Comparison-Memory/tree/b48ee3dc1bb3927eb6bf82be0142919e9877354c",
+  "readme": "https://github.com/GoGoKo699/Universal-Comparison-Memory/blob/67d39fedfab0c26971bf518bbd7cf4d90ceccf10/README.md",
+  "aliases": [
+    "delayed choice of memory task",
+    "Dicke filters",
+    "quantum reference storage",
+    "unambiguous state comparison"
+  ],
+  "scope": {
+    "text": "Classical records are free. An identical input must never trigger a click. Efficiency is the click probability for an orthogonal test qubit.",
+    "evidence": "https://github.com/GoGoKo699/Universal-Comparison-Memory/blob/67d39fedfab0c26971bf518bbd7cf4d90ceccf10/README.md#L3-L32"
+  },
+  "result": {
+    "text": "For n identical pure reference copies, log₂ log₂ n + O(1) levels are necessary and sufficient for an efficiency deficit of order 1/n. Matching the exact unrestricted efficiency n/(n+1) requires all n+1 symmetric levels.",
+    "evidence": "https://github.com/GoGoKo699/Universal-Comparison-Memory/blob/67d39fedfab0c26971bf518bbd7cf4d90ceccf10/README.md#L3-L32"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Quantum-Measurement-Retention.json",
+      "text": "The comparison constraint on early filter weights combines with the return bound for unrestricted decoders.",
+      "evidence": "https://github.com/GoGoKo699/Universal-Comparison-Memory/blob/67d39fedfab0c26971bf518bbd7cf4d90ceccf10/README.md#L34-L43"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Measurement-Retention.json"
+  ],
+  "sisters": "sisters/coherent-direction-decoding.json",
+  "joint_result": {
+    "text": "A broad initial part and rapidly decreasing tail in the filter let a single encoder support either high-fidelity return or a comparison with deficit O(1/n) once D − log₂ log₂ n tends to positive infinity.",
+    "evidence": "https://github.com/GoGoKo699/Universal-Comparison-Memory/blob/67d39fedfab0c26971bf518bbd7cf4d90ceccf10/science/late-choice.md#L1-L164"
+  },
+  "summary": {
+    "question": "How many quantum levels must survive a delay to certify a later qubit differs from a reference?",
+    "answer": "For n identical pure reference copies, log₂ log₂ n + O(1) levels are necessary and sufficient for an efficiency deficit of order 1/n. Matching the exact unrestricted efficiency n/(n+1) requires all n+1 symmetric levels.",
+    "limits": "Classical records are free. An identical input must never trigger a click. Efficiency is the click probability for an orthogonal test qubit.",
+    "evidence": "https://github.com/GoGoKo699/Universal-Comparison-Memory/blob/67d39fedfab0c26971bf518bbd7cf4d90ceccf10/README.md#L3-L32"
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ],
+  "comparisons": [
+    "comparisons/reference-comparison-after-storage.json"
+  ]
+}

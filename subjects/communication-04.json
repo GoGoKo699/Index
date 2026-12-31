@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Bandit-Certification.json": "Can arbitrary collective tests certify a known state against every state with reward at least r more efficiently?",
+  "projects/Quantum-Blind-Entanglement-Purification.json": "Blind same-target LOCC purification with heterogeneous inputs",
+  "projects/Quantum-Capture-Limits.json": "Quantum capture interfaces",
   "projects/Quantum-Channel-Classical-Cost.json": "Classical message cost of qubit-channel simulation",
   "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel",
   "projects/Quantum-Channel-Moment-Cost.json": "Cost of predicting repeated channel outputs",
@@ -27,8 +30,5 @@
   "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
   "projects/Quantum-Memory-Record-Capacity.json": "Quantum storage with delayed records and previews",
   "projects/Quantum-Monitoring-Thresholds.json": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?",
-  "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return",
-  "projects/Quantum-Noise-Masking.json": "Exact and approximate two-share channel masking",
-  "projects/Quantum-Observer-Redundancy.json": "Simultaneous accuracy of isolated observers of a driven source",
-  "projects/Quantum-Order-Distillation.json": "Channel recovery through coherent order"
+  "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return"
 }

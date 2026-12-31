@@ -18,41 +18,52 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/tree/231373d9f1e265a93c9a7f48b137f2061244fe1f",
-  "readme": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/README.md",
+  "readme": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/a7f4be49111cf1f7e42b9588317a2ba7628aeb57/README.md",
   "aliases": [
-    "ordered spin filter"
+    "ordered spin filter",
+    "whole-block return"
   ],
   "scope": {
     "text": "Uniform pure inputs, whole-block overlap, unlimited classical records, no preshared entanglement and a possible laboratory frame.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/README.md#L3-L19"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/a7f4be49111cf1f7e42b9588317a2ba7628aeb57/README.md#L3-L30"
   },
   "result": {
-    "text": "A spectral optimization gives the tradeoff. With two copies and two memory levels the unconstrained recovery fidelity is about 81.62%. Optimal direction estimation forces 60% even with unlimited quantum storage.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/README.md#L3-L19"
+    "text": "For one encoding of n identical pure qubits, a later choice between whole-block return with fidelity tending to one and never-false comparison with deficit O(1/n) is possible exactly when D − log₂ log₂ n diverges to positive infinity. D counts coherent levels.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/a7f4be49111cf1f7e42b9588317a2ba7628aeb57/science/late-choice.md#L1-L99"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Spin-Carrier-Compression.json",
       "text": "An optimal direction report can coexist with a persistent whole-block fidelity advantage for coherent decoding from ⌊c√n⌋ physical spins at sufficiently small fixed positive c.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/science/direction-retention.md#L3-L23"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/a7f4be49111cf1f7e42b9588317a2ba7628aeb57/science/direction-retention.md#L3-L23"
+    },
+    {
+      "kind": "cites",
+      "project": "projects/Universal-Comparison-Memory.json",
+      "text": "The comparison bound and common encoder determine how much quantum memory must survive until the choice of task.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/a7f4be49111cf1f7e42b9588317a2ba7628aeb57/README.md#L13-L24"
     }
   ],
   "referenced_by": [
-    "projects/Spin-Carrier-Compression.json"
+    "projects/Spin-Carrier-Compression.json",
+    "projects/Universal-Comparison-Memory.json"
   ],
   "sisters": "sisters/coherent-direction-decoding.json",
   "joint_result": {
-    "text": "Uses the rank-one report constraint and bounds all measure-and-prepare decoders, including those preparing entangled outputs.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/science/direction-retention.md#L1-L23"
+    "text": "Refining the return decoder cannot compensate for a large leading filter weight. At bounded excess above log₂ log₂ n levels, near-optimal comparison forces persistent loss in whole-block fidelity.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/a7f4be49111cf1f7e42b9588317a2ba7628aeb57/science/late-choice.md#L1-L99"
   },
   "summary": {
     "question": "What is the cost of reporting a direction while returning a sample of identical qubits?",
     "answer": "A spectral optimization gives the tradeoff. With two copies and two memory levels the unconstrained recovery fidelity is about 81.62%. Optimal direction estimation forces 60% even with unlimited quantum storage.",
     "limits": "Uniform pure inputs, whole-block overlap, unlimited classical records, no preshared entanglement and a possible laboratory frame.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/c30a07afc6ac9ffb397312b925319da5f56ceecc/README.md#L3-L19"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Retention/blob/a7f4be49111cf1f7e42b9588317a2ba7628aeb57/README.md#L3-L30"
   },
   "map": [
     "map/causal-cuts.json"
+  ],
+  "comparisons": [
+    "comparisons/reference-comparison-after-storage.json"
   ]
 }

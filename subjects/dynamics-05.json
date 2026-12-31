@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Gauge-Reconstruction.json": "How can temporary Gauss reconstruction preserve local simulation gates while reducing permanent gauge-register width?",
+  "projects/Quantum-Group-Escape.json": "How do known algebraic cancellations control optimal calls to unknown unitary generators for random-unitary simulation?",
+  "projects/Quantum-Group-Memory-Laws.json": "Symmetry memory and physical-erasure capacity",
   "projects/Quantum-Gyroscope-Backaction.json": "Conserving directional readout with quartic reference backaction",
   "projects/Quantum-Heat-Current-Reconstruction.json": "Steady currents inferred from sampled thermal channels",
   "projects/Quantum-Hidden-Cycle-Filters.json": "Query complexity and coherent synthesis of hidden-cycle walk filters",
@@ -26,9 +29,6 @@
   "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling",
   "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath",
   "projects/Quantum-Shift-Erasure-Depth.json": "Circuit depth for a lossy shift",
-  "projects/Quantum-Single-Sink-Reset.json": "Static and switched reset through a single vacuum sink",
-  "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
-  "projects/Quantum-Thermometry-Locality.json": "Temperature precision from a finite contact along an XX chain",
-  "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
-  "projects/Quantum-Transport-Precision.json": "Precision and throughput in quantum transport"
+  "projects/Quantum-Shift-Fidelity.json": "Fidelity of a one-site shift at fixed circuit depth",
+  "projects/Quantum-Single-Sink-Reset.json": "Static and switched reset through a single vacuum sink"
 }

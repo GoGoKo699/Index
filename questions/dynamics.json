@@ -95,6 +95,10 @@
     "text": "Can detailed balance at the maximally mixed state be reconstructed efficiently in large dimension with ideal matched-basis experiments and no ancillary system or control during a shot?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/blob/b8bf357b9ead3f5699ee1654c2dc44cf3a33b9a4/README.md#L32-L32"
   },
+  "projects/Quantum-Drift-Readout.json": {
+    "text": "What happens at finite positive excitation per coherence interval?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Drift-Readout/blob/64c66614576a90d4a9d69b2e2b0c1f27d270940d/science/README.md#L16-L19"
+  },
   "projects/Quantum-Energy-Teleportation-Limits.json": {
     "text": "At what separation does Hotta’s protocol first attain the exact one-site energy-transfer optimum in the critical Ising model?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Energy-Teleportation-Limits/blob/9aefb9de09f7147a367b108c14f7a7e990787ba3/README.md#L74-L76"
@@ -113,7 +117,7 @@
   },
   "projects/Quantum-Phase-Noise-Readout.json": {
     "text": "What success probability can a receiver achieve by buffering qubits and measuring them individually after later arrivals?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/README.md#L13-L17"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md#L13-L17"
   },
   "projects/Quantum-Repeater-Memory-Limits.json": {
     "text": "For depolarizing memory lifetime growing linearly with chain length, where is the transition out of exponential rate suppression across all allowed repeater scheduling policies?",
@@ -130,6 +134,10 @@
   "projects/Quantum-Timestamped-Entanglement.json": {
     "text": "For a genuine herald probability of 0.8 and the specified phase drift, what is the maximum success probability with one stored qubit per node at Bell fidelity at least (1+exp(−0.1))/2?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md#L3-L14"
+  },
+  "projects/Quantum-Transfer-Staircase.json": {
+    "text": "How wide is the finite-size transition when the cap varies with the chain length?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Transfer-Staircase/blob/188833beb16bca0ad65405f24941364005269646/README.md#L13-L15"
   },
   "projects/Sequential-Bell-Memory.json": {
     "text": "What is the smallest classical alphabet that improves sharing beyond a qubit alone?",

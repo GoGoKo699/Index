@@ -3,33 +3,38 @@
   "pages": [
     {
       "first": "Atomtronic-Isolation-Quantum-Limits",
-      "last": "Dephasing-Control-Geometry",
+      "last": "Dephased-Spin-Transport",
       "file": "subjects/dynamics-01.json"
     },
     {
-      "first": "Detector-Dead-Time-Metrology",
-      "last": "GHZ-Stabilization-Speed-Limit",
+      "first": "Dephasing-Control-Geometry",
+      "last": "Gate-Entanglement-Covariance",
       "file": "subjects/dynamics-02.json"
     },
     {
-      "first": "Gibbs-Cancellation-Obstruction",
-      "last": "Nonlinear-Diffusion-Entanglement",
+      "first": "GHZ-Ground-State-Gap",
+      "last": "Noisy-Ising-Defect-Floor",
       "file": "subjects/dynamics-03.json"
     },
     {
-      "first": "Odd-Cycle-Trotter-Processing",
-      "last": "Quantum-Group-Memory-Laws",
+      "first": "Noncommuting-Charge-Cooling",
+      "last": "Quantum-Flux-Observability",
       "file": "subjects/dynamics-04.json"
     },
     {
-      "first": "Quantum-Gyroscope-Backaction",
-      "last": "Quantum-Transport-Precision",
+      "first": "Quantum-Gauge-Reconstruction",
+      "last": "Quantum-Single-Sink-Reset",
       "file": "subjects/dynamics-05.json"
     },
     {
-      "first": "Quantum-Unraveling-Cost",
-      "last": "Vacancy-Chirality-Readout",
+      "first": "Quantum-Temporal-Feedback-Eraser",
+      "last": "Twist-Averaged-Quantum-Dynamics",
       "file": "subjects/dynamics-06.json"
+    },
+    {
+      "first": "Two-Lag-Generator-Stability",
+      "last": "Vacancy-Chirality-Readout",
+      "file": "subjects/dynamics-07.json"
     }
   ]
 }

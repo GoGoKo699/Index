@@ -1,4 +1,6 @@
 {
+  "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
+  "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
   "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?",
   "projects/Gibbs-Locality-Obstruction.json": "High-temperature disturbance of a local Gibbs update",
   "projects/Hamiltonian-Quantum-Memory.json": "Which controlled bath degrees of freedom must remain coherent in a physical emulator under arbitrary interventions?",
@@ -28,7 +30,5 @@
   "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?",
   "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM",
   "projects/Noise-Rate-Activated-Sensing.json": "Noise-rate control for sensing",
-  "projects/Noisy-Ising-Defect-Floor.json": "Preparing an ordered magnet under noise",
-  "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
-  "projects/Nonlinear-Diffusion-Entanglement.json": "Entanglement loss under nonlinear diffusion"
+  "projects/Noisy-Ising-Defect-Floor.json": "Preparing an ordered magnet under noise"
 }

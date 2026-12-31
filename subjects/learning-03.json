@@ -1,4 +1,8 @@
 {
+  "projects/NOON-Threshold-Readout.json": "Passive threshold-detector NOON sign sensitivity and cycle-score comparison",
+  "projects/One-Qubit-Spectrum-Sampling.json": "Streaming spectrum counts and total spin",
+  "projects/Online-Quantum-Readout.json": "Online observable estimation",
+  "projects/Optical-Bell-Measurement-Error.json": "Minimum error for a passive optical Bell analyzer",
   "projects/Pauli-Comparison-Correlation-Cost.json": "Distributed axis comparisons with correlated real sources",
   "projects/Pauli-Error-Certification.json": "testing Hamiltonian errors",
   "projects/Pauli-Learning-Memory-Thresholds.json": "Memory thresholds for Pauli-channel learning",
@@ -14,6 +18,7 @@
   "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
   "projects/Quantum-Bandit-Certification.json": "Can arbitrary collective tests certify a known state against every state with reward at least r more efficiently?",
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
+  "projects/Quantum-Burst-Localization.json": "Error-free localization of a cyclic burst with unknown states",
   "projects/Quantum-Channel-Moment-Cost.json": "Cost of predicting repeated channel outputs",
   "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals",
   "projects/Quantum-Classification-Rank-Limits.json": "Classification from clean and contaminated flat-rank quantum training",
@@ -25,10 +30,5 @@
   "projects/Quantum-Dark-Direction-Receiver.json": "Minimax missing-ray estimation and the finite-copy measurement hierarchy",
   "projects/Quantum-Delayed-Syndrome-Decoder.json": "Streaming quantum flags across delayed syndrome",
   "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations",
-  "projects/Quantum-Detector-Memory.json": "Simultaneous detector calibration with delayed settings and bounded memory",
-  "projects/Quantum-Echo-Memory-Cost.json": "Memory and confidence for detecting intermittent inverse pairs",
-  "projects/Quantum-Ergotropy-Copy-Cost.json": "Ergotropy testing with banded energy coherence",
-  "projects/Quantum-Example-Entropy.json": "Coherent learning examples with noisy labels",
-  "projects/Quantum-Exclusion-Multiplicativity.json": "Collective exclusion of independent labels",
-  "projects/Quantum-Exclusion-Noise-Limits.json": "Robust quantum state exclusion under preparation corruption"
+  "projects/Quantum-Detector-Memory.json": "Simultaneous detector calibration with delayed settings and bounded memory"
 }

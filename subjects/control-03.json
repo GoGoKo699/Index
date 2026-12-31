@@ -1,4 +1,6 @@
 {
+  "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
+  "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
   "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?",
   "projects/GKP-Heralding-Photon-Cost.json": "heralding a square grid state",
   "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
@@ -18,17 +20,15 @@
   "projects/Landauer-Bath-Threshold.json": "Excess heat of erasure with a finite thermal bath",
   "projects/Late-Choice-Phase-Gates.json": "phase gate programming",
   "projects/Leakage-Limited-Gate-Speed.json": "Gate time under peak leakage and bandwidth constraints",
+  "projects/Linear-Depth-Spin-Cooling.json": "Endpoint cooling without initialized workspace",
   "projects/Local-GHZ-Stabilization.json": "Autonomous local GHZ preparation",
   "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
   "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer",
+  "projects/Lossy-Measurement-Compatibility.json": "One detector for all later measurement choices",
   "projects/Magic-State-Feedforward-Width.json": "Early classical bits for magic-state corrections",
   "projects/Magnetic-Edge-Resolution.json": "Resolving close magnetic edges",
   "projects/Measurement-Free-Memory-Cost.json": "Coherent error correction with noisy workspace",
   "projects/Mixed-Bath-Feedback-Recovery.json": "Recovery with partial access to a mixed bath",
   "projects/Mixed-State-Order-Entropy.json": "Local preparation depth and mixed-state fidelity order",
-  "projects/Monitored-Memory-Control.json": "Capacity-optimal control of a rank-one monitored memory",
-  "projects/Multimode-Dark-Memory.json": "Radiative-rank redundancy and paid encoding for passive vacuum dark memories",
-  "projects/Multiphoton-Distillation-Threshold.json": "Supply and certification of jointly interfering photons",
-  "projects/Multirail-Quantum-Transfer.json": "Cyclic lossy-bus transfer of an unknown multirail code",
-  "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?"
+  "projects/Monitored-Memory-Control.json": "Capacity-optimal control of a rank-one monitored memory"
 }
