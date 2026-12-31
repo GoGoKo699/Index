@@ -13,6 +13,7 @@
     "projects/Entanglement-Assistance-Output-Limits.json": "Entanglement-assisted capacity at bounded output dimension",
     "projects/Exact-Heralded-Loss-Capacity.json": "Exact accepted quantum communication through loss",
     "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
+    "projects/Heralded-GHZ-Allocation.json": "Allocating a broadcast across lossy GHZ triples",
     "projects/Hopf-ansatz.json": "Geometric state-preparation ansatz",
     "projects/Ising-Evolution-Reversal.json": "unknown Ising evolution reversal",
     "projects/Lossy-Phase-Conversion.json": "Converting phase channels into clocks",
@@ -34,6 +35,6 @@
     "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility",
     "projects/SWAP-Measurement-Feedback.json": "Reverse communication for distributed SWAP measurements",
     "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records",
-    "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot"
+    "projects/Thermal-Exchange-Without-Calibration.json": "Heat exchange under unknown temperature ordering"
   }
 }

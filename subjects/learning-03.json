@@ -1,8 +1,12 @@
 {
+  "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM",
+  "projects/Noisy-Local-Certification.json": "Certification through noisy local reports",
+  "projects/Noisy-Measurement-Recovery.json": "Exact recovery of a phase-shifted measurement from noisy calibration reports",
   "projects/NOON-Threshold-Readout.json": "Passive threshold-detector NOON sign sensitivity and cycle-score comparison",
   "projects/One-Qubit-Spectrum-Sampling.json": "Streaming spectrum counts and total spin",
   "projects/Online-Quantum-Readout.json": "Online observable estimation",
   "projects/Optical-Bell-Measurement-Error.json": "Minimum error for a passive optical Bell analyzer",
+  "projects/Pauli-Axis-Leakage.json": "Pauli-axis comparisons with imperfect source independence",
   "projects/Pauli-Comparison-Correlation-Cost.json": "Distributed axis comparisons with correlated real sources",
   "projects/Pauli-Error-Certification.json": "testing Hamiltonian errors",
   "projects/Pauli-Learning-Memory-Thresholds.json": "Memory thresholds for Pauli-channel learning",
@@ -26,9 +30,5 @@
   "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
   "projects/Quantum-Conditional-Learning.json": "Conditional prediction from quantum examples",
   "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded",
-  "projects/Quantum-Counting-Time-Arrow.json": "Time reversal in a thinned count record with background events",
-  "projects/Quantum-Dark-Direction-Receiver.json": "Minimax missing-ray estimation and the finite-copy measurement hierarchy",
-  "projects/Quantum-Delayed-Syndrome-Decoder.json": "Streaming quantum flags across delayed syndrome",
-  "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations",
-  "projects/Quantum-Detector-Memory.json": "Simultaneous detector calibration with delayed settings and bounded memory"
+  "projects/Quantum-Counting-Time-Arrow.json": "Time reversal in a thinned count record with background events"
 }

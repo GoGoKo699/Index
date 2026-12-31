@@ -1,0 +1,63 @@
+{
+  "id": "Dicke-Preparation-Fidelity",
+  "title": "Can shallow circuits improve Dicke fidelity?",
+  "repository": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Dicke preparation by local propagation or collective photon detection",
+  "methods": [
+    "block weight allocation",
+    "Walsh interferometry"
+  ],
+  "platforms": [
+    "radiating emitters",
+    "spin arrays"
+  ],
+  "resources": [
+    "communication rounds",
+    "unconditional squared fidelity"
+  ],
+  "release": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/tree/4f85eac4bd3c0f7fd12a19b966ed0bf54310df95",
+  "readme": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/README.md",
+  "aliases": [
+    "Dicke state preparation",
+    "fixed excitation number",
+    "local circuit depth",
+    "two-hole preparation"
+  ],
+  "result": {
+    "text": "On a line with filling bounded away from zero and one, the optimum at any depth d has order 1/√(1+max(0,n−2d)).",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/README.md#L13-L23"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Dicke-Heralding-Limit.json",
+      "text": "The adaptive optical bound ensures that changing the second interferometer cannot improve the limiting overlap.",
+      "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/README.md#L27-L27"
+    }
+  ],
+  "referenced_by": [
+    "projects/Dicke-Heralding-Limit.json"
+  ],
+  "sisters": "sisters/first-photon-dark-memory.json",
+  "joint_result": {
+    "text": "Counts all two-click outcomes under fixed Walsh mixing, obtaining n/(2(n−1)). A local grid with sublinear depth instead reaches the limiting squared overlap 2 exp(−2).",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/science/two-click-comparison.md#L1-L42"
+  },
+  "summary": {
+    "question": "Can shallow local circuits improve the leading fidelity of independent spin rotations for a Dicke target?",
+    "answer": "At depth o(L) on a rectangular grid of longest side L, optimal squared fidelity is asymptotic to the probability of exactly k successes in n trials with success probability k/n. This holds even when k varies.",
+    "limits": "Depth counts nearest-neighbor communication rounds. Sites start independently given shared randomness. Local computation and finite message size are unrestricted. Preparation is unconditional.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/README.md#L3-L23"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ],
+  "comparisons": [
+    "comparisons/dicke-two-click-fidelity.json"
+  ]
+}

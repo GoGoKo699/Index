@@ -1,0 +1,42 @@
+{
+  "id": "Thermal-Spin-Dimer-Entanglement",
+  "title": "The entanglement left in a hot spin dimer",
+  "repository": "https://github.com/GoGoKo699/Thermal-Spin-Dimer-Entanglement",
+  "subjects": [
+    "communication",
+    "dynamics",
+    "thermodynamics"
+  ],
+  "focus": "Relative entropy of entanglement of a thermal spin dimer",
+  "methods": [
+    "antiparallel mixtures",
+    "spin filters"
+  ],
+  "platforms": [
+    "antiferromagnetic spin pairs"
+  ],
+  "resources": [
+    "copy count",
+    "temperature to spin ratio"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Spin-Dimer-Entanglement/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Spin-Dimer-Entanglement/blob/0e51d64e14385ff3336a51d54d23b78e60f922c9/README.md",
+  "aliases": [
+    "relative entropy of entanglement",
+    "spin dimer",
+    "thermal antiferromagnet"
+  ],
+  "result": {
+    "text": "Spin filters constrain correlated approximations across copies, and a mixture of near-opposite polarizations reaches the bound.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Spin-Dimer-Entanglement/blob/0e51d64e14385ff3336a51d54d23b78e60f922c9/README.md#L16-L18"
+  },
+  "summary": {
+    "question": "How much relative entropy of entanglement survives when a spin dimer grows hotter with its spin?",
+    "answer": "At fixed positive c=T/S the limit in nats is c−1−ln c below one and zero from one onward. The value survives regularization and enlargement to comparison states with positive partial transpose.",
+    "limits": "The two spins interact antiferromagnetically with unit exchange and unit Boltzmann constant. Zero limiting cost leaves finite-spin separability undecided.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Spin-Dimer-Entanglement/blob/0e51d64e14385ff3336a51d54d23b78e60f922c9/README.md#L3-L18"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "Quantum-Work-Page-Transition",
+  "title": "Work at the Page transition",
+  "repository": "https://github.com/GoGoKo699/Quantum-Work-Page-Transition",
+  "subjects": [
+    "thermodynamics",
+    "dynamics"
+  ],
+  "focus": "Work extraction near an equal cut of a random fixed-charge state",
+  "methods": [
+    "concentration of measure",
+    "sector rank ordering"
+  ],
+  "platforms": [
+    "unit-gap spins"
+  ],
+  "resources": [
+    "controllable fraction",
+    "two-spin gate count"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Work-Page-Transition/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Work-Page-Transition/blob/38d84eb9a8587e472b6c800f83c26d035b0d7136/README.md",
+  "aliases": [
+    "Page transition",
+    "random fixed-charge state",
+    "work extraction"
+  ],
+  "result": {
+    "text": "Even with state knowledge, any subexponential number of two-spin gates gives vanishing probability at each fixed positive scaled threshold.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Work-Page-Transition/blob/38d84eb9a8587e472b6c800f83c26d035b0d7136/README.md#L3-L7"
+  },
+  "summary": {
+    "question": "How much work can a controller extract from half of a known random spin state?",
+    "answer": "At an equal cut, the optimal limiting chance of extracting at least w√n for fixed positive w is the standard normal upper tail at w/√(p(1−p)). One unitary attains every positive threshold on this scale.",
+    "limits": "The state is Haar random at fixed excitation density p strictly between zero and one half. Work is the measured energy decrease on the controlled side, without bath, auxiliaries or feedback.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Work-Page-Transition/blob/38d84eb9a8587e472b6c800f83c26d035b0d7136/README.md#L3-L15"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

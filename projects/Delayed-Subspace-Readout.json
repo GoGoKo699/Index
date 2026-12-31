@@ -1,0 +1,62 @@
+{
+  "id": "Delayed-Subspace-Readout",
+  "title": "Reading a subspace label after the basis arrives",
+  "repository": "https://github.com/GoGoKo699/Delayed-Subspace-Readout",
+  "subjects": [
+    "learning",
+    "storage"
+  ],
+  "focus": "Reading a random subspace label after disclosure",
+  "methods": [
+    "posterior thresholding",
+    "random projections"
+  ],
+  "platforms": [
+    "finite-dimensional quantum states"
+  ],
+  "resources": [
+    "classical record",
+    "quantum memory dimension"
+  ],
+  "release": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/tree/6f62f8400ee8d6d9537335bf201859254823a07a",
+  "readme": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/2e51ed708a149ee58dca81e32f6ae7509274a750/README.md",
+  "aliases": [
+    "countable classical records",
+    "late basis",
+    "postmeasurement information",
+    "unambiguous subspace discrimination"
+  ],
+  "result": {
+    "text": "Random rank-m projection followed by diagonalization after disclosure optimizes every fixed reward for correct answers, errors and rejections.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/2e51ed708a149ee58dca81e32f6ae7509274a750/README.md#L3-L5"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Late-Support-Quantum-Compression.json",
+      "text": "Use the branch scores for qubit return to test how the classical record changes exact attainment.",
+      "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/2e51ed708a149ee58dca81e32f6ae7509274a750/README.md#L21-L21"
+    }
+  ],
+  "referenced_by": [
+    "projects/Late-Support-Quantum-Compression.json"
+  ],
+  "sisters": "sisters/arbitrary-plane-recovery.json",
+  "joint_result": {
+    "text": "Shows why finite records can approach both worst-plane guarantees uniformly. In four dimensions with two memory levels even a countable record cannot attain either optimum.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/2e51ed708a149ee58dca81e32f6ae7509274a750/science/record-size.md#L1-L48"
+  },
+  "summary": {
+    "question": "How much quantum memory permits an error-free answer after a subspace orientation is revealed?",
+    "answer": "The best conclusive probability is zero for m ≤ d/2 and 2−d/m for m above d/2. At m=d/2, allowing errors instead gives guessing success approaching 1/2+1/π.",
+    "limits": "One d-dimensional specimen encodes a fair bit in complementary maximally mixed half spaces with uniform orientation. The receiver retains m dimensions and a classical record.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/2e51ed708a149ee58dca81e32f6ae7509274a750/README.md#L3-L13"
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ],
+  "comparisons": [
+    "comparisons/arbitrary-plane-recovery.json"
+  ]
+}

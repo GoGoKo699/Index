@@ -1,4 +1,9 @@
 {
+  "projects/Two-Lag-Generator-Stability.json": "inverse stability at two lags",
+  "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration",
+  "projects/Universal-Comparison-Memory.json": "Storing a reference for a later error-free comparison",
+  "projects/Universal-Entanglement-Readout.json": "Universal entanglement certification",
+  "projects/Universal-Quantum-Work.json": "Universal work extraction from unknown unbounded quantum sources",
   "projects/Weak-Drive-Work-Readout.json": "Common leading copy cost for work and paired energy readout",
   "projects/Werner-Parity-Readout.json": "Werner-sector parity decisions under an explicit coherent carry cap"
 }

@@ -1,0 +1,41 @@
+{
+  "id": "Thermal-Spectral-Detection",
+  "title": "Quantum detection of an unknown spectral line",
+  "repository": "https://github.com/GoGoKo699/Thermal-Spectral-Detection",
+  "subjects": [
+    "learning",
+    "sensing"
+  ],
+  "focus": "Detection of an unknown spectral line in thermal radiation",
+  "methods": [
+    "homodyne search",
+    "photon threshold subspaces"
+  ],
+  "platforms": [
+    "bosonic modes"
+  ],
+  "resources": [
+    "received signal energy",
+    "thermal occupation"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Spectral-Detection/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Spectral-Detection/blob/df710bf354118512d5f089c9d006998c4dd08b44/README.md",
+  "aliases": [
+    "Gaussian receiver",
+    "spectral line search",
+    "thermal background"
+  ],
+  "result": {
+    "text": "Homodyne data attain the Gaussian threshold. The unrestricted test combines incompatible mode thresholds on the same pulse.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Spectral-Detection/blob/df710bf354118512d5f089c9d006998c4dd08b44/README.md#L5-L12"
+  },
+  "summary": {
+    "question": "How much received energy reveals a standing wave of unknown frequency in thermal noise?",
+    "answer": "For n modes of thermal occupation b the detection transition centers on ln n / ln(1+1/b) received photons for joint measurements and (b+1/2) ln n for Gaussian receivers. Both windows have width of order √ln n.",
+    "limits": "The occupation b is fixed and positive. The signal quadrature and continuous frequency band are known. The task is detection.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Spectral-Detection/blob/df710bf354118512d5f089c9d006998c4dd08b44/README.md#L3-L12"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

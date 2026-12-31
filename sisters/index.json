@@ -1,6 +1,7 @@
 {
   "sisters/affine-drift-kerr-query-threshold.json": "Five forward Kerr calls under affine phase drift",
   "sisters/anonymous-batch-sufficient-readout.json": "Anonymous batches and sufficient separate-list readout",
+  "sisters/arbitrary-plane-recovery.json": "Quantum recovery on a later-disclosed plane",
   "sisters/bb84-noisy-processing.json": "Finite storage deficit, noisy processing and weak reset pairs",
   "sisters/biased-thermal-histories.json": "Thermal simulation of biased phase histories",
   "sisters/block-kraus-purity.json": "Purity, recurrence and forward access to a fixed drive",
@@ -36,7 +37,7 @@
   "sisters/fermionic-magic-terminal-fidelity.json": "Fermionic pair extraction, phase sensitivity and delayed readout",
   "sisters/finite-ramsey-calibration-for-thermal-response.json": "Finite-band KMS phase prediction",
   "sisters/first-emission-exact-feedback.json": "Exact feedback after first emission",
-  "sisters/first-photon-dark-memory.json": "First-photon memory for exact dark-state heralding",
+  "sisters/first-photon-dark-memory.json": "Photon records for Dicke and dark-state preparation",
   "sisters/five-qubit-partial-syndrome-feedback.json": "Feedback from partial repetition-code syndromes",
   "sisters/fixed-frame-bell-wiring.json": "Bell wiring in fixed unknown frames",
   "sisters/full-period-fluorescence-gap-aliasing.json": "Classical state counts for full-period fluorescence gaps",

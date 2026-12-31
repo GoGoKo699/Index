@@ -19,41 +19,56 @@
   ],
   "release": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/tree/a9c84fc80f7a16ad6af368c56804ba49f4d3c1f5",
-  "readme": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/a52784bb40e6e58063575013b56509320a3f939c/README.md",
+  "readme": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/README.md",
   "aliases": [
-    "adaptive jump conditioning"
+    "adaptive jump conditioning",
+    "all-record Dicke fidelity"
   ],
   "scope": {
     "text": "Independent identical decays, full lossless collection, number resolution, no re-excitation and local phase corrections.",
-    "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/a52784bb40e6e58063575013b56509320a3f939c/README.md#L3-L19"
+    "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/README.md#L3-L23"
   },
   "result": {
     "text": "For n strictly above 4(k−1), the optimal probability is k!/n^(k−1), attained by repeated clicks in one Fourier port. Adaptive balanced mixing does not improve it.",
-    "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/a52784bb40e6e58063575013b56509320a3f939c/README.md#L3-L19"
+    "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/README.md#L3-L23"
+  },
+  "open_question": {
+    "text": "What is the exact optimal mean two-hole fidelity at a fixed power-of-two array size under adaptive balanced optics?",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/science/mean-fidelity.md#L1-L71"
   },
   "references": [
     {
       "kind": "cites",
+      "project": "projects/Dicke-Preparation-Fidelity.json",
+      "text": "The fixed Walsh construction and the local preparation comparison use unconditional squared overlap with the two-hole target.",
+      "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/README.md#L13-L13"
+    },
+    {
+      "kind": "cites",
       "project": "projects/Spin-Wave-Dark-Codes.json",
       "text": "For N ≥ 4k−2 and k ≥ 2, exactly 2k−2 quantum memory levels across the first photon delay suffice and are necessary for the full dark-state heralding yield 1/binom(N,k).",
-      "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/a52784bb40e6e58063575013b56509320a3f939c/science/first-photon-memory.md#L3-L61"
+      "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/science/first-photon-memory.md#L3-L61"
     }
   ],
   "referenced_by": [
+    "projects/Dicke-Preparation-Fidelity.json",
     "projects/Spin-Wave-Dark-Codes.json"
   ],
   "sisters": "sisters/first-photon-dark-memory.json",
   "joint_result": {
-    "text": "Compresses the success effect to the symmetric distinct-emitter support and constructs two complementary first instruments.",
-    "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/a52784bb40e6e58063575013b56509320a3f939c/science/first-photon-memory.md#L1-L61"
+    "text": "Bounds all adaptive balanced second measurements. Their optimal mean squared overlap tends to one half, with a strict improvement over fixed Walsh mixing at finite size.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/science/mean-fidelity.md#L1-L71"
   },
   "summary": {
     "question": "How often can balanced detection herald an exact k-hole Dicke state?",
     "answer": "For n strictly above 4(k−1), the optimal probability is k!/n^(k−1), attained by repeated clicks in one Fourier port. Adaptive balanced mixing does not improve it.",
     "limits": "Independent identical decays, full lossless collection, number resolution, no re-excitation and local phase corrections.",
-    "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/a52784bb40e6e58063575013b56509320a3f939c/README.md#L3-L19"
+    "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/README.md#L3-L23"
   },
   "map": [
     "map/physical-realization.json"
+  ],
+  "comparisons": [
+    "comparisons/dicke-two-click-fidelity.json"
   ]
 }

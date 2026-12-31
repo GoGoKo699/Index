@@ -1,4 +1,9 @@
 {
+  "projects/Remote-Gate-Entanglement-Cost.json": "Distributed quantum-gate implementation",
+  "projects/Rydberg-GHZ-Loss-Limit.json": "Excitation price of GHZ preparation",
+  "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
+  "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
+  "projects/Sparse-Fermion-Cooling.json": "Emptying a chain with fixed losses",
   "projects/Spectator-Leakage-Phase-Threshold.json": "Coherent spectator leakage and phase",
   "projects/Spin-Bath-Purity-Threshold.json": "Bath dimension for a rotation-invariant register reset",
   "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget",
@@ -9,6 +14,7 @@
   "projects/Syndrome-Readout-Self-Calibration.json": "Self-calibrate both directional face-detector assignment rates from ordinary single-round 3D stabilizer toric-code syndrome records.",
   "projects/Syndrome-Reversibility-Distance.json": "Logical disclosure from syndrome readout",
   "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
+  "projects/Thermal-Exchange-Without-Calibration.json": "Heat exchange under unknown temperature ordering",
   "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation",
   "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
   "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy",

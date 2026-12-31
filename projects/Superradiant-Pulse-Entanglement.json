@@ -1,0 +1,42 @@
+{
+  "id": "Superradiant-Pulse-Entanglement",
+  "title": "Entanglement across a superradiant pulse",
+  "repository": "https://github.com/GoGoKo699/Superradiant-Pulse-Entanglement",
+  "subjects": [
+    "communication",
+    "dynamics"
+  ],
+  "focus": "Extracting entanglement across a time cut in a superradiant burst",
+  "methods": [
+    "local number sectors",
+    "Schmidt filtering"
+  ],
+  "platforms": [
+    "Dicke emitters",
+    "optical modes"
+  ],
+  "resources": [
+    "heralding probability",
+    "reference photons"
+  ],
+  "release": "https://github.com/GoGoKo699/Superradiant-Pulse-Entanglement/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Superradiant-Pulse-Entanglement/blob/537809ccadb75ef13220d5868a00786ee5d53aaf/README.md",
+  "aliases": [
+    "Dicke burst",
+    "local phase references",
+    "photon-number superselection"
+  ],
+  "result": {
+    "text": "The laboratories may consume unentangled references with known relative phase and control all local modes coherently.",
+    "evidence": "https://github.com/GoGoKo699/Superradiant-Pulse-Entanglement/blob/537809ccadb75ef13220d5868a00786ee5d53aaf/README.md#L5-L12"
+  },
+  "summary": {
+    "question": "How much reference light unlocks entanglement between the early and late parts of a Dicke burst?",
+    "answer": "For N emitted photons, local references with shaped number distributions cost order N photons in total. Coherent beams cost order N² for the same objective.",
+    "limits": "The target is an exact maximally entangled pair of rank proportional to N with success bounded away from zero. The split is inside a lossless single-channel burst. Local operations conserve number.",
+    "evidence": "https://github.com/GoGoKo699/Superradiant-Pulse-Entanglement/blob/537809ccadb75ef13220d5868a00786ee5d53aaf/README.md#L3-L12"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

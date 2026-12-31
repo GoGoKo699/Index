@@ -8,31 +8,31 @@
     },
     {
       "first": "Dephasing-Control-Geometry",
-      "last": "Gate-Entanglement-Covariance",
+      "last": "Frequency-Selective-Gate-Time",
       "file": "subjects/dynamics-02.json"
     },
     {
-      "first": "GHZ-Ground-State-Gap",
-      "last": "Noisy-Ising-Defect-Floor",
+      "first": "Gate-Entanglement-Covariance",
+      "last": "Noise-Rate-Activated-Sensing",
       "file": "subjects/dynamics-03.json"
     },
     {
-      "first": "Noncommuting-Charge-Cooling",
-      "last": "Quantum-Flux-Observability",
+      "first": "Noisy-Ising-Defect-Floor",
+      "last": "Quantum-First-Detection-Cadence",
       "file": "subjects/dynamics-04.json"
     },
     {
-      "first": "Quantum-Gauge-Reconstruction",
-      "last": "Quantum-Single-Sink-Reset",
+      "first": "Quantum-Fluorescence-Markov-Cost",
+      "last": "Quantum-Shift-Erasure-Depth",
       "file": "subjects/dynamics-05.json"
     },
     {
-      "first": "Quantum-Temporal-Feedback-Eraser",
-      "last": "Twist-Averaged-Quantum-Dynamics",
+      "first": "Quantum-Shift-Fidelity",
+      "last": "Thermal-Markovian-Resolution",
       "file": "subjects/dynamics-06.json"
     },
     {
-      "first": "Two-Lag-Generator-Stability",
+      "first": "Thermal-Output-Phase-Recovery",
       "last": "Vacancy-Chirality-Readout",
       "file": "subjects/dynamics-07.json"
     }

@@ -61,9 +61,6 @@
   "routes": [
     "routes/photon-mismatch.json"
   ],
-  "map": [
-    "map/observations-guarantees.json"
-  ],
   "comparisons": [
     "comparisons/six-port-photon-mismatch.json"
   ]

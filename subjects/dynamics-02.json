@@ -3,6 +3,7 @@
   "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter",
   "projects/Dicke-Counting-Entanglement.json": "Entanglement after a partial photon record",
   "projects/Dicke-Heralding-Limit.json": "Fluorescence heralding with balanced detectors",
+  "projects/Dicke-Preparation-Fidelity.json": "Dicke preparation by local propagation or collective photon detection",
   "projects/Dicke-Rotation-Detection.json": "Repetition cost for lossy Dicke probes",
   "projects/Dicke-Source-Memory.json": "Sequential preparation under charge conservation",
   "projects/Diffusive-Quantum-Storage.json": "How much quantum information survives finite-time unobserved local random swaps on a path without interventions?",
@@ -29,6 +30,5 @@
   "projects/Floquet-Spectrum-Readout.json": "Testing spectral statistics of one drive",
   "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
   "projects/Four-Quench-Calibration.json": "Hamiltonian and detector calibration at four detunings",
-  "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy",
-  "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates"
+  "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy"
 }

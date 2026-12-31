@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Learning-Readout.json": "Precision loss from measuring supplied unknown-unitary demonstrations within registers/pairs instead of retaining cross-example coherence.",
+  "projects/Quantum-Learning-Repeatability.json": "How nonlinear conditional training risk makes passive same-context repetitions necessary as accuracy increases.",
+  "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
+  "projects/Quantum-Learning-Without-Resets.json": "Purity-limited channel detection",
   "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
   "projects/Quantum-Mean-Replay.json": "Mean estimation with bounded replay",
   "projects/Quantum-Mean-Variance-Threshold.json": "unbiased estimation with finite variance",
@@ -26,9 +30,5 @@
   "projects/Quantum-Spectral-Handedness.json": "Inverse unitary query invariants and exact causal gain in an unknown real frame",
   "projects/Quantum-Spectral-Readout.json": "Copy-only spectral approximation",
   "projects/Quantum-Stream-Flattening.json": "Compile a coherent Boolean oracle from uneven IID classical stream without learning address frequencies.",
-  "projects/Quantum-Superresolution-Memory.json": "Optical discrimination with coherent memory",
-  "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
-  "projects/Quantum-Syndrome-Memory.json": "Retained information under early syndrome advice",
-  "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
-  "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision."
+  "projects/Quantum-Superresolution-Memory.json": "Optical discrimination with coherent memory"
 }

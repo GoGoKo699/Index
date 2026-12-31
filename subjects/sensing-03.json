@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Curvature-Readout.json": "Estimating the second phase difference with unknown slope and offset",
+  "projects/Quantum-Dark-Direction-Receiver.json": "Minimax missing-ray estimation and the finite-copy measurement hierarchy",
   "projects/Quantum-Detector-Memory.json": "Simultaneous detector calibration with delayed settings and bounded memory",
   "projects/Quantum-Drift-Readout.json": "Detecting the sign of phase drift between random resets",
   "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency",
@@ -28,7 +30,5 @@
   "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout",
   "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
   "projects/Quantum-Sensing-Beyond-Stabilizers.json": "Global phase estimation after correlated erasure",
-  "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath",
-  "projects/Quantum-Superresolution-Memory.json": "Optical discrimination with coherent memory",
-  "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery"
+  "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath"
 }

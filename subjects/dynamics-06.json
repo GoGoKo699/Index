@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Shift-Fidelity.json": "Fidelity of a one-site shift at fixed circuit depth",
+  "projects/Quantum-Single-Sink-Reset.json": "Static and switched reset through a single vacuum sink",
   "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
   "projects/Quantum-Thermometry-Locality.json": "Temperature precision from a finite contact along an XX chain",
   "projects/Quantum-Tick-Window.json": "First-tick probability in a prescribed time window",
@@ -7,6 +9,7 @@
   "projects/Quantum-Transport-Precision.json": "Precision and throughput in quantum transport",
   "projects/Quantum-Unraveling-Cost.json": "Shared entanglement needed to simulate a diffusive recorded instrument despite free unread parity dephasing.",
   "projects/Quantum-Waiting-Time-Aliasing.json": "Classical state costs for rounded gaps and clock counts",
+  "projects/Quantum-Work-Page-Transition.json": "Work extraction near an equal cut of a random fixed-charge state",
   "projects/Reciprocal-Lossy-Quantum-Transfer.json": "State transfer through reciprocal chains with lossy intermediate sites",
   "projects/Remote-Entanglement-Delay-Limits.json": "Receiver-universal stationary entanglement frontier under propagation delay",
   "projects/Resonant-Dimer-Transport.json": "Bound-pair transport on fractional lattices",
@@ -21,14 +24,11 @@
   "projects/Spin-Wave-Dark-Codes.json": "Passive codes in a dark spin band",
   "projects/Squeezing-Simulation-Cutoffs.json": "Finite Fock cutoffs for squeezing",
   "projects/Sublattice-Disorder-Quantum-Walks.json": "Whether prescribed hidden-graph quantum traversal survives microscopic symmetry-breaking onsite disorder.",
+  "projects/Superradiant-Pulse-Entanglement.json": "Extracting entanglement across a time cut in a superradiant burst",
   "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
   "projects/Symmetry-Verified-Transport.json": "Whether global charge verification restores useful density-wave information once rejected attempts are paid.",
   "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
   "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing",
   "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records",
-  "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions",
-  "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
-  "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy",
-  "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses",
-  "projects/Twist-Averaged-Quantum-Dynamics.json": "Use a small ring with a tunable seam and fixed periodic input to estimate one-site infinite-chain dynamics with controlled finite-size and circuit-step errors."
+  "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions"
 }

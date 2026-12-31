@@ -1,4 +1,8 @@
 {
+  "projects/Raw-Bell-Erasure-Activation.json": "Encoder-free CHSH activation under flagged erasure",
+  "projects/Reciprocal-Lossy-Quantum-Transfer.json": "State transfer through reciprocal chains with lossy intermediate sites",
+  "projects/Reference-Free-Erasure-Coding.json": "Frame-independent quantum communication through flagged erasures",
+  "projects/Remote-Entanglement-Delay-Limits.json": "Receiver-universal stationary entanglement frontier under propagation delay",
   "projects/Remote-Gate-Entanglement-Cost.json": "Distributed quantum-gate implementation",
   "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
   "projects/Sequential-Bell-Limits.json": "Sequential nonlocality and evidence",
@@ -14,7 +18,9 @@
   "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility",
   "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout",
   "projects/Subset-states.json": "Entanglement of sparse superpositions",
+  "projects/Superradiant-Pulse-Entanglement.json": "Extracting entanglement across a time cut in a superradiant burst",
   "projects/SWAP-Measurement-Feedback.json": "Reverse communication for distributed SWAP measurements",
+  "projects/Thermal-Spin-Dimer-Entanglement.json": "Relative entropy of entanglement of a thermal spin dimer",
   "projects/Thermal-Teleportation-Limits.json": "When collective thermal entanglement yields fixed one-copy teleportation advantage under different helper access.",
   "projects/Typical-Bell-Activation.json": "Typical-state Bell activation under local measurement noise",
   "projects/Universal-Entanglement-Readout.json": "Universal entanglement certification",

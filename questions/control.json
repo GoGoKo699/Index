@@ -23,6 +23,10 @@
     "text": "How do noisy storage and finite gate speeds change the frequency information available from delayed detector records?",
     "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L16-L18"
   },
+  "projects/Dicke-Heralding-Limit.json": {
+    "text": "What is the exact optimal mean two-hole fidelity at a fixed power-of-two array size under adaptive balanced optics?",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/science/mean-fidelity.md#L1-L71"
+  },
   "projects/Dissipative-Gate-Return-Cost.json": {
     "text": "For the Z gate with exact return of a mixed controller marginal, what is the sharp coefficient of the optimal action cost?",
     "evidence": "https://github.com/GoGoKo699/Dissipative-Gate-Return-Cost/blob/d526de8588e4ebb9e3820b7245b86937eea7b4d3/README.md#L39-L43"

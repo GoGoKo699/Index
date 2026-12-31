@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Fluorescence-Markov-Cost.json": "Classical memory needed to reproduce photon arrival times",
+  "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks",
   "projects/Quantum-Gauge-Reconstruction.json": "How can temporary Gauss reconstruction preserve local simulation gates while reducing permanent gauge-register width?",
   "projects/Quantum-Group-Escape.json": "How do known algebraic cancellations control optimal calls to unknown unitary generators for random-unitary simulation?",
   "projects/Quantum-Group-Memory-Laws.json": "Symmetry memory and physical-erasure capacity",
@@ -28,7 +30,5 @@
   "projects/Quantum-Search-Noise-Clocks.json": "Search with renewal-clock dephasing",
   "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling",
   "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath",
-  "projects/Quantum-Shift-Erasure-Depth.json": "Circuit depth for a lossy shift",
-  "projects/Quantum-Shift-Fidelity.json": "Fidelity of a one-site shift at fixed circuit depth",
-  "projects/Quantum-Single-Sink-Reset.json": "Static and switched reset through a single vacuum sink"
+  "projects/Quantum-Shift-Erasure-Depth.json": "Circuit depth for a lossy shift"
 }

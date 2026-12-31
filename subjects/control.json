@@ -3,41 +3,41 @@
   "pages": [
     {
       "first": "Adaptive-CHSH-Recycling",
-      "last": "Dephasing-Control-Geometry",
+      "last": "Delayed-Erasure-Feedback",
       "file": "subjects/control-01.json"
     },
     {
-      "first": "Detector-Dead-Time-Metrology",
-      "last": "Frequency-Selective-Gate-Time",
+      "first": "Dephasing-Control-Geometry",
+      "last": "Forward-Only-Trace-Estimation",
       "file": "subjects/control-02.json"
     },
     {
-      "first": "GHZ-Ground-State-Gap",
-      "last": "Monitored-Memory-Control",
+      "first": "Four-Interval-Noise-Witness",
+      "last": "Measurement-Free-Memory-Cost",
       "file": "subjects/control-03.json"
     },
     {
-      "first": "Multimode-Dark-Memory",
-      "last": "Quantum-Burst-Erasure-Exponents",
+      "first": "Mixed-Bath-Feedback-Recovery",
+      "last": "Quantum-Backpropagation-Frames",
       "file": "subjects/control-04.json"
     },
     {
-      "first": "Quantum-Bus-Parallelism",
-      "last": "Quantum-Hadamard-Powers",
+      "first": "Quantum-Battery-Recoverability",
+      "last": "Quantum-Flux-Observability",
       "file": "subjects/control-05.json"
     },
     {
-      "first": "Quantum-Hidden-Cycle-Filters",
-      "last": "Quantum-Routing-Bandwidth",
+      "first": "Quantum-Frame-Blind-Differential-Sensing",
+      "last": "Quantum-Purification-Memory",
       "file": "subjects/control-06.json"
     },
     {
-      "first": "Quantum-Seed-Efficient-Decoupling",
-      "last": "Sparse-Fermion-Cooling",
+      "first": "Quantum-Recurrence-Clock-Correlations",
+      "last": "Remote-Entanglement-Delay-Limits",
       "file": "subjects/control-07.json"
     },
     {
-      "first": "Spectator-Leakage-Phase-Threshold",
+      "first": "Remote-Gate-Entanglement-Cost",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/control-08.json"
     }

@@ -1,0 +1,42 @@
+{
+  "id": "Collective-Spin-Readout",
+  "title": "Reading an entire spin register through collective optical modes",
+  "repository": "https://github.com/GoGoKo699/Collective-Spin-Readout",
+  "subjects": [
+    "control",
+    "learning"
+  ],
+  "focus": "Nondemolition readout of every spin through collective optical modes",
+  "methods": [
+    "homodyne and heterodyne detection",
+    "random sign masks"
+  ],
+  "platforms": [
+    "optical modes",
+    "spin registers"
+  ],
+  "resources": [
+    "mode count",
+    "squared gain"
+  ],
+  "release": "https://github.com/GoGoKo699/Collective-Spin-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Collective-Spin-Readout/blob/a34e52eff937644ce353ff05742c0b001ad824ae/README.md",
+  "aliases": [
+    "collective optical readout",
+    "controlled displacement",
+    "quantum nondemolition"
+  ],
+  "result": {
+    "text": "Fixed random signs with homodyne or heterodyne detection attain the limits even against quantum memory and classical feedback.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Spin-Readout/blob/a34e52eff937644ce353ff05742c0b001ad824ae/README.md#L5-L14"
+  },
+  "summary": {
+    "question": "How many optical modes measure every spin while preserving the measured basis state?",
+    "answer": "At total squared gain 64 ln n and vanishing error, real weights require asymptotically 2(ln 2)n/ln ln n modes. Complex weights halve this leading cost.",
+    "limits": "The controlled displacements are ideal. Error tests the whole instrument including entangled inputs. Squared gain measures coupling, and the decoder may take exponential time.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Spin-Readout/blob/a34e52eff937644ce353ff05742c0b001ad824ae/README.md#L3-L14"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

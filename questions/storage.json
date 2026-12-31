@@ -19,6 +19,10 @@
     "text": "For six equally likely matching requests, one early bit and one retained qubit, what is the maximum mean whole-product squared fidelity with arbitrary late measurements and individual local unitary corrections?",
     "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L59-L71"
   },
+  "projects/Dicke-Heralding-Limit.json": {
+    "text": "What is the exact optimal mean two-hole fidelity at a fixed power-of-two array size under adaptive balanced optics?",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/science/mean-fidelity.md#L1-L71"
+  },
   "projects/Diffusive-Quantum-Storage.json": {
     "text": "At fixed error, how many logical qubits can be stored optimally at intermediate times under unobserved adjacent random swaps on a path?",
     "evidence": "https://github.com/GoGoKo699/Diffusive-Quantum-Storage/blob/f6feda65d8ffc4a6e5c3ebcbd73698a74102e6ce/README.md#L15-L24"

@@ -1,0 +1,41 @@
+{
+  "id": "Quantum-Curvature-Readout",
+  "title": "Reading phase curvature without calibrating the slope",
+  "repository": "https://github.com/GoGoKo699/Quantum-Curvature-Readout",
+  "subjects": [
+    "sensing",
+    "control"
+  ],
+  "focus": "Estimating the second phase difference with unknown slope and offset",
+  "methods": [
+    "consecutive frequency construction",
+    "covariant phase estimation"
+  ],
+  "platforms": [
+    "binary phase probes"
+  ],
+  "resources": [
+    "aperture",
+    "global circular loss"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Curvature-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Curvature-Readout/blob/ca56b3b37d78d9b62e8e8312f33bf47d08228f24/README.md",
+  "aliases": [
+    "frequency chirp",
+    "quadratic phase",
+    "second difference"
+  ],
+  "result": {
+    "text": "Achieving global precision requires consecutive curvature frequencies. Equal Hamming weight and equal sums of occupied positions suppress the two nuisance angles.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Curvature-Readout/blob/ca56b3b37d78d9b62e8e8312f33bf47d08228f24/README.md#L3-L11"
+  },
+  "summary": {
+    "question": "How precisely can binary probes recover phase curvature with unknown offset and slope?",
+    "answer": "With n equally spaced probes the minimax expected loss 2−2cos(error) is asymptotic to 1024π²/n⁶. A parallel probe achieves the leading constant even against adaptive strategies.",
+    "limits": "Each site is used once. Offset, slope and second difference are arbitrary angles. The spacing stays fixed as the array grows.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Curvature-Readout/blob/ca56b3b37d78d9b62e8e8312f33bf47d08228f24/README.md#L3-L11"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

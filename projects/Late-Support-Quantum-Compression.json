@@ -1,0 +1,63 @@
+{
+  "id": "Late-Support-Quantum-Compression",
+  "title": "Storing a qubit before its two modes are named",
+  "repository": "https://github.com/GoGoKo699/Late-Support-Quantum-Compression",
+  "subjects": [
+    "storage",
+    "communication"
+  ],
+  "focus": "Qubit storage before disclosure of its two-dimensional support",
+  "methods": [
+    "polar decoding",
+    "singular value filtering",
+    "tight frames"
+  ],
+  "platforms": [
+    "single-excitation modes"
+  ],
+  "resources": [
+    "classical record",
+    "coherent levels"
+  ],
+  "release": "https://github.com/GoGoKo699/Late-Support-Quantum-Compression/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Late-Support-Quantum-Compression/tree/cda7e40e615a5d018a93733a8c9cffb01ca4bc14",
+  "readme": "https://github.com/GoGoKo699/Late-Support-Quantum-Compression/blob/617ad80f995d30af74f43a6e0b4fc5047c8e5566/README.md",
+  "aliases": [
+    "arbitrary support plane",
+    "equiangular tight frames",
+    "late support information",
+    "qubit compression"
+  ],
+  "result": {
+    "text": "Repeated orthogonal directions meet the exact bound when D divides n. An equiangular tight frame meets the fidelity bound whenever such a frame exists.",
+    "evidence": "https://github.com/GoGoKo699/Late-Support-Quantum-Compression/blob/617ad80f995d30af74f43a6e0b4fc5047c8e5566/README.md#L3-L12"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Delayed-Subspace-Readout.json",
+      "text": "Averaging each branch over its support produces one encoder for both quantum return scores.",
+      "evidence": "https://github.com/GoGoKo699/Late-Support-Quantum-Compression/blob/617ad80f995d30af74f43a6e0b4fc5047c8e5566/README.md#L20-L20"
+    }
+  ],
+  "referenced_by": [
+    "projects/Delayed-Subspace-Readout.json"
+  ],
+  "sisters": "sisters/arbitrary-plane-recovery.json",
+  "joint_result": {
+    "text": "Computes the sharp Haar projection scores for returning an arbitrary qubit. In four dimensions with two memory levels one encoder gives exact success 2/5 or deterministic Bell fidelity 303/350.",
+    "evidence": "https://github.com/GoGoKo699/Late-Support-Quantum-Compression/blob/617ad80f995d30af74f43a6e0b4fc5047c8e5566/science/arbitrary-planes.md#L1-L54"
+  },
+  "summary": {
+    "question": "Can one memory optimize both perfect heralded return and deterministic Bell fidelity when two occupied modes are disclosed late?",
+    "answer": "With four modes and one retained qubit, repeating an orthonormal basis gives optimal exact success 2/3. Tetrahedral directions give optimal deterministic Bell fidelity (1+√(2/3))/2. No instrument attains both.",
+    "limits": "One excitation carries an arbitrary qubit across two possible modes. The pair is announced after compression. Classical storage is free.",
+    "evidence": "https://github.com/GoGoKo699/Late-Support-Quantum-Compression/blob/617ad80f995d30af74f43a6e0b4fc5047c8e5566/README.md#L3-L12"
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ],
+  "comparisons": [
+    "comparisons/arbitrary-plane-recovery.json"
+  ]
+}

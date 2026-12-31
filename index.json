@@ -74,11 +74,13 @@
     "map/reversible-access.json": "Reversal and replay as inference resources"
   },
   "comparisons": {
+    "comparisons/arbitrary-plane-recovery.json": "When can one compression instrument optimize two different recovery promises?",
     "comparisons/block-kraus-purity-models.json": "Which channel tasks benefit from keeping quantum information between calls?",
     "comparisons/capped-directed-transfer.json": "What does a bound on the population in transit do to state transfer?",
     "comparisons/causal-spectrum-memory.json": "How does the coherent memory requirement change between estimation, sampling and rare signal detection?",
     "comparisons/common-path-pair-budget.json": "When does a limit on group size leave a gap in optical discrimination?",
     "comparisons/dark-memory-loss-crossover.json": "If collective emission vanishes on the code, what can still limit dark memory?",
+    "comparisons/dicke-two-click-fidelity.json": "How much overlap with a two-hole Dicke state is possible when every record counts?",
     "comparisons/growing-message-erasure-window.json": "How does the near-half-survival Bell test change when the message grows?",
     "comparisons/hidden-bin-visibility.json": "Does it help to spend one Bell pair jointly on two photons? What changes if messages can travel both ways?",
     "comparisons/hidden-pins-one-bit.json": "How does losing position labels affect a bit that is invisible to every pair of spins?",

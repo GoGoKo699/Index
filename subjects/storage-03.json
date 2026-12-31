@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
+  "projects/Quantum-Bath-Memory-Gap.json": "Physical memory for a compressed bath model",
   "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
   "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates",
   "projects/Quantum-Burst-Erasure-Exponents.json": "Geometry-dependent modular codes for correlated spatial erasures",
@@ -16,6 +18,7 @@
   "projects/Quantum-Erasure-Crossover.json": "Erasure at the cloning boundary",
   "projects/Quantum-Erasure-Flag-Compression.json": "Quantum flags for exact correlated-erasure recovery",
   "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure",
+  "projects/Quantum-Erasure-Routing-Rigidity.json": "What nearly optimal erasure recovery reveals about routing",
   "projects/Quantum-Flag-Memory-Capacity.json": "Capacity with compressed quantum error flags",
   "projects/Quantum-Interface-Cost.json": "Compressed memory for delayed measurements",
   "projects/Quantum-Label-Parity-Memory.json": "Quantum training memory for late label-parity prediction",
@@ -27,8 +30,5 @@
   "projects/Quantum-Majority-Recovery.json": "Recovery from correlated orthogonal faults",
   "projects/Quantum-Measurement-Retention.json": "Direction reports and whole-sample recovery",
   "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
-  "projects/Quantum-Memory-Record-Capacity.json": "Quantum storage with delayed records and previews",
-  "projects/Quantum-Memory-Reset-Polarization.json": "Reset banks without a known polarization axis",
-  "projects/Quantum-Monitoring-Thresholds.json": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?",
-  "projects/Quantum-Oracle-Noise-Rank.json": "Coherent query compilation under low-rank address noise"
+  "projects/Quantum-Memory-Record-Capacity.json": "Quantum storage with delayed records and previews"
 }

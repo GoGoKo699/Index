@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates",
+  "projects/Quantum-Blind-Entanglement-Purification.json": "Blind same-target LOCC purification with heterogeneous inputs",
+  "projects/Quantum-Borrowed-Ancilla-Cost.json": "Conserving gates with borrowed ancillas",
+  "projects/Quantum-Burst-Erasure-Exponents.json": "Geometry-dependent modular codes for correlated spatial erasures",
   "projects/Quantum-Bus-Parallelism.json": "Parallel gates through shared buses",
   "projects/Quantum-Capture-Limits.json": "Quantum capture interfaces",
   "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel",
@@ -11,6 +15,7 @@
   "projects/Quantum-Cooling-Geometry.json": "Register reset with distributed cooling contacts",
   "projects/Quantum-Cooling-Strip-Width.json": "Thermal bath width for accurate cooling",
   "projects/Quantum-Current-Speed-Limit.json": "Sustained current across a single bond",
+  "projects/Quantum-Curvature-Readout.json": "Estimating the second phase difference with unknown slope and offset",
   "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
   "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation",
   "projects/Quantum-Dirty-Bus-Phase-Compilation.json": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return",
@@ -25,10 +30,5 @@
   "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness",
   "projects/Quantum-First-Detection-Cadence.json": "Detector footprint and time-resolved first detection on an anisotropic torus",
   "projects/Quantum-First-Return-Search.json": "Clean bounded first-return oracle",
-  "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks",
-  "projects/Quantum-Frame-Blind-Differential-Sensing.json": "Differential sensing under a shared unknown receiver rotation",
-  "projects/Quantum-Gain-Robust-Speed-Limits.json": "Time-optimal correction of common gain",
-  "projects/Quantum-Gate-Battery-Return.json": "Energy-conserving gates",
-  "projects/Quantum-Gauge-Reconstruction.json": "How can temporary Gauss reconstruction preserve local simulation gates while reducing permanent gauge-register width?",
-  "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations"
+  "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks"
 }

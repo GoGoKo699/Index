@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Superresolution-Memory.json": "Optical discrimination with coherent memory",
+  "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
   "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
   "projects/Quantum-Thermometer-Dynamic-Range.json": "thermometer dynamic range",
   "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry",
@@ -18,6 +20,7 @@
   "projects/Synchronized-Emission-Spectroscopy.json": "Reference-free spectroscopy from common-onset photon contrasts",
   "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
   "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
+  "projects/Thermal-Spectral-Detection.json": "Detection of an unknown spectral line in thermal radiation",
   "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration",
   "projects/Vacancy-Chirality-Readout.json": "Readout of many-body spin chirality",
   "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot"
