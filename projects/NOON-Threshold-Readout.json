@@ -24,23 +24,26 @@
     "fresh state preparations"
   ],
   "release": "https://github.com/GoGoKo699/NOON-Threshold-Readout/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md",
+  "release_source": "https://github.com/GoGoKo699/NOON-Threshold-Readout/tree/27652c454818ac4dbf4c89d7123fdc235295aa71",
+  "readme": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5abf29d1b4a01ab2edaf6d39c4a84348ccb05454/README.md",
   "aliases": [
-    "on off detectors"
+    "dark clicks",
+    "on off detectors",
+    "two-arm parity"
   ],
   "result": {
-    "text": "For fixed-error NOON sign readout with passive optics and vacuum inputs, bounded shots are possible exactly with at least order N² detector modes, independent dark probability O(N⁻²) per detector and uniform loss O(N⁻¹) per photon.",
-    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L3-L11"
+    "text": "For M/N² and N²d both tending to one, correcting parity with the total click count gives limiting contrast above 0.34612 after dividing out uniform survival. The best uniform one-arm value is exp(−√2).",
+    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5abf29d1b4a01ab2edaf6d39c4a84348ccb05454/science/two-arms.md#L3-L17"
   },
   "open_question": {
     "text": "What is the optimal NOON sign contrast when detector count divided by N² and dark probability times N² both approach positive finite limits?",
-    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L31-L31"
+    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5abf29d1b4a01ab2edaf6d39c4a84348ccb05454/README.md#L35-L35"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Photonic-Cycle-Phase-Cost.json",
-      "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L35-L35"
+      "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5abf29d1b4a01ab2edaf6d39c4a84348ccb05454/README.md#L39-L39"
     }
   ],
   "referenced_by": [
@@ -49,13 +52,13 @@
   "sisters": "sisters/threshold-detector-cycle-fisher.json",
   "joint_result": {
     "text": "At M scaling as αN², one-arm fanout attains limiting equal-prior sign success of (1 + exp(−1/(4α)))/2.",
-    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L13-L21"
+    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5abf29d1b4a01ab2edaf6d39c4a84348ccb05454/README.md#L13-L21"
   },
   "summary": {
-    "question": "How many on-off detectors allow reliable NOON-state sign readout in bounded shots?",
-    "answer": "For N photons, bounded shots require at least order N² modes, dark probability at most order 1/N² and per-photon loss at most order 1/N. Together these conditions suffice.",
-    "limits": "The receiver uses static passive optics, vacuum auxiliaries and independent detector noise at fixed target error.",
-    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L3-L9"
+    "question": "Can counts from both outputs improve a noisy NOON sign measurement?",
+    "answer": "With one expected dark event per quadratic detector budget, a two-arm receiver retains more than 0.346 of the loss-normalized contrast. The best uniform one-arm design retains about 0.243.",
+    "limits": "The setup uses passive optics, vacuum inputs and independent detector noise. The optimal constant across all passive networks remains open.",
+    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5abf29d1b4a01ab2edaf6d39c4a84348ccb05454/README.md#L3-L35"
   },
   "map": [
     "map/physical-realization.json"

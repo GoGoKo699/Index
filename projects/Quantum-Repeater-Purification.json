@@ -20,18 +20,25 @@
     "joint fidelity"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/blob/692f103557cacc02d3495a05fa25972e1585e3b0/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/tree/692f103557cacc02d3495a05fa25972e1585e3b0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/blob/137fdeae0e27c7a34a019403c7a8464948f11225/README.md",
   "aliases": [
-    "entanglement swapping"
+    "distance exponent",
+    "entanglement swapping",
+    "flagged losses"
   ],
   "scope": {
     "text": "At joint fidelity of at least 90%, network-wide coordination adds at most one Bell pair over separate purification and swapping on a finite chain of independent phase-flip links.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/blob/692f103557cacc02d3495a05fa25972e1585e3b0/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/blob/137fdeae0e27c7a34a019403c7a8464948f11225/README.md#L3-L5"
+  },
+  "result": {
+    "text": "For n attempts per link with announced independent losses and phase flips on surviving pairs, positive yield ends at the distance exponent −ln(1−η+2η√(p(1−p))).",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/blob/137fdeae0e27c7a34a019403c7a8464948f11225/science/outages.md#L3-L24"
   },
   "summary": {
-    "question": "How much can coordinated repeater purification improve on purifying links separately?",
-    "answer": "Network coordination adds at most one Bell pair to the output of separate purification followed by swapping.",
-    "limits": "This bound covers an entire finite chain of independent links with phase-flip noise at joint fidelity of at least 90%.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/blob/692f103557cacc02d3495a05fa25972e1585e3b0/README.md#L3-L5"
+    "question": "How fast can the number of repeater links grow while the chain still delivers a positive Bell-pair rate?",
+    "answer": "With independent survival η and conditional phase error p, the critical natural logarithm of link count per attempted pair is −ln(1−η+2η√(p(1−p))). Partly depleted links with phase errors can determine the threshold.",
+    "limits": "The chain has independent links and counts every trial. The exponent describes a growing network and differs from the finite-chain one-pair comparison.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Repeater-Purification/blob/137fdeae0e27c7a34a019403c7a8464948f11225/README.md#L3-L40"
   }
 }

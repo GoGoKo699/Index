@@ -125,7 +125,7 @@
   },
   "projects/NOON-Threshold-Readout.json": {
     "text": "What is the optimal NOON sign contrast when detector count divided by N² and dark probability times N² both approach positive finite limits?",
-    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L31-L31"
+    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5abf29d1b4a01ab2edaf6d39c4a84348ccb05454/README.md#L35-L35"
   },
   "projects/Parallel-Rydberg-Phase-Crosstalk.json": {
     "text": "Can an experiment resolve the predicted separation between the Ramsey signal and return-phase zero crossings near 16.07% delay in the phase-only example?",

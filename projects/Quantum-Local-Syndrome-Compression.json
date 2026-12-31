@@ -24,19 +24,26 @@
     "native Clifford routing"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/blob/89560c843af28ea42e69181b806c7745c12a69c3/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/tree/89560c843af28ea42e69181b806c7745c12a69c3",
+  "readme": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/blob/3c4aff9d0e8e8b6ecb18e96930f88cd5e896a3f3/README.md",
   "aliases": [
+    "check weight",
+    "report flips",
     "toric code"
   ],
   "scope": {
     "text": "For sparse toric-code faults and local stabilizer products, randomized screening recovers the logarithmic saving that exact deterministic adaptation loses at two faults.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/blob/89560c843af28ea42e69181b806c7745c12a69c3/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/blob/3c4aff9d0e8e8b6ecb18e96930f88cd5e896a3f3/README.md#L3-L5"
+  },
+  "result": {
+    "text": "One deterministic schedule attains the optimal report count and the optimal total Pauli weight Θ(L² ln(L/δ)) together. A weight cap W adds a term of order L² ln(L/δ) divided by W to the unrestricted fixed-schedule count.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/blob/3c4aff9d0e8e8b6ecb18e96930f88cd5e896a3f3/science/noisy-weight.md#L3-L14"
   },
   "summary": {
-    "question": "Can sparse toric-code faults reduce the number of local syndrome measurements?",
-    "answer": "Two stages save a logarithmic factor for one fault. Exact deterministic procedures lose that saving for two faults, while randomized screening recovers it at fixed confidence.",
-    "limits": "The target is the full syndrome of sparse Pauli faults on a torus using local stabilizer-product parity measurements.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/blob/89560c843af28ea42e69181b806c7745c12a69c3/README.md#L3-L5"
+    "question": "How many measurements and data touches recover a toric-code syndrome when check weights are capped and reports can flip?",
+    "answer": "One fixed schedule attains both optimal orders. A constant cap requires order L² log L binary reports at fixed confidence on an L by L torus.",
+    "limits": "The readout uses local stabilizer products and independent terminal flips at a known fixed probability strictly between zero and one half.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Local-Syndrome-Compression/blob/3c4aff9d0e8e8b6ecb18e96930f88cd5e896a3f3/README.md#L3-L33"
   },
   "map": [
     "map/observations-guarantees.json"

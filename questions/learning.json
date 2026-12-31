@@ -25,7 +25,7 @@
   },
   "projects/NOON-Threshold-Readout.json": {
     "text": "What is the optimal NOON sign contrast when detector count divided by N² and dark probability times N² both approach positive finite limits?",
-    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L31-L31"
+    "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5abf29d1b4a01ab2edaf6d39c4a84348ccb05454/README.md#L35-L35"
   },
   "projects/Pauli-Learning-Memory-Thresholds.json": {
     "text": "Does the stronger extremal formula proposed by Kim and Oh hold for the weighted Pauli bounds?",

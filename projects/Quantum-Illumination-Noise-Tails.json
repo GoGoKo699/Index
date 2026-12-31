@@ -18,24 +18,27 @@
     "tail class"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/068cd8f90b72306d26f9cd4834ce360cdc5da23e/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/tree/068cd8f90b72306d26f9cd4834ce360cdc5da23e",
+  "readme": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/a1b481ec39aabf105d6ca8d03b45e4e8dc2d5eab/README.md",
   "aliases": [
     "background bursts",
+    "heavy tails",
+    "power-law background",
     "target detection"
   ],
   "scope": {
     "text": "The same independent background has a positive mean bound. Reflectivity is fixed, phase is unknown and the signal photon count grows sublinearly in the number of modes.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/068cd8f90b72306d26f9cd4834ce360cdc5da23e/README.md#L3-L21"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/a1b481ec39aabf105d6ca8d03b45e4e8dc2d5eab/README.md#L3-L21"
   },
   "result": {
-    "text": "Rare bursts reduce reliability to inverse signal energy. The optimal coherent transmitter incurs between 3.113 and 3.114 times the asymptotic quantum error.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/068cd8f90b72306d26f9cd4834ce360cdc5da23e/README.md#L3-L21"
+    "text": "For a brightness tail bounded by (1+b/B)^(−p), the quantum error multiplied by (κN/((1−κ)B))^p tends to Γ(p+1)/2. Coherent mixtures have a strictly larger leading constant.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/a1b481ec39aabf105d6ca8d03b45e4e8dc2d5eab/science/power-tails.md#L3-L18"
   },
   "summary": {
-    "question": "What does a mean background bound cost in quantum illumination?",
-    "answer": "Rare bursts reduce reliability to inverse signal energy. The optimal coherent transmitter incurs between 3.113 and 3.114 times the asymptotic quantum error.",
-    "limits": "The same independent background has a positive mean bound. Reflectivity is fixed, phase is unknown and the signal photon count grows sublinearly in the number of modes.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/068cd8f90b72306d26f9cd4834ce360cdc5da23e/README.md#L3-L21"
+    "question": "What advantage survives when background brightness has a power-law tail?",
+    "answer": "For a power-law bound of exponent p, the optimal quantum and coherent errors both decay as N raised to −p. Their ratio favors quantum illumination by a strict constant even when the mean can diverge.",
+    "limits": "The transmitter sends N signal photons across many more modes under fixed reflectivity and an unknown common phase. The background is independent of the preparation.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/a1b481ec39aabf105d6ca8d03b45e4e8dc2d5eab/README.md#L3-L41"
   },
   "map": [
     "map/observations-guarantees.json"

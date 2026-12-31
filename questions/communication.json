@@ -121,7 +121,7 @@
   },
   "projects/Quantum-Detuning-Coding.json": {
     "text": "For affine Gaussian detuning of scale a n^(−3/2), what is the asymptotic dimension relative to the middle-weight dimension at fidelities above Λ(a)?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/3bde77f1867c9ea9fef4b272113e9189daa2ee18/README.md#L40-L40"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Detuning-Coding/blob/28999ad111a99fb99f2d506616b9889460507a11/README.md#L40-L40"
   },
   "projects/Quantum-Environment-Reconstruction.json": {
     "text": "What is the best coefficient valid at all noise strengths for recovering the environment from the channel output?",
@@ -181,7 +181,7 @@
   },
   "projects/Quantum-Timestamped-Entanglement.json": {
     "text": "For a genuine herald probability of 0.8 and the specified phase drift, what is the maximum success probability with one stored qubit per node at Bell fidelity at least (1+exp(−0.1))/2?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md#L3-L14"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md#L3-L14"
   },
   "projects/Quantum-Trine-Flag-Capacity.json": {
     "text": "What is the capacity with arbitrary encoded inputs for trine error flags when the retained quantum memory lies strictly between zero and one flag qubit per use?",

@@ -16,8 +16,7 @@
   "resources": [
     "circuit depth"
   ],
-  "release": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/releases/tag/v1.1.0",
-  "release_source": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/tree/7d9f305cf333627807fa35c09eedf6cdddf119f3",
+  "release": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/blob/aab3771a337aa82b4661d1c05b19269ccfb819e8/README.md",
   "aliases": [
     "Brownian phase drift",

@@ -12,7 +12,7 @@
       "project": "projects/Quantum-Atom-Array-Feedback.json",
       "setting": "Each target has one bank with independent sparse vacancies, Nδ diverging and Nδ² vanishing.",
       "finding": "The uniform mode supplies an internal reference. At ln(4/3) photons per occupied trap, joint readout succeeds with probability tending to one.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/6817f15df27a391b376aa735fe9d9510bb9eb6de/README.md#L3-L21"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Atom-Array-Feedback/blob/9bf84e2f183a3689fa23bbaa2282c59eaa4a6e86/README.md#L3-L21"
     }
   ],
   "boundary": "The number and law of vacancies and the acceptable choices per cell change together."

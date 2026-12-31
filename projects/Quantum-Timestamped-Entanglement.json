@@ -26,24 +26,27 @@
     "timestamps"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/tree/8203b782666fa766e27f6567fa130ab1564d0e9f",
+  "readme": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md",
   "aliases": [
+    "adaptive pairing",
     "phase diffusion",
-    "random phase drift"
+    "random phase drift",
+    "unequal herald reliability"
   ],
   "result": {
-    "text": "For three independent heralds with genuine probability q strictly between zero and one and a shared unknown uniform phase, the best probability of a perfect Bell pair rises from q²(3−q)/4 to 3q²/4 when each node may store both earlier qubits instead of one.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md#L3-L10"
+    "text": "With one genuine-link odds ratio twice the other four, full local storage and one excitation at each node, optimal Bell-pair success is 4/14. The best fixed pairing achieves 3/14.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/science/unequal-heralds.md#L3-L19"
   },
   "open_question": {
     "text": "For a genuine herald probability of 0.8 and the specified phase drift, what is the maximum success probability with one stored qubit per node at Bell fidelity at least (1+exp(−0.1))/2?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md#L3-L14"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md#L3-L14"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Phase-Drift-Capacity.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md#L41-L41"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md#L41-L41"
     }
   ],
   "referenced_by": [
@@ -52,13 +55,13 @@
   "sisters": "sisters/phase-drift-timestamped-entanglement.json",
   "joint_result": {
     "text": "For the matched three-herald example, shows that four heralds reveal different clocks and derives distinct long-stream distillation losses.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md#L37-L41"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md#L37-L41"
   },
   "summary": {
-    "question": "How often can four or five heralds yield a perfect Bell pair when genuine positions are hidden?",
-    "answer": "At 80% genuine heralds the optimal full-storage success is 69.12% for four and 77.44% for five. When n grows with nq² tending to zero, one retained qubit per node attains the leading success nq²/4.",
-    "limits": "Each herald independently supplies a balanced single-excitation link with probability q or vacuum otherwise. The unknown uniform phase is shared across the block. Drifting phases pose a separate problem.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/8203b782666fa766e27f6567fa130ab1564d0e9f/README.md#L3-L14"
+    "question": "Can adapting the pairing of heralds improve the probability of a perfect Bell pair?",
+    "answer": "In a five-label example, adaptive pairing succeeds on four of fourteen chances in the sector with one excitation at each node. Fixed pairing achieves at most three of fourteen.",
+    "limits": "This is a conditional success probability. The three-herald problem with phase drift and one stored qubit per node remains open.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/bc593d31fbcfccdf37165814a58ac8c9732b0b1e/README.md#L3-L45"
   },
   "map": [
     "map/quantum-access.json"

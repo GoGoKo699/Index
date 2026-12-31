@@ -7,11 +7,11 @@
     "projects/Photonic-Cycle-Phase-Cost.json": "With M/n² tending to positive finite α at weak overlap, equal fanout retains the optimal fraction exp(−1/(2α)) of Fourier Fisher information."
   },
   "evidence": {
-    "projects/NOON-Threshold-Readout.json": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md#L13-L21",
+    "projects/NOON-Threshold-Readout.json": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5abf29d1b4a01ab2edaf6d39c4a84348ccb05454/README.md#L13-L21",
     "projects/Photonic-Cycle-Phase-Cost.json": "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/d116cd207feccf818ebc79ae6ba23f77a0032a33/README.md#L3-L9"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/27652c454818ac4dbf4c89d7123fdc235295aa71/README.md": [
+    "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5abf29d1b4a01ab2edaf6d39c4a84348ccb05454/README.md": [
       "projects/Photonic-Cycle-Phase-Cost.json"
     ],
     "https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost/blob/d116cd207feccf818ebc79ae6ba23f77a0032a33/README.md": [
