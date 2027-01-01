@@ -1,0 +1,43 @@
+{
+  "id": "Quantum-Array-Interrogation",
+  "title": "Reading a quantum array through unknown routing phases",
+  "repository": "https://github.com/GoGoKo699/Quantum-Array-Interrogation",
+  "subjects": [
+    "algorithms",
+    "learning"
+  ],
+  "focus": "Reading Boolean arrays under routing phases",
+  "methods": [
+    "Balanced query masks"
+  ],
+  "platforms": [
+    "Forward XOR oracle"
+  ],
+  "resources": [
+    "queries and temporary storage"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Array-Interrogation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Array-Interrogation/blob/9f7e6d06749a2d6f46a3a888526d63b5e43607b6/README.md",
+  "aliases": [
+    "Boolean matrix",
+    "oracle interrogation",
+    "row and column phases"
+  ],
+  "scope": {
+    "text": "The input is a supplied forward XOR oracle. The success criterion covers every bit of a worst-case array, and the query count excludes the cost of building the oracle.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Array-Interrogation/blob/9f7e6d06749a2d6f46a3a888526d63b5e43607b6/README.md#L3-L15"
+  },
+  "result": {
+    "text": "Static row and column phases allow recovery at fixed success in about half the array size in calls, with a correction of order m^(3/2) √log m for side length m. Arbitrary fresh offsets require nearly the entire array size.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Array-Interrogation/blob/9f7e6d06749a2d6f46a3a888526d63b5e43607b6/README.md#L3-L15"
+  },
+  "summary": {
+    "question": "Can a quantum reader recover a Boolean array when routing phases are unknown?",
+    "answer": "Static row and column phases allow recovery at fixed success in about half the array size in calls, with a correction of order m^(3/2) √log m for side length m. Arbitrary fresh offsets require nearly the entire array size.",
+    "limits": "The input is a supplied forward XOR oracle. The success criterion covers every bit of a worst-case array, and the query count excludes the cost of building the oracle.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Array-Interrogation/blob/9f7e6d06749a2d6f46a3a888526d63b5e43607b6/README.md#L3-L15"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

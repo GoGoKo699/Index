@@ -76,6 +76,18 @@ With no initialized workspace the depth grows linearly even with arbitrary borro
 
 **Terminology** · borrowed registers · cyclic shift
 
+## Cavity-Readout-Spectators
+
+**How many spins can retain coherence while a shared cavity measures one target?**
+
+At fixed target error and about √n pulse bins, the loss fraction must fall as n^(−3/2) or faster to retain positive worst-case fidelity for n spectators. With at least n+1 available Hadamard bins the exponent of the fidelity loss scales linearly in n at fixed efficiency.
+
+**Conditions and limits.** The pointer has equal real displacements, orthogonal modes and ideal sign flips. The fidelity criterion includes a reference. Bandwidth limits and spontaneous emission are outside the model.
+
+[Original source](https://github.com/GoGoKo699/Cavity-Readout-Spectators/blob/2e9b1086981b630f1393b578abf18f326f4e7f64/README.md#L3-L18) · [Project record](../projects/Cavity-Readout-Spectators.json)
+
+**Terminology** · cavity pointer · echo pulses · spectator decoherence
+
 ## Cluster-Frame-Recovery
 
 **When do single-site rotations repair coherent next-nearest neighbor errors on a cluster chain?**

@@ -1,0 +1,43 @@
+{
+  "id": "Noisy-Port-Teleportation",
+  "title": "Teleportation with a noisy port address",
+  "repository": "https://github.com/GoGoKo699/Noisy-Port-Teleportation",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Port selection with corrupted classical labels",
+  "methods": [
+    "Weighted agreement"
+  ],
+  "platforms": [
+    "Bell ports"
+  ],
+  "resources": [
+    "raw address bits"
+  ],
+  "release": "https://github.com/GoGoKo699/Noisy-Port-Teleportation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Noisy-Port-Teleportation/blob/f255f2bcc5c70326a44741d5b76291b72a73ecd8/README.md",
+  "aliases": [
+    "binary address noise",
+    "port based teleportation",
+    "uncorrected Bell ports"
+  ],
+  "scope": {
+    "text": "There are 2^m Bell pairs and m address bits, each flipped with a fixed probability between zero and one half. The receiver returns the uncorrected addressed port and every trial counts.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Port-Teleportation/blob/f255f2bcc5c70326a44741d5b76291b72a73ecd8/README.md#L3-L13"
+  },
+  "result": {
+    "text": "Optimal entanglement fidelity tends to one quarter. Measuring in one basis achieves the full leading excess over this baseline.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Port-Teleportation/blob/f255f2bcc5c70326a44741d5b76291b72a73ecd8/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "Can a collective sender measurement overcome independent errors in a port address?",
+    "answer": "Optimal entanglement fidelity tends to one quarter. Measuring in one basis achieves the full leading excess over this baseline.",
+    "limits": "There are 2^m Bell pairs and m address bits, each flipped with a fixed probability between zero and one half. The receiver returns the uncorrected addressed port and every trial counts.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Port-Teleportation/blob/f255f2bcc5c70326a44741d5b76291b72a73ecd8/README.md#L3-L13"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

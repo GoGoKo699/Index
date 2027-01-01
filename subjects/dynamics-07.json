@@ -1,4 +1,8 @@
 {
+  "projects/Superradiant-Pulse-Entanglement.json": "Extracting entanglement across a time cut in a superradiant burst",
+  "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
+  "projects/Symmetry-Verified-Transport.json": "Whether global charge verification restores useful density-wave information once rejected attempts are paid.",
+  "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
   "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing",
   "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records",
   "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions",

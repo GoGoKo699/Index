@@ -59,5 +59,8 @@
     "answer": "When the chance of a fault by time t is exp(−(γt)^(−s)), quantum precision scales as R²/(ln R)^(2/s) and classical precision as R/(ln R)^(1/s).",
     "limits": "R compares the allowed strength with the fault scale. The clock resets completely on a fault or tick, and time spent in every interrupted attempt counts. The large-R law allows growing dimension.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/3b48e66643da9334c6b744e3850c56448b9d6f09/README.md#L3-L78"
-  }
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
 }

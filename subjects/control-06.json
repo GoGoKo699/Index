@@ -1,4 +1,10 @@
 {
+  "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
+  "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation",
+  "projects/Quantum-Dirty-Bus-Phase-Compilation.json": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return",
+  "projects/Quantum-Distributed-Addressed-Phases.json": "Coherent tree compilation sharing addressed and collective table phases",
+  "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss",
+  "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency",
   "projects/Quantum-Energy-Teleportation-Limits.json": "Energy unlocked by remote information",
   "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure",
   "projects/Quantum-Exchange-Measurement-Cost.json": "Distributed coherent routing for nondestructive exchange measurement",
@@ -24,11 +30,5 @@
   "projects/Quantum-Magic-Burst-Routing.json": "Source-aware magic-state factory routing",
   "projects/Quantum-Measurement-Lifting.json": "Coherent measurement instruments from destructive detector calls",
   "projects/Quantum-Memory-Circuit-Cutting.json": "Memory-limited circuit reconstruction",
-  "projects/Quantum-Mixing-Depth.json": "Controlled noisy mixing",
-  "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return",
-  "projects/Quantum-Order-Distillation.json": "Channel recovery through coherent order",
-  "projects/Quantum-Order-Entanglement.json": "Entanglement from coherent channel order",
-  "projects/Quantum-Paired-Ramsey-Calibration.json": "Native rotation calibration from two shared-fringe Ramsey shots",
-  "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
-  "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory"
+  "projects/Quantum-Mixing-Depth.json": "Controlled noisy mixing"
 }

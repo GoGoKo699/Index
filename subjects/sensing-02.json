@@ -1,4 +1,6 @@
 {
+  "projects/Gaussian-Gain-Parity-Readout.json": "Amplification before parity readout",
+  "projects/Gaussian-Noise-Spectroscopy.json": "Reconstructing a noise spectrum in a finite observation window",
   "projects/GHZ-Readout-Resolution.json": "Reading a GHZ sign through Gaussian count noise",
   "projects/GHZ-Reference-Loss.json": "Reading a GHZ sign with lossy local phase standards",
   "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations",
@@ -21,14 +23,12 @@
   "projects/Noise-Rate-Activated-Sensing.json": "Noise-rate control for sensing",
   "projects/Noisy-Readout-Depth.json": "Metrological readout with noise after each layer",
   "projects/NOON-Threshold-Readout.json": "Passive threshold-detector NOON sign sensitivity and cycle-score comparison",
+  "projects/Number-Conserving-Phase-Relay.json": "Phase readout with conserved charge",
   "projects/One-Bit-Phase-Discrimination.json": "distributed phase discrimination",
   "projects/Parallel-Rydberg-Phase-Crosstalk.json": "Joint phase from simultaneous Rydberg gates",
   "projects/Phase-Reset-Frequency-Sensing.json": "Frequency information under resets and matched phase diffusion",
   "projects/Photon-Feedback-Focusing.json": "Photon cost of wavefront feedback",
   "projects/Photon-Loss-Certification.json": "Wigner-negativity certification with known or uncertain photon loss",
   "projects/Photon-Mismatch-Under-Loss.json": "Photon distinguishability",
-  "projects/Photon-Parity-Multiplexing.json": "Photon parity from one destructive count",
-  "projects/Photonic-Cycle-Phase-Cost.json": "Cycle-phase Fisher information at optimal static threshold-detector density",
-  "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
-  "projects/Quantum-Burst-Localization.json": "Error-free localization of a cyclic burst with unknown states"
+  "projects/Photon-Parity-Multiplexing.json": "Photon parity from one destructive count"
 }

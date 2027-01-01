@@ -32,6 +32,18 @@ Independent local apparatus incurs a logarithmic entropy cost in each causal vol
 
 **Open at this revision.** [At fixed imperfect pair fidelity, what is the leading coefficient of the logarithmic shared-seed budget for local preparation of strongly symmetric states?](https://github.com/GoGoKo699/Mixed-State-Order-Entropy/blob/90bb72f1b9b63673b089ce54c6aee4a9dfbe82d0/README.md#L27-L43)
 
+## Monitored-Clifford-Purification
+
+**How long until a monitored register first becomes certifiably pure when records are missing?**
+
+With full records the time scale is 2ⁿ. Fixed independent loss strictly between zero and one raises the mean wait to 2^(n²/2 + O(n)). A later missed outcome can destroy purity.
+
+**Conditions and limits.** The register starts maximally mixed. Independent uniform nonidentity Pauli measurements have known axes and flagged missing outcomes. There is no local circuit assumption.
+
+[Original source](https://github.com/GoGoKo699/Monitored-Clifford-Purification/blob/9adb53cf87c7c1361eca3cdd2b27b512c9075367/README.md#L3-L16) · [Project record](../projects/Monitored-Clifford-Purification.json)
+
+**Terminology** · first passage time · measurement record loss · Pauli monitoring
+
 ## Noise-Assisted-Fermionic-Reset
 
 **How sparse can phase noise be while retaining fast reset through one boundary port?**

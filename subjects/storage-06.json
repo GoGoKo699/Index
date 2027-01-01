@@ -1,4 +1,6 @@
 {
+  "projects/Universal-Comparison-Memory.json": "Storing a reference for a later error-free comparison",
+  "projects/Universal-Magic-Noise-Cost.json": "Fault-tolerant magic-state distillation",
   "projects/Unordered-Quantum-Kicks.json": "Effective noise after losing the order of unitary kicks",
   "projects/Unordered-Quantum-Packets.json": "unordered packet transmission",
   "projects/Werner-Parity-Readout.json": "Werner-sector parity decisions under an explicit coherent carry cap"

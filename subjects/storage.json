@@ -8,26 +8,26 @@
     },
     {
       "first": "Error-Transparent-Locality",
-      "last": "Noisy-Environment-Feedback",
+      "last": "Multimode-Dark-Memory",
       "file": "subjects/storage-02.json"
     },
     {
-      "first": "Nonclassical-Quantum-Access",
-      "last": "Quantum-Label-Parity-Memory",
+      "first": "Noisy-Environment-Feedback",
+      "last": "Quantum-Flag-Memory-Capacity",
       "file": "subjects/storage-03.json"
     },
     {
-      "first": "Quantum-Learning-Under-Drift",
-      "last": "Quantum-Syndrome-Covering-Radius",
+      "first": "Quantum-Interface-Cost",
+      "last": "Quantum-Streaming-Memory",
       "file": "subjects/storage-04.json"
     },
     {
-      "first": "Quantum-Syndrome-Feedback",
-      "last": "Universal-Magic-Noise-Cost",
+      "first": "Quantum-Superresolution-Memory",
+      "last": "Trine-Pulse-Memory-Benchmark",
       "file": "subjects/storage-05.json"
     },
     {
-      "first": "Unordered-Quantum-Kicks",
+      "first": "Universal-Comparison-Memory",
       "last": "Werner-Parity-Readout",
       "file": "subjects/storage-06.json"
     }

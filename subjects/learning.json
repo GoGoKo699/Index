@@ -13,26 +13,26 @@
     },
     {
       "first": "LWE-Noise-Geometry",
-      "last": "Quantum-Channel-Moment-Cost",
+      "last": "Quantum-Bargmann-Memory",
       "file": "subjects/learning-03.json"
     },
     {
-      "first": "Quantum-Chirality-Receiver",
-      "last": "Quantum-Kraus-Rank-Testing",
+      "first": "Quantum-Burst-Localization",
+      "last": "Quantum-Imaging-Timing",
       "file": "subjects/learning-04.json"
     },
     {
-      "first": "Quantum-Label-Parity-Memory",
-      "last": "Quantum-Recurrence-Query-Depth",
+      "first": "Quantum-Impurity-Feedback",
+      "last": "Quantum-Probe-Design",
       "file": "subjects/learning-05.json"
     },
     {
-      "first": "Quantum-Reference-Coupon-Collection",
-      "last": "Superresolution-Block-Size",
+      "first": "Quantum-Purification-Memory",
+      "last": "Single-Time-Ising-Calibration",
       "file": "subjects/learning-06.json"
     },
     {
-      "first": "Symmetry-Audit-Limits",
+      "first": "Sparse-Bell-Settings",
       "last": "Werner-Parity-Readout",
       "file": "subjects/learning-07.json"
     }

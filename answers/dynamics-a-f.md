@@ -204,6 +204,18 @@ They project the same Schmidt-spectrum trajectory. In the tests, a common patter
 
 **Terminology** · Schmidt spectrum · spectral redistribution
 
+## Fading-Wigner-Threshold
+
+**Can unreported good transmissions preserve Wigner negativity through random attenuation?**
+
+Yes. A positive probability of intensity transmission above one half suffices at any positive mean input energy. With transmission at or below one half almost surely, every averaged output has a nonnegative Wigner function.
+
+**Conditions and limits.** One mode undergoes vacuum loss without phase drift. For infinite support no fixed photon cutoff suffices at all energies. A negative value can be tiny and far from the origin.
+
+[Original source](https://github.com/GoGoKo699/Fading-Wigner-Threshold/blob/559e1542ca044c33832b41e6b68d84a65138466b/README.md#L3-L13) · [Project record](../projects/Fading-Wigner-Threshold.json)
+
+**Terminology** · fading channel · random optical loss · Wigner negativity
+
 ## Fermi-Sea-Preparation-Time
 
 **How does scheduling change the time needed to prepare a critical Fermi sea?**

@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Rotation-Memory-Test.json": "Testing for independent rotations under erasures",
+  "projects/Quantum-Search-Memory-Laws.json": "Search under temporally correlated faults",
+  "projects/Quantum-Search-Noise-Clocks.json": "Search with renewal-clock dephasing",
+  "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling",
   "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath",
   "projects/Quantum-Shift-Erasure-Depth.json": "Circuit depth for a lossy shift",
   "projects/Quantum-Shift-Fidelity.json": "Fidelity of a one-site shift at fixed circuit depth",
@@ -26,9 +30,5 @@
   "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget",
   "projects/Spin-Wave-Dark-Codes.json": "Passive codes in a dark spin band",
   "projects/Squeezing-Simulation-Cutoffs.json": "Finite Fock cutoffs for squeezing",
-  "projects/Sublattice-Disorder-Quantum-Walks.json": "Whether prescribed hidden-graph quantum traversal survives microscopic symmetry-breaking onsite disorder.",
-  "projects/Superradiant-Pulse-Entanglement.json": "Extracting entanglement across a time cut in a superradiant burst",
-  "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
-  "projects/Symmetry-Verified-Transport.json": "Whether global charge verification restores useful density-wave information once rejected attempts are paid.",
-  "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference"
+  "projects/Sublattice-Disorder-Quantum-Walks.json": "Whether prescribed hidden-graph quantum traversal survives microscopic symmetry-breaking onsite disorder."
 }

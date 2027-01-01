@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Program-Composition.json": "Computational composition of unknown Choi programs with heralded exact return",
   "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
   "projects/Quantum-Reference-Coupon-Collection.json": "Growing sets of missing labels with imperfect phase alignment",
   "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
@@ -29,6 +30,5 @@
   "projects/Stabilizer-Bell-Copy-Cost.json": "Exact distributed stabilizer Bell localization and copy compiler",
   "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
   "projects/Sublattice-Disorder-Quantum-Walks.json": "Whether prescribed hidden-graph quantum traversal survives microscopic symmetry-breaking onsite disorder.",
-  "projects/SWAP-Measurement-Feedback.json": "Reverse communication for distributed SWAP measurements",
-  "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime"
+  "projects/SWAP-Measurement-Feedback.json": "Reverse communication for distributed SWAP measurements"
 }

@@ -15,6 +15,7 @@
   "projects/Entanglement-Charge-Cost.json": "Charge-constrained entanglement borrowing",
   "projects/Entanglement-Decoupling-Precision.json": "Decoupling a reference while preserving both laboratories",
   "projects/Entanglement-Depth-Under-Erasure.json": "Certifying entanglement depth with missing outcomes",
+  "projects/Entanglement-Dilution-Bandwidth.json": "Classical messages in entanglement dilution",
   "projects/Entanglement-Distillation-Feedback.json": "Reverse communication for distilling one Bell pair",
   "projects/Entanglement-Matching-Metadata.json": "Matching advice for repeated pure links and fresh noisy Bell pairs",
   "projects/Entanglement-Purification-Rigidity.json": "Rigidity of universal entanglement purification",
@@ -29,6 +30,5 @@
   "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
   "projects/Forced-Quantum-Capacity.json": "Quantum transmission certified by two marginal channels",
   "projects/Gaussian-Entanglement-Borrowing.json": "Gaussian joint return at finite mode and photon budgets",
-  "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
-  "projects/GHZ-Communication-Cost.json": "Classical coordination for multipartite entanglement"
+  "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement"
 }

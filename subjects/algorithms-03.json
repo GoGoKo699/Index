@@ -1,6 +1,7 @@
 {
   "projects/QBM-Representation-Alignment.json": "Representation alignment in Boltzmann models",
   "projects/Quantum-Adaptivity-Frontier.json": "How do receiver dimension and simulation precision jointly bound the communication saved by message-adaptive quantum measurement?",
+  "projects/Quantum-Array-Interrogation.json": "Reading Boolean arrays under routing phases",
   "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
   "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
@@ -29,6 +30,5 @@
   "projects/Quantum-Feedback-Work.json": "Work extraction and reset costs for pure and mixed sources",
   "projects/Quantum-Fidelity-Coherence.json": "Fidelity estimation with bounded coherent runs",
   "projects/Quantum-First-Return-Search.json": "Clean bounded first-return oracle",
-  "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",
-  "projects/Quantum-Fluorescence-Markov-Cost.json": "Classical memory needed to reproduce photon arrival times"
+  "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation"
 }

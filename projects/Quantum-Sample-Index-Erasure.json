@@ -25,8 +25,5 @@
     "answer": "Reducing the best no-example error by any fixed fraction strictly between zero and one takes a number of copies proportional to the address count.",
     "limits": "The range exceeds the address set. Each example coherently pairs addresses with values, and the target preserves coherence between distinct values.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Sample-Index-Erasure/blob/438bd34d67e7c50a29ae84e854896c63146aafbe/README.md#L3-L21"
-  },
-  "map": [
-    "map/operator-encodings.json"
-  ]
+  }
 }

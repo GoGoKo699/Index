@@ -46,15 +46,43 @@ One dataset estimates all pairs with optimal shot cost logarithmic in system siz
 
 ## Stellar-Closure-Phase
 
-**How many detected photons determine the closure phase around a ring with only nearest-neighbor coherence?**
+**Can individual photons reveal the phase around a telescope ring even when the atmospheric phases drift?**
 
-A ring of m telescopes requires order m² photons. At n/m² tending to c positive and finite, the optimal worst-case mean cosine tends to exp(−1/(2cJ)), with J = 1−√(1−4v²). Calibration and adaptive single-photon measurements achieve the limit.
+In one stable window the optimal photon count scales as m² for a growing ring of m telescopes. With fresh random offsets and slopes each window and fixed m, multiplying two-port scores within a window matches the best collective powers of inverse occupation probability. They are 2m for a quarter-turn test and 3m−2 for opposite phases.
 
-**Conditions and limits.** Neighbor visibility v is fixed strictly between zero and one half. Independent photons arrive in one stable window and all sites can interfere. Transfer losses and hardware costs are outside the model.
+**Conditions and limits.** The model allows ideal interference across the array and excludes transfer losses. Visibility is fixed between zero and one half. The drift result requires a sufficiently long fixed window.
 
-[Original source](https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/f1820b25243cfd419e6ab7d9d9398fea0e879f01/README.md#L3-L13) · [Project record](../projects/Stellar-Closure-Phase.json)
+[Original source](https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/3b8a78410b674498f66d43a8adb7443930916964/README.md#L3-L19) · [Project record](../projects/Stellar-Closure-Phase.json)
 
-**Terminology** · cycle phase · nearest-neighbor coherence · photon counting · stellar interferometry
+**Terminology** · affine phase drift · closure phase · cycle phase · faint windows · nearest-neighbor coherence · photon counting · random quadratures · stellar interferometry · two-port interference
+
+**Related questions**
+
+- [Why do ten consecutive photons fail to distinguish opposite closure phases on a square?](../comparisons/stellar-ring-exposure.md)
+
+**References and methods used** · [How long must an array of telescopes observe to distinguish opposite closure phases under fringe drift?](../answers/sensing-s-z.md#stellar-fringe-drift)
+
+**Referenced by** · [How long must an array of telescopes observe to distinguish opposite closure phases under fringe drift?](../answers/sensing-s-z.md#stellar-fringe-drift)
+
+## Stellar-Fringe-Drift
+
+**How long must an array of telescopes observe to distinguish opposite closure phases under fringe drift?**
+
+A triangle can reveal twice the phase with six photons and resolve opposite phases with seven. On a ring of m sites, opposite phases require 3m−2 occupied slots. If four divides m the shortest window needs one extra slot. A square needs ten photons spread over eleven slots.
+
+**Conditions and limits.** Each telescope draws a fresh uniform offset and slope per window. The ring has coherence only between neighbors. The minima require a suitable set of occupied slots. All windows, even empty ones, count toward exposure.
+
+[Original source](https://github.com/GoGoKo699/Stellar-Fringe-Drift/blob/f4c855dc8605e8bdfaddd306765005bd4808bab5/README.md#L3-L19) · [Project record](../projects/Stellar-Fringe-Drift.json)
+
+**Terminology** · closure phase · fringe drift · fringe rate · signed time sums · Skolem pairs · stellar interferometry · telescope ring
+
+**Related questions**
+
+- [Why do ten consecutive photons fail to distinguish opposite closure phases on a square?](../comparisons/stellar-ring-exposure.md)
+
+**References and methods used** · [Can individual photons reveal the phase around a telescope ring even when the atmospheric phases drift?](../answers/sensing-s-z.md#stellar-closure-phase)
+
+**Referenced by** · [Can individual photons reveal the phase around a telescope ring even when the atmospheric phases drift?](../answers/sensing-s-z.md#stellar-closure-phase)
 
 ## Stellar-Visibility-Entanglement-Cost
 

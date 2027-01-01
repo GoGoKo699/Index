@@ -10,6 +10,7 @@
     "projects/Erased-Bell-Sampling.json": "Learning Pauli symmetries with incomplete Bell reports",
     "projects/Fixed-Alphabet-Quantum-Metrology.json": "Global phase risk at fixed detector rank across repetition budgets",
     "projects/Lossy-Measurement-Compatibility.json": "One detector for all later measurement choices",
+    "projects/Pauli-Measurement-Entanglement.json": "Entanglement in a common Pauli detector",
     "projects/Quantum-Dark-Direction-Receiver.json": "Minimax missing-ray estimation and the finite-copy measurement hierarchy",
     "projects/Quantum-Readout-Rank-Threshold.json": "Positive-fraction retention in all eight local qutrit Fisher directions"
   }

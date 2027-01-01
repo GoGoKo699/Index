@@ -1,0 +1,22 @@
+{
+  "topic": "Exposure length and photon measurements on a drifting ring",
+  "shared": "On a ring of telescopes each site acquires a fresh offset and slope per window. Matching the signed count and signed time on every edge cancels both disturbances. The surviving winding determines which phases can be distinguished.",
+  "boundary": "The source phases stay fixed. Occupied times must fit the schedule. Window costs apply to fixed ring size and length and include empty windows. A growing ring with stable phases has a separate photon budget.",
+  "members": {
+    "projects/Stellar-Closure-Phase.json": "Multiplies random two-port scores before averaging across windows. The first harmonic resolves opposite phases and the second improves precision. A purification bound shows that joint measurements cannot lower the powers.",
+    "projects/Stellar-Fringe-Drift.json": "Derives the minimum number of occupied times and the extra slot required when four divides the ring size. The square construction skips time nine in a window starting at zero."
+  },
+  "evidence": {
+    "projects/Stellar-Closure-Phase.json": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/3b8a78410b674498f66d43a8adb7443930916964/science/affine.md#L37-L77",
+    "projects/Stellar-Fringe-Drift.json": "https://github.com/GoGoKo699/Stellar-Fringe-Drift/blob/f4c855dc8605e8bdfaddd306765005bd4808bab5/science/ring.md#L30-L52"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/3b8a78410b674498f66d43a8adb7443930916964/README.md": [
+      "projects/Stellar-Fringe-Drift.json"
+    ],
+    "https://github.com/GoGoKo699/Stellar-Fringe-Drift/blob/f4c855dc8605e8bdfaddd306765005bd4808bab5/README.md": [
+      "projects/Stellar-Closure-Phase.json"
+    ]
+  },
+  "comparison": "comparisons/stellar-ring-exposure.json"
+}

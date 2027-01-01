@@ -15,6 +15,7 @@
   "projects/Pauli-Comparison-Correlation-Cost.json": "Distributed axis comparisons with correlated real sources",
   "projects/Pauli-Error-Certification.json": "testing Hamiltonian errors",
   "projects/Pauli-Learning-Memory-Thresholds.json": "Memory thresholds for Pauli-channel learning",
+  "projects/Pauli-Measurement-Entanglement.json": "Entanglement in a common Pauli detector",
   "projects/Photon-Counting-Moment-Threshold.json": "First moment order witnessing nonclassical light",
   "projects/Photon-Feedback-Focusing.json": "Photon cost of wavefront feedback",
   "projects/Photon-Indistinguishability-Certification.json": "Testing photonic symmetry and certifying an untouched remainder",
@@ -25,10 +26,9 @@
   "projects/Programmable-Basis-Readout.json": "Exact product measurements from a finite spin program",
   "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
   "projects/QBM-Representation-Alignment.json": "Representation alignment in Boltzmann models",
+  "projects/Quantum-Array-Interrogation.json": "Reading Boolean arrays under routing phases",
   "projects/Quantum-Atom-Array-Feedback.json": "Atom-array assembly with limited optical feedback",
   "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
   "projects/Quantum-Bandit-Certification.json": "Can arbitrary collective tests certify a known state against every state with reward at least r more efficiently?",
-  "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
-  "projects/Quantum-Burst-Localization.json": "Error-free localization of a cyclic burst with unknown states",
-  "projects/Quantum-Channel-Moment-Cost.json": "Cost of predicting repeated channel outputs"
+  "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps"
 }

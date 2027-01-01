@@ -1,4 +1,7 @@
 {
+  "projects/Pauli-Monitor-Bandwidth.json": "Compressing an error monitor for exact transmission",
+  "projects/Photon-Entanglement-Percolation.json": "Recovering entanglement after vertex phase loss",
+  "projects/Photon-Indistinguishability-Certification.json": "Testing photonic symmetry and certifying an untouched remainder",
   "projects/Photonic-Swapping-Fidelity.json": "Resource-resolved hidden-mode-blind swapping and qutrit relay restriction",
   "projects/Planar-GHZ-Bell-Amplification.json": "Multipartite Bell nonlocality",
   "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
@@ -27,8 +30,5 @@
   "projects/Quantum-Error-Count-Readout.json": "Recovering dephased data with noisy fault counts",
   "projects/Quantum-Exchange-Measurement-Cost.json": "Distributed coherent routing for nondestructive exchange measurement",
   "projects/Quantum-Flag-Memory-Capacity.json": "Capacity with compressed quantum error flags",
-  "projects/Quantum-Group-Memory-Laws.json": "Symmetry memory and physical-erasure capacity",
-  "projects/Quantum-Heralded-Phase-Reference.json": "Unambiguous phase decisions with exact reference return",
-  "projects/Quantum-Hidden-Source-Pairing.json": "Latent network topology learning with joint access or cut-limited classical communication",
-  "projects/Quantum-Illumination-Feedback.json": "Can one classical phase update yield quantum illumination advantage after all calibration signals count?"
+  "projects/Quantum-Group-Memory-Laws.json": "Symmetry memory and physical-erasure capacity"
 }

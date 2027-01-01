@@ -1,0 +1,43 @@
+{
+  "id": "Thermal-Hotspot-Work",
+  "title": "The work cost of an unknown hot spot",
+  "repository": "https://github.com/GoGoKo699/Thermal-Hotspot-Work",
+  "subjects": [
+    "thermodynamics",
+    "control"
+  ],
+  "focus": "Reliable work from an unknown hot block",
+  "methods": [
+    "Energy-shell sorting"
+  ],
+  "platforms": [
+    "Spin banks and battery"
+  ],
+  "resources": [
+    "energy gap and number of blocks"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Hotspot-Work/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Hotspot-Work/blob/1be06beb6e1ab47a79b72721282c92a6bbef3490/README.md",
+  "aliases": [
+    "battery charging",
+    "single shot work",
+    "unknown hot spot"
+  ],
+  "scope": {
+    "text": "An isolated engine charges a ground-state battery once. With n spins per block, ln M is o(n^(1/3)) and βΔ divided by ln M approaches a finite positive constant.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Hotspot-Work/blob/1be06beb6e1ab47a79b72721282c92a6bbef3490/README.md#L3-L13"
+  },
+  "result": {
+    "text": "Hiding the warm block among M banks adds ln M to the leading dimensionless free energy requirement. The threshold in standardized excitation moves from √(2βΔ) to √(2βΔ + 2 ln M).",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Hotspot-Work/blob/1be06beb6e1ab47a79b72721282c92a6bbef3490/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "How much extra free energy does an unknown warm block cost when charging a battery?",
+    "answer": "Hiding the warm block among M banks adds ln M to the leading dimensionless free energy requirement. The threshold in standardized excitation moves from √(2βΔ) to √(2βΔ + 2 ln M).",
+    "limits": "An isolated engine charges a ground-state battery once. With n spins per block, ln M is o(n^(1/3)) and βΔ divided by ln M approaches a finite positive constant.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Hotspot-Work/blob/1be06beb6e1ab47a79b72721282c92a6bbef3490/README.md#L3-L13"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

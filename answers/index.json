@@ -652,5 +652,21 @@
   "projects/Blind-Source-Multiplicity.json": "answers/sensing-a-f.md#blind-source-multiplicity",
   "projects/GHZ-Switch-Lifetime.json": "answers/communication-g-l.md#ghz-switch-lifetime",
   "projects/Quantum-Field-Extrapolation.json": "answers/sensing-m-r.md#quantum-field-extrapolation",
-  "projects/GHZ-Readout-Resolution.json": "answers/sensing-g-l.md#ghz-readout-resolution"
+  "projects/GHZ-Readout-Resolution.json": "answers/sensing-g-l.md#ghz-readout-resolution",
+  "projects/Cavity-Readout-Spectators.json": "answers/control-a-f.md#cavity-readout-spectators",
+  "projects/Entanglement-Dilution-Bandwidth.json": "answers/communication-a-f.md#entanglement-dilution-bandwidth",
+  "projects/Fading-Wigner-Threshold.json": "answers/dynamics-a-f.md#fading-wigner-threshold",
+  "projects/Monitored-Clifford-Purification.json": "answers/dynamics-m-r.md#monitored-clifford-purification",
+  "projects/Noisy-Port-Teleportation.json": "answers/communication-m-r.md#noisy-port-teleportation",
+  "projects/Number-Conserving-Phase-Relay.json": "answers/sensing-m-r.md#number-conserving-phase-relay",
+  "projects/Pauli-Measurement-Entanglement.json": "answers/control-m-r.md#pauli-measurement-entanglement",
+  "projects/Pauli-Monitor-Bandwidth.json": "answers/communication-m-r.md#pauli-monitor-bandwidth",
+  "projects/Quantum-Array-Interrogation.json": "answers/algorithms-m-r.md#quantum-array-interrogation",
+  "projects/Quantum-Clock-Harmonics.json": "answers/control-m-r.md#quantum-clock-harmonics",
+  "projects/Quantum-Divisibility-Detection.json": "answers/learning-m-r.md#quantum-divisibility-detection",
+  "projects/Quantum-Rotation-Memory-Test.json": "answers/learning-m-r.md#quantum-rotation-memory-test",
+  "projects/Quantum-Spatial-Noise-Search.json": "answers/sensing-m-r.md#quantum-spatial-noise-search",
+  "projects/Sparse-Bell-Settings.json": "answers/mathematics-s-z.md#sparse-bell-settings",
+  "projects/Stellar-Fringe-Drift.json": "answers/sensing-s-z.md#stellar-fringe-drift",
+  "projects/Thermal-Hotspot-Work.json": "answers/thermodynamics-s-z.md#thermal-hotspot-work"
 }

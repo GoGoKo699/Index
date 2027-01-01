@@ -1,4 +1,11 @@
 {
+  "projects/Syndrome-Reversibility-Distance.json": "Logical disclosure from syndrome readout",
+  "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
+  "projects/Thermal-Exchange-Without-Calibration.json": "Heat exchange under unknown temperature ordering",
+  "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation",
+  "projects/Thermal-Hotspot-Work.json": "Reliable work from an unknown hot block",
+  "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
+  "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy",
   "projects/Thermalization-Deadline-Limits.json": "How does a common deterministic deadline change the time needed to thermalize an unknown qubit Hamiltonian across a continuous energy interval?",
   "projects/Toric-Logical-Readout.json": "Logical readout with weak final detectors",
   "projects/Toric-Syndrome-Sampling.json": "Sparse syndrome measurements during toric storage",

@@ -1,0 +1,43 @@
+{
+  "id": "Monitored-Clifford-Purification",
+  "title": "Waiting for a pure state with missing measurement records",
+  "repository": "https://github.com/GoGoKo699/Monitored-Clifford-Purification",
+  "subjects": [
+    "dynamics",
+    "storage"
+  ],
+  "focus": "First purification under observation loss",
+  "methods": [
+    "Stabilizer rank process"
+  ],
+  "platforms": [
+    "Monitored spin registers"
+  ],
+  "resources": [
+    "retained outcomes and waiting time"
+  ],
+  "release": "https://github.com/GoGoKo699/Monitored-Clifford-Purification/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Monitored-Clifford-Purification/blob/9adb53cf87c7c1361eca3cdd2b27b512c9075367/README.md",
+  "aliases": [
+    "first passage time",
+    "measurement record loss",
+    "Pauli monitoring"
+  ],
+  "scope": {
+    "text": "The register starts maximally mixed. Independent uniform nonidentity Pauli measurements have known axes and flagged missing outcomes. There is no local circuit assumption.",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Clifford-Purification/blob/9adb53cf87c7c1361eca3cdd2b27b512c9075367/README.md#L3-L16"
+  },
+  "result": {
+    "text": "With full records the time scale is 2ⁿ. Fixed independent loss strictly between zero and one raises the mean wait to 2^(n²/2 + O(n)). A later missed outcome can destroy purity.",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Clifford-Purification/blob/9adb53cf87c7c1361eca3cdd2b27b512c9075367/README.md#L3-L16"
+  },
+  "summary": {
+    "question": "How long until a monitored register first becomes certifiably pure when records are missing?",
+    "answer": "With full records the time scale is 2ⁿ. Fixed independent loss strictly between zero and one raises the mean wait to 2^(n²/2 + O(n)). A later missed outcome can destroy purity.",
+    "limits": "The register starts maximally mixed. Independent uniform nonidentity Pauli measurements have known axes and flagged missing outcomes. There is no local circuit assumption.",
+    "evidence": "https://github.com/GoGoKo699/Monitored-Clifford-Purification/blob/9adb53cf87c7c1361eca3cdd2b27b512c9075367/README.md#L3-L16"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

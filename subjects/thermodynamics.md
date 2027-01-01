@@ -54,6 +54,7 @@ Choose a question for the answer, conditions and original evidence. A source poi
 - [How does a small temperature offset change the bath dimension needed to cool a multilevel system?](../answers/thermodynamics-s-z.md#thermal-bath-branching-cost)
 - [What dephasing rate survives a shrinking per-gate energy tolerance?](../answers/thermodynamics-s-z.md#thermal-dephasing-resolution)
 - [How should two spin banks exchange heat when neither temperature nor the hotter side is known?](../answers/thermodynamics-s-z.md#thermal-exchange-without-calibration)
+- [How much extra free energy does an unknown warm block cost when charging a battery?](../answers/thermodynamics-s-z.md#thermal-hotspot-work)
 - [How small can a global state be in rank if every half of its spins looks thermal?](../answers/thermodynamics-s-z.md#thermal-marginal-rank)
 - [Does a common deadline increase the cost of thermalizing a qubit?](../answers/thermodynamics-s-z.md#thermalization-deadline-limits)
 - [Can one thermal engine attain the free-energy rate for unknown quantum sources?](../answers/thermodynamics-s-z.md#universal-quantum-work)

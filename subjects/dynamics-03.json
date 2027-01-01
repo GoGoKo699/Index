@@ -1,4 +1,5 @@
 {
+  "projects/Four-Quench-Calibration.json": "Hamiltonian and detector calibration at four detunings",
   "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy",
   "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates",
   "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
@@ -27,8 +28,7 @@
   "projects/LWE-Noise-Geometry.json": "Learning under correlated quantum noise",
   "projects/Markovian-Resolution-Limit.json": "Operational resolution of Markovian dynamics",
   "projects/Mixed-State-Order-Entropy.json": "Local preparation depth and mixed-state fidelity order",
+  "projects/Monitored-Clifford-Purification.json": "First purification under observation loss",
   "projects/Monitored-Memory-Control.json": "Capacity-optimal control of a rank-one monitored memory",
-  "projects/Multimode-Dark-Memory.json": "Radiative-rank redundancy and paid encoding for passive vacuum dark memories",
-  "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?",
-  "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM"
+  "projects/Multimode-Dark-Memory.json": "Radiative-rank redundancy and paid encoding for passive vacuum dark memories"
 }

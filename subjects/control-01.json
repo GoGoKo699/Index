@@ -19,6 +19,7 @@
   "projects/Catalytic-Quantum-Routing.json": "Local quantum-data routing with returned helpers",
   "projects/Catalytic-Work-Depth.json": "Exact depth and returned-memory tradeoff in catalytic work extraction",
   "projects/Causal-Threshold-Backaction.json": "Causal measurement backaction",
+  "projects/Cavity-Readout-Spectators.json": "Protecting spectators during a target readout",
   "projects/Charge-Conserving-Communication.json": "Entanglement transfer with fixed excitations and a finite number of crossings",
   "projects/Clifford-Calibration-Shot-Cost.json": "Cost of predicting noisy circuit outputs",
   "projects/Clifford-Gradient-Alignment.json": "Choosing a Clifford preconditioner",
@@ -29,6 +30,5 @@
   "projects/Collective-Homodyne-Metrology.json": "Frequency sensing with one collective homodyne current",
   "projects/Collective-Phase-Programming.json": "Programming a collective phase through a finite classical alphabet",
   "projects/Collective-Photon-Fidelity.json": "Single-mode photon-state preparation",
-  "projects/Collective-Quantum-Programming.json": "Reflection programming from clean and contaminated specimens",
-  "projects/Collective-Spin-Readout.json": "Nondemolition readout of every spin through collective optical modes"
+  "projects/Collective-Quantum-Programming.json": "Reflection programming from clean and contaminated specimens"
 }

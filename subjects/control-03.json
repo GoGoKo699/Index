@@ -1,4 +1,6 @@
 {
+  "projects/Finite-Clock-Coherence-Testing.json": "Clock alignment, span and mean energy in coherence testing",
+  "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning",
   "projects/Flag-Equivariant-Phantom-Codes.json": "Growing-distance CSS codes with logical permutations",
   "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
   "projects/Fock-Coherence-Readout.json": "Fock coherence under loss",
@@ -28,7 +30,5 @@
   "projects/Ising-Ground-State-Accuracy.json": "Spectral gap versus accuracy of a coherent Ising ground state",
   "projects/Ising-Quench-Calibration.json": "Calibration of a critical sweep",
   "projects/Landauer-Bath-Threshold.json": "Excess heat of erasure with a finite thermal bath",
-  "projects/Late-Choice-Phase-Gates.json": "phase gate programming",
-  "projects/Leakage-Limited-Gate-Speed.json": "Gate time under peak leakage and bandwidth constraints",
-  "projects/Linear-Depth-Spin-Cooling.json": "Endpoint cooling without initialized workspace"
+  "projects/Late-Choice-Phase-Gates.json": "phase gate programming"
 }

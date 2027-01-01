@@ -44,8 +44,5 @@
     "answer": "Qubits require four. For odd primes, three suffice at prime three or primes congruent to one modulo three, and the remaining primes need four.",
     "limits": "The input is an unknown pure stabilizer state. One measurement may abstain but must report a valid nonzero unsigned label whenever conclusive.",
     "evidence": "https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold/blob/3938c5c482630a409e55c0846d99c3eeecf8d028/README.md#L3-L11"
-  },
-  "map": [
-    "map/collective-processing.json"
-  ]
+  }
 }

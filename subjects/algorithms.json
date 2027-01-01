@@ -13,21 +13,21 @@
     },
     {
       "first": "QBM-Representation-Alignment",
-      "last": "Quantum-Fluorescence-Markov-Cost",
+      "last": "Quantum-Fluid-Flux-Readout",
       "file": "subjects/algorithms-03.json"
     },
     {
-      "first": "Quantum-Gauge-Reconstruction",
-      "last": "Quantum-Program-Composition",
+      "first": "Quantum-Fluorescence-Markov-Cost",
+      "last": "Quantum-Precision-Limits",
       "file": "subjects/algorithms-04.json"
     },
     {
-      "first": "Quantum-Recurrence-Query-Depth",
-      "last": "Temporal-Parity-Memory",
+      "first": "Quantum-Program-Composition",
+      "last": "SWAP-Measurement-Feedback",
       "file": "subjects/algorithms-05.json"
     },
     {
-      "first": "Temporal-Pauli-Correlations",
+      "first": "Temporal-Parity-Memory",
       "last": "Weak-Ising-Gate-Cost",
       "file": "subjects/algorithms-06.json"
     }

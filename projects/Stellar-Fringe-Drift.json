@@ -1,0 +1,67 @@
+{
+  "id": "Stellar-Fringe-Drift",
+  "title": "Closure phase under fringe drift",
+  "repository": "https://github.com/GoGoKo699/Stellar-Fringe-Drift",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Phase visibility through affine drift",
+  "methods": [
+    "Signed time schedules"
+  ],
+  "platforms": [
+    "Telescope rings"
+  ],
+  "resources": [
+    "occupied slots and independent windows"
+  ],
+  "release": "https://github.com/GoGoKo699/Stellar-Fringe-Drift/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Stellar-Fringe-Drift/tree/f15def63a8bf36a4578fa01207d8bdb40e2e79b4",
+  "readme": "https://github.com/GoGoKo699/Stellar-Fringe-Drift/blob/f4c855dc8605e8bdfaddd306765005bd4808bab5/README.md",
+  "aliases": [
+    "closure phase",
+    "fringe drift",
+    "fringe rate",
+    "signed time sums",
+    "Skolem pairs",
+    "stellar interferometry",
+    "telescope ring"
+  ],
+  "scope": {
+    "text": "Each site draws an independent uniform offset and slope per window. The source phases persist. Slots contain vacuum or a single photon and the receiver knows the time labels.",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Fringe-Drift/blob/f4c855dc8605e8bdfaddd306765005bd4808bab5/science/ring.md#L9-L11"
+  },
+  "result": {
+    "text": "Twice the phase appears in 2m slots. An odd winding needs 3m−2 occupied slots, but the shortest window grows to 3m−1 slots when four divides m.",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Fringe-Drift/blob/f4c855dc8605e8bdfaddd306765005bd4808bab5/science/ring.md#L13-L18"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Stellar-Closure-Phase.json",
+      "text": "Extends the nearest-neighbor ring to random phase drift and points to a receiver that measures one photon at a time on the resulting schedules.",
+      "evidence": "https://github.com/GoGoKo699/Stellar-Fringe-Drift/blob/f4c855dc8605e8bdfaddd306765005bd4808bab5/README.md#L17-L19"
+    }
+  ],
+  "referenced_by": [
+    "projects/Stellar-Closure-Phase.json"
+  ],
+  "sisters": "sisters/stellar-ring-exposure.json",
+  "joint_result": {
+    "text": "Derives the minimum number of occupied times and the extra slot required when four divides the ring size. The square construction skips time nine in a window starting at zero.",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Fringe-Drift/blob/f4c855dc8605e8bdfaddd306765005bd4808bab5/science/ring.md#L30-L52"
+  },
+  "summary": {
+    "question": "How long must an array of telescopes observe to distinguish opposite closure phases under fringe drift?",
+    "answer": "A triangle can reveal twice the phase with six photons and resolve opposite phases with seven. On a ring of m sites, opposite phases require 3m−2 occupied slots. If four divides m the shortest window needs one extra slot. A square needs ten photons spread over eleven slots.",
+    "limits": "Each telescope draws a fresh uniform offset and slope per window. The ring has coherence only between neighbors. The minima require a suitable set of occupied slots. All windows, even empty ones, count toward exposure.",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Fringe-Drift/blob/f4c855dc8605e8bdfaddd306765005bd4808bab5/README.md#L3-L19"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ],
+  "comparisons": [
+    "comparisons/stellar-ring-exposure.json"
+  ]
+}

@@ -76,6 +76,18 @@ The isolated pair excitation history predicts the leading four-atom phase. Delay
 
 **Open at this revision.** [Can an experiment resolve the predicted separation between the Ramsey signal and return-phase zero crossings near 16.07% delay in the phase-only example?](https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk/blob/6cb30f63f0f4f7b12da8f360b3ceebd251e1d2bf/README.md#L26-L28)
 
+## Pauli-Measurement-Entanglement
+
+**When do entangled detector effects improve the visibility exponent for a late Pauli choice?**
+
+The exponent improves over separable effects precisely when Pauli weight exceeds half the register in the limiting fraction. No bounded entanglement depth attains that improved exponent.
+
+**Conditions and limits.** One detector measures a single copy and retains only classical data. Every input must give the correct unbiased noisy marginal. Depth constrains normalized effects.
+
+[Original source](https://github.com/GoGoKo699/Pauli-Measurement-Entanglement/blob/c858f54d43ef7246588c7f2c9d8843238f6100b7/README.md#L3-L12) · [Project record](../projects/Pauli-Measurement-Entanglement.json)
+
+**Terminology** · joint measurability · measurement entanglement depth · Pauli visibility
+
 ## Phase-Gate-Failure-Disturbance
 
 **How much exact delayed phase-gate success is compatible with a bound on damage to the data after rejection?**
@@ -169,6 +181,18 @@ For one lossless mode, limiting every spin branch to one quantum of mean added o
 [Original source](https://github.com/GoGoKo699/Quantum-Bus-Parallelism/blob/3cf032c068fd34f8b40d7fd4d3720dee795364b3/README.md#L3-L5) · [Project record](../projects/Quantum-Bus-Parallelism.json)
 
 **Terminology** · conditional force · oscillator occupation
+
+## Quantum-Clock-Harmonics
+
+**Can coherent conversion make a better high harmonic than estimating a clock phase first?**
+
+When the harmonic divided by √n tends to a finite positive constant c, coherent conversion strictly beats estimation and preparation. The latter gives fidelity one half plus exp(−c²/(2r²))/2.
+
+**Conditions and limits.** The n input spins have fixed known positive polarization r and a common unknown equatorial direction. Conversion is deterministic and the score is worst-phase squared fidelity.
+
+[Original source](https://github.com/GoGoKo699/Quantum-Clock-Harmonics/blob/e5c3769c7118d1ef63a332d0d1e84caf5a11b40b/README.md#L3-L13) · [Project record](../projects/Quantum-Clock-Harmonics.json)
+
+**Terminology** · clock conversion · equatorial qubits · phase multiplication
 
 ## Quantum-Control-Coherence
 

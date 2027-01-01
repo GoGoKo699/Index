@@ -1,10 +1,15 @@
 {
+  "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system",
+  "projects/Quantum-Purity-Noise-Budget.json": "Noisy quantum property testing",
+  "projects/Quantum-Recurrence-Query-Depth.json": "Query depth for spectral recurrence",
   "projects/Quantum-Reference-Coupon-Collection.json": "Growing sets of missing labels with imperfect phase alignment",
   "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout",
   "projects/Quantum-Reference-Identification.json": "Identification with retained quantum references",
+  "projects/Quantum-Rotation-Memory-Test.json": "Testing for independent rotations under erasures",
   "projects/Quantum-Sample-Index-Erasure.json": "Fidelity from coherent injection examples across all range sizes",
   "projects/Quantum-Shallow-Circuit-Certification.json": "Property testing of stable shallow circuits under noisy terminal readout",
   "projects/Quantum-Simplex-Estimation.json": "Whether quantum probability variance reduction can preserve positivity, normalization and exact unbiasedness on every output.",
+  "projects/Quantum-Spatial-Noise-Search.json": "Detecting and locating a random spatial field",
   "projects/Quantum-Spectral-Handedness.json": "Inverse unitary query invariants and exact causal gain in an unknown real frame",
   "projects/Quantum-Spectral-Readout.json": "Copy-only spectral approximation",
   "projects/Quantum-Stream-Flattening.json": "Compile a coherent Boolean oracle from uneven IID classical stream without learning address frequencies.",
@@ -25,10 +30,5 @@
   "projects/Raw-Bell-Erasure-Activation.json": "Encoder-free CHSH activation under flagged erasure",
   "projects/Sequential-Bell-Limits.json": "Sequential nonlocality and evidence",
   "projects/Shuffled-Unitary-Learning.json": "Delayed transposition from scrambled and matched gate examples",
-  "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
-  "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": "Hamiltonian testing under a spectral moment promise",
-  "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
-  "projects/Stabilizer-Purification-Thresholds.json": "What minimum number of noisy copies allows universal fidelity improvement of an unknown pure qubit with stabilizer processing, with and without heralding?",
-  "projects/Stellar-Closure-Phase.json": "Closure phase on a ring with only nearest-neighbor coherence",
-  "projects/Superresolution-Block-Size.json": "Group size for moving-source discrimination"
+  "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph"
 }

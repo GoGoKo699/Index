@@ -1,4 +1,11 @@
 {
+  "projects/Sparse-Bell-Settings.json": "Local completion of sparse singlet correlations",
+  "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": "Hamiltonian testing under a spectral moment promise",
+  "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
+  "projects/Stabilizer-Purification-Thresholds.json": "What minimum number of noisy copies allows universal fidelity improvement of an unknown pure qubit with stabilizer processing, with and without heralding?",
+  "projects/Stellar-Closure-Phase.json": "Closure phase on a ring with only nearest-neighbor coherence",
+  "projects/Stellar-Fringe-Drift.json": "Phase visibility through affine drift",
+  "projects/Superresolution-Block-Size.json": "Group size for moving-source discrimination",
   "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
   "projects/Symmetry-Verified-Transport.json": "Whether global charge verification restores useful density-wave information once rejected attempts are paid.",
   "projects/Synchronized-Emission-Spectroscopy.json": "Reference-free spectroscopy from common-onset photon contrasts",

@@ -113,6 +113,18 @@ With one expected dark event per quadratic detector budget, a two-arm receiver r
 
 **Referenced by** · [When can a passive threshold detector array retain information about a photon-overlap cycle despite dark counts?](../answers/learning-m-r.md#photonic-cycle-phase-cost)
 
+## Number-Conserving-Phase-Relay
+
+**What circuit budget reveals the sign of a single excitation shared between distant sites?**
+
+Fixed imperfect visibility on an n-site chain requires order n^(1/3) total width. With at most m auxiliary particles this grows to the larger of n^(1/3) and n/(m+1)^(2/3), up to constants.
+
+**Conditions and limits.** Each layer costs the width of its widest number-conserving interval gate. Charge per site is bounded, auxiliary locations are known and only final local counts are available.
+
+[Original source](https://github.com/GoGoKo699/Number-Conserving-Phase-Relay/blob/7fa070a3d28eb2d6bb82d7f03a14e7e037e1dc9c/README.md#L3-L13) · [Project record](../projects/Number-Conserving-Phase-Relay.json)
+
+**Terminology** · local charge readout · particle number conservation · single excitation phase
+
 ## One-Bit-Phase-Discrimination
 
 **Which noisy Bell pairs determine phase sensitivity when Alice can send only one classical bit?**
@@ -534,6 +546,18 @@ An explicit protocol bounds mean-square frequency error by a constant divided by
 **References and methods used** · [Can two uncalibrated collisions identify an inaccessible qubit’s channel?](../answers/dynamics-m-r.md#quantum-collision-memory-readout)
 
 **Referenced by** · [Can two uncalibrated collisions identify an inaccessible qubit’s channel?](../answers/dynamics-m-r.md#quantum-collision-memory-readout)
+
+## Quantum-Spatial-Noise-Search
+
+**Does identifying an unknown fluctuating spatial profile require more snapshots than detection?**
+
+Detection and identification both require order max(1, m/(n²v)) snapshots for m possible Walsh patterns, n sensors and field variance v. Known-pattern detection removes the factor m from the second term.
+
+**Conditions and limits.** Equal sensor groups experience one parallel interaction per snapshot. The Gaussian amplitude refreshes independently, variance is known and the null is the identity. The target success is at least two thirds.
+
+[Original source](https://github.com/GoGoKo699/Quantum-Spatial-Noise-Search/blob/60f520a555e89ec11776025206efec717af5fd81/README.md#L3-L13) · [Project record](../projects/Quantum-Spatial-Noise-Search.json)
+
+**Terminology** · Gaussian spatial noise · sensor arrays · Walsh profiles
 
 ## Quantum-Superresolution-Memory
 

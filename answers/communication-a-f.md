@@ -413,6 +413,18 @@ For marginal error at most exp(−nᵃ), the extra Bell-pair budget divided by n
 
 **Terminology** · Bell pair budget · decoupling · entanglement fluctuations
 
+## Entanglement-Dilution-Bandwidth
+
+**Can rare long transcripts improve entanglement dilution under an average communication cap?**
+
+Average and fixed bit budgets give the same limiting squared fidelity. It equals the largest standard Gaussian probability of an interval of the normalized bit width below the normalized Bell supply ceiling.
+
+**Conditions and limits.** The target consists of independent copies of a known pure pair with positive entropy variance. The Bell supply is fixed and interactive transcripts carry no free timing information.
+
+[Original source](https://github.com/GoGoKo699/Entanglement-Dilution-Bandwidth/blob/9bdfc11ebf84bf778ed52f6824d724ea1f163737/README.md#L3-L13) · [Project record](../projects/Entanglement-Dilution-Bandwidth.json)
+
+**Terminology** · Bell pair budget · entanglement dilution · variable length transcripts
+
 ## Entanglement-Distillation-Feedback
 
 **How many noisy pairs and reverse bits does it take to distill one Bell pair?**

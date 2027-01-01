@@ -33,8 +33,5 @@
     "answer": "For suitable targets, bounded-copy certification tolerates one erased result per four qubits of depth deficit plus a fixed multiple of its square root.",
     "limits": "The deficit grows but stays below one percent of system size. The detector can inspect the trusted product basis and outcomes before erasing visible positions.",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Depth-Under-Erasure/blob/9cf0c87b7fc5cd49421e58d203e243f5ee346dd4/README.md#L3-L20"
-  },
-  "map": [
-    "map/observations-guarantees.json"
-  ]
+  }
 }

@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Environment-Fast-Forwarding.json": "Simulation of coherent environmental outputs",
+  "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget",
+  "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness",
   "projects/Quantum-First-Detection-Cadence.json": "Detector footprint and time-resolved first detection on an anisotropic torus",
   "projects/Quantum-Fluorescence-Markov-Cost.json": "Classical memory needed to reproduce photon arrival times",
   "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks",
@@ -27,8 +30,5 @@
   "projects/Quantum-Records-Coherence.json": "Environmental records and decoherence",
   "projects/Quantum-Recurrence-Clock-Correlations.json": "Clock-order and dark-mode leakage in monitored quantum recurrence",
   "projects/Quantum-Refocusing-Action.json": "Action required to suppress local interactions over time",
-  "projects/Quantum-Repeater-Memory-Limits.json": "How much can arbitrary causal scheduling, noisy buffering and collective endpoint distillation improve the rate of an unencoded Bell-swap repeater chain?",
-  "projects/Quantum-Search-Memory-Laws.json": "Search under temporally correlated faults",
-  "projects/Quantum-Search-Noise-Clocks.json": "Search with renewal-clock dephasing",
-  "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling"
+  "projects/Quantum-Repeater-Memory-Limits.json": "How much can arbitrary causal scheduling, noisy buffering and collective endpoint distillation improve the rate of an unencoded Bell-swap repeater chain?"
 }

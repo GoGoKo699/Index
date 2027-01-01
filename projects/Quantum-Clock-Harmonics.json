@@ -1,0 +1,43 @@
+{
+  "id": "Quantum-Clock-Harmonics",
+  "title": "High harmonics from mixed qubit clocks",
+  "repository": "https://github.com/GoGoKo699/Quantum-Clock-Harmonics",
+  "subjects": [
+    "control",
+    "sensing"
+  ],
+  "focus": "Coherent multiplication of a clock phase",
+  "methods": [
+    "Spin-sector conversion"
+  ],
+  "platforms": [
+    "Equatorial spins"
+  ],
+  "resources": [
+    "copies and output harmonic"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Clock-Harmonics/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Clock-Harmonics/blob/e5c3769c7118d1ef63a332d0d1e84caf5a11b40b/README.md",
+  "aliases": [
+    "clock conversion",
+    "equatorial qubits",
+    "phase multiplication"
+  ],
+  "scope": {
+    "text": "The n input spins have fixed known positive polarization r and a common unknown equatorial direction. Conversion is deterministic and the score is worst-phase squared fidelity.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Harmonics/blob/e5c3769c7118d1ef63a332d0d1e84caf5a11b40b/README.md#L3-L13"
+  },
+  "result": {
+    "text": "When the harmonic divided by √n tends to a finite positive constant c, coherent conversion strictly beats estimation and preparation. The latter gives fidelity one half plus exp(−c²/(2r²))/2.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Harmonics/blob/e5c3769c7118d1ef63a332d0d1e84caf5a11b40b/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "Can coherent conversion make a better high harmonic than estimating a clock phase first?",
+    "answer": "When the harmonic divided by √n tends to a finite positive constant c, coherent conversion strictly beats estimation and preparation. The latter gives fidelity one half plus exp(−c²/(2r²))/2.",
+    "limits": "The n input spins have fixed known positive polarization r and a common unknown equatorial direction. Conversion is deterministic and the score is worst-phase squared fidelity.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Clock-Harmonics/blob/e5c3769c7118d1ef63a332d0d1e84caf5a11b40b/README.md#L3-L13"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

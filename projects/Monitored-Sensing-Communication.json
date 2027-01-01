@@ -34,8 +34,5 @@
     "answer": "One central observer can send a single bit. Separate classical detectors need order n log n bits, while shared detector entanglement permits one bit per detector.",
     "limits": "The n Ramsey sensors undergo independent transverse flips at fixed duration and fixed nonzero operating frequency.",
     "evidence": "https://github.com/GoGoKo699/Monitored-Sensing-Communication/blob/4ff74d003c774b4e0fc7bf24f62e5a20d27ba44d/README.md#L3-L9"
-  },
-  "map": [
-    "map/physical-realization.json"
-  ]
+  }
 }
