@@ -1,3 +1,7 @@
 {
+  "projects/Universal-Entanglement-Readout.json": "Universal entanglement certification",
+  "projects/Unordered-Quantum-Packets.json": "unordered packet transmission",
+  "projects/Weak-Ising-Gate-Cost.json": "Simulation of disjoint weak remote rotations",
+  "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot",
   "projects/Werner-Parity-Readout.json": "Werner-sector parity decisions under an explicit coherent carry cap"
 }

@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry",
+  "projects/Quantum-Tick-Window.json": "First-tick probability in a prescribed time window",
+  "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
+  "projects/Quantum-Trajectory-Reference-Threshold.json": "Unambiguous unknown-angle location sensing with paid bypass reference",
   "projects/Quantum-Transfer-Staircase.json": "Transfer time with a cap on total interior occupation",
   "projects/Quantum-Transport-Precision.json": "Precision and throughput in quantum transport",
   "projects/Quantum-Tree-Phase-Compilation.json": "Native modular-tree synthesis of collective and addressed phases",
@@ -26,9 +30,5 @@
   "projects/Thermal-Exchange-Without-Calibration.json": "Heat exchange under unknown temperature ordering",
   "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation",
   "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
-  "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy",
-  "projects/Thermalization-Deadline-Limits.json": "How does a common deterministic deadline change the time needed to thermalize an unknown qubit Hamiltonian across a continuous energy interval?",
-  "projects/Toric-Logical-Readout.json": "Logical readout with weak final detectors",
-  "projects/Toric-Syndrome-Sampling.json": "Sparse syndrome measurements during toric storage",
-  "projects/Transversal-Phase-Resolution.json": "transversal phase resolution"
+  "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy"
 }

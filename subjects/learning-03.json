@@ -1,4 +1,7 @@
 {
+  "projects/LWE-Noise-Geometry.json": "Learning under correlated quantum noise",
+  "projects/Majorana-Readout-Compression.json": "Coherent retention of Majorana observables",
+  "projects/Moving-Source-Superresolution.json": "Resolution with bounded centroid motion",
   "projects/Moving-Target-Quantum-Search.json": "Identifying the current mark after random redraws",
   "projects/Multiphoton-Distillation-Threshold.json": "Supply and certification of jointly interfering photons",
   "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM",
@@ -17,7 +20,9 @@
   "projects/Photon-Indistinguishability-Certification.json": "Testing photonic symmetry and certifying an untouched remainder",
   "projects/Photon-Loss-Certification.json": "Wigner-negativity certification with known or uncertain photon loss",
   "projects/Photon-Mismatch-Under-Loss.json": "Photon distinguishability",
+  "projects/Photon-Parity-Multiplexing.json": "Photon parity from one destructive count",
   "projects/Photonic-Cycle-Phase-Cost.json": "Cycle-phase Fisher information at optimal static threshold-detector density",
+  "projects/Programmable-Basis-Readout.json": "Exact product measurements from a finite spin program",
   "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
   "projects/QBM-Representation-Alignment.json": "Representation alignment in Boltzmann models",
   "projects/Quantum-Atom-Array-Feedback.json": "Atom-array assembly with limited optical feedback",
@@ -25,10 +30,5 @@
   "projects/Quantum-Bandit-Certification.json": "Can arbitrary collective tests certify a known state against every state with reward at least r more efficiently?",
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
   "projects/Quantum-Burst-Localization.json": "Error-free localization of a cyclic burst with unknown states",
-  "projects/Quantum-Channel-Moment-Cost.json": "Cost of predicting repeated channel outputs",
-  "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals",
-  "projects/Quantum-Classification-Rank-Limits.json": "Classification from clean and contaminated flat-rank quantum training",
-  "projects/Quantum-Clustering-Early-Readout.json": "What classical partition information can be released before all native quantum data arrive without reducing optimal final clustering?",
-  "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
-  "projects/Quantum-Conditional-Learning.json": "Conditional prediction from quantum examples"
+  "projects/Quantum-Channel-Moment-Cost.json": "Cost of predicting repeated channel outputs"
 }

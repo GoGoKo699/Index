@@ -6,7 +6,6 @@
     "map/observations-guarantees.json"
   ],
   "projects": {
-    "projects/Coarse-Dephasing-Quantum-Search.json": "Optimal quantum search under bank-selective and renewal-clock dephasing",
     "projects/Correlated-Erasure-Capacity.json": "Capacity limits under restricted mask entropy and helper messages",
     "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter",
     "projects/Forced-Quantum-Capacity.json": "Quantum transmission certified by two marginal channels",

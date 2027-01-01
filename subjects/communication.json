@@ -13,26 +13,26 @@
     },
     {
       "first": "GHZ-Reference-Loss",
-      "last": "Photonic-Swapping-Fidelity",
+      "last": "Photon-Indistinguishability-Certification",
       "file": "subjects/communication-03.json"
     },
     {
-      "first": "Planar-GHZ-Bell-Amplification",
-      "last": "Quantum-Learning-Batch-Threshold",
+      "first": "Photonic-Swapping-Fidelity",
+      "last": "Quantum-Illumination-Feedback",
       "file": "subjects/communication-04.json"
     },
     {
-      "first": "Quantum-Learning-Class-Imbalance",
-      "last": "Quantum-Trine-Flag-Capacity",
+      "first": "Quantum-Illumination-Noise-Tails",
+      "last": "Quantum-Transfer-Staircase",
       "file": "subjects/communication-05.json"
     },
     {
-      "first": "Quantum-Unraveling-Cost",
-      "last": "Weak-Light-Loss-Readout",
+      "first": "Quantum-Tree-Phase-Compilation",
+      "last": "Typical-Bell-Activation",
       "file": "subjects/communication-06.json"
     },
     {
-      "first": "Werner-Parity-Readout",
+      "first": "Universal-Entanglement-Readout",
       "last": "Werner-Parity-Readout",
       "file": "subjects/communication-07.json"
     }

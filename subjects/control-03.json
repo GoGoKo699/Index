@@ -1,10 +1,13 @@
 {
+  "projects/Flag-Equivariant-Phantom-Codes.json": "Growing-distance CSS codes with logical permutations",
+  "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
   "projects/Fock-Coherence-Readout.json": "Fock coherence under loss",
   "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
   "projects/Forward-Only-Trace-Estimation.json": "Estimating trace magnitude with forward access",
   "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
   "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy",
   "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
+  "projects/GHZ-Readout-Resolution.json": "Reading a GHZ sign through Gaussian count noise",
   "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
   "projects/Gibbs-Cancellation-Obstruction.json": "Can strictly one-site or adjacent-pair generators on an open five-qubit chain stabilize a generic interacting Gibbs state when local contributions may cancel?",
   "projects/GKP-Heralding-Photon-Cost.json": "heralding a square grid state",
@@ -27,8 +30,5 @@
   "projects/Landauer-Bath-Threshold.json": "Excess heat of erasure with a finite thermal bath",
   "projects/Late-Choice-Phase-Gates.json": "phase gate programming",
   "projects/Leakage-Limited-Gate-Speed.json": "Gate time under peak leakage and bandwidth constraints",
-  "projects/Linear-Depth-Spin-Cooling.json": "Endpoint cooling without initialized workspace",
-  "projects/Local-GHZ-Stabilization.json": "Autonomous local GHZ preparation",
-  "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
-  "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer"
+  "projects/Linear-Depth-Spin-Cooling.json": "Endpoint cooling without initialized workspace"
 }

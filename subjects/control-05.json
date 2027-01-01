@@ -1,4 +1,7 @@
 {
+  "projects/Phase-Uncertain-Search-Tradeoff.json": "Directional query costs of phase-uncertain search",
+  "projects/Photon-Distillation-Yield-Limits.json": "Photonic resource-state purification",
+  "projects/Photon-Feedback-Focusing.json": "Photon cost of wavefront feedback",
   "projects/Photonic-Swapping-Fidelity.json": "Resource-resolved hidden-mode-blind swapping and qutrit relay restriction",
   "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
   "projects/Pure-Link-Swapping-Order.json": "Order of local measurements in a chain of pure entangled links",
@@ -27,8 +30,5 @@
   "projects/Quantum-Dirty-Bus-Phase-Compilation.json": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return",
   "projects/Quantum-Distributed-Addressed-Phases.json": "Coherent tree compilation sharing addressed and collective table phases",
   "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss",
-  "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency",
-  "projects/Quantum-Energy-Teleportation-Limits.json": "Energy unlocked by remote information",
-  "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure",
-  "projects/Quantum-Exchange-Measurement-Cost.json": "Distributed coherent routing for nondestructive exchange measurement"
+  "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency"
 }

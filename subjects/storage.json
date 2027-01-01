@@ -3,28 +3,33 @@
   "pages": [
     {
       "first": "Anonymous-Bell-Distillation",
-      "last": "Exact-Heralded-Loss-Capacity",
+      "last": "Erasure-Hedged-Quantum-Readout",
       "file": "subjects/storage-01.json"
     },
     {
-      "first": "Finite-Cadence-Quantum-Metrology",
-      "last": "Partial-Shuffle-Entanglement",
+      "first": "Error-Transparent-Locality",
+      "last": "Noisy-Environment-Feedback",
       "file": "subjects/storage-02.json"
     },
     {
-      "first": "Particle-Number-Error-Cancellation",
-      "last": "Quantum-Magic-Burst-Routing",
+      "first": "Nonclassical-Quantum-Access",
+      "last": "Quantum-Label-Parity-Memory",
       "file": "subjects/storage-03.json"
     },
     {
-      "first": "Quantum-Majority-Recovery",
-      "last": "Quantum-Weak-Swap-Purification",
+      "first": "Quantum-Learning-Under-Drift",
+      "last": "Quantum-Syndrome-Covering-Radius",
       "file": "subjects/storage-04.json"
     },
     {
-      "first": "Qutrit-Environment-Memory",
-      "last": "Werner-Parity-Readout",
+      "first": "Quantum-Syndrome-Feedback",
+      "last": "Universal-Magic-Noise-Cost",
       "file": "subjects/storage-05.json"
+    },
+    {
+      "first": "Unordered-Quantum-Kicks",
+      "last": "Werner-Parity-Readout",
+      "file": "subjects/storage-06.json"
     }
   ]
 }

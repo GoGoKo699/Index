@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Tree-Phase-Compilation.json": "Native modular-tree synthesis of collective and addressed phases",
+  "projects/Quantum-Trine-Flag-Capacity.json": "Trine error flags, syndrome timing and rates across multiple uses",
   "projects/Quantum-Unraveling-Cost.json": "Shared entanglement needed to simulate a diffusive recorded instrument despite free unread parity dephasing.",
   "projects/Qutrit-Environment-Memory.json": "Exact recovery using sequential qutrit environment memory",
   "projects/Random-Matching-Bilocality.json": "Private matching in entanglement-swapping tests",
@@ -15,6 +17,7 @@
   "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance",
   "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
   "projects/Single-Particle-Bell-Relay.json": "Relaying coherence through particle-conserving links",
+  "projects/Single-Particle-CHSH-Cost.json": "Reference separability in a single-particle Bell experiment",
   "projects/Spin-Carrier-Compression.json": "Rotation-covariant compression with physical spins",
   "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion",
   "projects/Spontaneous-Emission-Record-Cost.json": "Coherent affine two-hole decoding and the cost of a detector message",
@@ -24,11 +27,8 @@
   "projects/Subset-states.json": "Entanglement of sparse superpositions",
   "projects/Superradiant-Pulse-Entanglement.json": "Extracting entanglement across a time cut in a superradiant burst",
   "projects/SWAP-Measurement-Feedback.json": "Reverse communication for distributed SWAP measurements",
+  "projects/Thermal-Cluster-Entanglement.json": "Entanglement localization on a thermal tree",
   "projects/Thermal-Spin-Dimer-Entanglement.json": "Relative entropy of entanglement of a thermal spin dimer",
   "projects/Thermal-Teleportation-Limits.json": "When collective thermal entanglement yields fixed one-copy teleportation advantage under different helper access.",
-  "projects/Typical-Bell-Activation.json": "Typical-state Bell activation under local measurement noise",
-  "projects/Universal-Entanglement-Readout.json": "Universal entanglement certification",
-  "projects/Unordered-Quantum-Packets.json": "unordered packet transmission",
-  "projects/Weak-Ising-Gate-Cost.json": "Simulation of disjoint weak remote rotations",
-  "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot"
+  "projects/Typical-Bell-Activation.json": "Typical-state Bell activation under local measurement noise"
 }

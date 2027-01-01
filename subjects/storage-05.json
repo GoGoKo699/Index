@@ -1,4 +1,10 @@
 {
+  "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
+  "projects/Quantum-Syndrome-Memory.json": "Retained information under early syndrome advice",
+  "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
+  "projects/Quantum-Transient-Detection.json": "Finding a transient change in a qubit stream",
+  "projects/Quantum-Trine-Flag-Capacity.json": "Trine error flags, syndrome timing and rates across multiple uses",
+  "projects/Quantum-Weak-Swap-Purification.json": "One-register streaming purity amplification",
   "projects/Qutrit-Environment-Memory.json": "Exact recovery using sequential qutrit environment memory",
   "projects/Reference-Free-Erasure-Coding.json": "Frame-independent quantum communication through flagged erasures",
   "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
@@ -13,6 +19,7 @@
   "projects/Syndrome-Only-Loss-Localization.json": "Unflagged loss localization from CSS checks",
   "projects/Syndrome-Readout-Self-Calibration.json": "Self-calibrate both directional face-detector assignment rates from ordinary single-round 3D stabilizer toric-code syndrome records.",
   "projects/Syndrome-Reversibility-Distance.json": "Logical disclosure from syndrome readout",
+  "projects/Syndrome-Risk-Shot-Cost.json": "Relative risk estimation from ordinary syndrome shots",
   "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime",
   "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records",
   "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing",
@@ -23,8 +30,5 @@
   "projects/Transversal-Rotation-Erasure.json": "Heralded erasure recovery under transversal rotations",
   "projects/Trine-Pulse-Memory-Benchmark.json": "Classical storage benchmark for trine light pulses",
   "projects/Universal-Comparison-Memory.json": "Storing a reference for a later error-free comparison",
-  "projects/Universal-Magic-Noise-Cost.json": "Fault-tolerant magic-state distillation",
-  "projects/Unordered-Quantum-Kicks.json": "Effective noise after losing the order of unitary kicks",
-  "projects/Unordered-Quantum-Packets.json": "unordered packet transmission",
-  "projects/Werner-Parity-Readout.json": "Werner-sector parity decisions under an explicit coherent carry cap"
+  "projects/Universal-Magic-Noise-Cost.json": "Fault-tolerant magic-state distillation"
 }

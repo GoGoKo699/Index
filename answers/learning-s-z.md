@@ -78,6 +78,18 @@ Using both neighboring cubes reduces local shot cost for a missed positive repor
 
 **Referenced by** · [Does calibrating syndrome readout make logical failure easy to estimate?](../answers/learning-g-l.md#logical-error-calibration-threshold)
 
+## Syndrome-Risk-Shot-Cost
+
+**Can syndrome records estimate rare logical failure without observing labeled failures?**
+
+For m faults at common scale τ, a syndrome-preserving logical fault of weight d gives shot cost O(d/(τε²)+log(m+1)) for relative error ε at success 2/3. Odd repetition needs order d/(τε²) in the worst case.
+
+**Conditions and limits.** The decoder is fixed. Faults are independent with comparable small rates and distinct nonzero signatures of bounded row and column weights. Classical summation may cost exponential time.
+
+[Original source](https://github.com/GoGoKo699/Syndrome-Risk-Shot-Cost/blob/fc76b398aa7388bd732ed9901b930b4422620159/README.md#L3-L24) · [Project record](../projects/Syndrome-Risk-Shot-Cost.json)
+
+**Terminology** · repetition codes · syndrome shots · unbiased rate inversion
+
 ## Temporal-Parity-Memory
 
 **Can a coherent qubit reveal a temporal parity invisible to every shorter test?**

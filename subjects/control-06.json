@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Energy-Teleportation-Limits.json": "Energy unlocked by remote information",
+  "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure",
+  "projects/Quantum-Exchange-Measurement-Cost.json": "Distributed coherent routing for nondestructive exchange measurement",
   "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget",
   "projects/Quantum-Feedback-Work.json": "Work extraction and reset costs for pure and mixed sources",
   "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness",
@@ -16,6 +19,7 @@
   "projects/Quantum-Local-Correlation-Energy.json": "What full scalar-energy cost follows from constant-normalized procedural LCCSD access, and can a matched classical residual calculation already meet the target?",
   "projects/Quantum-Local-Syndrome-Compression.json": "Local syndrome extraction and sparse-report compression",
   "projects/Quantum-Logical-Y-Readout.json": "Terminal logical Y computation with a fixed-fold report-noise threshold",
+  "projects/Quantum-Loss-Time-Flags.json": "Recovery after an interrupted sequence of phase flips",
   "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
   "projects/Quantum-Magic-Burst-Routing.json": "Source-aware magic-state factory routing",
   "projects/Quantum-Measurement-Lifting.json": "Coherent measurement instruments from destructive detector calls",
@@ -26,9 +30,5 @@
   "projects/Quantum-Order-Entanglement.json": "Entanglement from coherent channel order",
   "projects/Quantum-Paired-Ramsey-Calibration.json": "Native rotation calibration from two shared-fringe Ramsey shots",
   "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
-  "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
-  "projects/Quantum-Passive-Field-Sensing.json": "Passive polynomial sensing with finite-aperture calibration uncertainty",
-  "projects/Quantum-Phase-Gate-Erasure.json": "Exact delayed phase gates after flagged losses",
-  "projects/Quantum-Phase-Programming-Cost.json": "Programming adaptive phase gates",
-  "projects/Quantum-Phase-Reference-Lifetime.json": "Charge span and tolerated errors in repeated phase readout"
+  "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory"
 }

@@ -206,6 +206,18 @@ The Fisher information per prepared batch about the signed cycle coefficient sta
 
 **Referenced by** · [Can counts from both outputs improve a noisy NOON sign measurement?](../answers/sensing-m-r.md#noon-threshold-readout)
 
+## Programmable-Basis-Readout
+
+**How many qubits can a finite program read exactly in an unknown basis?**
+
+With n labeled copies of each basis state, success tends to exp(−c²) − √π c erfc(c) when the later batch size m satisfies m/(2√n) → c for positive c. Success tends to one below the square-root scale and zero above it.
+
+**Conditions and limits.** Success is heralded and must reproduce every product outcome also for entangled input data. The program supplies states with no further device queries.
+
+[Original source](https://github.com/GoGoKo699/Programmable-Basis-Readout/blob/f32f528cb9321a72f6e258b92743ebdb7eb1a053/README.md#L3-L9) · [Project record](../projects/Programmable-Basis-Readout.json)
+
+**Terminology** · angular momentum sectors · antiparallel spins · program copies
+
 ## QBM-Representation-Alignment
 
 **Can the interaction graph improve training of commuting quantum Boltzmann machines at fixed parameter count?**

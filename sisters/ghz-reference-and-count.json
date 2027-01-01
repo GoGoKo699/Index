@@ -1,0 +1,22 @@
+{
+  "topic": "GHZ sign visibility with reference loss and a blurred count",
+  "shared": "For a GHZ sign with lossy phase references and one blurred count, the ratio of optimal contrast to reference visibility approaches a factor set by blur divided by readout block size.",
+  "boundary": "The signal is intact. Each reference has a hard local photon cap. The fraction requires positive reference visibility and many complete blocks without messages between them. The budgets for reference entanglement and readout cooperation are separate.",
+  "members": {
+    "projects/GHZ-Readout-Resolution.json": "Proves a bound uniform in the reference visibility, even as it tends to zero. The limiting fraction at relative blur s is the expected sign of cos(πsG) for standard normal G.",
+    "projects/GHZ-Reference-Loss.json": "Constructs the measurement from equal-charge interference, repeated neutral bits and parity after rounding. The reference groups can span readout blocks."
+  },
+  "evidence": {
+    "projects/GHZ-Readout-Resolution.json": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/blob/0df91ece2d510c9c47f0fd195ce419218b2cf3e1/science/distributed.md#L5-L17",
+    "projects/GHZ-Reference-Loss.json": "https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/cf481415506554f16a34c90dd815d422f8457de6/science/coarse-count.md#L9-L26"
+  },
+  "readme_cross_references": {
+    "https://github.com/GoGoKo699/GHZ-Readout-Resolution/blob/0df91ece2d510c9c47f0fd195ce419218b2cf3e1/README.md": [
+      "projects/GHZ-Reference-Loss.json"
+    ],
+    "https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/cf481415506554f16a34c90dd815d422f8457de6/README.md": [
+      "projects/GHZ-Readout-Resolution.json"
+    ]
+  },
+  "comparison": "comparisons/ghz-reference-and-count.json"
+}

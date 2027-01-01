@@ -14,6 +14,18 @@ Sequential weak contacts preserve a finite fraction of the available Fisher info
 
 **Terminology** · temperature estimation · weak contacts
 
+## Blind-Source-Multiplicity
+
+**Can a changing optical frame conceal the difference between two and three nearby sources?**
+
+For equal brightness and matched purity, blocks of at most two photons cannot distinguish the scenes uniformly. For blocks of b ≥ 3 photons the required total has order max(h⁻⁴,h⁻⁶/b). A third spectral row certifies the triple without false alarms.
+
+**Conditions and limits.** The spacing h uses Gaussian image units. Transformations are common within each known block and can change between blocks. Arbitrary collective processing is allowed.
+
+[Original source](https://github.com/GoGoKo699/Blind-Source-Multiplicity/blob/105fa6e7c8dcb132a763c62d4565759555b871f7/README.md#L3-L9) · [Project record](../projects/Blind-Source-Multiplicity.json)
+
+**Terminology** · detected photons · incoherent optical sources · spectral diagrams
+
 ## Bosonic-Displacement-Area
 
 **How large a rectangle of shifts can an oscillator estimate while preserving a quantum register?**

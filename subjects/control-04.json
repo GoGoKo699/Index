@@ -1,4 +1,7 @@
 {
+  "projects/Local-GHZ-Stabilization.json": "Autonomous local GHZ preparation",
+  "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
+  "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer",
   "projects/Lossy-Measurement-Compatibility.json": "One detector for all later measurement choices",
   "projects/Magic-State-Feedforward-Width.json": "Early classical bits for magic-state corrections",
   "projects/Magnetic-Edge-Resolution.json": "Resolving close magnetic edges",
@@ -27,8 +30,5 @@
   "projects/Pauli-Error-Certification.json": "testing Hamiltonian errors",
   "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
   "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge",
-  "projects/Phase-Gate-Failure-Disturbance.json": "Preserving delayed input data when a phase gate fails",
-  "projects/Phase-Uncertain-Search-Tradeoff.json": "Directional query costs of phase-uncertain search",
-  "projects/Photon-Distillation-Yield-Limits.json": "Photonic resource-state purification",
-  "projects/Photon-Feedback-Focusing.json": "Photon cost of wavefront feedback"
+  "projects/Phase-Gate-Failure-Disturbance.json": "Preserving delayed input data when a phase gate fails"
 }

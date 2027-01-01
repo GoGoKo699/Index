@@ -1,4 +1,7 @@
 {
+  "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
+  "projects/Thermal-Cluster-Entanglement.json": "Entanglement localization on a thermal tree",
+  "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing",
   "projects/Thermal-Exchange-Without-Calibration.json": "Heat exchange under unknown temperature ordering",
   "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
   "projects/Thermal-Marginal-Rank.json": "Global rank under thermal subsystem tests",

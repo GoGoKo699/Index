@@ -1,0 +1,43 @@
+{
+  "id": "Thermal-Cluster-Entanglement",
+  "title": "How far can a thermal tree carry entanglement?",
+  "repository": "https://github.com/GoGoKo699/Thermal-Cluster-Entanglement",
+  "subjects": [
+    "communication",
+    "thermodynamics"
+  ],
+  "focus": "Entanglement localization on a thermal tree",
+  "methods": [
+    "Pauli measurements"
+  ],
+  "platforms": [
+    "thermal graph states"
+  ],
+  "resources": [
+    "concurrence"
+  ],
+  "release": "https://github.com/GoGoKo699/Thermal-Cluster-Entanglement/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Thermal-Cluster-Entanglement/blob/dbbe5e931805c79eb78c731e3eabf03cee0afcfc/README.md",
+  "aliases": [
+    "concurrence",
+    "Pauli measurements",
+    "thermal graph states"
+  ],
+  "scope": {
+    "text": "One copy, separate laboratories and uniform coupling J. With unequal couplings, changing the measurement basis can restore entanglement.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Cluster-Entanglement/blob/dbbe5e931805c79eb78c731e3eabf03cee0afcfc/README.md#L3-L29"
+  },
+  "result": {
+    "text": "No. For n vertices on the connecting path, a and b the two rounded halves of n, and t = tanh(βJ), the best branch and best average both give max(0,tᵃ+tᵇ+tⁿ−1)/2.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Cluster-Entanglement/blob/dbbe5e931805c79eb78c731e3eabf03cee0afcfc/README.md#L3-L29"
+  },
+  "summary": {
+    "question": "Can postselection extend the distance over which a thermal tree localizes entanglement?",
+    "answer": "No. For n vertices on the connecting path, a and b the two rounded halves of n, and t = tanh(βJ), the best branch and best average both give max(0,tᵃ+tᵇ+tⁿ−1)/2.",
+    "limits": "One copy, separate laboratories and uniform coupling J. With unequal couplings, changing the measurement basis can restore entanglement.",
+    "evidence": "https://github.com/GoGoKo699/Thermal-Cluster-Entanglement/blob/dbbe5e931805c79eb78c731e3eabf03cee0afcfc/README.md#L3-L29"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

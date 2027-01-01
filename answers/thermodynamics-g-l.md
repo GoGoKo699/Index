@@ -92,6 +92,18 @@ The supremum over constant multiples of linear depth of the asymptotic excitatio
 
 **Terminology** · algorithmic cooling · thermal spin compression · uninitialized counter
 
+## Locally-Certified-Spin-Cooling
+
+**Do thermal product marginals guarantee exponentially reliable cooling of a positive fraction of the spins?**
+
+Exact product marginals on every 2r spins guarantee only order n⁻ʳ optimal worst-case failure at fixed positive rate below the entropy limit. One basis permutation achieves this order with the sharp leading constant.
+
+**Conditions and limits.** The test requires simultaneous ground occupation of all target spins. It assumes closed global unitary control and work supply. The resource counted is the number of spins.
+
+[Original source](https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling/blob/3ed1d4a0afba5d7a9f2bc104d1370e43b16376b3/README.md#L3-L9) · [Project record](../projects/Locally-Certified-Spin-Cooling.json)
+
+**Terminology** · Hamming weight ordering · local marginal size · spin registers
+
 ## Locally-Thermal-Correlation-Cooling
 
 **Can a bath whose individual sites look thermal reset a whole quantum register?**

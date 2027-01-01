@@ -7,13 +7,13 @@
     "map/physical-realization.json"
   ],
   "projects": {
+    "projects/Battery-Degeneracy-Advantage.json": "Returning mixed batteries after a heralded flip",
     "projects/Borrowed-Qubit-State-Preparation.json": "State preparation under initialization and gate constraints",
     "projects/Catalytic-Dense-Coding.json": "Exact messages with approximate catalyst return",
     "projects/Entanglement-Borrowing-Block-Size.json": "block-limited entanglement borrowing",
     "projects/Gaussian-Entanglement-Borrowing.json": "Gaussian joint return at finite mode and photon budgets",
     "projects/Hopf-Frame-Compilation.json": "Compilation of prescribed differential frames",
     "projects/Phase-Gate-Failure-Disturbance.json": "Preserving delayed input data when a phase gate fails",
-    "projects/Quantum-Heralded-Phase-Reference.json": "Unambiguous phase decisions with exact reference return",
     "projects/Quantum-Multicopy-Teleportation.json": "Correction-free teleportation with exact Bell-port return",
     "projects/Weak-Ising-Gate-Cost.json": "Simulation of disjoint weak remote rotations"
   }

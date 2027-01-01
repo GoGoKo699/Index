@@ -1,8 +1,12 @@
 {
+  "projects/Nonclassical-Quantum-Access.json": "Heralded recovery after correlated erasure",
+  "projects/One-Qubit-Phase-Program.json": "Delayed exact retrieval of one phase operation",
+  "projects/Partial-Shuffle-Entanglement.json": "Entanglement distribution with hidden routing",
   "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number",
   "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
   "projects/Phase-Gate-Failure-Disturbance.json": "Preserving delayed input data when a phase gate fails",
   "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
+  "projects/Programmable-Basis-Readout.json": "Exact product measurements from a finite spin program",
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
   "projects/Quantum-Bath-Memory-Gap.json": "Physical memory for a compressed bath model",
   "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
@@ -23,12 +27,8 @@
   "projects/Quantum-Erasure-Flag-Compression.json": "Quantum flags for exact correlated-erasure recovery",
   "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure",
   "projects/Quantum-Erasure-Routing-Rigidity.json": "What nearly optimal erasure recovery reveals about routing",
+  "projects/Quantum-Error-Count-Readout.json": "Recovering dephased data with noisy fault counts",
   "projects/Quantum-Flag-Memory-Capacity.json": "Capacity with compressed quantum error flags",
   "projects/Quantum-Interface-Cost.json": "Compressed memory for delayed measurements",
-  "projects/Quantum-Label-Parity-Memory.json": "Quantum training memory for late label-parity prediction",
-  "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
-  "projects/Quantum-Local-Syndrome-Compression.json": "Local syndrome extraction and sparse-report compression",
-  "projects/Quantum-Logical-Y-Readout.json": "Terminal logical Y computation with a fixed-fold report-noise threshold",
-  "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
-  "projects/Quantum-Magic-Burst-Routing.json": "Source-aware magic-state factory routing"
+  "projects/Quantum-Label-Parity-Memory.json": "Quantum training memory for late label-parity prediction"
 }

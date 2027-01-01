@@ -31,8 +31,5 @@
     "answer": "An eightfold degree increase halves the exposure scale in the cube-root regime. Perfect blockade needs only a fourfold increase for the same gain.",
     "limits": "The cost integrates mean excitation count over time. The optimization varies fixed graphs and coherent controls under local drive and pair strength caps.",
     "evidence": "https://github.com/GoGoKo699/Rydberg-GHZ-Loss-Limit/blob/022b8f8ba29ace39a61077a9faa1e52e0c5ff2f9/README.md#L3-L12"
-  },
-  "map": [
-    "map/physical-realization.json"
-  ]
+  }
 }

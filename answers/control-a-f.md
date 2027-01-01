@@ -76,6 +76,18 @@ With no initialized workspace the depth grows linearly even with arbitrary borro
 
 **Terminology** · borrowed registers · cyclic shift
 
+## Cluster-Frame-Recovery
+
+**When do single-site rotations repair coherent next-nearest neighbor errors on a cluster chain?**
+
+Nonadjacent error centers admit exact repair. For a uniform small ZZ angle θ on N sites, the optimal negative log fidelity is asymptotic to 4Nθ⁴. At θ equal to c times N to the power −1/4, inverse X rotations attain limiting fidelity exp(−4c⁴).
+
+**Conditions and limits.** The target is the original pure labeled open chain. Fidelity is squared overlap. Only single-site unitaries are allowed and the angle in the exponential is known.
+
+[Original source](https://github.com/GoGoKo699/Cluster-Frame-Recovery/blob/b00cec11c0e04661721915127dc34708b3ab2787/README.md#L3-L9) · [Project record](../projects/Cluster-Frame-Recovery.json)
+
+**Terminology** · cluster chains · global squared fidelity · inverse X rotations
+
 ## Collective-Phase-Programming
 
 **How much does a shared random seed reduce the worst-case error when programming the same phase on n qubits with M messages?**

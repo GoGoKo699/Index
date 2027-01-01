@@ -58,9 +58,6 @@
   "routes": [
     "routes/moving-source-resolution.json"
   ],
-  "map": [
-    "map/collective-processing.json"
-  ],
   "comparisons": [
     "comparisons/common-path-pair-budget.json"
   ]

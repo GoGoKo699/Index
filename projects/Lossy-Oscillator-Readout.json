@@ -37,6 +37,7 @@
     "evidence": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/blob/c4232a34c33cb028cf7e7f9833fd129ff596e9a0/README.md#L3-L51"
   },
   "map": [
+    "map/collective-processing.json",
     "map/observations-guarantees.json"
   ]
 }

@@ -1,4 +1,9 @@
 {
+  "projects/Quantum-Pilot-Wigner-Readout.json": "Estimating optical parity through fluctuating loss",
+  "projects/Quantum-Precision-Limits.json": "Computable multiparameter precision certificates",
+  "projects/Quantum-Probe-Design.json": "Coherent specimen-to-probe conversion for one detector use",
+  "projects/Quantum-Readout-Rank-Threshold.json": "Positive-fraction retention in all eight local qutrit Fisher directions",
+  "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout",
   "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
   "projects/Quantum-Sensing-Beyond-Stabilizers.json": "Global phase estimation after correlated erasure",
   "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath",
@@ -14,6 +19,7 @@
   "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
   "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
   "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels",
+  "projects/Single-Particle-CHSH-Cost.json": "Reference separability in a single-particle Bell experiment",
   "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
   "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
   "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": "Hamiltonian testing under a spectral moment promise",
@@ -24,8 +30,5 @@
   "projects/Synchronized-Emission-Spectroscopy.json": "Reference-free spectroscopy from common-onset photon contrasts",
   "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
   "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
-  "projects/Thermal-Spectral-Detection.json": "Detection of an unknown spectral line in thermal radiation",
-  "projects/Two-Snapshot-Hamiltonian-Learning.json": "Hamiltonian inference under shared evolution and imperfect calibration",
-  "projects/Vacancy-Chirality-Readout.json": "Readout of many-body spin chirality",
-  "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot"
+  "projects/Thermal-Spectral-Detection.json": "Detection of an unknown spectral line in thermal radiation"
 }

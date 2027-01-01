@@ -203,6 +203,28 @@ The authors retain the circuit on the selected branch and withdraw the original 
 
 [Original source](https://github.com/GoGoKo699/DCP-challenge/blob/38fe74d9fa8dc0a0d740fcf50b8b0a76ee304379/README.md#L3-L10) · [Project record](../projects/DCP-challenge.json)
 
+## Delayed-Spin-Memory
+
+**When does one noisy qubit improve readout of a spin axis disclosed after storage?**
+
+For m equally likely axes and unital noise, the optimal bias is the larger of one and the Frobenius norm of the Bloch matrix, divided by √m. For amplitude damping, an advantage over classical storage occurs exactly above survival 1/3. At survival 2/5 a tilted encoder raises four-axis bias from 0.5 to about 0.52223.
+
+**Conditions and limits.** One specimen, at least four irreducible anticommuting axes, a known memory channel, unlimited classical records and an answer on every trial. The later information is a classical label.
+
+[Original source](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/bf37b09f12b28cf9afef7a1dcf8740c7cc5361d1/README.md#L3-L15) · [Project record](../projects/Delayed-Spin-Memory.json)
+
+**Terminology** · amplitude damping threshold · anticommuting spin axes · Bloch matrix singular values · delayed spin readout · late classical label · quantum memory
+
+**Open at this revision.** [What is the optimal bias for uniform axes above the amplitude-damping threshold?](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/bf37b09f12b28cf9afef7a1dcf8740c7cc5361d1/science/damping.md#L3-L5)
+
+**Related questions**
+
+- [Does the same amplitude-damped qubit help a late classical question and two late quantum inputs?](../comparisons/damping-and-late-information.md)
+
+**References and methods used** · [When does quantum memory help identify the handedness of three Bloch vectors?](../answers/sensing-m-r.md#quantum-chirality-receiver)
+
+**Referenced by** · [When does quantum memory help identify the handedness of three Bloch vectors?](../answers/sensing-m-r.md#quantum-chirality-receiver)
+
 ## Delayed-Subspace-Readout
 
 **How much quantum memory permits an error-free answer after a subspace orientation is revealed?**

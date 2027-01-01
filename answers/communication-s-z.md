@@ -68,6 +68,18 @@ At 90% success the required width grows linearly in link count and the total num
 
 **Referenced by** · [When can two banks recover linearly many Bell pairs after losing all vertex phases?](../answers/communication-m-r.md#photon-entanglement-percolation)
 
+## Single-Particle-CHSH-Cost
+
+**How expensive is restricting a Bell test to separable phase references?**
+
+A hard cap on total reference number makes the leading CHSH deficit eight times that of the unrestricted optimum. With a mean budget the ratio falls to about 1.535.
+
+**Conditions and limits.** One reference mode per site, local number conservation, settings that may depend on the number sector and no rejected trials. The ideal signal benchmark is 2√2.
+
+[Original source](https://github.com/GoGoKo699/Single-Particle-CHSH-Cost/blob/c3630e49c3a1080c1663e86f864f53c283be3269/README.md#L3-L9) · [Project record](../projects/Single-Particle-CHSH-Cost.json)
+
+**Terminology** · number-sector measurements · phase reference · single-particle interference
+
 ## Stabilizer-Bell-Copy-Cost
 
 **How many copies of a distributed stabilizer state recover one exact Bell pair?**
@@ -145,6 +157,18 @@ An explicit resource permits an exact measurement with one reverse bit per input
 **References and methods used** · [Can one reply bit reduce the entanglement cost of detecting an antisymmetric pair?](../answers/communication-a-f.md#distributed-swap-search)
 
 **Referenced by** · [Can one reply bit reduce the entanglement cost of detecting an antisymmetric pair?](../answers/communication-a-f.md#distributed-swap-search)
+
+## Thermal-Cluster-Entanglement
+
+**Can postselection extend the distance over which a thermal tree localizes entanglement?**
+
+No. For n vertices on the connecting path, a and b the two rounded halves of n, and t = tanh(βJ), the best branch and best average both give max(0,tᵃ+tᵇ+tⁿ−1)/2.
+
+**Conditions and limits.** One copy, separate laboratories and uniform coupling J. With unequal couplings, changing the measurement basis can restore entanglement.
+
+[Original source](https://github.com/GoGoKo699/Thermal-Cluster-Entanglement/blob/dbbe5e931805c79eb78c731e3eabf03cee0afcfc/README.md#L3-L29) · [Project record](../projects/Thermal-Cluster-Entanglement.json)
+
+**Terminology** · concurrence · Pauli measurements · thermal graph states
 
 ## Thermal-Spin-Dimer-Entanglement
 

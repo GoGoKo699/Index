@@ -293,6 +293,18 @@ Two flag qubits suffice where a classical flag needs five symbols. The syndrome 
 
 **Referenced by** · [How many qubits of error information must survive until the syndrome arrives?](../answers/storage-m-r.md#quantum-delayed-syndrome-decoder) · [Can a quantum flag reduce the cost of exact erasure correction at the Singleton boundary?](../answers/storage-m-r.md#quantum-singleton-metadata-cost)
 
+## Quantum-Error-Count-Readout
+
+**When do noisy linear counts of phase errors rescue a completely dephased register?**
+
+Reliable transmission of dimension d is possible exactly when d(σ/√n)ᵐ tends to zero. Counts on separate banks and syndrome checks suffice.
+
+**Conditions and limits.** The n phase flips are independent and fair. The m chosen monitors are fixed in number with coefficients bounded by one and independent Gaussian noise of standard deviation σ ≥ 1. Recovery is deterministic.
+
+[Original source](https://github.com/GoGoKo699/Quantum-Error-Count-Readout/blob/d415f69ce66eed6d0b1c37d96ee971211544fd14/README.md#L3-L28) · [Project record](../projects/Quantum-Error-Count-Readout.json)
+
+**Terminology** · dephasing channel · Gaussian monitor noise · X syndrome checks
+
 ## Quantum-Flag-Memory-Capacity
 
 **How much quantum flag memory should a receiver retain until the syndrome arrives?**
@@ -344,6 +356,20 @@ One Bell gate spanning two grid edges achieves distance two. A disjoint nearest-
 **References and methods used** · [How does ancilla placement affect the depth of a coherent parity measurement?](../answers/control-m-r.md#quantum-parity-ancilla-tradeoff) · [What depth rescues a toric logical sign from one noisy readout?](../answers/storage-s-z.md#toric-logical-readout)
 
 **Referenced by** · [How does ancilla placement affect the depth of a coherent parity measurement?](../answers/control-m-r.md#quantum-parity-ancilla-tradeoff) · [What depth rescues a toric logical sign from one noisy readout?](../answers/storage-s-z.md#toric-logical-readout)
+
+## Quantum-Loss-Time-Flags
+
+**How much redundancy exactly corrects a random prefix of phase flips with a finite clock flag?**
+
+Exact recovery needs log₂(N/gcd(N,d)) check qubits. With s checks in the regime 2ˢd ≤ N the optimal entanglement fidelity is 2ˢd/N.
+
+**Conditions and limits.** N equally likely stop times with N a power of two and d consecutive Fourier modes in a pure timing flag. The intermediate non-dyadic fidelity range remains open.
+
+[Original source](https://github.com/GoGoKo699/Quantum-Loss-Time-Flags/blob/6deeac7481049ba15ddccb8e09d5810721f485e4/README.md#L3-L23) · [Project record](../projects/Quantum-Loss-Time-Flags.json)
+
+**Terminology** · Fourier syndrome decoding · quantum clock · redundancy qubits
+
+**Open at this revision.** [What fidelity is attainable in the intermediate non-dyadic range for a finite clock flag?](https://github.com/GoGoKo699/Quantum-Loss-Time-Flags/blob/6deeac7481049ba15ddccb8e09d5810721f485e4/README.md#L21-L23)
 
 ## Quantum-Magic-Burst-Routing
 

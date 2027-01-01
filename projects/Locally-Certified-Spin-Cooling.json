@@ -1,0 +1,43 @@
+{
+  "id": "Locally-Certified-Spin-Cooling",
+  "title": "When thermal marginal tests certify only polynomial cooling reliability",
+  "repository": "https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling",
+  "subjects": [
+    "thermodynamics",
+    "learning"
+  ],
+  "focus": "Joint cooling under thermal marginal constraints",
+  "methods": [
+    "Hamming weight ordering"
+  ],
+  "platforms": [
+    "spin registers"
+  ],
+  "resources": [
+    "local marginal size"
+  ],
+  "release": "https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling/blob/3ed1d4a0afba5d7a9f2bc104d1370e43b16376b3/README.md",
+  "aliases": [
+    "Hamming weight ordering",
+    "local marginal size",
+    "spin registers"
+  ],
+  "scope": {
+    "text": "The test requires simultaneous ground occupation of all target spins. It assumes closed global unitary control and work supply. The resource counted is the number of spins.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling/blob/3ed1d4a0afba5d7a9f2bc104d1370e43b16376b3/README.md#L3-L9"
+  },
+  "result": {
+    "text": "Exact product marginals on every 2r spins guarantee only order n⁻ʳ optimal worst-case failure at fixed positive rate below the entropy limit. One basis permutation achieves this order with the sharp leading constant.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling/blob/3ed1d4a0afba5d7a9f2bc104d1370e43b16376b3/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "Do thermal product marginals guarantee exponentially reliable cooling of a positive fraction of the spins?",
+    "answer": "Exact product marginals on every 2r spins guarantee only order n⁻ʳ optimal worst-case failure at fixed positive rate below the entropy limit. One basis permutation achieves this order with the sharp leading constant.",
+    "limits": "The test requires simultaneous ground occupation of all target spins. It assumes closed global unitary control and work supply. The resource counted is the number of spins.",
+    "evidence": "https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling/blob/3ed1d4a0afba5d7a9f2bc104d1370e43b16376b3/README.md#L3-L9"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

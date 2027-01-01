@@ -42,6 +42,18 @@ At fixed fidelity above one half, preparing a qubit GHZ state needs classical bi
 
 **Referenced by** · [Can a hub improve on GHZ-basis swapping to herald an exact three-leaf GHZ state?](../answers/communication-m-r.md#quantum-star-ghz-heralding)
 
+## GHZ-Switch-Lifetime
+
+**Does the chance of a recent arrival on every arm predict sustained GHZ throughput?**
+
+With arrival probability one half and 2ᴸ users, the probability of recent arrivals on all arms tends to 1/e, while the best GHZ throughput falls as ln(2)/ln(L). Below that growth rate, consumption can reduce throughput even when recent arrivals are nearly certain.
+
+**Conditions and limits.** Independent perfect Bell pairs last L slots including arrival. Storage is unlimited. One simultaneous fusion per slot consumes one pair per arm with no intermediate processing.
+
+[Original source](https://github.com/GoGoKo699/GHZ-Switch-Lifetime/blob/0940ebb0125ed3ee97562f6897599592bbceed93/README.md#L3-L25) · [Project record](../projects/GHZ-Switch-Lifetime.json)
+
+**Terminology** · Bell-pair lifetime · causal fusion scheduling · quantum switches
+
 ## Heralded-Entanglement-Borrowing
 
 **When can a pure entangled target be borrowed with finite oscillator energy?**

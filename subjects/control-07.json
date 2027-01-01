@@ -1,4 +1,8 @@
 {
+  "projects/Quantum-Passive-Field-Sensing.json": "Passive polynomial sensing with finite-aperture calibration uncertainty",
+  "projects/Quantum-Phase-Gate-Erasure.json": "Exact delayed phase gates after flagged losses",
+  "projects/Quantum-Phase-Programming-Cost.json": "Programming adaptive phase gates",
+  "projects/Quantum-Phase-Reference-Lifetime.json": "Charge span and tolerated errors in repeated phase readout",
   "projects/Quantum-Phase-Reference-Routing.json": "Routing without a shared node phase",
   "projects/Quantum-Polynomial-Dilation-Workspace.json": "Workspace for nonnormal polynomial transformations",
   "projects/Quantum-Postselection-Reflection.json": "Exact controlled reflection about the range of a postselected source",
@@ -26,9 +30,5 @@
   "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
   "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
   "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
-  "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
-  "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry",
-  "projects/Quantum-Tick-Window.json": "First-tick probability in a prescribed time window",
-  "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
-  "projects/Quantum-Trajectory-Reference-Threshold.json": "Unambiguous unknown-angle location sensing with paid bypass reference"
+  "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation"
 }

@@ -195,6 +195,10 @@
     "text": "What is the minimum one-layer two-qubit gate count for logical Y readout at terminal bit distance r when the decoder need not use disjoint logical parity reports?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/3d4bce789b6fd3399db7d05d3ddb7db6dcef2005/README.md#L12-L19"
   },
+  "projects/Quantum-Loss-Time-Flags.json": {
+    "text": "What fidelity is attainable in the intermediate non-dyadic range for a finite clock flag?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Loss-Time-Flags/blob/6deeac7481049ba15ddccb8e09d5810721f485e4/README.md#L21-L23"
+  },
   "projects/Quantum-Measurement-Lifting.json": {
     "text": "With d destructive calls in dimension d and known degenerate projector ranks, what is the optimal adaptive success probability for exact heralded Lüders recovery?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Measurement-Lifting/blob/c833b66019e530904a7e047c8e1dc32ebe2a32b4/README.md#L25-L27"

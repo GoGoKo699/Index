@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals",
+  "projects/Quantum-Clock-Calibration-Cost.json": "Finite-reference autonomous timing",
+  "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults",
   "projects/Quantum-Clock-Restart-Limits.json": "Precision and calibrated timing in autonomous clocks under hidden restart faults",
   "projects/Quantum-Clock-Thermal-Reset.json": "Does a finite-rate thermal reset preserve useful quantum clock accuracy under a whole-device activity budget?",
   "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process",
@@ -10,6 +13,7 @@
   "projects/Quantum-Erasure-Budget-Metrology.json": "Compatibility of local sensitivity and global phase estimation after erasure",
   "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget",
   "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness",
+  "projects/Quantum-Field-Extrapolation.json": "Harmonic field reconstruction from a distant scan",
   "projects/Quantum-First-Detection-Cadence.json": "Detector footprint and time-resolved first detection on an anisotropic torus",
   "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks",
   "projects/Quantum-Frame-Blind-Differential-Sensing.json": "Differential sensing under a shared unknown receiver rotation",
@@ -22,13 +26,9 @@
   "projects/Quantum-Imaging-Calibration.json": "Imaging with nuisance calibration",
   "projects/Quantum-Imaging-Timing.json": "Temporal scheduling for imaging resolution",
   "projects/Quantum-Learning-Readout.json": "Precision loss from measuring supplied unknown-unitary demonstrations within registers/pairs instead of retaining cross-example coherence.",
+  "projects/Quantum-Noise-Line-Search.json": "Feedback for identifying a fluctuating frequency",
   "projects/Quantum-Paired-Ramsey-Calibration.json": "Native rotation calibration from two shared-fringe Ramsey shots",
   "projects/Quantum-Passive-Field-Sensing.json": "Passive polynomial sensing with finite-aperture calibration uncertainty",
   "projects/Quantum-Phase-Drift-Capacity.json": "Capacity limits and weak-signal diagnostics for matched phase laws",
-  "projects/Quantum-Phase-Noise-Readout.json": "Distinguishing weak streams with matched phase noise",
-  "projects/Quantum-Pilot-Wigner-Readout.json": "Estimating optical parity through fluctuating loss",
-  "projects/Quantum-Precision-Limits.json": "Computable multiparameter precision certificates",
-  "projects/Quantum-Probe-Design.json": "Coherent specimen-to-probe conversion for one detector use",
-  "projects/Quantum-Readout-Rank-Threshold.json": "Positive-fraction retention in all eight local qutrit Fisher directions",
-  "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout"
+  "projects/Quantum-Phase-Noise-Readout.json": "Distinguishing weak streams with matched phase noise"
 }

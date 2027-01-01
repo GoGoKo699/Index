@@ -1,4 +1,6 @@
 {
+  "projects/GHZ-Readout-Resolution.json": "Reading a GHZ sign through Gaussian count noise",
+  "projects/GHZ-Reference-Loss.json": "Reading a GHZ sign with lossy local phase standards",
   "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations",
   "projects/Hidden-Phase-Flip-Metrology.json": "Global phase estimation with a bounded adversarial count of sign flips",
   "projects/Hidden-Vacancy-Spectroscopy.json": "Inference from hidden vacancies",
@@ -25,10 +27,8 @@
   "projects/Photon-Feedback-Focusing.json": "Photon cost of wavefront feedback",
   "projects/Photon-Loss-Certification.json": "Wigner-negativity certification with known or uncertain photon loss",
   "projects/Photon-Mismatch-Under-Loss.json": "Photon distinguishability",
+  "projects/Photon-Parity-Multiplexing.json": "Photon parity from one destructive count",
   "projects/Photonic-Cycle-Phase-Cost.json": "Cycle-phase Fisher information at optimal static threshold-detector density",
   "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
-  "projects/Quantum-Burst-Localization.json": "Error-free localization of a cyclic burst with unknown states",
-  "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals",
-  "projects/Quantum-Clock-Calibration-Cost.json": "Finite-reference autonomous timing",
-  "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults"
+  "projects/Quantum-Burst-Localization.json": "Error-free localization of a cyclic burst with unknown states"
 }

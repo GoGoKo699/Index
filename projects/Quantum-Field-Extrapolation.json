@@ -1,0 +1,43 @@
+{
+  "id": "Quantum-Field-Extrapolation",
+  "title": "How close can a distant quantum sensor see?",
+  "repository": "https://github.com/GoGoKo699/Quantum-Field-Extrapolation",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Harmonic field reconstruction from a distant scan",
+  "methods": [
+    "signed Ramsey scans"
+  ],
+  "platforms": [
+    "qubit sensors"
+  ],
+  "resources": [
+    "sensing time"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Field-Extrapolation/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Field-Extrapolation/blob/27b09313f08182fb0c37377fa02933df3609f1e7/README.md",
+  "aliases": [
+    "qubit sensors",
+    "sensing time",
+    "signed Ramsey scans"
+  ],
+  "scope": {
+    "text": "The field extends bounded real periodic boundary data harmonically. Heights are fixed and positive with a below b. Positions are chosen classically and switching and ideal controls use no sensing time.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Field-Extrapolation/blob/27b09313f08182fb0c37377fa02933df3609f1e7/README.md#L3-L31"
+  },
+  "result": {
+    "text": "Under a total exposure budget T and known Markov dephasing rate γ, optimal worst-case squared error has order max(T⁻²,γ/T) raised to a/b. A signed scan combines the spatial samples in one Ramsey phase.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Field-Extrapolation/blob/27b09313f08182fb0c37377fa02933df3609f1e7/README.md#L3-L31"
+  },
+  "summary": {
+    "question": "What accuracy can a qubit scanning at height b attain for the field at lower height a?",
+    "answer": "Under a total exposure budget T and known Markov dephasing rate γ, optimal worst-case squared error has order max(T⁻²,γ/T) raised to a/b. A signed scan combines the spatial samples in one Ramsey phase.",
+    "limits": "The field extends bounded real periodic boundary data harmonically. Heights are fixed and positive with a below b. Positions are chosen classically and switching and ideal controls use no sensing time.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Field-Extrapolation/blob/27b09313f08182fb0c37377fa02933df3609f1e7/README.md#L3-L31"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

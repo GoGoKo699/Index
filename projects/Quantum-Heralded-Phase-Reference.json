@@ -70,9 +70,6 @@
   "techniques": [
     "methods/conclusive-charge-allocation.json"
   ],
-  "map": [
-    "map/returned-resources.json"
-  ],
   "comparisons": [
     "comparisons/terminal-reference-return.json"
   ]

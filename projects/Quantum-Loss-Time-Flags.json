@@ -1,0 +1,47 @@
+{
+  "id": "Quantum-Loss-Time-Flags",
+  "title": "How much does an interrupted gate sequence cost?",
+  "repository": "https://github.com/GoGoKo699/Quantum-Loss-Time-Flags",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "Recovery after an interrupted sequence of phase flips",
+  "methods": [
+    "Fourier syndrome decoding"
+  ],
+  "platforms": [
+    "quantum clock"
+  ],
+  "resources": [
+    "redundancy qubits"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Loss-Time-Flags/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Loss-Time-Flags/blob/6deeac7481049ba15ddccb8e09d5810721f485e4/README.md",
+  "aliases": [
+    "Fourier syndrome decoding",
+    "quantum clock",
+    "redundancy qubits"
+  ],
+  "scope": {
+    "text": "N equally likely stop times with N a power of two and d consecutive Fourier modes in a pure timing flag. The intermediate non-dyadic fidelity range remains open.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Loss-Time-Flags/blob/6deeac7481049ba15ddccb8e09d5810721f485e4/README.md#L3-L23"
+  },
+  "result": {
+    "text": "Exact recovery needs log₂(N/gcd(N,d)) check qubits. With s checks in the regime 2ˢd ≤ N the optimal entanglement fidelity is 2ˢd/N.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Loss-Time-Flags/blob/6deeac7481049ba15ddccb8e09d5810721f485e4/README.md#L3-L23"
+  },
+  "open_question": {
+    "text": "What fidelity is attainable in the intermediate non-dyadic range for a finite clock flag?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Loss-Time-Flags/blob/6deeac7481049ba15ddccb8e09d5810721f485e4/README.md#L21-L23"
+  },
+  "summary": {
+    "question": "How much redundancy exactly corrects a random prefix of phase flips with a finite clock flag?",
+    "answer": "Exact recovery needs log₂(N/gcd(N,d)) check qubits. With s checks in the regime 2ˢd ≤ N the optimal entanglement fidelity is 2ˢd/N.",
+    "limits": "N equally likely stop times with N a power of two and d consecutive Fourier modes in a pure timing flag. The intermediate non-dyadic fidelity range remains open.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Loss-Time-Flags/blob/6deeac7481049ba15ddccb8e09d5810721f485e4/README.md#L3-L23"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "Battery-Degeneracy-Advantage",
+  "title": "Energy degeneracy doubles the battery restoration exponent",
+  "repository": "https://github.com/GoGoKo699/Battery-Degeneracy-Advantage",
+  "subjects": [
+    "thermodynamics",
+    "control"
+  ],
+  "focus": "Returning mixed batteries after a heralded flip",
+  "methods": [
+    "coherent packets"
+  ],
+  "platforms": [
+    "quantum batteries"
+  ],
+  "resources": [
+    "energy span"
+  ],
+  "release": "https://github.com/GoGoKo699/Battery-Degeneracy-Advantage/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Battery-Degeneracy-Advantage/blob/78ebd89bdd6cbd5747a7f218f5d047c53de44f81/README.md",
+  "aliases": [
+    "coherent packets",
+    "energy span",
+    "quantum batteries"
+  ],
+  "scope": {
+    "text": "The battery may be mixed and failure may consume it. Success implements the exact gate also on entangled inputs. The return test uses only the battery marginal.",
+    "evidence": "https://github.com/GoGoKo699/Battery-Degeneracy-Advantage/blob/78ebd89bdd6cbd5747a7f218f5d047c53de44f81/README.md#L3-L9"
+  },
+  "result": {
+    "text": "At fixed success p, adding degeneracy doubles the optimal exponential rate of conditional trace-distance restoration per unit energy span from −log(p)/4 to −log(p)/2.",
+    "evidence": "https://github.com/GoGoKo699/Battery-Degeneracy-Advantage/blob/78ebd89bdd6cbd5747a7f218f5d047c53de44f81/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "Can energy degeneracy improve the return of a battery after an exact qubit flip?",
+    "answer": "At fixed success p, adding degeneracy doubles the optimal exponential rate of conditional trace-distance restoration per unit energy span from −log(p)/4 to −log(p)/2.",
+    "limits": "The battery may be mixed and failure may consume it. Success implements the exact gate also on entangled inputs. The return test uses only the battery marginal.",
+    "evidence": "https://github.com/GoGoKo699/Battery-Degeneracy-Advantage/blob/78ebd89bdd6cbd5747a7f218f5d047c53de44f81/README.md#L3-L9"
+  },
+  "map": [
+    "map/returned-resources.json"
+  ]
+}
