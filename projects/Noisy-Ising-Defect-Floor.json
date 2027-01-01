@@ -16,8 +16,7 @@
   "resources": [
     "nearest-neighbor depth"
   ],
-  "release": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/tree/d4db755b0e6c121a56c905b60fc7b5f213321f51",
+  "release": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Noisy-Ising-Defect-Floor/blob/facb9e0e85ed23d05488350b66da1f53ff13a946/README.md",
   "aliases": [
     "depolarizing noise",

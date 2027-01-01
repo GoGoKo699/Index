@@ -22,8 +22,7 @@
     "readout gains",
     "two forward settings"
   ],
-  "release": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/releases/tag/v1.2.0",
-  "release_source": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/tree/d16016d581e9db99d817d7c4d0da4ba7170538d3",
+  "release": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/2c81673df1bde3dbb2f4e75c7ffff351e2ecc21a/README.md",
   "aliases": [
     "Hamiltonian learning",

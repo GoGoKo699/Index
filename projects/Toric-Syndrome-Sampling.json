@@ -18,8 +18,7 @@
     "noisy stabilizer readings",
     "trusted final syndrome"
   ],
-  "release": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/tree/4c587be7056495995d2a4108f1c26efb62aafee7",
+  "release": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/2afd723103a2b63329a9086d45b3d31da2d52e9e/README.md",
   "aliases": [
     "noisy terminal syndrome",
