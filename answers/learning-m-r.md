@@ -14,9 +14,9 @@ A local procedure matches the worst-case limit near a dissipative boundary, wher
 
 **Terminology** · state preparation and measurement errors
 
-**References and methods used** · [Can two fixed forward evolutions identify all local Hamiltonian couplings?](../answers/learning-s-z.md#two-snapshot-hamiltonian-learning)
+**References and methods used** · [Can two clocks with different unknown timing laws still identify all local couplings?](../answers/learning-s-z.md#two-snapshot-hamiltonian-learning)
 
-**Referenced by** · [Can two fixed forward evolutions identify all local Hamiltonian couplings?](../answers/learning-s-z.md#two-snapshot-hamiltonian-learning)
+**Referenced by** · [Can two clocks with different unknown timing laws still identify all local couplings?](../answers/learning-s-z.md#two-snapshot-hamiltonian-learning)
 
 ## Noisy-Local-Certification
 
@@ -244,15 +244,15 @@ Separate spectral measurements and a classical bandit policy attain optimal lead
 
 ## Quantum-Burst-Localization
 
-**How does burst width affect error-free localization of an unknown interval on a qubit ring?**
+**When does the width of a burst help a receiver locate it without errors?**
 
-At squared overlap 1−1/w the limiting success probability times width w is about 0.1853 for w=n/3 and 0.1417 for a diverging sublinear offset. Supplying both state directions gives about 0.3161 in either case.
+Below half filling an exact rational fraction gives a gain over a diverging sublinear offset precisely for odd reduced denominators. For a third of the ring at μ equal to one, the limiting scaled success rises from about 0.1417 to 0.1853.
 
-**Conditions and limits.** The ring size n is a multiple of six. The states are pure and the width is known. The receiver may abstain but must never report a wrong start.
+**Conditions and limits.** Two unknown pure states have squared overlap 1−μ/w for known width w. Abstention is allowed. The comparison uses ring sizes compatible with the rational fraction.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Burst-Localization/blob/f59e151714c188ec4712d0ab915912aec7b8f107/README.md#L3-L28) · [Project record](../projects/Quantum-Burst-Localization.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Burst-Localization/blob/a8e5749582d1fe66c23e75226a7c6ed6f27fcdaa/README.md#L3-L32) · [Project record](../projects/Quantum-Burst-Localization.json)
 
-**Terminology** · cyclic interval · quantum change point · unambiguous localization
+**Terminology** · cyclic interval · odd denominator · quantum change point · rational filling · unambiguous localization
 
 ## Quantum-Channel-Moment-Cost
 
@@ -340,9 +340,9 @@ Joint readout needs order 1/μ slots. Immediate adaptive readout with arbitrary 
 
 - [Does matching the first phase harmonic fix the advantage of joint measurements?](../comparisons/weak-qubit-limit.md)
 
-**References and methods used** · [Does joint measurement help distinguish slow phase diffusion from rare resets in weak qubit streams?](../answers/learning-m-r.md#quantum-phase-noise-readout)
+**References and methods used** · [How expensive is it to distinguish weak phase streams when some qubits are lost?](../answers/learning-m-r.md#quantum-phase-noise-readout)
 
-**Referenced by** · [Does joint measurement help distinguish slow phase diffusion from rare resets in weak qubit streams?](../answers/learning-m-r.md#quantum-phase-noise-readout)
+**Referenced by** · [How expensive is it to distinguish weak phase streams when some qubits are lost?](../answers/learning-m-r.md#quantum-phase-noise-readout)
 
 ## Quantum-Echo-Memory-Cost
 
@@ -454,17 +454,17 @@ Single-qubit Pauli measurements require order square root of interaction count d
 
 ## Quantum-Hidden-Source-Pairing
 
-**How many shots recover a hidden pairing when one side must reset and both sides can exchange classical messages?**
+**How many shots identify the matching if local port frames change every b shots?**
 
-For fixed reset interval b the optimal shot count is Θ\_b(d θ⁻² log(m/δ)), versus Θ(θ⁻² log(m/δ)) for joint readout. Here d is port dimension, θ is visibility, m counts ports and δ is target failure probability.
+For b at least two the cost has order max(d²/θ², d⁴/((b−1)θ⁴)). A new unknown frame on every shot makes recovery impossible.
 
-**Conditions and limits.** Port bases are aligned. Across a balanced split, each restricted port resets within b shots. The weak-visibility law with unrestricted memory on both sides and feedback remains open.
+**Conditions and limits.** Four ports of dimension d have known visibility θ. A joint receiver seeks at least 3/4 success. Unknown rotations stay fixed inside each block.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/2c44b3f2c8d22ce1a03f97dea40cdb7a867395b1/README.md#L3-L15) · [Project record](../projects/Quantum-Hidden-Source-Pairing.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/94e1851289e21e2eb2fd2427e5a90f3e3a8f7db9/README.md#L3-L55) · [Project record](../projects/Quantum-Hidden-Source-Pairing.json)
 
-**Terminology** · shared preparation · wire identification
+**Terminology** · changing local bases · port rotation · shared preparation · wire identification
 
-**Open at this revision.** [How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?](https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/2c44b3f2c8d22ce1a03f97dea40cdb7a867395b1/README.md#L12-L15)
+**Open at this revision.** [How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?](https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/94e1851289e21e2eb2fd2427e5a90f3e3a8f7db9/README.md#L12-L15)
 
 **References and methods used** · [How large must each Bell pair be for reliable full wiring recovery at fixed acceptance a?](../answers/learning-a-f.md#bell-wiring-reliability)
 
@@ -731,17 +731,17 @@ For orthogonal emissions from n sources in k shots with m memory levels, set M =
 
 ## Quantum-Phase-Noise-Readout
 
-**Does joint measurement help distinguish slow phase diffusion from rare resets in weak qubit streams?**
+**How expensive is it to distinguish weak phase streams when some qubits are lost?**
 
-Yes. For visibility √κ and a train of length ⌊T/κ⌋, the gain over guessing is cubic in T. The joint coefficient is at least 1/(112π). Every immediate adaptive receiver has coefficient at most 1/(128√10).
+For independent retention p and weak polarization r, distinguishing step laws first differing at harmonic k requires order (p r²)^(−2k) emitted slots. At fixed laws without loss, the second-harmonic case gives an eightfold sample advantage for joint over immediate readout.
 
-**Conditions and limits.** The Brownian step variance is κ and each step resets with probability 1−exp(−κ/2) under the alternative. Take κ to zero at fixed T before reducing T.
+**Conditions and limits.** The symmetric laws have a positive uniform component and nonzero earlier harmonics. The receiver knows which slots survive. The target success stays fixed.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md#L3-L16) · [Project record](../projects/Quantum-Phase-Noise-Readout.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/f0ab046371be3bfd9b63d0b2368951a7a330fbf9/README.md#L3-L58) · [Project record](../projects/Quantum-Phase-Noise-Readout.json)
 
-**Terminology** · adaptive individual measurements · phase diffusion versus resets · quartet coherence · rare quartet outcomes · weak qubit readout
+**Terminology** · adaptive individual measurements · erased arrivals · phase diffusion versus resets · quartet coherence · rare quartet outcomes · weak qubit readout · weak streams
 
-**Open at this revision.** [What success probability can a receiver achieve by buffering qubits and measuring them individually after later arrivals?](https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md#L13-L17)
+**Open at this revision.** [What success probability can a receiver achieve by buffering qubits and measuring them individually after later arrivals?](https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/f0ab046371be3bfd9b63d0b2368951a7a330fbf9/README.md#L13-L17)
 
 **Related questions**
 
@@ -908,17 +908,17 @@ For a pure source, minimum expected cumulative fidelity disturbance grows logari
 
 ## Quantum-Tracking-Latency
 
-**How long must a receiver wait for quantum memory to help track a switching sign?**
+**Can a dephasing qubit help track a slowly switching sign?**
 
-One tick of delay lets a qubit and sign bit attain about 0.718438 errors per flip. The optimal classical coefficient lies between 0.94246 and 0.946708. Two bits suffice to improve on immediate reporting.
+With a one-tick delay, a retained qubit preserving half its off-diagonal amplitude beats every classical-record receiver. In the noiseless case a qubit and a sign bit attain about 0.718438 errors per rare flip.
 
-**Conditions and limits.** Each sign emits one of two known pure states with squared overlap one half. Reports are final. Average over time before taking the rare-switch limit.
+**Conditions and limits.** Each tick supplies one of two pure states with squared overlap one half. Reports are final. Take the long-run average before the rare-switch limit.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L3-L15) · [Project record](../projects/Quantum-Tracking-Latency.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/81ddcb6a4d766cd17ce51008eb04cd2140e8aa9c/README.md#L3-L27) · [Project record](../projects/Quantum-Tracking-Latency.json)
 
-**Terminology** · delayed quantum decisions · hidden Markov sign · one-tick tracking · rare switches
+**Terminology** · delayed quantum decisions · dephased memory · hidden Markov sign · one-tick tracking · rare switches
 
-**Open at this revision.** [What is the exact optimal error per rare flip when a one-tick delay is allowed but only classical memory survives?](https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L7-L13)
+**Open at this revision.** [What is the exact optimal error per rare flip when a one-tick delay is allowed but only classical memory survives?](https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/81ddcb6a4d766cd17ce51008eb04cd2140e8aa9c/README.md#L7-L13)
 
 **References and methods used** · [How much memory extracts all the work available from a correlated qubit stream?](../answers/thermodynamics-m-r.md#quantum-predictive-work-hierarchy)
 

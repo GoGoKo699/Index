@@ -40,15 +40,15 @@ The minimum density has order √p at independent depolarization probability p a
 
 ## Noisy-Measurement-Recovery
 
-**When can a noisy destructive detector teach a perfect measurement before the data arrive?**
+**Which rank-one measurements can be recovered from noisy detector reports?**
 
-Connect coordinates coupled by a support projector of any calibration effect. Connectivity allows parallel training with success approaching one. Disconnection rules out positive worst-case success after any finite adaptive training.
+Join input coordinates coupled by a support projector of a calibration effect. Exact heralded recovery is possible precisely when each target outcome lies within a single connected component. Success can then approach one.
 
-**Conditions and limits.** Unknown input phases are stable, the target basis has no zero entries, and the measurement must be exact on heralded success.
+**Conditions and limits.** The target has finitely many rank-one effects. Unknown phases stay fixed from training to application. The calibration detector is removed before the data arrive.
 
-[Original source](https://github.com/GoGoKo699/Noisy-Measurement-Recovery/blob/4ed620bb2a8178a1e8c366f2ba65314d9c821526/README.md#L3-L12) · [Project record](../projects/Noisy-Measurement-Recovery.json)
+[Original source](https://github.com/GoGoKo699/Noisy-Measurement-Recovery/blob/be32c5a10335a609aba0e2e817a32236cb19e270/README.md#L3-L20) · [Project record](../projects/Noisy-Measurement-Recovery.json)
 
-**Terminology** · detector calibration · heralded measurement · support graph
+**Terminology** · detector calibration · heralded measurement · rank-one measurement · sparse target · support graph
 
 ## Oscillator-Gate-Robustness-Cost
 
@@ -383,9 +383,9 @@ A register of output dimension achieves the optimal leading error. Losing one le
 - [How can I lower-bound the quantum memory needed to process a stream?](../routes/quantum-memory-lower-bounds.md)
 - [How does one retained qubit help with purification and binary readout?](../comparisons/one-qubit-purification-noise.md)
 
-**References and methods used** · [Can a detector retaining only one qubit reveal a reversal in thermalization order?](../answers/dynamics-m-r.md#quantum-mpemba-readout) · [Can a receiver purify a noisy stream while retaining just one quantum register?](../answers/control-m-r.md#quantum-weak-swap-purification)
+**References and methods used** · [Can one noisy memory qubit still reveal a reversal in thermalization order?](../answers/dynamics-m-r.md#quantum-mpemba-readout) · [Can a receiver purify a noisy stream while retaining just one quantum register?](../answers/control-m-r.md#quantum-weak-swap-purification)
 
-**Referenced by** · [Can a detector retaining only one qubit reveal a reversal in thermalization order?](../answers/dynamics-m-r.md#quantum-mpemba-readout) · [Can a receiver purify a noisy stream while retaining just one quantum register?](../answers/control-m-r.md#quantum-weak-swap-purification)
+**Referenced by** · [Can one noisy memory qubit still reveal a reversal in thermalization order?](../answers/dynamics-m-r.md#quantum-mpemba-readout) · [Can a receiver purify a noisy stream while retaining just one quantum register?](../answers/control-m-r.md#quantum-weak-swap-purification)
 
 ## Quantum-Refocusing-Action
 

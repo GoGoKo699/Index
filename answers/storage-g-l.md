@@ -76,9 +76,9 @@ With four modes and one retained qubit, repeating an orthonormal basis gives opt
 
 - [When can one compression instrument optimize two different recovery promises?](../comparisons/arbitrary-plane-recovery.md)
 
-**References and methods used** · [How much quantum memory permits an error-free answer after a subspace orientation is revealed?](../answers/learning-a-f.md#delayed-subspace-readout)
+**References and methods used** · [How does removing the classical record affect error-free subspace readout?](../answers/learning-a-f.md#delayed-subspace-readout)
 
-**Referenced by** · [How much quantum memory permits an error-free answer after a subspace orientation is revealed?](../answers/learning-a-f.md#delayed-subspace-readout)
+**Referenced by** · [How does removing the classical record affect error-free subspace readout?](../answers/learning-a-f.md#delayed-subspace-readout)
 
 ## Lattice-Logical-Decoding
 

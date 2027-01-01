@@ -160,21 +160,21 @@ With full channel error ε in diamond norm and generator norm at most B, worst-c
 
 **Terminology** · balanced Fibonacci interpolation · golden ratio · Hamiltonian learning · Lindblad generator recovery · local coefficient recovery
 
-**References and methods used** · [Can two fixed forward evolutions identify all local Hamiltonian couplings?](../answers/learning-s-z.md#two-snapshot-hamiltonian-learning)
+**References and methods used** · [Can two clocks with different unknown timing laws still identify all local couplings?](../answers/learning-s-z.md#two-snapshot-hamiltonian-learning)
 
-**Referenced by** · [Can two fixed forward evolutions identify all local Hamiltonian couplings?](../answers/learning-s-z.md#two-snapshot-hamiltonian-learning)
+**Referenced by** · [Can two clocks with different unknown timing laws still identify all local couplings?](../answers/learning-s-z.md#two-snapshot-hamiltonian-learning)
 
 ## Two-Snapshot-Hamiltonian-Learning
 
-**Can two fixed forward evolutions identify all local Hamiltonian couplings?**
+**Can two clocks with different unknown timing laws still identify all local couplings?**
 
-Two settings recover the local short-time response despite a common unknown unitary prefix. With different timing laws, equal means and variances can leave distinct fields indistinguishable even on one site.
+Yes for sufficiently small symmetric jitter. Two nearby forward settings on a bounded chain retain inverse-square shot scaling in the target accuracy. Equal means and variances alone can hide distinct single-site fields.
 
-**Conditions and limits.** The interaction pattern has known bounded degree. Product preparations and single-qubit readout are used with a calibrated time gap.
+**Conditions and limits.** The static chain has bounded local terms. Errors are independent between calls, the nominal gap is calibrated and product preparations and single-qubit measurements are trusted.
 
-[Original source](https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/e885f69f6c6d626f56b795a88083469d97c430be/README.md#L3-L24) · [Project record](../projects/Two-Snapshot-Hamiltonian-Learning.json)
+[Original source](https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/cd9b3c753d1932ab69c44f82041d3f113a2b0115/README.md#L3-L90) · [Project record](../projects/Two-Snapshot-Hamiltonian-Learning.json)
 
-**Terminology** · centered jitter · Hamiltonian learning · local coefficient recovery · state preparation and measurement errors · timing jitter · unmatched clocks
+**Terminology** · centered jitter · Hamiltonian learning · local coefficient recovery · state preparation and measurement errors · symmetric timing errors · timing jitter · uncalibrated clocks · unmatched clocks
 
 **Related questions**
 

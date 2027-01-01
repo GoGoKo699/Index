@@ -95,9 +95,9 @@ Pair measurements attain the best resolution scaling. Every fixed group size sti
 - [How many photons must interfere to resolve two moving light sources?](../routes/moving-source-resolution.md)
 - [When does a limit on group size leave a gap in optical discrimination?](../comparisons/common-path-pair-budget.md)
 
-**References and methods used** · [Do photon pairs improve resolution when a source moves along an unknown path?](../answers/sensing-m-r.md#moving-source-superresolution) · [Do individual photon arrival gaps matter when imaging a moving pair?](../answers/sensing-m-r.md#quantum-imaging-timing)
+**References and methods used** · [How many precise photon timestamps offset a coarse clock for a moving source?](../answers/sensing-m-r.md#moving-source-superresolution) · [Do individual photon arrival gaps matter when imaging a moving pair?](../answers/sensing-m-r.md#quantum-imaging-timing)
 
-**Referenced by** · [Do photon pairs improve resolution when a source moves along an unknown path?](../answers/sensing-m-r.md#moving-source-superresolution)
+**Referenced by** · [How many precise photon timestamps offset a coarse clock for a moving source?](../answers/sensing-m-r.md#moving-source-superresolution)
 
 ## Synchronized-Emission-Spectroscopy
 

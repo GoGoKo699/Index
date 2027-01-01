@@ -46,15 +46,15 @@ One central observer can send a single bit. Separate classical detectors need or
 
 ## Moving-Source-Superresolution
 
-**Do photon pairs improve resolution when a source moves along an unknown path?**
+**How many precise photon timestamps offset a coarse clock for a moving source?**
 
-With precise timestamps and bounded speed, disjoint pairs reach resolution of order N^(−1/2). Adaptive individual measurements reach N^(−2/5). Rounding arrival times to bins of width h changes the optimal scale to max(σ/√N, Lh) at speed bound L.
+With M exact times among N arrivals, the optimal separation scale is max(σ/√N, min(Lh, σ/√M)). With exact timing disjoint pairs reach order N^(−1/2) and adaptive individual measurements reach order N^(−2/5).
 
-**Conditions and limits.** Arrival times are independent and uniform, the Gaussian width is known and the motion path is fixed before the arrivals. Binning discards the order within each bin.
+**Conditions and limits.** A Gaussian source of width σ moves on a fixed path at speed bounded by L. Arrival times are independent and uniform. Coarse bins have width h.
 
-[Original source](https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md#L3-L32) · [Project record](../projects/Moving-Source-Superresolution.json)
+[Original source](https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/f08f54be69b2e9f3bb76efb3da917085c7e953c5/README.md#L3-L57) · [Project record](../projects/Moving-Source-Superresolution.json)
 
-**Terminology** · centroid drift · random arrival times · two source resolution
+**Terminology** · centroid drift · coarse camera clock · partial timestamps · random arrival times · two source resolution
 
 **Related questions**
 
@@ -177,9 +177,9 @@ Calibrated unital memory helps exactly when the Bloch matrix has Frobenius norm 
 
 - [Does the same amplitude-damped qubit help a late classical question and two late quantum inputs?](../comparisons/damping-and-late-information.md)
 
-**References and methods used** · [When does one noisy qubit improve readout of a spin axis disclosed after storage?](../answers/learning-a-f.md#delayed-spin-memory) · [Can a polarization link carry quantum information when its loss axes change?](../answers/communication-m-r.md#quantum-polarization-loss-coding) · [How many uses of a qubit channel in one hidden frame can reveal its handedness?](../answers/learning-m-r.md#qubit-channel-handedness)
+**References and methods used** · [When does a noisy qubit improve delayed spin readout?](../answers/learning-a-f.md#delayed-spin-memory) · [Can a polarization link carry quantum information when its loss axes change?](../answers/communication-m-r.md#quantum-polarization-loss-coding) · [How many uses of a qubit channel in one hidden frame can reveal its handedness?](../answers/learning-m-r.md#qubit-channel-handedness)
 
-**Referenced by** · [When does one noisy qubit improve readout of a spin axis disclosed after storage?](../answers/learning-a-f.md#delayed-spin-memory) · [Can a polarization link carry quantum information when its loss axes change?](../answers/communication-m-r.md#quantum-polarization-loss-coding) · [How many uses of a qubit channel in one hidden frame can reveal its handedness?](../answers/learning-m-r.md#qubit-channel-handedness)
+**Referenced by** · [When does a noisy qubit improve delayed spin readout?](../answers/learning-a-f.md#delayed-spin-memory) · [Can a polarization link carry quantum information when its loss axes change?](../answers/communication-m-r.md#quantum-polarization-loss-coding) · [How many uses of a qubit channel in one hidden frame can reveal its handedness?](../answers/learning-m-r.md#qubit-channel-handedness)
 
 ## Quantum-Clock-Calibration-Cost
 
@@ -195,15 +195,15 @@ Even a noiseless operational-time readout faces a risk floor proportional to squ
 
 ## Quantum-Clock-Restart-Limits
 
-**How do internal dimension and hidden restarts limit an autonomous quantum clock?**
+**What happens to clock precision if very early hidden restarts are strongly suppressed?**
 
-With Poisson faults the quantum tick precision is of order min(d², R^(2/3)) at dimension d and strength-to-fault ratio R ≥ 1. For independent Weibull restarts of shape s and growing dimension, optimal quantum precision scales as R^(2s/(s+2)) and classical precision as R^(s/(s+1)).
+When the chance of a fault by time t is exp(−(γt)^(−s)), quantum precision scales as R²/(ln R)^(2/s) and classical precision as R/(ln R)^(1/s).
 
-**Conditions and limits.** Each unobserved fault and each normal tick resets the entire clockwork. Every interrupted attempt counts. The diffusion law takes long observation time first. Quantum prefactors remain open.
+**Conditions and limits.** R compares the allowed strength with the fault scale. The clock resets completely on a fault or tick, and time spent in every interrupted attempt counts. The large-R law allows growing dimension.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/081ed0b2ae0490ebe102fe2aa646ee71d499828c/README.md#L3-L46) · [Project record](../projects/Quantum-Clock-Restart-Limits.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Clock-Restart-Limits/blob/3b48e66643da9334c6b744e3850c56448b9d6f09/README.md#L3-L78) · [Project record](../projects/Quantum-Clock-Restart-Limits.json)
 
-**Terminology** · clock resets
+**Terminology** · clock resets · inverse Weibull restarts · protected start
 
 **References and methods used** · [What reset bias is needed for a precise quantum clock?](../answers/thermodynamics-m-r.md#quantum-clock-entropy-limits)
 

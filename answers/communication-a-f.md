@@ -125,9 +125,9 @@ Unassisted capacity equals the base-two logarithm of the mean photon budget minu
 
 - [How does a two-use quantum memory compare with the communication capacity of the same dephasing channel?](../comparisons/two-oscillator-dephasing-models.md)
 
-**References and methods used** · [How accurately can one oscillator preserve a quantum register under phase noise?](../answers/storage-a-f.md#bosonic-phase-memory) · [Does low fidelity to the ideal state rule out entanglement at a fractional Kerr revival?](../answers/communication-g-l.md#kerr-revival-entanglement)
+**References and methods used** · [How does an unobserved phase rotation limit storage in a single oscillator?](../answers/storage-a-f.md#bosonic-phase-memory) · [Does low fidelity to the ideal state rule out entanglement at a fractional Kerr revival?](../answers/communication-g-l.md#kerr-revival-entanglement)
 
-**Referenced by** · [How accurately can one oscillator preserve a quantum register under phase noise?](../answers/storage-a-f.md#bosonic-phase-memory) · [Does low fidelity to the ideal state rule out entanglement at a fractional Kerr revival?](../answers/communication-g-l.md#kerr-revival-entanglement)
+**Referenced by** · [How does an unobserved phase rotation limit storage in a single oscillator?](../answers/storage-a-f.md#bosonic-phase-memory) · [Does low fidelity to the ideal state rule out entanglement at a fractional Kerr revival?](../answers/communication-g-l.md#kerr-revival-entanglement)
 
 ## Bosonic-Squeezing-Capacity
 
@@ -287,17 +287,17 @@ Accepted outputs can approach perfect transmission even when the complete device
 
 ## Delayed-Entanglement-Routing
 
-**How much advance information can replace quantum memory in a switch routing Bell pairs?**
+**How much can an early hint help a hub facing two equally likely future matchings?**
 
-For 2t users and a stored fraction ρ below one, the leading fixed-length cost is (1−ρ)t log₂ t bits. Charging mutual information multiplies the leading cost by the required mean fidelity.
+At any fixed qubit allowance and mutual information budget, a symmetric binary hint and a biased early measurement attain optimal fidelity.
 
-**Conditions and limits.** The ideal star supplies one Bell link per user. Requests are uniform bipartite permutations or uniform perfect matchings. The required fidelity to the whole Bell product is fixed and positive.
+**Conditions and limits.** The ideal star supplies Bell links before the full request arrives. Fidelity scores the entire requested Bell product. This two-request optimum does not determine the six-request case.
 
-[Original source](https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L3-L18) · [Project record](../projects/Delayed-Entanglement-Routing.json)
+[Original source](https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/ebf5491cfb9feac60b78c5d0f126ab23164dd884/README.md#L3-L111) · [Project record](../projects/Delayed-Entanglement-Routing.json)
 
-**Terminology** · late matching information
+**Terminology** · binary advice · late matching information · mutual information budget
 
-**Open at this revision.** [For six equally likely matching requests, one early bit and one retained qubit, what is the maximum mean whole-product squared fidelity with arbitrary late measurements and individual local unitary corrections?](https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L59-L71)
+**Open at this revision.** [For six equally likely matching requests, one early bit and one retained qubit, what is the maximum mean whole-product squared fidelity with arbitrary late measurements and individual local unitary corrections?](https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/ebf5491cfb9feac60b78c5d0f126ab23164dd884/README.md#L59-L71)
 
 **References and methods used** · [How much entanglement can be recovered when Bell-pair matching records are compressed?](../answers/communication-a-f.md#entanglement-matching-metadata)
 
@@ -451,9 +451,9 @@ The asymptotic fraction of available ebits recovered equals the helper budget as
 - [Can a noisy hint about every batch outperform occasional exact Bell-pair addresses?](../methods/anonymous-entanglement-bound.md)
 - [Can a hint in every batch outperform an occasional exact Bell-pair address?](../comparisons/noisy-bell-addresses.md)
 
-**References and methods used** · [Can two laboratories distill entanglement after losing the pairing labels?](../answers/communication-a-f.md#anonymous-bell-distillation) · [How much advance information can replace quantum memory in a switch routing Bell pairs?](../answers/communication-a-f.md#delayed-entanglement-routing)
+**References and methods used** · [Can two laboratories distill entanglement after losing the pairing labels?](../answers/communication-a-f.md#anonymous-bell-distillation) · [How much can an early hint help a hub facing two equally likely future matchings?](../answers/communication-a-f.md#delayed-entanglement-routing)
 
-**Referenced by** · [Can two laboratories distill entanglement after losing the pairing labels?](../answers/communication-a-f.md#anonymous-bell-distillation) · [How much advance information can replace quantum memory in a switch routing Bell pairs?](../answers/communication-a-f.md#delayed-entanglement-routing)
+**Referenced by** · [Can two laboratories distill entanglement after losing the pairing labels?](../answers/communication-a-f.md#anonymous-bell-distillation) · [How much can an early hint help a hub facing two equally likely future matchings?](../answers/communication-a-f.md#delayed-entanglement-routing)
 
 ## Entanglement-Purification-Rigidity
 

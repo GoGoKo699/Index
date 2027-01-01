@@ -8,13 +8,13 @@
   },
   "evidence": {
     "projects/GHZ-Readout-Resolution.json": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/blob/0df91ece2d510c9c47f0fd195ce419218b2cf3e1/science/distributed.md#L5-L17",
-    "projects/GHZ-Reference-Loss.json": "https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/cf481415506554f16a34c90dd815d422f8457de6/science/coarse-count.md#L9-L26"
+    "projects/GHZ-Reference-Loss.json": "https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/649fd24ec8470ce469092ed6a129e98bcf62852c/science/coarse-count.md#L9-L26"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/GHZ-Readout-Resolution/blob/0df91ece2d510c9c47f0fd195ce419218b2cf3e1/README.md": [
       "projects/GHZ-Reference-Loss.json"
     ],
-    "https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/cf481415506554f16a34c90dd815d422f8457de6/README.md": [
+    "https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/649fd24ec8470ce469092ed6a129e98bcf62852c/README.md": [
       "projects/GHZ-Readout-Resolution.json"
     ]
   },

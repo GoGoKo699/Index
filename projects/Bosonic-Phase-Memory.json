@@ -18,26 +18,32 @@
   ],
   "release": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/releases/tag/v1.4.0",
   "release_source": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/tree/b64226940050fef6d6605de8e2e424298ffd3ee9",
-  "readme": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md",
+  "readme": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/dfe7948871975627117ea64e228d1c18c88f1f98/README.md",
   "aliases": [
+    "angular cell",
+    "biased Cantor digits",
     "hard cutoff",
     "number dephasing",
     "phase noise",
     "two oscillators"
   ],
+  "scope": {
+    "text": "The centered-cell formula concerns symmetric unimodal densities. The cutoff correction concerns independent biased ternary digits and fixed error.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/dfe7948871975627117ea64e228d1c18c88f1f98/README.md#L3-L127"
+  },
   "result": {
-    "text": "For fixed logical dimension and a smooth phase density with several peaks, restricting the oscillator to N levels costs at most order 1/N² in entanglement fidelity.",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L3-L28"
+    "text": "For symmetric densities decreasing away from a known center, optimal entanglement fidelity is the probability in one centered cell of width 2π divided by the logical dimension. A separate law for biased Cantor phases gives a Gaussian second-order correction in log energy.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/dfe7948871975627117ea64e228d1c18c88f1f98/README.md#L3-L127"
   },
   "open_question": {
     "text": "What is the exact optimum for an arbitrary multimodal phase density beyond a certified finite-cutoff approximation?",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L119-L123"
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/dfe7948871975627117ea64e228d1c18c88f1f98/README.md#L119-L123"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Bosonic-Phase-Noise-Capacity.json",
-      "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L52-L52"
+      "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/dfe7948871975627117ea64e228d1c18c88f1f98/README.md#L52-L52"
     }
   ],
   "referenced_by": [
@@ -46,13 +52,13 @@
   "sisters": "sisters/two-oscillator-dephasing.json",
   "joint_result": {
     "text": "A balanced encoding and a converse for deterministic joint codes give optimal two-oscillator dimension √(2N) + O(1).",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L30-L38"
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/dfe7948871975627117ea64e228d1c18c88f1f98/README.md#L30-L38"
   },
   "summary": {
-    "question": "How accurately can one oscillator preserve a quantum register under phase noise?",
-    "answer": "Optimal entanglement fidelity equals the phase probability in one centered angular cell. Minimum half-diamond error is its complement.",
-    "limits": "The phase density is symmetric and nonincreasing away from its known center. Divide the circle into as many equal cells as the logical dimension.",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L3-L16"
+    "question": "How does an unobserved phase rotation limit storage in a single oscillator?",
+    "answer": "For symmetric densities decreasing away from a known center, optimal entanglement fidelity is the probability in one centered cell of width 2π divided by the logical dimension. A separate law for biased Cantor phases gives a Gaussian second-order correction in log energy.",
+    "limits": "The centered-cell formula concerns symmetric unimodal densities. The cutoff correction concerns independent biased ternary digits and fixed error.",
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/dfe7948871975627117ea64e228d1c18c88f1f98/README.md#L3-L127"
   },
   "comparisons": [
     "comparisons/two-oscillator-dephasing-models.json"

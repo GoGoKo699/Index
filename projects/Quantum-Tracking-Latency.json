@@ -19,31 +19,33 @@
     "report deadline"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/tree/c9e340270a287d229a1466679c0080e73e1df07d",
+  "readme": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/81ddcb6a4d766cd17ce51008eb04cd2140e8aa9c/README.md",
   "aliases": [
     "delayed quantum decisions",
+    "dephased memory",
     "hidden Markov sign",
     "one-tick tracking",
     "rare switches"
   ],
   "scope": {
-    "text": "A fair hidden sign switches independently with probability p at each tick. A receiver sees one of two nonorthogonal qubits and must report each sign by a fixed deadline.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L3-L13"
+    "text": "Each tick supplies one of two pure states with squared overlap one half. Reports are final. Take the long-run average before the rare-switch limit.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/81ddcb6a4d766cd17ce51008eb04cd2140e8aa9c/README.md#L3-L27"
   },
   "result": {
-    "text": "For one tick of delay, the optimal error is about 0.718438 per rare flip. Achieving this costs about 0.195865 nats of predictive work per flip against the delayed benchmark.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L9-L23"
+    "text": "With a one-tick delay, a retained qubit preserving half its off-diagonal amplitude beats every classical-record receiver. In the noiseless case a qubit and a sign bit attain about 0.718438 errors per rare flip.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/81ddcb6a4d766cd17ce51008eb04cd2140e8aa9c/README.md#L3-L27"
   },
   "open_question": {
     "text": "What is the exact optimal error per rare flip when a one-tick delay is allowed but only classical memory survives?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L7-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/81ddcb6a4d766cd17ce51008eb04cd2140e8aa9c/README.md#L7-L13"
   },
   "references": [
     {
       "kind": "uses_method",
       "project": "projects/Quantum-Predictive-Work-Hierarchy.json",
       "text": "Scores the retained memory before each arrival to quantify the predictive cost of the sharp tracking error.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L21-L23"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/81ddcb6a4d766cd17ce51008eb04cd2140e8aa9c/README.md#L21-L23"
     }
   ],
   "referenced_by": [
@@ -52,13 +54,13 @@
   "sisters": "sisters/tracking-predictive-work.json",
   "joint_result": {
     "text": "Bounds the predictive cost for every causal instrument that attains the sharp error of about 0.718438 per flip.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L9-L23"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/81ddcb6a4d766cd17ce51008eb04cd2140e8aa9c/README.md#L9-L23"
   },
   "summary": {
-    "question": "How long must a receiver wait for quantum memory to help track a switching sign?",
-    "answer": "One tick of delay lets a qubit and sign bit attain about 0.718438 errors per flip. The optimal classical coefficient lies between 0.94246 and 0.946708. Two bits suffice to improve on immediate reporting.",
-    "limits": "Each sign emits one of two known pure states with squared overlap one half. Reports are final. Average over time before taking the rare-switch limit.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L3-L15"
+    "question": "Can a dephasing qubit help track a slowly switching sign?",
+    "answer": "With a one-tick delay, a retained qubit preserving half its off-diagonal amplitude beats every classical-record receiver. In the noiseless case a qubit and a sign bit attain about 0.718438 errors per rare flip.",
+    "limits": "Each tick supplies one of two pure states with squared overlap one half. Reports are final. Take the long-run average before the rare-switch limit.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/81ddcb6a4d766cd17ce51008eb04cd2140e8aa9c/README.md#L3-L27"
   },
   "map": [
     "map/causal-cuts.json"

@@ -21,38 +21,40 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/releases/tag/v1.1.0",
   "release_source": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/tree/d781a35517c71dff35def3ba9cc77ea4719cff81",
-  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md",
+  "readme": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/f0ab046371be3bfd9b63d0b2368951a7a330fbf9/README.md",
   "aliases": [
     "adaptive individual measurements",
+    "erased arrivals",
     "phase diffusion versus resets",
     "quartet coherence",
     "rare quartet outcomes",
-    "weak qubit readout"
+    "weak qubit readout",
+    "weak streams"
   ],
   "scope": {
-    "text": "Drift and resets can agree on every three supplied qubits. The receiver either measures all carriers jointly or measures each on arrival with classical feedback.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md#L3-L21"
+    "text": "The symmetric laws have a positive uniform component and nonzero earlier harmonics. The receiver knows which slots survive. The target success stays fixed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/f0ab046371be3bfd9b63d0b2368951a7a330fbf9/README.md#L3-L58"
   },
   "result": {
-    "text": "For pure conditional qubits with excitation μ, a uniform initial phase and reset probability 3/4, compare residual steps ±π/3 with equal probabilities against 0 and π with probabilities 3/4 and 1/4. At fixed error the joint and immediate adaptive sample costs have orders μ⁻² and μ⁻⁴ despite equal optimal success on a quartet.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/science/quartets.md#L1-L96"
+    "text": "For independent retention p and weak polarization r, distinguishing step laws first differing at harmonic k requires order (p r²)^(−2k) emitted slots. At fixed laws without loss, the second-harmonic case gives an eightfold sample advantage for joint over immediate readout.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/f0ab046371be3bfd9b63d0b2368951a7a330fbf9/README.md#L3-L58"
   },
   "open_question": {
     "text": "What success probability can a receiver achieve by buffering qubits and measuring them individually after later arrivals?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md#L13-L17"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/f0ab046371be3bfd9b63d0b2368951a7a330fbf9/README.md#L13-L17"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Drift-Readout.json",
       "text": "Bounds for arbitrary receivers explain why the difference in score variances persists after optimization over measurements.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md#L47-L54"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/f0ab046371be3bfd9b63d0b2368951a7a330fbf9/README.md#L47-L54"
     },
     {
       "kind": "uses_method",
       "project": "projects/Quantum-Phase-Drift-Capacity.json",
       "text": "Uses the supplied-state expansion for matched drift and reset processes to compare the contributions of overlapping quartets.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md#L7-L11"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/f0ab046371be3bfd9b63d0b2368951a7a330fbf9/README.md#L7-L11"
     }
   ],
   "referenced_by": [
@@ -62,13 +64,13 @@
   "sisters": "sisters/phase-drift-timestamped-entanglement.json",
   "joint_result": {
     "text": "On four pure conditional qubits the coherent and immediate parity tests have equal success. The coherent test isolates rare informative events, whereas the parity score has second moment one.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/science/quartets.md#L1-L96"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/f0ab046371be3bfd9b63d0b2368951a7a330fbf9/science/quartets.md#L1-L96"
   },
   "summary": {
-    "question": "Does joint measurement help distinguish slow phase diffusion from rare resets in weak qubit streams?",
-    "answer": "Yes. For visibility √κ and a train of length ⌊T/κ⌋, the gain over guessing is cubic in T. The joint coefficient is at least 1/(112π). Every immediate adaptive receiver has coefficient at most 1/(128√10).",
-    "limits": "The Brownian step variance is κ and each step resets with probability 1−exp(−κ/2) under the alternative. Take κ to zero at fixed T before reducing T.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md#L3-L16"
+    "question": "How expensive is it to distinguish weak phase streams when some qubits are lost?",
+    "answer": "For independent retention p and weak polarization r, distinguishing step laws first differing at harmonic k requires order (p r²)^(−2k) emitted slots. At fixed laws without loss, the second-harmonic case gives an eightfold sample advantage for joint over immediate readout.",
+    "limits": "The symmetric laws have a positive uniform component and nonzero earlier harmonics. The receiver knows which slots survive. The target success stays fixed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/f0ab046371be3bfd9b63d0b2368951a7a330fbf9/README.md#L3-L58"
   },
   "map": [
     "map/noise-diagnostics.json"

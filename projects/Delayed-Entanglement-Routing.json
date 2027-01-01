@@ -20,19 +20,30 @@
     "persistent hub qubits"
   ],
   "release": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md",
+  "release_source": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/tree/057b02bffa33d08756cf87223a75f3a814ba3cc9",
+  "readme": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/ebf5491cfb9feac60b78c5d0f126ab23164dd884/README.md",
   "aliases": [
-    "late matching information"
+    "binary advice",
+    "late matching information",
+    "mutual information budget"
   ],
+  "scope": {
+    "text": "The ideal star supplies Bell links before the full request arrives. Fidelity scores the entire requested Bell product. This two-request optimum does not determine the six-request case.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/ebf5491cfb9feac60b78c5d0f126ab23164dd884/README.md#L3-L111"
+  },
+  "result": {
+    "text": "At any fixed qubit allowance and mutual information budget, a symmetric binary hint and a biased early measurement attain optimal fidelity.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/ebf5491cfb9feac60b78c5d0f126ab23164dd884/README.md#L3-L111"
+  },
   "open_question": {
     "text": "For six equally likely matching requests, one early bit and one retained qubit, what is the maximum mean whole-product squared fidelity with arbitrary late measurements and individual local unitary corrections?",
-    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L59-L71"
+    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/ebf5491cfb9feac60b78c5d0f126ab23164dd884/README.md#L59-L71"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Entanglement-Matching-Metadata.json",
-      "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L73-L73"
+      "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/ebf5491cfb9feac60b78c5d0f126ab23164dd884/README.md#L73-L73"
     }
   ],
   "referenced_by": [
@@ -41,13 +52,13 @@
   "sisters": "sisters/delayed-matching-advice.json",
   "joint_result": {
     "text": "Given one bit about which of six pairings will be requested, the optimal mean squared fidelity is 5/8 without quantum memory. One qubit attains about 0.711294, optimal for binary projective readout and Pauli corrections.",
-    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L59-L71"
+    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/ebf5491cfb9feac60b78c5d0f126ab23164dd884/README.md#L59-L71"
   },
   "summary": {
-    "question": "How much advance information can replace quantum memory in a switch routing Bell pairs?",
-    "answer": "For 2t users and a stored fraction ρ below one, the leading fixed-length cost is (1−ρ)t log₂ t bits. Charging mutual information multiplies the leading cost by the required mean fidelity.",
-    "limits": "The ideal star supplies one Bell link per user. Requests are uniform bipartite permutations or uniform perfect matchings. The required fidelity to the whole Bell product is fixed and positive.",
-    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L3-L18"
+    "question": "How much can an early hint help a hub facing two equally likely future matchings?",
+    "answer": "At any fixed qubit allowance and mutual information budget, a symmetric binary hint and a biased early measurement attain optimal fidelity.",
+    "limits": "The ideal star supplies Bell links before the full request arrives. Fidelity scores the entire requested Bell product. This two-request optimum does not determine the six-request case.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/ebf5491cfb9feac60b78c5d0f126ab23164dd884/README.md#L3-L111"
   },
   "map": [
     "map/causal-cuts.json"

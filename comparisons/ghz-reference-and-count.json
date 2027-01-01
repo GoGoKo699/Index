@@ -12,7 +12,7 @@
       "project": "projects/GHZ-Reference-Loss.json",
       "setting": "Local phase references subject to loss",
       "finding": "About 37.08% of the visibility available with those references survives. Local sign measurements achieve this fraction even when reference groups cross readout blocks.",
-      "evidence": "https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/cf481415506554f16a34c90dd815d422f8457de6/README.md#L3-L21"
+      "evidence": "https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/649fd24ec8470ce469092ed6a129e98bcf62852c/README.md#L3-L21"
     }
   ],
   "boundary": "The second percentage uses the best contrast with the surviving reference as its denominator. A small reference contrast reduces the absolute visibility further."

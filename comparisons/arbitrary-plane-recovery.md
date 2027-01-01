@@ -14,6 +14,6 @@ Exact success 2/3 and optimal deterministic fidelity require different instrumen
 
 One random projection instrument attains both optima with different decoders. No countable record attains either value.
 
-[Original evidence](https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/b733ce1059c1889241c71e85651a2f3787616a9c/README.md#L19-L21) · [Project overview and related results](../answers/learning-a-f.md#delayed-subspace-readout)
+[Original evidence](https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/64ab1f869125aa3f1d3ec63b0baef98cb4fc3a7d/README.md#L19-L21) · [Project overview and related results](../answers/learning-a-f.md#delayed-subspace-readout)
 
 [Structured record](../comparisons/arbitrary-plane-recovery.json) · [All questions and methods](../guide.md)

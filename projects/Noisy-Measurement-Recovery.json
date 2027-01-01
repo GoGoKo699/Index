@@ -20,21 +20,28 @@
     "training uses"
   ],
   "release": "https://github.com/GoGoKo699/Noisy-Measurement-Recovery/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Noisy-Measurement-Recovery/blob/4ed620bb2a8178a1e8c366f2ba65314d9c821526/README.md",
+  "release_source": "https://github.com/GoGoKo699/Noisy-Measurement-Recovery/tree/4ed620bb2a8178a1e8c366f2ba65314d9c821526",
+  "readme": "https://github.com/GoGoKo699/Noisy-Measurement-Recovery/blob/be32c5a10335a609aba0e2e817a32236cb19e270/README.md",
   "aliases": [
     "detector calibration",
     "heralded measurement",
+    "rank-one measurement",
+    "sparse target",
     "support graph"
   ],
+  "scope": {
+    "text": "The target has finitely many rank-one effects. Unknown phases stay fixed from training to application. The calibration detector is removed before the data arrive.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Measurement-Recovery/blob/be32c5a10335a609aba0e2e817a32236cb19e270/README.md#L3-L20"
+  },
   "result": {
-    "text": "A qutrit Fourier detector can pass even with two possible true outcomes per report. Full-rank effects remove the possibility of exact retrieval.",
-    "evidence": "https://github.com/GoGoKo699/Noisy-Measurement-Recovery/blob/4ed620bb2a8178a1e8c366f2ba65314d9c821526/README.md#L5-L12"
+    "text": "Join input coordinates coupled by a support projector of a calibration effect. Exact heralded recovery is possible precisely when each target outcome lies within a single connected component. Success can then approach one.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Measurement-Recovery/blob/be32c5a10335a609aba0e2e817a32236cb19e270/README.md#L3-L20"
   },
   "summary": {
-    "question": "When can a noisy destructive detector teach a perfect measurement before the data arrive?",
-    "answer": "Connect coordinates coupled by a support projector of any calibration effect. Connectivity allows parallel training with success approaching one. Disconnection rules out positive worst-case success after any finite adaptive training.",
-    "limits": "Unknown input phases are stable, the target basis has no zero entries, and the measurement must be exact on heralded success.",
-    "evidence": "https://github.com/GoGoKo699/Noisy-Measurement-Recovery/blob/4ed620bb2a8178a1e8c366f2ba65314d9c821526/README.md#L3-L12"
+    "question": "Which rank-one measurements can be recovered from noisy detector reports?",
+    "answer": "Join input coordinates coupled by a support projector of a calibration effect. Exact heralded recovery is possible precisely when each target outcome lies within a single connected component. Success can then approach one.",
+    "limits": "The target has finitely many rank-one effects. Unknown phases stay fixed from training to application. The calibration detector is removed before the data arrive.",
+    "evidence": "https://github.com/GoGoKo699/Noisy-Measurement-Recovery/blob/be32c5a10335a609aba0e2e817a32236cb19e270/README.md#L3-L20"
   },
   "map": [
     "map/operator-encodings.json"

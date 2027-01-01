@@ -8,7 +8,7 @@ A receiver can measure before storage and keep a classical record. Compare the g
 
 No improvement is possible at 1/4. A gain starts strictly above survival 1/3.
 
-[Original evidence](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/bf37b09f12b28cf9afef7a1dcf8740c7cc5361d1/README.md#L3-L15) · [Project overview and related results](../answers/learning-a-f.md#delayed-spin-memory)
+[Original evidence](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/4bc8affd7e0130a932ab176903489fe8ce6f85fb/README.md#L3-L15) · [Project overview and related results](../answers/learning-a-f.md#delayed-spin-memory)
 
 ## One specimen of each member of a unit-volume triple, with a final joint measurement
 

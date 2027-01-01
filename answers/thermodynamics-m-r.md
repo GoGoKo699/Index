@@ -78,9 +78,9 @@ The minimum reset affinity grows logarithmically in desired precision. The const
 
 **Terminology** · clock resets
 
-**References and methods used** · [How do internal dimension and hidden restarts limit an autonomous quantum clock?](../answers/sensing-m-r.md#quantum-clock-restart-limits)
+**References and methods used** · [What happens to clock precision if very early hidden restarts are strongly suppressed?](../answers/sensing-m-r.md#quantum-clock-restart-limits)
 
-**Referenced by** · [How do internal dimension and hidden restarts limit an autonomous quantum clock?](../answers/sensing-m-r.md#quantum-clock-restart-limits)
+**Referenced by** · [What happens to clock precision if very early hidden restarts are strongly suppressed?](../answers/sensing-m-r.md#quantum-clock-restart-limits)
 
 ## Quantum-Clock-Thermal-Reset
 
@@ -244,9 +244,9 @@ No finite quantum register suffices. Adding one qubit strictly raises the best l
 
 - [How much extra work can a quantum engine extract by retaining information?](../routes/memory-and-work.md)
 
-**References and methods used** · [How long must a receiver wait for quantum memory to help track a switching sign?](../answers/learning-m-r.md#quantum-tracking-latency)
+**References and methods used** · [Can a dephasing qubit help track a slowly switching sign?](../answers/learning-m-r.md#quantum-tracking-latency)
 
-**Referenced by** · [How long must a receiver wait for quantum memory to help track a switching sign?](../answers/learning-m-r.md#quantum-tracking-latency)
+**Referenced by** · [Can a dephasing qubit help track a slowly switching sign?](../answers/learning-m-r.md#quantum-tracking-latency)
 
 ## Quantum-Work-Activation
 

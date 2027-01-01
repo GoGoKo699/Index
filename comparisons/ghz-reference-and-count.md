@@ -14,6 +14,6 @@ The limiting visibility is about 37.08%. Rounding the noisy count to a block ste
 
 About 37.08% of the visibility available with those references survives. Local sign measurements achieve this fraction even when reference groups cross readout blocks.
 
-[Original evidence](https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/cf481415506554f16a34c90dd815d422f8457de6/README.md#L3-L21) · [Project overview and related results](../answers/sensing-g-l.md#ghz-reference-loss)
+[Original evidence](https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/649fd24ec8470ce469092ed6a129e98bcf62852c/README.md#L3-L21) · [Project overview and related results](../answers/sensing-g-l.md#ghz-reference-loss)
 
 [Structured record](../comparisons/ghz-reference-and-count.json) · [All questions and methods](../guide.md)

@@ -214,15 +214,17 @@ Uniformly faithful bounded-depth layers preserve finite Markov length, even with
 
 ## Quantum-Mpemba-Readout
 
-**Can a detector retaining only one qubit reveal a reversal in thermalization order?**
+**Can one noisy memory qubit still reveal a reversal in thermalization order?**
 
-One retained qubit suffices. Its early tilt score approaches 0.944888, above the population score of 0.942632. Later the population score wins even against joint readout. When the expected number of memory replacements exceeds a finite threshold, no one-qubit receiver retains a nonvanishing reversal.
+Yes. With unreported replacement probability 0.004/n per gap, a one-qubit receiver saving a single bit halfway through the stream retains both strict orderings. At sufficiently large fixed replacement coefficient no such qubit receiver retains a nonvanishing reversal.
 
-**Conditions and limits.** Each known preparation is tested separately against equilibrium. Processing sublinear groups with only classical records between them misses the reversal. The microscopic relaxation rate is unchanged.
+**Conditions and limits.** The two preparations are tested separately against equilibrium with fixed bath polarization 0.999. Each gap independently replaces the memory with a maximally mixed qubit with probability c/n. The microscopic rate stays fixed.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/48a685d6562f44820b1ee05e379c5f1f18558b69/README.md#L3-L43) · [Project record](../projects/Quantum-Mpemba-Readout.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/5d9f40f4db017495445760045f6a087331599f94/README.md#L3-L49) · [Project record](../projects/Quantum-Mpemba-Readout.json)
 
-**Terminology** · memory replacement noise · one-qubit memory · quantum Mpemba effect · streaming detection · thermalization reversal
+**Terminology** · memory replacement noise · midpoint decision · one-qubit memory · quantum Mpemba effect · qubit restart · streaming detection · thermalization reversal
+
+**Open at this revision.** [What is the exact replacement coefficient at which a one-qubit receiver loses the nonvanishing reversal?](https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/5d9f40f4db017495445760045f6a087331599f94/science/replacement-limit.md#L3-L9)
 
 **Related questions**
 

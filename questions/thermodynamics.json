@@ -47,6 +47,10 @@
     "text": "What is the exact optimal work deficit for sequential processing of a fixed pure qubit source below the coherent memory threshold with all records reset?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Dissipation/blob/8fb43e5cd5a67c9987a40ecd373e771767dbec1c/README.md#L74-L74"
   },
+  "projects/Quantum-Mpemba-Readout.json": {
+    "text": "What is the exact replacement coefficient at which a one-qubit receiver loses the nonvanishing reversal?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/5d9f40f4db017495445760045f6a087331599f94/science/replacement-limit.md#L3-L9"
+  },
   "projects/Quantum-Predictive-Work-Hierarchy.json": {
     "text": "How much does doubling coherent memory dimension raise optimal mean work for noncommuting signals from a randomly switching, temporally correlated source bit?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Predictive-Work-Hierarchy/blob/0d92c06bf16bcc88acedd13a377eee5a634c1cde/README.md#L5-L21"
@@ -65,7 +69,7 @@
   },
   "projects/Quantum-Tracking-Latency.json": {
     "text": "What is the exact optimal error per rare flip when a one-tick delay is allowed but only classical memory survives?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L7-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/81ddcb6a4d766cd17ce51008eb04cd2140e8aa9c/README.md#L7-L13"
   },
   "projects/Shuffled-Dimer-Thermometry.json": {
     "text": "What is the sharp constant in the logarithmic preparation threshold for the one-bit thermometer with access to k intact pairs?",

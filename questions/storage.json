@@ -9,7 +9,7 @@
   },
   "projects/Bosonic-Phase-Memory.json": {
     "text": "What is the exact optimum for an arbitrary multimodal phase density beyond a certified finite-cutoff approximation?",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L119-L123"
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/dfe7948871975627117ea64e228d1c18c88f1f98/README.md#L119-L123"
   },
   "projects/Coherent-Erasure-Assistance.json": {
     "text": "What is the unrestricted transmission rate for independent Fano lines with one helper bit per block in aggregate?",
@@ -21,11 +21,7 @@
   },
   "projects/Delayed-Entanglement-Routing.json": {
     "text": "For six equally likely matching requests, one early bit and one retained qubit, what is the maximum mean whole-product squared fidelity with arbitrary late measurements and individual local unitary corrections?",
-    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L59-L71"
-  },
-  "projects/Delayed-Spin-Memory.json": {
-    "text": "What is the optimal bias for uniform axes above the amplitude-damping threshold?",
-    "evidence": "https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/bf37b09f12b28cf9afef7a1dcf8740c7cc5361d1/science/damping.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/ebf5491cfb9feac60b78c5d0f126ab23164dd884/README.md#L59-L71"
   },
   "projects/Dicke-Heralding-Limit.json": {
     "text": "What is the exact optimal mean two-hole fidelity at a fixed power-of-two array size under adaptive balanced optics?",
