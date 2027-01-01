@@ -16,8 +16,7 @@
   "resources": [
     "quantum memory"
   ],
-  "release": "https://github.com/GoGoKo699/Delayed-Spin-Memory/releases/tag/v1.1.0",
-  "release_source": "https://github.com/GoGoKo699/Delayed-Spin-Memory/tree/bf37b09f12b28cf9afef7a1dcf8740c7cc5361d1",
+  "release": "https://github.com/GoGoKo699/Delayed-Spin-Memory/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/4bc8affd7e0130a932ab176903489fe8ce6f85fb/README.md",
   "aliases": [
     "affine qubit channel",

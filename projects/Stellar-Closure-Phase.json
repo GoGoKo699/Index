@@ -16,8 +16,7 @@
   "resources": [
     "detected photons"
   ],
-  "release": "https://github.com/GoGoKo699/Stellar-Closure-Phase/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Stellar-Closure-Phase/tree/f1820b25243cfd419e6ab7d9d9398fea0e879f01",
+  "release": "https://github.com/GoGoKo699/Stellar-Closure-Phase/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/3b8a78410b674498f66d43a8adb7443930916964/README.md",
   "aliases": [
     "affine phase drift",
