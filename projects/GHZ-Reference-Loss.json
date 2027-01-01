@@ -16,8 +16,7 @@
   "resources": [
     "photons per site"
   ],
-  "release": "https://github.com/GoGoKo699/GHZ-Reference-Loss/releases/tag/v1.1.0",
-  "release_source": "https://github.com/GoGoKo699/GHZ-Reference-Loss/tree/cf481415506554f16a34c90dd815d422f8457de6",
+  "release": "https://github.com/GoGoKo699/GHZ-Reference-Loss/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/649fd24ec8470ce469092ed6a129e98bcf62852c/README.md",
   "aliases": [
     "blurred total count",

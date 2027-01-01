@@ -19,8 +19,7 @@
     "coherent block size",
     "persistent qubit"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/releases/tag/v1.2.0",
-  "release_source": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/tree/48a685d6562f44820b1ee05e379c5f1f18558b69",
+  "release": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/5d9f40f4db017495445760045f6a087331599f94/README.md",
   "aliases": [
     "memory replacement noise",

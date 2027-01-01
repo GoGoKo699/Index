@@ -20,8 +20,7 @@
     "local classical communication",
     "port-local temporal memory"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/releases/tag/v1.3.0",
-  "release_source": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/tree/2c44b3f2c8d22ce1a03f97dea40cdb7a867395b1",
+  "release": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/releases/tag/v1.4.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/94e1851289e21e2eb2fd2427e5a90f3e3a8f7db9/README.md",
   "aliases": [
     "changing local bases",
