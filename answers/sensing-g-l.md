@@ -18,13 +18,13 @@ At fixed duration T the optimal worst-case expected Wasserstein distance decreas
 
 **How do attenuation and entanglement depth set the local photon cap needed to read a GHZ sign without a shared phase?**
 
-To keep visibility bounded away from zero, the required photon cap per site is of order √(n/d) without loss at depth d. Any fixed positive attenuation with nonzero transmission restores a cap linear in n, even at full depth.
+To keep visibility bounded away from zero, the required photon cap per site is of order √(n/d) without loss at depth d. Any fixed positive attenuation with nonzero transmission restores a cap linear in n, even at full depth. With depth at most n/2 and a mean constraint, small-budget visibility is linear in the ratio of mean photons to the fixed-contrast scale.
 
 **Conditions and limits.** Only the reference suffers loss. The signal and reference share an independent unknown phase at each site. The visibility law assumes transmissivity bounded away from zero.
 
-[Original source](https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/ff6fb0a60d8c9ccab30c164c75827781cbfb3c27/README.md#L3-L15) · [Project record](../projects/GHZ-Reference-Loss.json)
+[Original source](https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/41e7d18491e4c66bcd329531544c69d56e2db64a/README.md#L3-L28) · [Project record](../projects/GHZ-Reference-Loss.json)
 
-**Terminology** · distributed phase reference · entanglement depth · GHZ sign measurement · reference photon loss
+**Terminology** · distributed phase reference · entanglement depth · GHZ sign measurement · mean photon budget · reference photon loss
 
 ## Hidden-Phase-Flip-Metrology
 

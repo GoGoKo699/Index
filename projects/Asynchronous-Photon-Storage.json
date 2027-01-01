@@ -22,33 +22,34 @@
   ],
   "release": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/releases/tag/v1.1.0",
   "release_source": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/tree/3d53cc5e6cb308c2a0ad84de17a9d1d757b016bf",
-  "readme": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/README.md",
+  "readme": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/16b1a9979033c0efb118fe0c508122ad3dff1c76/README.md",
   "aliases": [
     "arrival time",
     "coupling price",
     "differential delay",
     "path mismatch",
+    "spectral cusp",
     "spectral threshold",
     "time bins",
     "zero-area pulses"
   ],
   "scope": {
-    "text": "With four pulse durations of arrival uncertainty, a two-path receiver achieves over 93% entanglement fidelity while two time bins permit at most 57.208%.",
-    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/README.md#L17-L26"
+    "text": "The receiver writes passively with calibrated path phases. The long arrival-window limit comes before the large-delay limit.",
+    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/16b1a9979033c0efb118fe0c508122ad3dff1c76/README.md#L3-L55"
   },
   "result": {
-    "text": "With spare modes and the long-window limit taken first, compare the spectral density at zero with the coupling price for the attenuated baseline. Above the price the excess is of inverse order in the skew. Below it, or at equality with at most quadratic growth near zero, it decays exponentially.",
-    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/science/spectral-threshold.md#L3-L9"
+    "text": "With spare modes and a spectral cusp at the coupling price of order α strictly between zero and two, the advantage decays as the delay bound to the power −2(2α+1)/(2−α).",
+    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/16b1a9979033c0efb118fe0c508122ad3dff1c76/science/cusp.md#L1-L17"
   },
   "open_question": {
-    "text": "How does the storage advantage decay if the mode budget binds or the spectrum has rougher contact with the coupling price?",
-    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/science/spectral-threshold.md#L3-L9"
+    "text": "How does the storage advantage decay when the mode budget binds?",
+    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/16b1a9979033c0efb118fe0c508122ad3dff1c76/science/spectral-threshold.md#L3-L9"
   },
   "summary": {
     "question": "How does pulse shape affect quantum storage when the paths have different delays?",
-    "answer": "An ordinary rectangular pulse gives inverse-delay decay. Reversing its sign halfway makes its integral zero and gives exponential decay. With spare modes the coupling price distinguishes these two regimes.",
+    "answer": "An ordinary rectangular pulse gives inverse-delay decay. Reversing its sign halfway makes its integral zero and gives exponential decay. With spare modes and a spectral cusp at the coupling price of order α strictly between zero and two, the advantage decays as the delay bound to the power −2(2α+1)/(2−α).",
     "limits": "The receiver writes passively with calibrated path phases. The long arrival-window limit comes before the large-delay limit.",
-    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/README.md#L3-L59"
+    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/16b1a9979033c0efb118fe0c508122ad3dff1c76/README.md#L3-L77"
   },
   "map": [
     "map/physical-realization.json"

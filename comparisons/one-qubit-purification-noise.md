@@ -20,6 +20,6 @@ The optimal leading error coefficient is one, giving infidelity (1 + o(1))/N.
 
 The early tilt bias reaches 0.944888 to six decimals, above the population score. At the later time even an unrestricted detector loses that advantage.
 
-[Original evidence](https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/e499f4fceaabb1b0f60367064916411520319779/README.md#L16-L24) · [Project overview and related results](../answers/dynamics-m-r.md#quantum-mpemba-readout)
+[Original evidence](https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/48a685d6562f44820b1ee05e379c5f1f18558b69/README.md#L16-L24) · [Project overview and related results](../answers/dynamics-m-r.md#quantum-mpemba-readout)
 
 [Structured record](../comparisons/one-qubit-purification-noise.json) · [All questions and methods](../guide.md)

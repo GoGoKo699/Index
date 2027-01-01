@@ -241,7 +241,7 @@ Check later work before drawing conclusions about present status.
 
 - [With no encoder and a fixed positive mean number of replacements, what is the optimal limiting two-way distillation yield per anonymous batch?](../answers/communication-a-f.md#anonymous-bell-distillation)
 - [What is the best dimension-uniform lower bound on the full diamond distance from the ring channel to exactly degradable channels on the same spaces?](../answers/mathematics-a-f.md#approximate-degradability-separation)
-- [How does the storage advantage decay if the mode budget binds or the spectrum has rougher contact with the coupling price?](../answers/storage-a-f.md#asynchronous-photon-storage)
+- [How does the storage advantage decay when the mode budget binds?](../answers/storage-a-f.md#asynchronous-photon-storage)
 - [How large is the total excess for collective sequential CHSH tests on many dephased pairs?](../answers/communication-a-f.md#bell-advantage-budget)
 - [What is the unrestricted transmission rate for independent Fano lines with one helper bit per block in aggregate?](../answers/communication-a-f.md#coherent-erasure-assistance)
 - [What is the exact regularized success base for the ternary example of collective input-blind extraction?](../answers/communication-a-f.md#collective-input-blind-extraction)

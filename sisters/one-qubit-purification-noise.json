@@ -8,12 +8,12 @@
     "projects/Quantum-Weak-Swap-Purification.json": "Derives a restart-filter infidelity floor asymptotic to N^(−3/4)/√2 at λ = N^(−3/2), even when retries are allowed without a fixed cap."
   },
   "evidence": {
-    "projects/Quantum-Mpemba-Readout.json": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/e499f4fceaabb1b0f60367064916411520319779/README.md#L16-L24",
+    "projects/Quantum-Mpemba-Readout.json": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/48a685d6562f44820b1ee05e379c5f1f18558b69/README.md#L16-L24",
     "projects/Quantum-Purification-Memory.json": "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/631b6687fb9201118ec6bf3816bff7d08bd2d9eb/README.md#L7-L15",
     "projects/Quantum-Weak-Swap-Purification.json": "https://github.com/GoGoKo699/Quantum-Weak-Swap-Purification/blob/4e77099caa1c48669186f20e4469690c18a155cf/README.md#L16-L20"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/e499f4fceaabb1b0f60367064916411520319779/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/48a685d6562f44820b1ee05e379c5f1f18558b69/README.md": [
       "projects/Quantum-Purification-Memory.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/631b6687fb9201118ec6bf3816bff7d08bd2d9eb/README.md": [

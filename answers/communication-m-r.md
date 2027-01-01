@@ -363,13 +363,13 @@ The best limiting fidelity is 75 percent for one logical qubit.
 
 **Does nearly optimal recovery under heavy independent erasure reveal how a quantum message was routed?**
 
-The success probabilities over survivor sets are close in mean square to those of randomly placing the message on one carrier. Even an exponentially small deficit can coexist with zero exact recovery from every singleton.
+The success probabilities over survivor sets are close in mean square to those of randomly placing the message on one carrier. Even an exponentially small deficit can coexist with zero exact recovery from every singleton. For unequal independent survival probabilities with maximum below one half, near-optimal recovery also limits the weighted penalty for routing through inferior links.
 
-**Conditions and limits.** Each carrier survives independently with fixed probability strictly between zero and one half. The receiver sees the survivors and may reject. Success and error use a maximally entangled input.
+**Conditions and limits.** The baseline has independent equally likely survivals below one half. The receiver sees the survivors and may reject. Success and error use a maximally entangled input.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Erasure-Routing-Rigidity/blob/a481ca8050f56f2f1c7c920e9920bb8252e0dd19/README.md#L3-L13) · [Project record](../projects/Quantum-Erasure-Routing-Rigidity.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Erasure-Routing-Rigidity/blob/da62e6f78d4506d1489ee88a5b98e0c286ef4876/README.md#L3-L26) · [Project record](../projects/Quantum-Erasure-Routing-Rigidity.json)
 
-**Terminology** · flagged erasures · probabilistic recovery · single-carrier routing
+**Terminology** · flagged erasures · probabilistic recovery · single-carrier routing · unequal erasures
 
 ## Quantum-Exchange-Measurement-Cost
 

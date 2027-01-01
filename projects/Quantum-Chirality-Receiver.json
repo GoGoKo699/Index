@@ -23,28 +23,30 @@
     "independent specimens"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/tree/f320bdc2528459f317b55505040a0c8f254ef89e",
+  "readme": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md",
   "aliases": [
     "affine qubit channel",
     "channel handedness",
     "first-gap storage",
     "nonunital memory",
-    "optical handedness"
+    "optical handedness",
+    "uncertain unital memory"
   ],
   "result": {
-    "text": "For a calibrated first-gap memory with Bloch action r ↦ Tr + c, joint readout beats a classical first record exactly when ‖T‖²_F + ‖c‖² + 2‖Tᵀc‖ exceeds one.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md#L3-L11"
+    "text": "For one use of an uncalibrated unital channel, uniform advantage occurs exactly when the convex hull of possible Bloch matrices lies outside the unit Frobenius ball.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/science/uncertain-memory.md#L1-L17"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Polarization-Loss-Coding.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md#L39-L39"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md#L39-L39"
     },
     {
       "kind": "cites",
       "project": "projects/Qubit-Channel-Handedness.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md#L43-L43"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md#L43-L43"
     }
   ],
   "referenced_by": [
@@ -54,12 +56,12 @@
   "sisters": "sisters/chirality-through-polarization-loss.json",
   "joint_result": {
     "text": "Compares spin tags at identical survival masks and shows why the handedness measurement for an oriented triple misses the signal from a rotating channel.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md#L37-L43"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md#L37-L43"
   },
   "summary": {
     "question": "When does quantum memory help identify the handedness of three Bloch vectors?",
-    "answer": "For calibrated unital memory a strict gain occurs exactly when the Frobenius norm of the Bloch matrix exceeds one. With drift, rotating the drift relative to the contraction axes can switch a gain on or off.",
+    "answer": "For calibrated unital memory a strict gain occurs exactly when the Frobenius norm of the Bloch matrix exceeds one. With drift, rotating the drift relative to the contraction axes can switch a gain on or off. For one use of an uncalibrated unital channel, uniform advantage occurs exactly when the convex hull of possible Bloch matrices lies outside the unit Frobenius ball.",
     "limits": "One specimen of each qubit arrives in order with unknown common orientation and positive absolute triple product. The general test permits filtering before storage and joint readout after the third arrival.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md#L3-L28"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md#L3-L75"
   }
 }

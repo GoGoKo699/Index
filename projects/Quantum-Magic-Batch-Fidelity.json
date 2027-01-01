@@ -24,20 +24,22 @@
     "Pauli reports"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/releases/tag/v1.4.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/5222350172a0dd5348896ad45ffa776114c3c4b8/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/tree/5222350172a0dd5348896ad45ffa776114c3c4b8",
+  "readme": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/082706500fd268cb0261849f78e5ba501a543cff/README.md",
   "aliases": [
+    "deep readout",
     "joint fidelity",
     "unlimited batches"
   ],
   "result": {
-    "text": "Even with unlimited fresh batches and adaptive stopping, the optimal expected terminal report count on the perfect source is Θ(n log n / D) for line depth 1 ≤ D ≤ log₂ n, fixed accuracy and confidence, and fixed independent report noise.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/5222350172a0dd5348896ad45ffa776114c3c4b8/science/unlimited-batches.md#L5-L7"
+    "text": "With arbitrary ideal local unitaries the optimal noisy report cost is of order (n/D) log(1+n/D) at every line depth D from one to n, even with unlimited fresh batches.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/082706500fd268cb0261849f78e5ba501a543cff/science/deep-readout.md#L1-L17"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Fermionic-Correlation-Readout.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/5222350172a0dd5348896ad45ffa776114c3c4b8/README.md#L7-L7"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/082706500fd268cb0261849f78e5ba501a543cff/README.md#L7-L7"
     }
   ],
   "referenced_by": [
@@ -46,13 +48,13 @@
   "sisters": "sisters/fermionic-magic-terminal-fidelity.json",
   "joint_result": {
     "text": "Uses the Bell-path construction to estimate global magic-product fidelity with one layer of neighboring CNOTs and terminal measurements.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/5222350172a0dd5348896ad45ffa776114c3c4b8/README.md#L7-L18"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/082706500fd268cb0261849f78e5ba501a543cff/README.md#L7-L18"
   },
   "summary": {
     "question": "Can deeper local gates reduce noisy readout cost for magic-state batch fidelity?",
-    "answer": "Detector cost falls from order n log n at depth one to linear in n at logarithmic depth.",
-    "limits": "The line has ideal gates, clean auxiliaries, bounded batch count and independent terminal flips at fixed rate below one half.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/5222350172a0dd5348896ad45ffa776114c3c4b8/README.md#L3-L5"
+    "answer": "Detector cost falls from order n log n at depth one to linear in n at logarithmic depth. With arbitrary ideal local unitaries the optimal noisy report cost is of order (n/D) log(1+n/D) at every line depth D from one to n, even with unlimited fresh batches.",
+    "limits": "The line has clean auxiliaries and independent terminal flips at fixed positive rate below one half. The deep-circuit upper bound permits arbitrary local unitaries.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/082706500fd268cb0261849f78e5ba501a543cff/README.md#L3-L65"
   },
   "map": [
     "map/collective-processing.json"

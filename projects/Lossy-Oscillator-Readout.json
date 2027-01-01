@@ -20,20 +20,21 @@
   ],
   "release": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/tree/9299f10e9b8820f7a07c51533965f03d32dff845",
-  "readme": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/blob/e08940613f21263a34da6a7739ee45f76c9e4206/README.md",
+  "readme": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/blob/c4232a34c33cb028cf7e7f9833fd129ff596e9a0/README.md",
   "aliases": [
     "binary detector settings",
-    "bosonic attenuation"
+    "bosonic attenuation",
+    "grouped binary reports"
   ],
   "result": {
-    "text": "At half transmission and cutoff N, known small independent symmetric recording errors of probability p add order p·9ᴺ to the ideal copy cost. Three settings still suffice for the resulting order.",
-    "evidence": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/blob/e08940613f21263a34da6a7739ee45f76c9e4206/README.md#L3-L20"
+    "text": "At half transmission, combining up to L received copies before the bit is corrupted divides the detector penalty by L down to the ideal collective order.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/blob/c4232a34c33cb028cf7e7f9833fd129ff596e9a0/science/grouped-reports.md#L1-L17"
   },
   "summary": {
     "question": "How many binary detector settings are needed to estimate oscillator observables before loss?",
-    "answer": "At half transmission three settings attain the optimal copy order while two require exponentially more copies. At 10% transmission four are necessary.",
+    "answer": "At half transmission three settings attain the optimal copy order while two require exponentially more copies. At 10% transmission four are necessary. At half transmission, combining up to L received copies before the bit is corrupted divides the detector penalty by L down to the ideal collective order.",
     "limits": "The source has a photon cutoff and the experiment estimates one predetermined bounded observable through known vacuum loss.",
-    "evidence": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/blob/e08940613f21263a34da6a7739ee45f76c9e4206/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/Lossy-Oscillator-Readout/blob/c4232a34c33cb028cf7e7f9833fd129ff596e9a0/README.md#L3-L51"
   },
   "map": [
     "map/observations-guarantees.json"

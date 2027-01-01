@@ -216,13 +216,13 @@ Uniformly faithful bounded-depth layers preserve finite Markov length, even with
 
 **Can a detector retaining only one qubit reveal a reversal in thermalization order?**
 
-One retained qubit suffices. Its early tilt score approaches 0.944888, above the population score of 0.942632. Later the population score wins even against joint readout.
+One retained qubit suffices. Its early tilt score approaches 0.944888, above the population score of 0.942632. Later the population score wins even against joint readout. When the expected number of memory replacements exceeds a finite threshold, no one-qubit receiver retains a nonvanishing reversal.
 
 **Conditions and limits.** Each known preparation is tested separately against equilibrium. Processing sublinear groups with only classical records between them misses the reversal. The microscopic relaxation rate is unchanged.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/e499f4fceaabb1b0f60367064916411520319779/README.md#L3-L24) · [Project record](../projects/Quantum-Mpemba-Readout.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/48a685d6562f44820b1ee05e379c5f1f18558b69/README.md#L3-L43) · [Project record](../projects/Quantum-Mpemba-Readout.json)
 
-**Terminology** · one-qubit memory · quantum Mpemba effect · streaming detection · thermalization reversal
+**Terminology** · memory replacement noise · one-qubit memory · quantum Mpemba effect · streaming detection · thermalization reversal
 
 **Related questions**
 

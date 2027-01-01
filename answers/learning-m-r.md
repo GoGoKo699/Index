@@ -677,13 +677,13 @@ Even unlimited mixed memory cannot eliminate the signal limit with one pure qubi
 
 **Can deeper local gates reduce noisy readout cost for magic-state batch fidelity?**
 
-Detector cost falls from order n log n at depth one to linear in n at logarithmic depth.
+Detector cost falls from order n log n at depth one to linear in n at logarithmic depth. With arbitrary ideal local unitaries the optimal noisy report cost is of order (n/D) log(1+n/D) at every line depth D from one to n, even with unlimited fresh batches.
 
-**Conditions and limits.** The line has ideal gates, clean auxiliaries, bounded batch count and independent terminal flips at fixed rate below one half.
+**Conditions and limits.** The line has clean auxiliaries and independent terminal flips at fixed positive rate below one half. The deep-circuit upper bound permits arbitrary local unitaries.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/5222350172a0dd5348896ad45ffa776114c3c4b8/README.md#L3-L5) · [Project record](../projects/Quantum-Magic-Batch-Fidelity.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/082706500fd268cb0261849f78e5ba501a543cff/README.md#L3-L65) · [Project record](../projects/Quantum-Magic-Batch-Fidelity.json)
 
-**Terminology** · joint fidelity · unlimited batches
+**Terminology** · deep readout · joint fidelity · unlimited batches
 
 **References and methods used** · [How do noisy occupation reports affect simultaneous readout of fermionic correlations?](../answers/learning-a-f.md#fermionic-correlation-readout)
 
@@ -810,13 +810,13 @@ For ⌊nˢ⌋ missing labels, the sharp total-copy threshold is min(4s,1)n ln n.
 
 **Can unknown qubit copies provide their own calibration for a binary detector?**
 
-Trusted gates recover a Pauli expectation despite unknown gain and offset. The copy count scales as the larger of inverse squared error and inverse fourth-power error divided by block size.
+Trusted gates recover a Pauli expectation despite unknown gain and offset. The copy count scales as the larger of inverse squared error and inverse fourth-power error divided by block size. For controls visible to an adversarial drifting detector, consistent estimation as block size K grows requires a gain floor above two thirds. Above that threshold the best accuracy has order 1/√K.
 
-**Conditions and limits.** At least two copies fit per block, with one detector report and a fixed positive gain floor.
+**Conditions and limits.** The copy bound uses stationary response, at least two copies per block, one binary report and a fixed positive gain floor. The visible-control threshold concerns adversarial drift.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/03cee1efef212b7b9ff93fbf268155138829f39b/README.md#L3-L11) · [Project record](../projects/Quantum-Reference-Free-Readout.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/3eae727eecc0c85d5c30fa3168b6939726de62fa/README.md#L3-L66) · [Project record](../projects/Quantum-Reference-Free-Readout.json)
 
-**Terminology** · detector drift · hidden circuit choices · temporal parity
+**Terminology** · detector drift · hidden circuit choices · public controls · temporal parity
 
 **References and methods used** · [Can destructive detectors reveal a Pauli expectation when each reading alone is uninformative?](../answers/learning-m-r.md#quantum-temporal-readout)
 

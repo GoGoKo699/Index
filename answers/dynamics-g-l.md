@@ -62,13 +62,13 @@ The optimal worst-input mixing time grows as chain length divided by the square 
 
 **Which local operations leave a generic interacting Gibbs state unchanged?**
 
-Only the identity channel on any proper subsystem preserves the entire state. The high-temperature disturbance exponent 2d+1 holds uniformly for growing bounded-degree baths with bounded interactions, a bounded update region and a uniform depth-d commutator gap.
+Only the identity channel on any proper subsystem preserves the entire state. The high-temperature disturbance exponent 2d+1 holds uniformly for growing bounded-degree baths with bounded interactions, a bounded update region and a uniform depth-d commutator gap. On the open unit Ising chain of 2m spins at fixed sufficiently small positive inverse temperature, the minimum normalized disturbance on the first m spins decays exponentially in m.
 
 **Conditions and limits.** Exact preservation assumes generic two-body qubit interactions on a finite connected graph at finite nonzero inverse temperature. Depth d is the first commutator depth generating the local algebra.
 
-[Original source](https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/ed0572a9b6e3dedd6ed155fd5f385a3be172f1dd/README.md#L3-L25) · [Project record](../projects/Gibbs-Locality-Obstruction.json)
+[Original source](https://github.com/GoGoKo699/Gibbs-Locality-Obstruction/blob/f81a259671d5c07da129c9038de7bc94afb16952/README.md#L3-L103) · [Project record](../projects/Gibbs-Locality-Obstruction.json)
 
-**Terminology** · local channels · temperature uncertainty · thermal fixed point
+**Terminology** · growing support · local channels · temperature uncertainty · thermal fixed point
 
 **Referenced by** · [Can overlapping local dissipators stabilize an interacting chain’s exact Gibbs state?](../answers/thermodynamics-g-l.md#gibbs-cancellation-obstruction)
 

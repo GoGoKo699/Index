@@ -8,12 +8,12 @@
     "projects/Stabilizer-Generator-Copy-Threshold.json": "At local dimension eight with a free maximal isotropic module and at least five qudits, proves that five copies are necessary and sufficient for positive-probability primitive extraction."
   },
   "evidence": {
-    "projects/Erased-Bell-Sampling.json": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/a0cbe027d0fc240bfca3cb0eba149495cbd315f2/science/shared-erasures.md#L1-L85",
+    "projects/Erased-Bell-Sampling.json": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/6d3a2501b2c7b2393372de86f0d829c130258af7/science/shared-erasures.md#L1-L85",
     "projects/Qudit-Stabilizer-Learning-Cost.json": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/28835c353be950022070d103a53f1170f6e4bccd/README.md#L3-L11",
     "projects/Stabilizer-Generator-Copy-Threshold.json": "https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold/blob/3938c5c482630a409e55c0846d99c3eeecf8d028/README.md#L24-L35"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/a0cbe027d0fc240bfca3cb0eba149495cbd315f2/README.md": [
+    "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/6d3a2501b2c7b2393372de86f0d829c130258af7/README.md": [
       "projects/Qudit-Stabilizer-Learning-Cost.json"
     ],
     "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/28835c353be950022070d103a53f1170f6e4bccd/README.md": [

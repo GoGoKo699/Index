@@ -25,21 +25,22 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/releases/tag/v1.2.0",
   "release_source": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/tree/6d7bd9f439fe85684842804c8b3d58107158acdd",
-  "readme": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/03cee1efef212b7b9ff93fbf268155138829f39b/README.md",
+  "readme": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/3eae727eecc0c85d5c30fa3168b6939726de62fa/README.md",
   "aliases": [
     "detector drift",
     "hidden circuit choices",
+    "public controls",
     "temporal parity"
   ],
   "result": {
-    "text": "Hiding each fresh setting until the detector fixes its response preserves the stationary copy order under classical gain and offset drift. Revealing the setting in advance can prevent accuracy finer than a constant times 1/√K for block size K.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/03cee1efef212b7b9ff93fbf268155138829f39b/science/drifting-detector.md#L5-L23"
+    "text": "For controls visible to an adversarial drifting detector, consistent estimation as block size K grows requires a gain floor above two thirds. Above that threshold the best accuracy has order 1/√K.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/3eae727eecc0c85d5c30fa3168b6939726de62fa/science/visible-controls.md#L1-L17"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Temporal-Readout.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/03cee1efef212b7b9ff93fbf268155138829f39b/README.md#L33-L33"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/3eae727eecc0c85d5c30fa3168b6939726de62fa/README.md#L33-L33"
     }
   ],
   "referenced_by": [
@@ -48,12 +49,12 @@
   "sisters": "sisters/source-only-temporal-parity.json",
   "joint_result": {
     "text": "The source-only analysis connects trusted joint preprocessing to parity contrast and separates the resulting scaling from independent width-two calls.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/03cee1efef212b7b9ff93fbf268155138829f39b/README.md#L31-L33"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/3eae727eecc0c85d5c30fa3168b6939726de62fa/README.md#L31-L33"
   },
   "summary": {
     "question": "Can unknown qubit copies provide their own calibration for a binary detector?",
-    "answer": "Trusted gates recover a Pauli expectation despite unknown gain and offset. The copy count scales as the larger of inverse squared error and inverse fourth-power error divided by block size.",
-    "limits": "At least two copies fit per block, with one detector report and a fixed positive gain floor.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/03cee1efef212b7b9ff93fbf268155138829f39b/README.md#L3-L11"
+    "answer": "Trusted gates recover a Pauli expectation despite unknown gain and offset. The copy count scales as the larger of inverse squared error and inverse fourth-power error divided by block size. For controls visible to an adversarial drifting detector, consistent estimation as block size K grows requires a gain floor above two thirds. Above that threshold the best accuracy has order 1/√K.",
+    "limits": "The copy bound uses stationary response, at least two copies per block, one binary report and a fixed positive gain floor. The visible-control threshold concerns adversarial drift.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/3eae727eecc0c85d5c30fa3168b6939726de62fa/README.md#L3-L66"
   }
 }

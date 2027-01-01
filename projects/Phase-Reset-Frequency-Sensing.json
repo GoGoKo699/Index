@@ -19,21 +19,23 @@
     "reset probability"
   ],
   "release": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/blob/195819a89a62882596225f890f2a8d50b4d4cfa8/README.md",
+  "release_source": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/tree/195819a89a62882596225f890f2a8d50b4d4cfa8",
+  "readme": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/blob/87a71e75a4f09b63c6eb06d20305b1b5edd1f7bd/README.md",
   "aliases": [
     "frequency estimation",
     "Gaussian phase diffusion",
+    "global frequency estimation",
     "phase reset"
   ],
   "result": {
-    "text": "Opposite excitation patterns on adjacent half blocks attain both orders by changing the block length.",
-    "evidence": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/blob/195819a89a62882596225f890f2a8d50b4d4cfa8/README.md#L5-L12"
+    "text": "A multiscale receiver attains the reciprocal information orders as worst-case circular risks over the full frequency circle.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/blob/87a71e75a4f09b63c6eb06d20305b1b5edd1f7bd/science/unambiguous-frequency.md#L1-L17"
   },
   "summary": {
     "question": "Can phase noise models that agree on every three probe times give different frequency precision?",
-    "answer": "Optimal local quantum Fisher information has order n min(n,1/p)³ for uniform resets and n min(n³,1/p) for matched Gaussian drift. For np ≥ 1 the ratio has order p⁻².",
-    "limits": "The initial phase is uniform, reset probability p is positive and at most one half, and the Gaussian increment variance is −2 ln(1−p). This is local estimation with a designed parallel probe.",
-    "evidence": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/blob/195819a89a62882596225f890f2a8d50b4d4cfa8/README.md#L3-L12"
+    "answer": "Optimal local quantum Fisher information has order n min(n,1/p)³ for uniform resets and n min(n³,1/p) for matched Gaussian drift. For np ≥ 1 the ratio has order p⁻². A multiscale receiver attains the reciprocal information orders as worst-case circular risks over the full frequency circle.",
+    "limits": "The initial phase is uniform, reset probability p is positive and at most one half, and the Gaussian increment variance is −2 ln(1−p). The probe is parallel and the noise law is known.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/blob/87a71e75a4f09b63c6eb06d20305b1b5edd1f7bd/README.md#L3-L20"
   },
   "map": [
     "map/noise-diagnostics.json"

@@ -18,25 +18,27 @@
     "lost fraction"
   ],
   "release": "https://github.com/GoGoKo699/Dark-State-Fluorescence/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/16712dbd7f4be0d4f5ec36f8be90c9e977a8e870/README.md",
+  "release_source": "https://github.com/GoGoKo699/Dark-State-Fluorescence/tree/16712dbd7f4be0d4f5ec36f8be90c9e977a8e870",
+  "readme": "https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/47d5c47f8064c3ac0390b7282bb3b27b79c18c52/README.md",
   "aliases": [
     "collective decay",
+    "last photon",
     "singlet breaking",
     "subradiance"
   ],
   "scope": {
     "text": "Loss is instantaneous, the limiting lost fraction is strictly between zero and one, and the undriven survivors share one lowering channel.",
-    "evidence": "https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/16712dbd7f4be0d4f5ec36f8be90c9e977a8e870/README.md#L3-L27"
+    "evidence": "https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/47d5c47f8064c3ac0390b7282bb3b27b79c18c52/README.md#L3-L27"
   },
   "result": {
-    "text": "At fixed filling the count law averaged over loss locations is independent of the initial dark state. Below half filling the count remains bounded in distribution. At half filling the count divided by √n converges to a half-normal law of scale √(α(1−α)) for lost fraction α.",
-    "evidence": "https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/16712dbd7f4be0d4f5ec36f8be90c9e977a8e870/README.md#L3-L27"
+    "text": "At half filling, the residual spin sets a random time scale for the final photon. Conditioning on that spin and the total count gives Gumbel fluctuations after centering and scaling.",
+    "evidence": "https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/47d5c47f8064c3ac0390b7282bb3b27b79c18c52/science/last-photon.md#L1-L17"
   },
   "summary": {
     "question": "How many photons does a dark ensemble emit after losing a random fraction of its atoms?",
-    "answer": "At fixed filling the count law averaged over loss locations is independent of the initial dark state. Below half filling the count remains bounded in distribution. At half filling the count divided by √n converges to a half-normal law of scale √(α(1−α)) for lost fraction α.",
+    "answer": "At fixed filling the count law averaged over loss locations is independent of the initial dark state. Below half filling the count remains bounded in distribution. At half filling the count divided by √n converges to a half-normal law of scale √(α(1−α)) for lost fraction α. At half filling, the residual spin sets a random time scale for the final photon. The centered waiting time exhibits Gumbel fluctuations.",
     "limits": "Loss is instantaneous, the limiting lost fraction is strictly between zero and one, and the undriven survivors share one lowering channel.",
-    "evidence": "https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/16712dbd7f4be0d4f5ec36f8be90c9e977a8e870/README.md#L3-L27"
+    "evidence": "https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/47d5c47f8064c3ac0390b7282bb3b27b79c18c52/README.md#L3-L53"
   },
   "map": [
     "map/symmetry-information.json"

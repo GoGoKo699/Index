@@ -6,15 +6,15 @@
 
 **How does pulse shape affect quantum storage when the paths have different delays?**
 
-An ordinary rectangular pulse gives inverse-delay decay. Reversing its sign halfway makes its integral zero and gives exponential decay. With spare modes the coupling price distinguishes these two regimes.
+An ordinary rectangular pulse gives inverse-delay decay. Reversing its sign halfway makes its integral zero and gives exponential decay. With spare modes and a spectral cusp at the coupling price of order α strictly between zero and two, the advantage decays as the delay bound to the power −2(2α+1)/(2−α).
 
 **Conditions and limits.** The receiver writes passively with calibrated path phases. The long arrival-window limit comes before the large-delay limit.
 
-[Original source](https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/README.md#L3-L59) · [Project record](../projects/Asynchronous-Photon-Storage.json)
+[Original source](https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/16b1a9979033c0efb118fe0c508122ad3dff1c76/README.md#L3-L77) · [Project record](../projects/Asynchronous-Photon-Storage.json)
 
-**Terminology** · arrival time · coupling price · differential delay · path mismatch · spectral threshold · time bins · zero-area pulses
+**Terminology** · arrival time · coupling price · differential delay · path mismatch · spectral cusp · spectral threshold · time bins · zero-area pulses
 
-**Open at this revision.** [How does the storage advantage decay if the mode budget binds or the spectrum has rougher contact with the coupling price?](https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/science/spectral-threshold.md#L3-L9)
+**Open at this revision.** [How does the storage advantage decay when the mode budget binds?](https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/16b1a9979033c0efb118fe0c508122ad3dff1c76/science/spectral-threshold.md#L3-L9)
 
 ## Bosonic-Loss-Timing-Correction
 

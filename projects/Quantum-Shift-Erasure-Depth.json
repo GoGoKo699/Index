@@ -16,8 +16,7 @@
   "resources": [
     "circuit depth"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/tree/a581b4f7d780519a1ec497d5ba89031280bcac0c",
+  "release": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/471cd5e3808d03876e1056ff4c6d6497af887d46/README.md",
   "aliases": [
     "Bell window test",

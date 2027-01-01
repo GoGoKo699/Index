@@ -8,12 +8,12 @@
     "projects/Magnetic-Edge-Resolution.json": "Constructs a protected four-site contrast and resolves its four harmonics."
   },
   "evidence": {
-    "projects/Detector-Dead-Time-Metrology.json": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L3-L18",
+    "projects/Detector-Dead-Time-Metrology.json": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/b11bd3675d7a044d97fb5659f6a9a7d27c87a031/README.md#L3-L18",
     "projects/Finite-Cadence-Quantum-Metrology.json": "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/fa35186860fa4f4ab2e22c65f8c2d2f2138f5a6f/README.md#L9-L13",
     "projects/Magnetic-Edge-Resolution.json": "https://github.com/GoGoKo699/Magnetic-Edge-Resolution/blob/1bf59aab50bbb24548bf3cf47af88abf36ef7269/science/edge-cadence.md#L1-L82"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md": [
+    "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/b11bd3675d7a044d97fb5659f6a9a7d27c87a031/README.md": [
       "projects/Finite-Cadence-Quantum-Metrology.json"
     ],
     "https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/fa35186860fa4f4ab2e22c65f8c2d2f2138f5a6f/README.md": [

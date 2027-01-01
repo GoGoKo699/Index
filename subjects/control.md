@@ -303,7 +303,7 @@ Choose a question for the answer, conditions and original evidence. A source poi
 
 Check later work before drawing conclusions about present status.
 
-- [How does the storage advantage decay if the mode budget binds or the spectrum has rougher contact with the coupling price?](../answers/storage-a-f.md#asynchronous-photon-storage)
+- [How does the storage advantage decay when the mode budget binds?](../answers/storage-a-f.md#asynchronous-photon-storage)
 - [For two qubits with local dephasing and strict local-sum engineering, what is the globally optimal prefactor of the square-root stationary infidelity law?](../answers/control-a-f.md#autonomous-entanglement-noise-floor)
 - [What is the optimal simultaneous T count for K quantum addresses querying a dense N-bit table?](../answers/control-a-f.md#batched-quantum-table-lookup)
 - [What is the optimal additive work loss, and how much local circuit cost does axis-independent discharge require?](../answers/thermodynamics-a-f.md#blind-spin-inversion)

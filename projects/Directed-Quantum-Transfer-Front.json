@@ -17,8 +17,7 @@
   "resources": [
     "decay-rate cap"
   ],
-  "release": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/releases/tag/v1.1.0",
-  "release_source": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/tree/829b4349f2af6d5f8dd4dd0f0fe97e863140f3a3",
+  "release": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/7119580f084b7b2bc003956f2debe7691115cbc6/README.md",
   "aliases": [
     "arrival width",

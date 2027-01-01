@@ -7,11 +7,11 @@
     "projects/Quantum-Temporal-Readout.json": "A circuit on fresh copies encodes two moments in corrected parity and charges both pilot and data copies."
   },
   "evidence": {
-    "projects/Quantum-Reference-Free-Readout.json": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/03cee1efef212b7b9ff93fbf268155138829f39b/README.md#L31-L33",
+    "projects/Quantum-Reference-Free-Readout.json": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/3eae727eecc0c85d5c30fa3168b6939726de62fa/README.md#L31-L33",
     "projects/Quantum-Temporal-Readout.json": "https://github.com/GoGoKo699/Quantum-Temporal-Readout/blob/6cade57da12831aaf9ad42c71fe95d7e990cdc0e/README.md#L30-L38"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/03cee1efef212b7b9ff93fbf268155138829f39b/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/3eae727eecc0c85d5c30fa3168b6939726de62fa/README.md": [
       "projects/Quantum-Temporal-Readout.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Temporal-Readout/blob/6cade57da12831aaf9ad42c71fe95d7e990cdc0e/README.md": [

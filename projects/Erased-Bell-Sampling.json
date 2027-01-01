@@ -18,24 +18,25 @@
   ],
   "release": "https://github.com/GoGoKo699/Erased-Bell-Sampling/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Erased-Bell-Sampling/tree/16159db1f283f88d26c640d4406523f579a5de58",
-  "readme": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/a0cbe027d0fc240bfca3cb0eba149495cbd315f2/README.md",
+  "readme": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/6d3a2501b2c7b2393372de86f0d829c130258af7/README.md",
   "aliases": [
-    "prefix kernel intersection"
+    "prefix kernel intersection",
+    "shared bank outage"
   ],
   "scope": {
-    "text": "Two copies per shot, independent site erasures and no preprocessing. Constants can depend on p. The result is not uniform up to perfect yield.",
-    "evidence": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/a0cbe027d0fc240bfca3cb0eba149495cbd315f2/README.md#L3-L19"
+    "text": "Each shot consumes two copies without preprocessing. For independent site erasures the constants depend on yield. The bank model has a shared outage instead.",
+    "evidence": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/6d3a2501b2c7b2393372de86f0d829c130258af7/README.md#L3-L25"
   },
   "result": {
-    "text": "With fixed codimension, yield, gap and confidence, partial records reduce the required shots by a factor of order n. The time to obtain one complete report sets the scale.",
-    "evidence": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/a0cbe027d0fc240bfca3cb0eba149495cbd315f2/README.md#L3-L19"
+    "text": "Replacing separate erasures by one b-site bank that reports jointly with probability q gives shot cost of order n+(k+b)/q at codimension k from 1 through n−1 and fixed gap and confidence.",
+    "evidence": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/6d3a2501b2c7b2393372de86f0d829c130258af7/science/bank-outages.md#L1-L17"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Qudit-Stabilizer-Learning-Cost.json",
       "text": "Recovering all ℓ prime components from fixed tensor-character measurements under a common site mask costs Θ(p^(−n) ln(ℓ/δ)/ε) shots at fixed detection yield p strictly between zero and one.",
-      "evidence": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/a0cbe027d0fc240bfca3cb0eba149495cbd315f2/science/shared-erasures.md#L3-L85"
+      "evidence": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/6d3a2501b2c7b2393372de86f0d829c130258af7/science/shared-erasures.md#L3-L85"
     }
   ],
   "referenced_by": [
@@ -44,13 +45,13 @@
   "sisters": "sisters/primitive-stabilizer-extraction.json",
   "joint_result": {
     "text": "Uses visible prefixes to shrink the candidate quotient before charging the cost of a complete report.",
-    "evidence": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/a0cbe027d0fc240bfca3cb0eba149495cbd315f2/science/shared-erasures.md#L1-L85"
+    "evidence": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/6d3a2501b2c7b2393372de86f0d829c130258af7/science/shared-erasures.md#L1-L85"
   },
   "summary": {
     "question": "Can incomplete Bell records lower the shot cost of recovering exact Pauli symmetries?",
-    "answer": "With fixed codimension, yield, gap and confidence, partial records reduce the required shots by a factor of order n. The time to obtain one complete report sets the scale.",
-    "limits": "Two copies per shot, independent site erasures and no preprocessing. Constants can depend on p. The result is not uniform up to perfect yield.",
-    "evidence": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/a0cbe027d0fc240bfca3cb0eba149495cbd315f2/README.md#L3-L19"
+    "answer": "With fixed codimension, yield, gap and confidence, partial records reduce the required shots by a factor of order n. The time to obtain one complete report sets the scale. Replacing separate erasures by one b-site bank that reports jointly with probability q gives shot cost of order n+(k+b)/q at codimension k from 1 through n−1 and fixed gap and confidence.",
+    "limits": "Each shot consumes two copies without preprocessing. For independent site erasures the constants depend on yield. The bank model has a shared outage instead.",
+    "evidence": "https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/6d3a2501b2c7b2393372de86f0d829c130258af7/README.md#L3-L25"
   },
   "map": [
     "map/fixed-readouts.json"
