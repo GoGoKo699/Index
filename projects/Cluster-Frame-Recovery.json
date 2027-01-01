@@ -1,0 +1,43 @@
+{
+  "id": "Cluster-Frame-Recovery",
+  "title": "A quartic threshold for local cluster-state repair",
+  "repository": "https://github.com/GoGoKo699/Cluster-Frame-Recovery",
+  "subjects": [
+    "control",
+    "storage"
+  ],
+  "focus": "Local repair of coherent cluster-state crosstalk",
+  "methods": [
+    "inverse X rotations"
+  ],
+  "platforms": [
+    "cluster chains"
+  ],
+  "resources": [
+    "global squared fidelity"
+  ],
+  "release": "https://github.com/GoGoKo699/Cluster-Frame-Recovery/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Cluster-Frame-Recovery/blob/b00cec11c0e04661721915127dc34708b3ab2787/README.md",
+  "aliases": [
+    "cluster chains",
+    "global squared fidelity",
+    "inverse X rotations"
+  ],
+  "scope": {
+    "text": "The target is the original pure labeled open chain. Fidelity is squared overlap. Only single-site unitaries are allowed and the angle in the exponential is known.",
+    "evidence": "https://github.com/GoGoKo699/Cluster-Frame-Recovery/blob/b00cec11c0e04661721915127dc34708b3ab2787/README.md#L3-L9"
+  },
+  "result": {
+    "text": "Nonadjacent error centers admit exact repair. For a uniform small ZZ angle θ on N sites, the optimal negative log fidelity is asymptotic to 4Nθ⁴. At θ equal to c times N to the power −1/4, inverse X rotations attain limiting fidelity exp(−4c⁴).",
+    "evidence": "https://github.com/GoGoKo699/Cluster-Frame-Recovery/blob/b00cec11c0e04661721915127dc34708b3ab2787/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "When do single-site rotations repair coherent next-nearest neighbor errors on a cluster chain?",
+    "answer": "Nonadjacent error centers admit exact repair. For a uniform small ZZ angle θ on N sites, the optimal negative log fidelity is asymptotic to 4Nθ⁴. At θ equal to c times N to the power −1/4, inverse X rotations attain limiting fidelity exp(−4c⁴).",
+    "limits": "The target is the original pure labeled open chain. Fidelity is squared overlap. Only single-site unitaries are allowed and the angle in the exponential is known.",
+    "evidence": "https://github.com/GoGoKo699/Cluster-Frame-Recovery/blob/b00cec11c0e04661721915127dc34708b3ab2787/README.md#L3-L9"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

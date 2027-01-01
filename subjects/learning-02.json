@@ -1,4 +1,6 @@
 {
+  "projects/Entanglement-Depth-Under-Erasure.json": "Certifying entanglement depth with missing outcomes",
+  "projects/Erased-Bell-Sampling.json": "Learning Pauli symmetries with incomplete Bell reports",
   "projects/Erasure-Hedged-Quantum-Readout.json": "Haar-state comparison with visible or hidden memory resets",
   "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
   "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
@@ -21,14 +23,12 @@
   "projects/Lattice-Memory-Certification.json": "Certification of retained quantum memory",
   "projects/Lindblad-Probe-Complexity.json": "Identifying a generator with limited preparations",
   "projects/Local-Correlation-Topology.json": "Topology identification from parent-range ground-state correlations",
+  "projects/Locally-Certified-Spin-Cooling.json": "Joint cooling under thermal marginal constraints",
   "projects/Logical-Error-Calibration-Threshold.json": "Logical error estimation",
   "projects/Loss-Aware-Optical-Reading.json": "Loss-aware optical reading",
   "projects/Lossy-Bosonic-Tomography.json": "Recovering an optical state from attenuated copies",
   "projects/Lossy-Measurement-Compatibility.json": "One detector for all later measurement choices",
   "projects/Lossy-Oscillator-Readout.json": "Detector settings after bosonic attenuation",
   "projects/Lossy-SWAP-Entanglement-Certification.json": "Entanglement certification",
-  "projects/Low-Rank-Quantum-Symmetry.json": "Learning state symmetries",
-  "projects/LWE-Noise-Geometry.json": "Learning under correlated quantum noise",
-  "projects/Majorana-Readout-Compression.json": "Coherent retention of Majorana observables",
-  "projects/Moving-Source-Superresolution.json": "Resolution with bounded centroid motion"
+  "projects/Low-Rank-Quantum-Symmetry.json": "Learning state symmetries"
 }

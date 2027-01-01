@@ -1,0 +1,43 @@
+{
+  "id": "Photon-Parity-Multiplexing",
+  "title": "One-shot parity with adaptive threshold detectors",
+  "repository": "https://github.com/GoGoKo699/Photon-Parity-Multiplexing",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Photon parity from one destructive count",
+  "methods": [
+    "balanced optical splitting"
+  ],
+  "platforms": [
+    "threshold detectors"
+  ],
+  "resources": [
+    "detector count"
+  ],
+  "release": "https://github.com/GoGoKo699/Photon-Parity-Multiplexing/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Photon-Parity-Multiplexing/blob/d41c589aa87576280804ddba991e30860de3212e/README.md",
+  "aliases": [
+    "balanced optical splitting",
+    "detector count",
+    "threshold detectors"
+  ],
+  "scope": {
+    "text": "One occupied Fock mode with at most N photons, vacuum auxiliaries and destructive on/off detectors. Loss and dark counts have fixed scaled levels.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Parity-Multiplexing/blob/d41c589aa87576280804ddba991e30860de3212e/README.md#L3-L9"
+  },
+  "result": {
+    "text": "Optimized balanced splitting reaches the asymptotic minimax bias even against adaptive taps. A nonzero worst-case bias requires order N² detectors. Dark counts can make it optimal to leave detectors unused.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Parity-Multiplexing/blob/d41c589aa87576280804ddba991e30860de3212e/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "Can feedback reduce the number of threshold detectors needed to infer photon parity?",
+    "answer": "Optimized balanced splitting reaches the asymptotic minimax bias even against adaptive taps. A nonzero worst-case bias requires order N² detectors. Dark counts can make it optimal to leave detectors unused.",
+    "limits": "One occupied Fock mode with at most N photons, vacuum auxiliaries and destructive on/off detectors. Loss and dark counts have fixed scaled levels.",
+    "evidence": "https://github.com/GoGoKo699/Photon-Parity-Multiplexing/blob/d41c589aa87576280804ddba991e30860de3212e/README.md#L3-L9"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

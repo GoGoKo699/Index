@@ -1,4 +1,10 @@
 {
+  "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
+  "projects/Quantum-Local-Syndrome-Compression.json": "Local syndrome extraction and sparse-report compression",
+  "projects/Quantum-Logical-Y-Readout.json": "Terminal logical Y computation with a fixed-fold report-noise threshold",
+  "projects/Quantum-Loss-Time-Flags.json": "Recovery after an interrupted sequence of phase flips",
+  "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
+  "projects/Quantum-Magic-Burst-Routing.json": "Source-aware magic-state factory routing",
   "projects/Quantum-Majority-Recovery.json": "Recovery from correlated orthogonal faults",
   "projects/Quantum-Measurement-Retention.json": "Direction reports and whole-sample recovery",
   "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
@@ -24,11 +30,5 @@
   "projects/Quantum-Spectral-Memory.json": "Finite-time spectral occupancy, reversible encoders and matched commuting calibration",
   "projects/Quantum-Streaming-Memory.json": "How much coherent receiver storage is forced by delayed erasure acknowledgments at the minimum deterministic quantum streaming deadline?",
   "projects/Quantum-Superresolution-Memory.json": "Optical discrimination with coherent memory",
-  "projects/Quantum-Syndrome-Covering-Radius.json": "Sharp logical error from the geometry of partial syndrome measurements",
-  "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
-  "projects/Quantum-Syndrome-Memory.json": "Retained information under early syndrome advice",
-  "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
-  "projects/Quantum-Transient-Detection.json": "Finding a transient change in a qubit stream",
-  "projects/Quantum-Trine-Flag-Capacity.json": "Trine error flags, syndrome timing and rates across multiple uses",
-  "projects/Quantum-Weak-Swap-Purification.json": "One-register streaming purity amplification"
+  "projects/Quantum-Syndrome-Covering-Radius.json": "Sharp logical error from the geometry of partial syndrome measurements"
 }

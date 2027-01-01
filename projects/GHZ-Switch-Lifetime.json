@@ -1,0 +1,43 @@
+{
+  "id": "GHZ-Switch-Lifetime",
+  "title": "How long must a GHZ switch remember a link?",
+  "repository": "https://github.com/GoGoKo699/GHZ-Switch-Lifetime",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Entanglement throughput with expiring switch links",
+  "methods": [
+    "causal fusion scheduling"
+  ],
+  "platforms": [
+    "quantum switches"
+  ],
+  "resources": [
+    "Bell-pair lifetime"
+  ],
+  "release": "https://github.com/GoGoKo699/GHZ-Switch-Lifetime/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/GHZ-Switch-Lifetime/blob/0940ebb0125ed3ee97562f6897599592bbceed93/README.md",
+  "aliases": [
+    "Bell-pair lifetime",
+    "causal fusion scheduling",
+    "quantum switches"
+  ],
+  "scope": {
+    "text": "Independent perfect Bell pairs last L slots including arrival. Storage is unlimited. One simultaneous fusion per slot consumes one pair per arm with no intermediate processing.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Switch-Lifetime/blob/0940ebb0125ed3ee97562f6897599592bbceed93/README.md#L3-L25"
+  },
+  "result": {
+    "text": "With arrival probability one half and 2ᴸ users, the probability of recent arrivals on all arms tends to 1/e, while the best GHZ throughput falls as ln(2)/ln(L). Below that growth rate, consumption can reduce throughput even when recent arrivals are nearly certain.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Switch-Lifetime/blob/0940ebb0125ed3ee97562f6897599592bbceed93/README.md#L3-L25"
+  },
+  "summary": {
+    "question": "Does the chance of a recent arrival on every arm predict sustained GHZ throughput?",
+    "answer": "With arrival probability one half and 2ᴸ users, the probability of recent arrivals on all arms tends to 1/e, while the best GHZ throughput falls as ln(2)/ln(L). Below that growth rate, consumption can reduce throughput even when recent arrivals are nearly certain.",
+    "limits": "Independent perfect Bell pairs last L slots including arrival. Storage is unlimited. One simultaneous fusion per slot consumes one pair per arm with no intermediate processing.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Switch-Lifetime/blob/0940ebb0125ed3ee97562f6897599592bbceed93/README.md#L3-L25"
+  },
+  "map": [
+    "map/composition-reuse.json"
+  ]
+}

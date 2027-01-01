@@ -36,8 +36,5 @@
     "answer": "At fixed joint accuracy and coupling strength, the minimum exchange-gate time grows as the square root of the thermal mean photon number.",
     "limits": "The resonant qubits have independently bounded Jaynes–Cummings couplings and the oscillator must be returned.",
     "evidence": "https://github.com/GoGoKo699/Hot-Quantum-Bus-Speed-Limit/blob/113149c02c274a5908f3b189f37458599719aad6/README.md#L3-L11"
-  },
-  "map": [
-    "map/physical-realization.json"
-  ]
+  }
 }

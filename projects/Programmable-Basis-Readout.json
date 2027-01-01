@@ -1,0 +1,43 @@
+{
+  "id": "Programmable-Basis-Readout",
+  "title": "Exact batch readout from an antiparallel spin program",
+  "repository": "https://github.com/GoGoKo699/Programmable-Basis-Readout",
+  "subjects": [
+    "learning",
+    "storage"
+  ],
+  "focus": "Exact product measurements from a finite spin program",
+  "methods": [
+    "angular momentum sectors"
+  ],
+  "platforms": [
+    "antiparallel spins"
+  ],
+  "resources": [
+    "program copies"
+  ],
+  "release": "https://github.com/GoGoKo699/Programmable-Basis-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Programmable-Basis-Readout/blob/f32f528cb9321a72f6e258b92743ebdb7eb1a053/README.md",
+  "aliases": [
+    "angular momentum sectors",
+    "antiparallel spins",
+    "program copies"
+  ],
+  "scope": {
+    "text": "Success is heralded and must reproduce every product outcome also for entangled input data. The program supplies states with no further device queries.",
+    "evidence": "https://github.com/GoGoKo699/Programmable-Basis-Readout/blob/f32f528cb9321a72f6e258b92743ebdb7eb1a053/README.md#L3-L9"
+  },
+  "result": {
+    "text": "With n labeled copies of each basis state, success tends to exp(−c²) − √π c erfc(c) when the later batch size m satisfies m/(2√n) → c for positive c. Success tends to one below the square-root scale and zero above it.",
+    "evidence": "https://github.com/GoGoKo699/Programmable-Basis-Readout/blob/f32f528cb9321a72f6e258b92743ebdb7eb1a053/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "How many qubits can a finite program read exactly in an unknown basis?",
+    "answer": "With n labeled copies of each basis state, success tends to exp(−c²) − √π c erfc(c) when the later batch size m satisfies m/(2√n) → c for positive c. Success tends to one below the square-root scale and zero above it.",
+    "limits": "Success is heralded and must reproduce every product outcome also for entangled input data. The program supplies states with no further device queries.",
+    "evidence": "https://github.com/GoGoKo699/Programmable-Basis-Readout/blob/f32f528cb9321a72f6e258b92743ebdb7eb1a053/README.md#L3-L9"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

@@ -22,6 +22,7 @@
     "projects/Qubit-Channel-Handedness.json": "Handedness tests for a qubit channel in unknown frames",
     "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
     "projects/Single-Particle-Bell-Relay.json": "Relaying coherence through particle-conserving links",
+    "projects/Single-Particle-CHSH-Cost.json": "Reference separability in a single-particle Bell experiment",
     "projects/Sparse-Quantum-Clock-Distillation.json": "Distilling coherence from clocks with a shared random spectral mask",
     "projects/Spin-Carrier-Compression.json": "Rotation-covariant compression with physical spins",
     "projects/Spin-Wave-Dark-Codes.json": "Passive codes in a dark spin band",

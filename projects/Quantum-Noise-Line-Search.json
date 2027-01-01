@@ -1,0 +1,43 @@
+{
+  "id": "Quantum-Noise-Line-Search",
+  "title": "When does feedback help a qubit find a fluctuating line?",
+  "repository": "https://github.com/GoGoKo699/Quantum-Noise-Line-Search",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Feedback for identifying a fluctuating frequency",
+  "methods": [
+    "matched filters"
+  ],
+  "platforms": [
+    "qubit sensors"
+  ],
+  "resources": [
+    "one-bit shots"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Noise-Line-Search/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Noise-Line-Search/blob/6603dee0d76feaf6b6e6292bc95d3865c641a005/README.md",
+  "aliases": [
+    "matched filters",
+    "one-bit shots",
+    "qubit sensors"
+  ],
+  "scope": {
+    "text": "The index is fixed and the Gaussian amplitudes refresh each shot. The interaction is bounded and only one noisy bit survives each shot. Cross-shot coherent storage and pulse engineering are excluded.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Noise-Line-Search/blob/6603dee0d76feaf6b6e6292bc95d3865c641a005/README.md#L3-L25"
+  },
+  "result": {
+    "text": "Among M candidate frequencies, unrestricted feedback takes order M(q+θ)/θ² shots for field variance θ and detector flip probability q. A perfect detector needs only one batch at this order. With fixed positive detector noise and weak signals, feedback saves a logarithmic factor.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Noise-Line-Search/blob/6603dee0d76feaf6b6e6292bc95d3865c641a005/README.md#L3-L25"
+  },
+  "summary": {
+    "question": "When does classical feedback reduce the shot cost of finding a fluctuating spectral line?",
+    "answer": "Among M candidate frequencies, unrestricted feedback takes order M(q+θ)/θ² shots for field variance θ and detector flip probability q. A perfect detector needs only one batch at this order. With fixed positive detector noise and weak signals, feedback saves a logarithmic factor.",
+    "limits": "One frequency stays fixed while the Gaussian amplitudes change independently on each shot. The interaction is bounded and only one noisy bit survives each shot. Cross-shot coherent storage and pulse engineering are excluded.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Noise-Line-Search/blob/6603dee0d76feaf6b6e6292bc95d3865c641a005/README.md#L3-L25"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

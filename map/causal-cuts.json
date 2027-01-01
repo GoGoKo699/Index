@@ -9,6 +9,7 @@
   "projects": {
     "projects/Delayed-Basis-Visibility.json": "Simulating later basis measurements with a small coherent memory",
     "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
+    "projects/Delayed-Spin-Memory.json": "One noisy qubit for delayed spin measurement",
     "projects/Delayed-Subspace-Readout.json": "Reading a random subspace label after disclosure",
     "projects/Diffusive-Phase-Memory.json": "Simulating a diffusing phase under adaptive interventions",
     "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",

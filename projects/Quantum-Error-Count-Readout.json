@@ -1,0 +1,43 @@
+{
+  "id": "Quantum-Error-Count-Readout",
+  "title": "How much quantum data can a noisy error count save?",
+  "repository": "https://github.com/GoGoKo699/Quantum-Error-Count-Readout",
+  "subjects": [
+    "storage",
+    "communication"
+  ],
+  "focus": "Recovering dephased data with noisy fault counts",
+  "methods": [
+    "X syndrome checks"
+  ],
+  "platforms": [
+    "dephasing channel"
+  ],
+  "resources": [
+    "Gaussian monitor noise"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Error-Count-Readout/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Error-Count-Readout/blob/d415f69ce66eed6d0b1c37d96ee971211544fd14/README.md",
+  "aliases": [
+    "dephasing channel",
+    "Gaussian monitor noise",
+    "X syndrome checks"
+  ],
+  "scope": {
+    "text": "The n phase flips are independent and fair. The m chosen monitors are fixed in number with coefficients bounded by one and independent Gaussian noise of standard deviation σ ≥ 1. Recovery is deterministic.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Error-Count-Readout/blob/d415f69ce66eed6d0b1c37d96ee971211544fd14/README.md#L3-L28"
+  },
+  "result": {
+    "text": "Reliable transmission of dimension d is possible exactly when d(σ/√n)ᵐ tends to zero. Counts on separate banks and syndrome checks suffice.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Error-Count-Readout/blob/d415f69ce66eed6d0b1c37d96ee971211544fd14/README.md#L3-L28"
+  },
+  "summary": {
+    "question": "When do noisy linear counts of phase errors rescue a completely dephased register?",
+    "answer": "Reliable transmission of dimension d is possible exactly when d(σ/√n)ᵐ tends to zero. Counts on separate banks and syndrome checks suffice.",
+    "limits": "The n phase flips are independent and fair. The m chosen monitors are fixed in number with coefficients bounded by one and independent Gaussian noise of standard deviation σ ≥ 1. Recovery is deterministic.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Error-Count-Readout/blob/d415f69ce66eed6d0b1c37d96ee971211544fd14/README.md#L3-L28"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

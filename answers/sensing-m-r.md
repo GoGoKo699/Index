@@ -137,6 +137,18 @@ Optimal local quantum Fisher information has order n min(n,1/p)³ for uniform re
 
 **Terminology** · frequency estimation · Gaussian phase diffusion · global frequency estimation · phase reset
 
+## Photon-Parity-Multiplexing
+
+**Can feedback reduce the number of threshold detectors needed to infer photon parity?**
+
+Optimized balanced splitting reaches the asymptotic minimax bias even against adaptive taps. A nonzero worst-case bias requires order N² detectors. Dark counts can make it optimal to leave detectors unused.
+
+**Conditions and limits.** One occupied Fock mode with at most N photons, vacuum auxiliaries and destructive on/off detectors. Loss and dark counts have fixed scaled levels.
+
+[Original source](https://github.com/GoGoKo699/Photon-Parity-Multiplexing/blob/d41c589aa87576280804ddba991e30860de3212e/README.md#L3-L9) · [Project record](../projects/Photon-Parity-Multiplexing.json)
+
+**Terminology** · balanced optical splitting · detector count · threshold detectors
+
 ## Purity-Limited-Quantum-Readout
 
 **Can tiny spin polarization compensate for detector bit flips?**
@@ -153,17 +165,21 @@ At one-quarter flip probability, completely mixed spins retain at most a quarter
 
 **When does quantum memory help identify the handedness of three Bloch vectors?**
 
-For calibrated unital memory a strict gain occurs exactly when the Frobenius norm of the Bloch matrix exceeds one. With drift, rotating the drift relative to the contraction axes can switch a gain on or off. For one use of an uncalibrated unital channel, uniform advantage occurs exactly when the convex hull of possible Bloch matrices lies outside the unit Frobenius ball.
+Calibrated unital memory helps exactly when the Bloch matrix has Frobenius norm above one. For uncalibrated unital noise the convex hull must stay outside the unit Frobenius ball. For amplitude damping, a joint receiver improves at every positive survival. At survival 1/4 and unit volume a concrete receiver reaches 58.7619% against 58.3333% with a classical first gap.
 
 **Conditions and limits.** One specimen of each qubit arrives in order with unknown common orientation and positive absolute triple product. The general test permits filtering before storage and joint readout after the third arrival.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md#L3-L75) · [Project record](../projects/Quantum-Chirality-Receiver.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/14301f71467482a8d10ce7c60809b59cb5a84852/README.md#L3-L82) · [Project record](../projects/Quantum-Chirality-Receiver.json)
 
-**Terminology** · affine qubit channel · channel handedness · first-gap storage · nonunital memory · optical handedness · uncertain unital memory
+**Terminology** · affine qubit channel · amplitude damping survival · channel handedness · first-gap storage · joint chirality readout · late quantum inputs · nonunital memory · optical handedness · uncertain unital memory
 
-**References and methods used** · [Can a polarization link carry quantum information when its loss axes change?](../answers/communication-m-r.md#quantum-polarization-loss-coding) · [How many uses of a qubit channel in one hidden frame can reveal its handedness?](../answers/learning-m-r.md#qubit-channel-handedness)
+**Related questions**
 
-**Referenced by** · [Can a polarization link carry quantum information when its loss axes change?](../answers/communication-m-r.md#quantum-polarization-loss-coding) · [How many uses of a qubit channel in one hidden frame can reveal its handedness?](../answers/learning-m-r.md#qubit-channel-handedness)
+- [Does the same amplitude-damped qubit help a late classical question and two late quantum inputs?](../comparisons/damping-and-late-information.md)
+
+**References and methods used** · [When does one noisy qubit improve readout of a spin axis disclosed after storage?](../answers/learning-a-f.md#delayed-spin-memory) · [Can a polarization link carry quantum information when its loss axes change?](../answers/communication-m-r.md#quantum-polarization-loss-coding) · [How many uses of a qubit channel in one hidden frame can reveal its handedness?](../answers/learning-m-r.md#qubit-channel-handedness)
+
+**Referenced by** · [When does one noisy qubit improve readout of a spin axis disclosed after storage?](../answers/learning-a-f.md#delayed-spin-memory) · [Can a polarization link carry quantum information when its loss axes change?](../answers/communication-m-r.md#quantum-polarization-loss-coding) · [How many uses of a qubit channel in one hidden frame can reveal its handedness?](../answers/learning-m-r.md#qubit-channel-handedness)
 
 ## Quantum-Clock-Calibration-Cost
 
@@ -291,6 +307,18 @@ Three spins alone cannot detect simultaneous reversal. Adding a sheltered spin a
 
 **Terminology** · magnetic fields · scalar triple product
 
+## Quantum-Field-Extrapolation
+
+**What accuracy can a qubit scanning at height b attain for the field at lower height a?**
+
+Under a total exposure budget T and known Markov dephasing rate γ, optimal worst-case squared error has order max(T⁻²,γ/T) raised to a/b. A signed scan combines the spatial samples in one Ramsey phase.
+
+**Conditions and limits.** The field extends bounded real periodic boundary data harmonically. Heights are fixed and positive with a below b. Positions are chosen classically and switching and ideal controls use no sensing time.
+
+[Original source](https://github.com/GoGoKo699/Quantum-Field-Extrapolation/blob/27b09313f08182fb0c37377fa02933df3609f1e7/README.md#L3-L31) · [Project record](../projects/Quantum-Field-Extrapolation.json)
+
+**Terminology** · qubit sensors · sensing time · signed Ramsey scans
+
 ## Quantum-Flux-Observability
 
 **What determines the number of short experiments needed to distinguish magnetic flux patterns?**
@@ -414,6 +442,18 @@ The quantum resolution limit depends on those gaps. Measuring disjoint adjacent 
 **References and methods used** · [Can a fixed optical measurement attain quantum superresolution with unknown jitter?](../answers/sensing-m-r.md#quantum-imaging-calibration)
 
 **Referenced by** · [Can a fixed optical measurement attain quantum superresolution with unknown jitter?](../answers/sensing-m-r.md#quantum-imaging-calibration) · [Can pairs of photons distinguish one wandering light source from two moving together?](../answers/sensing-s-z.md#superresolution-block-size)
+
+## Quantum-Noise-Line-Search
+
+**When does classical feedback reduce the shot cost of finding a fluctuating spectral line?**
+
+Among M candidate frequencies, unrestricted feedback takes order M(q+θ)/θ² shots for field variance θ and detector flip probability q. A perfect detector needs only one batch at this order. With fixed positive detector noise and weak signals, feedback saves a logarithmic factor.
+
+**Conditions and limits.** One frequency stays fixed while the Gaussian amplitudes change independently on each shot. The interaction is bounded and only one noisy bit survives each shot. Cross-shot coherent storage and pulse engineering are excluded.
+
+[Original source](https://github.com/GoGoKo699/Quantum-Noise-Line-Search/blob/6603dee0d76feaf6b6e6292bc95d3865c641a005/README.md#L3-L25) · [Project record](../projects/Quantum-Noise-Line-Search.json)
+
+**Terminology** · matched filters · one-bit shots · qubit sensors
 
 ## Quantum-Paired-Ramsey-Calibration
 

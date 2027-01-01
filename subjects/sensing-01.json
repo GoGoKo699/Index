@@ -3,6 +3,7 @@
   "projects/Ballistic-Density-Monitoring.json": "Local density monitoring with a sharp ballistic covariance threshold",
   "projects/Ballistic-Front-Phase-Witness.json": "Depth-limited detection of phase interventions at a ballistic front",
   "projects/Bath-Preserving-Thermometry.json": "Thermometry with sample return",
+  "projects/Blind-Source-Multiplicity.json": "Source counting with changing optical modes",
   "projects/Bosonic-Displacement-Area.json": "Phase-space area for simultaneous displacement sensing and storage",
   "projects/Bosonic-Sensor-Memory-Limit.json": "Displacement precision with quantum data in the sensing mode",
   "projects/Boundary-Calibration-Thermometry.json": "Boundary-calibrated absolute equilibrium thermometry",
@@ -29,6 +30,5 @@
   "projects/Four-Quench-Calibration.json": "Hamiltonian and detector calibration at four detunings",
   "projects/Fourier-Measurement-Compression.json": "Preserving measurement incompatibility",
   "projects/Gaussian-Gain-Parity-Readout.json": "Amplification before parity readout",
-  "projects/Gaussian-Noise-Spectroscopy.json": "Reconstructing a noise spectrum in a finite observation window",
-  "projects/GHZ-Reference-Loss.json": "Reading a GHZ sign with lossy local phase standards"
+  "projects/Gaussian-Noise-Spectroscopy.json": "Reconstructing a noise spectrum in a finite observation window"
 }

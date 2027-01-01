@@ -1,4 +1,6 @@
 {
+  "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
+  "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge",
   "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
   "projects/Quantum-Clock-Calibration-Cost.json": "Finite-reference autonomous timing",
   "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults",
@@ -28,7 +30,5 @@
   "projects/Quantum-Work-Page-Transition.json": "Work extraction near an equal cut of a random fixed-charge state",
   "projects/Shuffled-Dimer-Thermometry.json": "Thermometry after losing dimer labels",
   "projects/Sparse-Fermion-Cooling.json": "Emptying a chain with fixed losses",
-  "projects/Spin-Bath-Purity-Threshold.json": "Bath dimension for a rotation-invariant register reset",
-  "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
-  "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing"
+  "projects/Spin-Bath-Purity-Threshold.json": "Bath dimension for a rotation-invariant register reset"
 }

@@ -14,6 +14,7 @@ Choose a question for the answer, conditions and original evidence. A source poi
 
 ## Research questions
 
+- [Can energy degeneracy improve the return of a battery after an exact qubit flip?](../answers/thermodynamics-a-f.md#battery-degeneracy-advantage)
 - [Can one collective unitary discharge inverted spins when the polarization and Hamiltonian share an unknown axis?](../answers/thermodynamics-a-f.md#blind-spin-inversion)
 - [Can two engines with the same efficiency limit deliver different amounts of work near that limit?](../answers/thermodynamics-a-f.md#catalytic-engine-work)
 - [How much catalyst memory can shorten a battery discharge circuit?](../answers/thermodynamics-a-f.md#catalytic-work-depth)
@@ -29,6 +30,7 @@ Choose a question for the answer, conditions and original evidence. A source poi
 - [Which variations in thermal bath gaps allow reversible memory erasure?](../answers/thermodynamics-g-l.md#landauer-bath-threshold)
 - [Does the leading heat capacity determine how cheaply a bath erases a growing memory?](../answers/thermodynamics-g-l.md#landauer-heat-capacity-gap)
 - [Can a line of thermal spins cool one endpoint at the optimal exponential rate?](../answers/thermodynamics-g-l.md#linear-depth-spin-cooling)
+- [Do thermal product marginals guarantee exponentially reliable cooling of a positive fraction of the spins?](../answers/thermodynamics-g-l.md#locally-certified-spin-cooling)
 - [Can a bath whose individual sites look thermal reset a whole quantum register?](../answers/thermodynamics-g-l.md#locally-thermal-correlation-cooling)
 - [How much work can a single pure spin unlock in a noisy lattice?](../answers/thermodynamics-m-r.md#noise-limited-work-extraction)
 - [How many T gates unlock work stored in a global parity correlation?](../answers/thermodynamics-m-r.md#non-clifford-work-extraction)
@@ -87,6 +89,7 @@ Choose a question for the answer, conditions and original evidence. A source poi
 - [How long must a receiver wait for quantum memory to help track a switching sign?](../answers/learning-m-r.md#quantum-tracking-latency)
 - [How many thermal spin pairs must be inspected before their labels disappear?](../answers/sensing-s-z.md#shuffled-dimer-thermometry)
 - [How quickly can a few equal absorbers cool a chain with uniform nearest-neighbor couplings?](../answers/dynamics-s-z.md#sparse-fermion-cooling)
+- [Can postselection extend the distance over which a thermal tree localizes entanglement?](../answers/communication-s-z.md#thermal-cluster-entanglement)
 - [Can more samples compensate for a short evolution time when estimating thermal Fisher information?](../answers/sensing-s-z.md#thermal-fisher-time-resolution)
 - [How many contacts expose bath memory when free dephasing looks exactly Markovian?](../answers/dynamics-s-z.md#thermal-markovian-resolution)
 - [Does relaxation-rate flexibility change the accuracy of local thermal state preparation?](../answers/control-s-z.md#thermal-reservoir-rate-flatness)

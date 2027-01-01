@@ -1,0 +1,43 @@
+{
+  "id": "Single-Particle-CHSH-Cost",
+  "title": "The cost of a separable phase reference in a Bell test",
+  "repository": "https://github.com/GoGoKo699/Single-Particle-CHSH-Cost",
+  "subjects": [
+    "communication",
+    "sensing"
+  ],
+  "focus": "Reference separability in a single-particle Bell experiment",
+  "methods": [
+    "number-sector measurements"
+  ],
+  "platforms": [
+    "single-particle interference"
+  ],
+  "resources": [
+    "phase reference"
+  ],
+  "release": "https://github.com/GoGoKo699/Single-Particle-CHSH-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Single-Particle-CHSH-Cost/blob/c3630e49c3a1080c1663e86f864f53c283be3269/README.md",
+  "aliases": [
+    "number-sector measurements",
+    "phase reference",
+    "single-particle interference"
+  ],
+  "scope": {
+    "text": "One reference mode per site, local number conservation, settings that may depend on the number sector and no rejected trials. The ideal signal benchmark is 2√2.",
+    "evidence": "https://github.com/GoGoKo699/Single-Particle-CHSH-Cost/blob/c3630e49c3a1080c1663e86f864f53c283be3269/README.md#L3-L9"
+  },
+  "result": {
+    "text": "A hard cap on total reference number makes the leading CHSH deficit eight times that of the unrestricted optimum. With a mean budget the ratio falls to about 1.535.",
+    "evidence": "https://github.com/GoGoKo699/Single-Particle-CHSH-Cost/blob/c3630e49c3a1080c1663e86f864f53c283be3269/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "How expensive is restricting a Bell test to separable phase references?",
+    "answer": "A hard cap on total reference number makes the leading CHSH deficit eight times that of the unrestricted optimum. With a mean budget the ratio falls to about 1.535.",
+    "limits": "One reference mode per site, local number conservation, settings that may depend on the number sector and no rejected trials. The ideal signal benchmark is 2√2.",
+    "evidence": "https://github.com/GoGoKo699/Single-Particle-CHSH-Cost/blob/c3630e49c3a1080c1663e86f864f53c283be3269/README.md#L3-L9"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

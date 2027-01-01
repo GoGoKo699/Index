@@ -1,10 +1,13 @@
 {
+  "projects/Error-Transparent-Locality.json": "Error-transparent protected logical gates",
+  "projects/Exact-Heralded-Loss-Capacity.json": "Exact accepted quantum communication through loss",
   "projects/Finite-Cadence-Quantum-Metrology.json": "Frequency precision with a finite menu of correction schedules",
   "projects/Flag-Equivariant-Phantom-Codes.json": "Growing-distance CSS codes with logical permutations",
   "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
   "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
   "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
   "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
+  "projects/GHZ-Switch-Lifetime.json": "Entanglement throughput with expiring switch links",
   "projects/GKP-Heralding-Photon-Cost.json": "heralding a square grid state",
   "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
   "projects/Hamiltonian-Quantum-Memory.json": "Which controlled bath degrees of freedom must remain coherent in a physical emulator under arbitrary interventions?",
@@ -27,8 +30,5 @@
   "projects/Mixed-Bath-Feedback-Recovery.json": "Recovery with partial access to a mixed bath",
   "projects/Monitored-Memory-Control.json": "Capacity-optimal control of a rank-one monitored memory",
   "projects/Multimode-Dark-Memory.json": "Radiative-rank redundancy and paid encoding for passive vacuum dark memories",
-  "projects/Noisy-Environment-Feedback.json": "Coherent and classical reporting of environmental errors",
-  "projects/Nonclassical-Quantum-Access.json": "Heralded recovery after correlated erasure",
-  "projects/One-Qubit-Phase-Program.json": "Delayed exact retrieval of one phase operation",
-  "projects/Partial-Shuffle-Entanglement.json": "Entanglement distribution with hidden routing"
+  "projects/Noisy-Environment-Feedback.json": "Coherent and classical reporting of environmental errors"
 }

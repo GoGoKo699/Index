@@ -1,0 +1,43 @@
+{
+  "id": "Blind-Source-Multiplicity",
+  "title": "Counting sources behind a changing optical transformation",
+  "repository": "https://github.com/GoGoKo699/Blind-Source-Multiplicity",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Source counting with changing optical modes",
+  "methods": [
+    "spectral diagrams"
+  ],
+  "platforms": [
+    "incoherent optical sources"
+  ],
+  "resources": [
+    "detected photons"
+  ],
+  "release": "https://github.com/GoGoKo699/Blind-Source-Multiplicity/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Blind-Source-Multiplicity/blob/105fa6e7c8dcb132a763c62d4565759555b871f7/README.md",
+  "aliases": [
+    "detected photons",
+    "incoherent optical sources",
+    "spectral diagrams"
+  ],
+  "scope": {
+    "text": "The spacing h uses Gaussian image units. Transformations are common within each known block and can change between blocks. Arbitrary collective processing is allowed.",
+    "evidence": "https://github.com/GoGoKo699/Blind-Source-Multiplicity/blob/105fa6e7c8dcb132a763c62d4565759555b871f7/README.md#L3-L9"
+  },
+  "result": {
+    "text": "For equal brightness and matched purity, blocks of at most two photons cannot distinguish the scenes uniformly. For blocks of b ≥ 3 photons the required total has order max(h⁻⁴,h⁻⁶/b). A third spectral row certifies the triple without false alarms.",
+    "evidence": "https://github.com/GoGoKo699/Blind-Source-Multiplicity/blob/105fa6e7c8dcb132a763c62d4565759555b871f7/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "Can a changing optical frame conceal the difference between two and three nearby sources?",
+    "answer": "For equal brightness and matched purity, blocks of at most two photons cannot distinguish the scenes uniformly. For blocks of b ≥ 3 photons the required total has order max(h⁻⁴,h⁻⁶/b). A third spectral row certifies the triple without false alarms.",
+    "limits": "The spacing h uses Gaussian image units. Transformations are common within each known block and can change between blocks. Arbitrary collective processing is allowed.",
+    "evidence": "https://github.com/GoGoKo699/Blind-Source-Multiplicity/blob/105fa6e7c8dcb132a763c62d4565759555b871f7/README.md#L3-L9"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

@@ -7,6 +7,7 @@
   "projects/Bosonic-Sensor-Memory-Limit.json": "Displacement precision with quantum data in the sensing mode",
   "projects/Boundary-Memory-Erasure.json": "Reservoir control of protected-memory erasure",
   "projects/Catalytic-Magic-Memory.json": "Persistent resources in catalytic magic factories",
+  "projects/Cluster-Frame-Recovery.json": "Local repair of coherent cluster-state crosstalk",
   "projects/Coherent-Erasure-Assistance.json": "Quantum transmission with a recorded loss pattern",
   "projects/Coherent-Syndrome-Calibration.json": "Coherent-error calibration through a code's native syndrome",
   "projects/Collective-Homodyne-Metrology.json": "Frequency sensing with one collective homodyne current",
@@ -15,6 +16,7 @@
   "projects/Covariant-Erasure-Yield.json": "Covariant recovery after extensive erasure",
   "projects/Delayed-Basis-Visibility.json": "Simulating later basis measurements with a small coherent memory",
   "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
+  "projects/Delayed-Spin-Memory.json": "One noisy qubit for delayed spin measurement",
   "projects/Delayed-Subspace-Readout.json": "Reading a random subspace label after disclosure",
   "projects/Dephasing-Code-Sensing.json": "Estimating dephasing while decoding",
   "projects/Detected-Jump-Redundancy.json": "Correcting emissions at known sites without intermediate recovery",
@@ -28,7 +30,5 @@
   "projects/Entanglement-Decoupling-Precision.json": "Decoupling a reference while preserving both laboratories",
   "projects/Entanglement-Matching-Metadata.json": "Matching advice for repeated pure links and fresh noisy Bell pairs",
   "projects/Entanglement-Survival-Threshold.json": "Survival of entanglement under local depolarization",
-  "projects/Erasure-Hedged-Quantum-Readout.json": "Haar-state comparison with visible or hidden memory resets",
-  "projects/Error-Transparent-Locality.json": "Error-transparent protected logical gates",
-  "projects/Exact-Heralded-Loss-Capacity.json": "Exact accepted quantum communication through loss"
+  "projects/Erasure-Hedged-Quantum-Readout.json": "Haar-state comparison with visible or hidden memory resets"
 }

@@ -1,6 +1,7 @@
 {
   "projects/Bath-Interference-Bound-Entanglement.json": "Equilibrium pathway interference and bound-entanglement lifetime",
   "projects/Bath-Preserving-Thermometry.json": "Thermometry with sample return",
+  "projects/Battery-Degeneracy-Advantage.json": "Returning mixed batteries after a heralded flip",
   "projects/Blind-Spin-Inversion.json": "Collective spin inversion without an axis reference",
   "projects/Boundary-Calibration-Thermometry.json": "Boundary-calibrated absolute equilibrium thermometry",
   "projects/Catalytic-Engine-Work.json": "Work near a shared efficiency ceiling",
@@ -23,12 +24,11 @@
   "projects/Landauer-Bath-Threshold.json": "Excess heat of erasure with a finite thermal bath",
   "projects/Landauer-Heat-Capacity-Gap.json": "Reservoir band spacing and erasure heat",
   "projects/Linear-Depth-Spin-Cooling.json": "Endpoint cooling without initialized workspace",
+  "projects/Locally-Certified-Spin-Cooling.json": "Joint cooling under thermal marginal constraints",
   "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
   "projects/Locally-Thermal-Memory.json": "Information hidden from local tests",
   "projects/Locally-Thermal-Orthogonality.json": "orthogonality under local thermal constraints",
   "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?",
   "projects/Noise-Limited-Work-Extraction.json": "Work under local noise during extraction",
-  "projects/Non-Clifford-Work-Extraction.json": "Reversible majority and T cost of parity-to-work conversion",
-  "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
-  "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge"
+  "projects/Non-Clifford-Work-Extraction.json": "Reversible majority and T cost of parity-to-work conversion"
 }

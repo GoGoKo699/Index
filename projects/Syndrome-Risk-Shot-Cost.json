@@ -1,0 +1,43 @@
+{
+  "id": "Syndrome-Risk-Shot-Cost",
+  "title": "How many syndrome shots certify a rare logical failure?",
+  "repository": "https://github.com/GoGoKo699/Syndrome-Risk-Shot-Cost",
+  "subjects": [
+    "learning",
+    "storage"
+  ],
+  "focus": "Relative risk estimation from ordinary syndrome shots",
+  "methods": [
+    "unbiased rate inversion"
+  ],
+  "platforms": [
+    "repetition codes"
+  ],
+  "resources": [
+    "syndrome shots"
+  ],
+  "release": "https://github.com/GoGoKo699/Syndrome-Risk-Shot-Cost/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Syndrome-Risk-Shot-Cost/blob/fc76b398aa7388bd732ed9901b930b4422620159/README.md",
+  "aliases": [
+    "repetition codes",
+    "syndrome shots",
+    "unbiased rate inversion"
+  ],
+  "scope": {
+    "text": "The decoder is fixed. Faults are independent with comparable small rates and distinct nonzero signatures of bounded row and column weights. Classical summation may cost exponential time.",
+    "evidence": "https://github.com/GoGoKo699/Syndrome-Risk-Shot-Cost/blob/fc76b398aa7388bd732ed9901b930b4422620159/README.md#L3-L24"
+  },
+  "result": {
+    "text": "For m faults at common scale τ, a syndrome-preserving logical fault of weight d gives shot cost O(d/(τε²)+log(m+1)) for relative error ε at success 2/3. Odd repetition needs order d/(τε²) in the worst case.",
+    "evidence": "https://github.com/GoGoKo699/Syndrome-Risk-Shot-Cost/blob/fc76b398aa7388bd732ed9901b930b4422620159/README.md#L3-L24"
+  },
+  "summary": {
+    "question": "Can syndrome records estimate rare logical failure without observing labeled failures?",
+    "answer": "For m faults at common scale τ, a syndrome-preserving logical fault of weight d gives shot cost O(d/(τε²)+log(m+1)) for relative error ε at success 2/3. Odd repetition needs order d/(τε²) in the worst case.",
+    "limits": "The decoder is fixed. Faults are independent with comparable small rates and distinct nonzero signatures of bounded row and column weights. Classical summation may cost exponential time.",
+    "evidence": "https://github.com/GoGoKo699/Syndrome-Risk-Shot-Cost/blob/fc76b398aa7388bd732ed9901b930b4422620159/README.md#L3-L24"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

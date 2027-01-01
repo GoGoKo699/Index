@@ -8,12 +8,14 @@
   "projects": {
     "projects/Bell-Pair-Wiring-Recovery.json": "Recovering a hidden Bell matching",
     "projects/Bell-Wiring-Reliability.json": "Identifying a permutation with conditional error",
+    "projects/Blind-Source-Multiplicity.json": "Source counting with changing optical modes",
     "projects/Collective-CHSH-Limit.json": "Collective Bell tests on maximally correlated states",
     "projects/Fermi-Sea-Pair-Yield.json": "Extraction of balanced fermion mode pairs",
     "projects/Fermi-Sea-Phase-Readout.json": "Reading phase across an inaccessible interval",
     "projects/Fermionic-Correlation-Readout.json": "Local Gaussian circuits for Majorana correlations and the depth–copy cost of noisy reports",
     "projects/Fermionic-Interaction-Readout.json": "Three-copy Gaussian circuits for interaction testing in a hidden frame",
     "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
+    "projects/Lossy-Oscillator-Readout.json": "Detector settings after bosonic attenuation",
     "projects/Moving-Source-Superresolution.json": "Resolution with bounded centroid motion",
     "projects/Optical-Detector-Capacity.json": "Environment-assisted optical capacity",
     "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge",
@@ -30,7 +32,7 @@
     "projects/Ramsey-Pattern-Readout.json": "Reading a Ramsey sign pattern",
     "projects/Schmidt-Tail-Additivity.json": "Stability of minimum output entropy near Schmidt rank two",
     "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",
-    "projects/Superresolution-Block-Size.json": "Group size for moving-source discrimination",
+    "projects/Thermal-Cluster-Entanglement.json": "Entanglement localization on a thermal tree",
     "projects/Thermal-Spectral-Detection.json": "Detection of an unknown spectral line in thermal radiation",
     "projects/Thermal-Spin-Dimer-Entanglement.json": "Relative entropy of entanglement of a thermal spin dimer",
     "projects/Unknown-Axis-Ergotropy.json": "Discharging uncalibrated thermal spins"

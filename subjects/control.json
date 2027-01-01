@@ -3,46 +3,46 @@
   "pages": [
     {
       "first": "Adaptive-CHSH-Recycling",
-      "last": "Compact-Spin-Pauli-Locality",
+      "last": "Collective-Spin-Readout",
       "file": "subjects/control-01.json"
     },
     {
-      "first": "Delayed-Entanglement-Routing",
-      "last": "Fluorescence-Interference-Codes",
+      "first": "Collective-Spin-Repair-Cost",
+      "last": "Fixed-Order-Quantum-Switch",
       "file": "subjects/control-02.json"
     },
     {
-      "first": "Fock-Coherence-Readout",
-      "last": "Loop-Phase-Quantum-Transfer",
+      "first": "Flag-Equivariant-Phantom-Codes",
+      "last": "Linear-Depth-Spin-Cooling",
       "file": "subjects/control-03.json"
     },
     {
-      "first": "Lossy-Measurement-Compatibility",
-      "last": "Photon-Feedback-Focusing",
+      "first": "Local-GHZ-Stabilization",
+      "last": "Phase-Gate-Failure-Disturbance",
       "file": "subjects/control-04.json"
     },
     {
-      "first": "Photonic-Swapping-Fidelity",
-      "last": "Quantum-Exchange-Measurement-Cost",
+      "first": "Phase-Uncertain-Search-Tradeoff",
+      "last": "Quantum-Endpoint-Drift-Calibration",
       "file": "subjects/control-05.json"
     },
     {
-      "first": "Quantum-Feedback-Budget-Metrology",
-      "last": "Quantum-Phase-Reference-Lifetime",
+      "first": "Quantum-Energy-Teleportation-Limits",
+      "last": "Quantum-Parity-Under-Erasure",
       "file": "subjects/control-06.json"
     },
     {
-      "first": "Quantum-Phase-Reference-Routing",
-      "last": "Quantum-Trajectory-Reference-Threshold",
+      "first": "Quantum-Passive-Field-Sensing",
+      "last": "Quantum-Temporal-Readout",
       "file": "subjects/control-07.json"
     },
     {
-      "first": "Quantum-Transfer-Staircase",
-      "last": "Transversal-Phase-Resolution",
+      "first": "Quantum-Thermometry-Feedback",
+      "last": "Thermal-Reservoir-Rate-Flatness",
       "file": "subjects/control-08.json"
     },
     {
-      "first": "Transversal-Rotation-Erasure",
+      "first": "Thermalization-Deadline-Limits",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/control-09.json"
     }

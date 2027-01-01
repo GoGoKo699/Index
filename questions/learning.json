@@ -11,6 +11,10 @@
     "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
     "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/README.md#L38-L40"
   },
+  "projects/Delayed-Spin-Memory.json": {
+    "text": "What is the optimal bias for uniform axes above the amplitude-damping threshold?",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/bf37b09f12b28cf9afef7a1dcf8740c7cc5361d1/science/damping.md#L3-L5"
+  },
   "projects/Entanglement-Breaking-Query-Threshold.json": {
     "text": "For the promised unital channel pair in dimension 3n, how many calls achieve constant confidence when both bases are arbitrary, fixed and unknown?",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md#L3-L11"

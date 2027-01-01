@@ -1,0 +1,67 @@
+{
+  "id": "GHZ-Readout-Resolution",
+  "title": "Can a blurred spin count read a GHZ sign?",
+  "repository": "https://github.com/GoGoKo699/GHZ-Readout-Resolution",
+  "subjects": [
+    "sensing",
+    "control"
+  ],
+  "focus": "Reading a GHZ sign through Gaussian count noise",
+  "methods": [
+    "logical Hadamard"
+  ],
+  "platforms": [
+    "spin arrays"
+  ],
+  "resources": [
+    "block size"
+  ],
+  "release": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/tree/abb4d2714fa8fa6a1f1e6534cf441f57f43ec0f8",
+  "readme": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/blob/0df91ece2d510c9c47f0fd195ce419218b2cf3e1/README.md",
+  "aliases": [
+    "block size",
+    "blurred count",
+    "Gaussian detector blur",
+    "GHZ sign visibility",
+    "logical Hadamard",
+    "lossy phase standard",
+    "spin arrays"
+  ],
+  "scope": {
+    "text": "Each disjoint block outputs neutral bits. Only their sum plus independent Gaussian noise reaches the receiver. Loss acts on the reference, and the signal remains intact.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/blob/0df91ece2d510c9c47f0fd195ce419218b2cf3e1/science/distributed.md#L8-L12"
+  },
+  "result": {
+    "text": "One blurred count retains the same limiting fraction of the optimal visibility for lossy phase references even if their entanglement crosses readout blocks or the positive visibility tends to zero.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/blob/0df91ece2d510c9c47f0fd195ce419218b2cf3e1/science/distributed.md#L5-L17"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/GHZ-Reference-Loss.json",
+      "text": "Uses the optimal visibility for a lossy phase reference as the denominator in a bound on the fraction recovered from a single count.",
+      "evidence": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/blob/0df91ece2d510c9c47f0fd195ce419218b2cf3e1/README.md#L27-L31"
+    }
+  ],
+  "referenced_by": [
+    "projects/GHZ-Reference-Loss.json"
+  ],
+  "sisters": "sisters/ghz-reference-and-count.json",
+  "joint_result": {
+    "text": "Proves a bound uniform in the reference visibility, even as it tends to zero. The limiting fraction at relative blur s is the expected sign of cos(πsG) for standard normal G.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/blob/0df91ece2d510c9c47f0fd195ce419218b2cf3e1/science/distributed.md#L5-L17"
+  },
+  "summary": {
+    "question": "How much of a GHZ sign survives one blurred count when only blocks of k spins can cooperate?",
+    "answer": "At fixed relative blur s = σ/k and with many complete blocks, the limiting visibility for a calibrated phase equals the expected sign of cos(πsG) for standard normal G. With lossy local references this same curve gives the fraction of the reference-limited visibility that survives. At s = 1/2 the fraction is about 37.08%.",
+    "limits": "The detector gives one total count with Gaussian noise. The curve assumes disjoint blocks and a spin count divisible by k. Reference entanglement may extend across blocks. Overlapping gates on a line have a separate depth bound.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/blob/0df91ece2d510c9c47f0fd195ce419218b2cf3e1/README.md#L3-L31"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ],
+  "comparisons": [
+    "comparisons/ghz-reference-and-count.json"
+  ]
+}

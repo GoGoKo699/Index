@@ -2,6 +2,18 @@
 
 [All questions in this subject](../subjects/thermodynamics.md) · [All subjects](../README.md)
 
+## Battery-Degeneracy-Advantage
+
+**Can energy degeneracy improve the return of a battery after an exact qubit flip?**
+
+At fixed success p, adding degeneracy doubles the optimal exponential rate of conditional trace-distance restoration per unit energy span from −log(p)/4 to −log(p)/2.
+
+**Conditions and limits.** The battery may be mixed and failure may consume it. Success implements the exact gate also on entangled inputs. The return test uses only the battery marginal.
+
+[Original source](https://github.com/GoGoKo699/Battery-Degeneracy-Advantage/blob/78ebd89bdd6cbd5747a7f218f5d047c53de44f81/README.md#L3-L9) · [Project record](../projects/Battery-Degeneracy-Advantage.json)
+
+**Terminology** · coherent packets · energy span · quantum batteries
+
 ## Blind-Spin-Inversion
 
 **Can one collective unitary discharge inverted spins when the polarization and Hamiltonian share an unknown axis?**

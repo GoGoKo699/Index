@@ -14,17 +14,45 @@ At fixed duration T the optimal worst-case expected Wasserstein distance decreas
 
 **Terminology** · coherent time sampling · Gaussian noise spectroscopy · Ramsey windows · Wasserstein distance
 
+## GHZ-Readout-Resolution
+
+**How much of a GHZ sign survives one blurred count when only blocks of k spins can cooperate?**
+
+At fixed relative blur s = σ/k and with many complete blocks, the limiting visibility for a calibrated phase equals the expected sign of cos(πsG) for standard normal G. With lossy local references this same curve gives the fraction of the reference-limited visibility that survives. At s = 1/2 the fraction is about 37.08%.
+
+**Conditions and limits.** The detector gives one total count with Gaussian noise. The curve assumes disjoint blocks and a spin count divisible by k. Reference entanglement may extend across blocks. Overlapping gates on a line have a separate depth bound.
+
+[Original source](https://github.com/GoGoKo699/GHZ-Readout-Resolution/blob/0df91ece2d510c9c47f0fd195ce419218b2cf3e1/README.md#L3-L31) · [Project record](../projects/GHZ-Readout-Resolution.json)
+
+**Terminology** · block size · blurred count · Gaussian detector blur · GHZ sign visibility · logical Hadamard · lossy phase standard · spin arrays
+
+**Related questions**
+
+- [What does 37.08% visibility mean when both detector blur and reference loss matter?](../comparisons/ghz-reference-and-count.md)
+
+**References and methods used** · [How do loss, entanglement depth and detector blur limit a GHZ sign measurement without a shared phase?](../answers/sensing-g-l.md#ghz-reference-loss)
+
+**Referenced by** · [How do loss, entanglement depth and detector blur limit a GHZ sign measurement without a shared phase?](../answers/sensing-g-l.md#ghz-reference-loss)
+
 ## GHZ-Reference-Loss
 
-**How do attenuation and entanglement depth set the local photon cap needed to read a GHZ sign without a shared phase?**
+**How do loss, entanglement depth and detector blur limit a GHZ sign measurement without a shared phase?**
 
-To keep visibility bounded away from zero, the required photon cap per site is of order √(n/d) without loss at depth d. Any fixed positive attenuation with nonzero transmission restores a cap linear in n, even at full depth. With depth at most n/2 and a mean constraint, small-budget visibility is linear in the ratio of mean photons to the fixed-contrast scale.
+At depth d, the photon cap per site for fixed visibility scales as √(n/d) without loss. Fixed positive attenuation with nonzero transmission restores a linear cost. A local sign measurement still attains the limiting fraction for one blurred count, about 37.08% of the reference optimum when blur is half the block size. A mean budget gives a separate linear small-budget law at depth at most n/2.
 
-**Conditions and limits.** Only the reference suffers loss. The signal and reference share an independent unknown phase at each site. The visibility law assumes transmissivity bounded away from zero.
+**Conditions and limits.** Independent local phases rotate each intact signal and its reference together. Only the reference suffers loss. The cap scaling assumes transmission bounded away from zero. The count fraction concerns many complete blocks.
 
-[Original source](https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/41e7d18491e4c66bcd329531544c69d56e2db64a/README.md#L3-L28) · [Project record](../projects/GHZ-Reference-Loss.json)
+[Original source](https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/cf481415506554f16a34c90dd815d422f8457de6/README.md#L3-L34) · [Project record](../projects/GHZ-Reference-Loss.json)
 
-**Terminology** · distributed phase reference · entanglement depth · GHZ sign measurement · mean photon budget · reference photon loss
+**Terminology** · blurred total count · distributed phase reference · entanglement depth · GHZ sign measurement · local phase averaging · mean photon budget · neutral bits · reference photon loss
+
+**Related questions**
+
+- [What does 37.08% visibility mean when both detector blur and reference loss matter?](../comparisons/ghz-reference-and-count.md)
+
+**References and methods used** · [How much of a GHZ sign survives one blurred count when only blocks of k spins can cooperate?](../answers/sensing-g-l.md#ghz-readout-resolution)
+
+**Referenced by** · [How much of a GHZ sign survives one blurred count when only blocks of k spins can cooperate?](../answers/sensing-g-l.md#ghz-readout-resolution)
 
 ## Hidden-Phase-Flip-Metrology
 

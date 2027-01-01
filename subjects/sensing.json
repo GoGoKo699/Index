@@ -3,23 +3,28 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "GHZ-Reference-Loss",
+      "last": "Gaussian-Noise-Spectroscopy",
       "file": "subjects/sensing-01.json"
     },
     {
-      "first": "Hidden-Entropy-Production",
-      "last": "Quantum-Clock-Entropy-Limits",
+      "first": "GHZ-Readout-Resolution",
+      "last": "Quantum-Burst-Localization",
       "file": "subjects/sensing-02.json"
     },
     {
-      "first": "Quantum-Clock-Restart-Limits",
-      "last": "Quantum-Reference-Free-Readout",
+      "first": "Quantum-Chirality-Receiver",
+      "last": "Quantum-Phase-Noise-Readout",
       "file": "subjects/sensing-03.json"
     },
     {
-      "first": "Quantum-Refocusing-Pulse-Cost",
-      "last": "Weak-Light-Loss-Readout",
+      "first": "Quantum-Pilot-Wigner-Readout",
+      "last": "Thermal-Spectral-Detection",
       "file": "subjects/sensing-04.json"
+    },
+    {
+      "first": "Two-Snapshot-Hamiltonian-Learning",
+      "last": "Weak-Light-Loss-Readout",
+      "file": "subjects/sensing-05.json"
     }
   ]
 }

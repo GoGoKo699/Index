@@ -636,5 +636,21 @@
   "projects/Schmidt-Tail-Additivity.json": "answers/mathematics-s-z.md#schmidt-tail-additivity",
   "projects/Shuffled-Unitary-Learning.json": "answers/learning-s-z.md#shuffled-unitary-learning",
   "projects/Sparse-Quantum-Clock-Distillation.json": "answers/dynamics-s-z.md#sparse-quantum-clock-distillation",
-  "projects/Stellar-Closure-Phase.json": "answers/sensing-s-z.md#stellar-closure-phase"
+  "projects/Stellar-Closure-Phase.json": "answers/sensing-s-z.md#stellar-closure-phase",
+  "projects/Delayed-Spin-Memory.json": "answers/learning-a-f.md#delayed-spin-memory",
+  "projects/Thermal-Cluster-Entanglement.json": "answers/communication-s-z.md#thermal-cluster-entanglement",
+  "projects/Single-Particle-CHSH-Cost.json": "answers/communication-s-z.md#single-particle-chsh-cost",
+  "projects/Quantum-Loss-Time-Flags.json": "answers/storage-m-r.md#quantum-loss-time-flags",
+  "projects/Battery-Degeneracy-Advantage.json": "answers/thermodynamics-a-f.md#battery-degeneracy-advantage",
+  "projects/Quantum-Error-Count-Readout.json": "answers/storage-m-r.md#quantum-error-count-readout",
+  "projects/Photon-Parity-Multiplexing.json": "answers/sensing-m-r.md#photon-parity-multiplexing",
+  "projects/Syndrome-Risk-Shot-Cost.json": "answers/learning-s-z.md#syndrome-risk-shot-cost",
+  "projects/Programmable-Basis-Readout.json": "answers/learning-m-r.md#programmable-basis-readout",
+  "projects/Locally-Certified-Spin-Cooling.json": "answers/thermodynamics-g-l.md#locally-certified-spin-cooling",
+  "projects/Cluster-Frame-Recovery.json": "answers/control-a-f.md#cluster-frame-recovery",
+  "projects/Quantum-Noise-Line-Search.json": "answers/sensing-m-r.md#quantum-noise-line-search",
+  "projects/Blind-Source-Multiplicity.json": "answers/sensing-a-f.md#blind-source-multiplicity",
+  "projects/GHZ-Switch-Lifetime.json": "answers/communication-g-l.md#ghz-switch-lifetime",
+  "projects/Quantum-Field-Extrapolation.json": "answers/sensing-m-r.md#quantum-field-extrapolation",
+  "projects/GHZ-Readout-Resolution.json": "answers/sensing-g-l.md#ghz-readout-resolution"
 }

@@ -53,8 +53,5 @@
     "answer": "Keeping the finest measurement in a fixed region permits square-root search in an example where relocating it randomly costs order N to the three-quarters power. The resulting factor N to the one-quarter power is maximal for matching cell sizes.",
     "limits": "At most one address is marked. Each call uses the bit oracle and then a fresh independent cut of a known address tree. The lower bound allows the complete classical report after each call.",
     "evidence": "https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search/blob/7bb76b933cf003f769cfc06cc62d84705efd9218/README.md#L3-L16"
-  },
-  "map": [
-    "map/noise-diagnostics.json"
-  ]
+  }
 }

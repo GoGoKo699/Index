@@ -1,5 +1,6 @@
 {
   "projects/GHZ-Reference-Loss.json": "Reading a GHZ sign with lossy local phase standards",
+  "projects/GHZ-Switch-Lifetime.json": "Entanglement throughput with expiring switch links",
   "projects/Heralded-Entanglement-Borrowing.json": "Schmidt-spectrum threshold for borrowing entanglement with a returned catalyst",
   "projects/Heralded-GHZ-Allocation.json": "Allocating a broadcast across lossy GHZ triples",
   "projects/Histogram-Bell-Nonlocality.json": "Bell nonlocality of exact counts",
@@ -29,6 +30,5 @@
   "projects/Pauli-Axis-Leakage.json": "Pauli-axis comparisons with imperfect source independence",
   "projects/Pauli-Comparison-Correlation-Cost.json": "Distributed axis comparisons with correlated real sources",
   "projects/Photon-Entanglement-Percolation.json": "Recovering entanglement after vertex phase loss",
-  "projects/Photon-Indistinguishability-Certification.json": "Testing photonic symmetry and certifying an untouched remainder",
-  "projects/Photonic-Swapping-Fidelity.json": "Resource-resolved hidden-mode-blind swapping and qutrit relay restriction"
+  "projects/Photon-Indistinguishability-Certification.json": "Testing photonic symmetry and certifying an untouched remainder"
 }

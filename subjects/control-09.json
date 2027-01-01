@@ -1,4 +1,8 @@
 {
+  "projects/Thermalization-Deadline-Limits.json": "How does a common deterministic deadline change the time needed to thermalize an unknown qubit Hamiltonian across a continuous energy interval?",
+  "projects/Toric-Logical-Readout.json": "Logical readout with weak final detectors",
+  "projects/Toric-Syndrome-Sampling.json": "Sparse syndrome measurements during toric storage",
+  "projects/Transversal-Phase-Resolution.json": "transversal phase resolution",
   "projects/Transversal-Rotation-Erasure.json": "Heralded erasure recovery under transversal rotations",
   "projects/Twist-Averaged-Quantum-Dynamics.json": "Use a small ring with a tunable seam and fixed periodic input to estimate one-site infinite-chain dynamics with controlled finite-size and circuit-step errors.",
   "projects/Unknown-Axis-Ergotropy.json": "Discharging uncalibrated thermal spins",

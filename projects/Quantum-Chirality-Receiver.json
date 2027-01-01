@@ -24,44 +24,57 @@
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/releases/tag/v1.4.0",
   "release_source": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/tree/f320bdc2528459f317b55505040a0c8f254ef89e",
-  "readme": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md",
+  "readme": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/14301f71467482a8d10ce7c60809b59cb5a84852/README.md",
   "aliases": [
     "affine qubit channel",
+    "amplitude damping survival",
     "channel handedness",
     "first-gap storage",
+    "joint chirality readout",
+    "late quantum inputs",
     "nonunital memory",
     "optical handedness",
     "uncertain unital memory"
   ],
   "result": {
-    "text": "For one use of an uncalibrated unital channel, uniform advantage occurs exactly when the convex hull of possible Bloch matrices lies outside the unit Frobenius ball.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/science/uncertain-memory.md#L1-L17"
+    "text": "One unflagged memory with positive survival up to and including 1/3 improves ordered chirality readout while leaving the classical spin benchmark optimal. The two later quantum inputs can be measured jointly with the memory.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/14301f71467482a8d10ce7c60809b59cb5a84852/science/delayed-spin.md#L3-L14"
   },
   "references": [
     {
       "kind": "cites",
+      "project": "projects/Delayed-Spin-Memory.json",
+      "text": "Compares an ordered triple and a spin sign under the same damping channel. The late spin label is classical, while the last two qubits of a triple can join the final measurement.",
+      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/14301f71467482a8d10ce7c60809b59cb5a84852/science/delayed-spin.md#L3-L14"
+    },
+    {
+      "kind": "cites",
       "project": "projects/Quantum-Polarization-Loss-Coding.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md#L39-L39"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/14301f71467482a8d10ce7c60809b59cb5a84852/README.md#L45-L45"
     },
     {
       "kind": "cites",
       "project": "projects/Qubit-Channel-Handedness.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md#L43-L43"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/14301f71467482a8d10ce7c60809b59cb5a84852/README.md#L49-L49"
     }
   ],
   "referenced_by": [
+    "projects/Delayed-Spin-Memory.json",
     "projects/Quantum-Polarization-Loss-Coding.json",
     "projects/Qubit-Channel-Handedness.json"
   ],
   "sisters": "sisters/chirality-through-polarization-loss.json",
   "joint_result": {
-    "text": "Compares spin tags at identical survival masks and shows why the handedness measurement for an oriented triple misses the signal from a rotating channel.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md#L37-L43"
+    "text": "Shows how the later qubits permit a gain at survival 1/4, compares the information from spin tags at fixed loss masks and explains why the same chirality test misses the rotating channel signal.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/14301f71467482a8d10ce7c60809b59cb5a84852/README.md#L35-L49"
   },
   "summary": {
     "question": "When does quantum memory help identify the handedness of three Bloch vectors?",
-    "answer": "For calibrated unital memory a strict gain occurs exactly when the Frobenius norm of the Bloch matrix exceeds one. With drift, rotating the drift relative to the contraction axes can switch a gain on or off. For one use of an uncalibrated unital channel, uniform advantage occurs exactly when the convex hull of possible Bloch matrices lies outside the unit Frobenius ball.",
+    "answer": "Calibrated unital memory helps exactly when the Bloch matrix has Frobenius norm above one. For uncalibrated unital noise the convex hull must stay outside the unit Frobenius ball. For amplitude damping, a joint receiver improves at every positive survival. At survival 1/4 and unit volume a concrete receiver reaches 58.7619% against 58.3333% with a classical first gap.",
     "limits": "One specimen of each qubit arrives in order with unknown common orientation and positive absolute triple product. The general test permits filtering before storage and joint readout after the third arrival.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md#L3-L75"
-  }
+    "evidence": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/14301f71467482a8d10ce7c60809b59cb5a84852/README.md#L3-L82"
+  },
+  "comparisons": [
+    "comparisons/damping-and-late-information.json"
+  ]
 }

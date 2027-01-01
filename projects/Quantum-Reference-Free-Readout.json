@@ -56,5 +56,8 @@
     "answer": "Trusted gates recover a Pauli expectation despite unknown gain and offset. The copy count scales as the larger of inverse squared error and inverse fourth-power error divided by block size. For controls visible to an adversarial drifting detector, consistent estimation as block size K grows requires a gain floor above two thirds. Above that threshold the best accuracy has order 1/√K.",
     "limits": "The copy bound uses stationary response, at least two copies per block, one binary report and a fixed positive gain floor. The visible-control threshold concerns adversarial drift.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Reference-Free-Readout/blob/3eae727eecc0c85d5c30fa3168b6939726de62fa/README.md#L3-L66"
-  }
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
 }

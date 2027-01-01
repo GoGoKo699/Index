@@ -3,16 +3,16 @@
   "pages": [
     {
       "first": "Bath-Interference-Bound-Entanglement",
-      "last": "Phase-Blind-Work-Extraction",
+      "last": "Non-Clifford-Work-Extraction",
       "file": "subjects/thermodynamics-01.json"
     },
     {
-      "first": "Purity-Limited-Quantum-Readout",
-      "last": "Thermal-Dephasing-Resolution",
+      "first": "Noncommuting-Charge-Cooling",
+      "last": "Spin-Bath-Purity-Threshold",
       "file": "subjects/thermodynamics-02.json"
     },
     {
-      "first": "Thermal-Exchange-Without-Calibration",
+      "first": "Thermal-Bath-Branching-Cost",
       "last": "Weak-Drive-Work-Readout",
       "file": "subjects/thermodynamics-03.json"
     }

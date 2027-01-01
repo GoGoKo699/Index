@@ -23,6 +23,10 @@
     "text": "For six equally likely matching requests, one early bit and one retained qubit, what is the maximum mean whole-product squared fidelity with arbitrary late measurements and individual local unitary corrections?",
     "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L59-L71"
   },
+  "projects/Delayed-Spin-Memory.json": {
+    "text": "What is the optimal bias for uniform axes above the amplitude-damping threshold?",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/bf37b09f12b28cf9afef7a1dcf8740c7cc5361d1/science/damping.md#L3-L5"
+  },
   "projects/Dicke-Heralding-Limit.json": {
     "text": "What is the exact optimal mean two-hole fidelity at a fixed power-of-two array size under adaptive balanced optics?",
     "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/science/mean-fidelity.md#L1-L71"
@@ -130,6 +134,10 @@
   "projects/Quantum-Logical-Y-Readout.json": {
     "text": "What is the minimum one-layer two-qubit gate count for logical Y readout at terminal bit distance r when the decoder need not use disjoint logical parity reports?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Logical-Y-Readout/blob/3d4bce789b6fd3399db7d05d3ddb7db6dcef2005/README.md#L12-L19"
+  },
+  "projects/Quantum-Loss-Time-Flags.json": {
+    "text": "What fidelity is attainable in the intermediate non-dyadic range for a finite clock flag?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Loss-Time-Flags/blob/6deeac7481049ba15ddccb8e09d5810721f485e4/README.md#L21-L23"
   },
   "projects/Quantum-Parallel-Marked-Set.json": {
     "text": "With five addresses and three parallel calls, does a protected qubit suffice for exact classical identification of one marked address after one flagged port loss?",
