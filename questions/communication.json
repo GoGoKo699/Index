@@ -23,6 +23,10 @@
     "text": "What is the exact regularized success base for the ternary example of collective input-blind extraction?",
     "evidence": "https://github.com/GoGoKo699/Collective-Input-Blind-Extraction/blob/52c67f36620656e1874d0c88e9be3cbadbda59a9/README.md#L61-L63"
   },
+  "projects/Collective-Phase-Programming.json": {
+    "text": "What is the best excess error coefficient when the message count is a fixed multiple of the square root of the clock size?",
+    "evidence": "https://github.com/GoGoKo699/Collective-Phase-Programming/blob/7b43f47dc7f8731492d8b626cf1b8e6c5b672737/science/clock-alphabet.md#L70-L74"
+  },
   "projects/Correlated-Erasure-Capacity.json": {
     "text": "Can a general code exceed 7/4 logical qubits per block with independently delivered Fano lines and one classical report bit per block?",
     "evidence": "https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/7634fce7b7d41386bb070af4cee099f6d575c454/science/fano-assistance.md#L5-L17"
@@ -210,6 +214,10 @@
   "projects/Remote-Gate-Entanglement-Cost.json": {
     "text": "What is the exact minimum entanglement of formation for a remote controlled phase gradient at finite half-diamond error with one simultaneous classical exchange?",
     "evidence": "https://github.com/GoGoKo699/Remote-Gate-Entanglement-Cost/blob/05f0640ea0705df1261a0501f9ae1c356adc1034/README.md#L5-L16"
+  },
+  "projects/Schmidt-Tail-Additivity.json": {
+    "text": "How fast does the worst entropy deficit grow with Schmidt rank, and what is the sharp remainder in the tail estimate?",
+    "evidence": "https://github.com/GoGoKo699/Schmidt-Tail-Additivity/blob/d00efee4295eceb132377d17582d5989d11f60a8/README.md#L5-L13"
   },
   "projects/Sequential-Bell-Memory.json": {
     "text": "What is the smallest classical alphabet that improves sharing beyond a qubit alone?",

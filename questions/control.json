@@ -11,9 +11,17 @@
     "text": "What is the optimal simultaneous T count for K quantum addresses querying a dense N-bit table?",
     "evidence": "https://github.com/GoGoKo699/Batched-Quantum-Table-Lookup/blob/30aac650afcfc43785af8bc5b942c4adf16c59e6/README.md#L24-L28"
   },
+  "projects/Blind-Spin-Inversion.json": {
+    "text": "What is the optimal additive work loss, and how much local circuit cost does axis-independent discharge require?",
+    "evidence": "https://github.com/GoGoKo699/Blind-Spin-Inversion/blob/3af267ef7631215966dae6ddc5c98dd57adff8bc/README.md#L3-L9"
+  },
   "projects/Borrowed-Qubit-State-Preparation.json": {
     "text": "At error 1/64, can every n-qubit target be prepared at constant T-depth with O(√N) borrowed wires, O(√N) T gates and O(N/n) total gates for N = 2ⁿ?",
     "evidence": "https://github.com/GoGoKo699/Borrowed-Qubit-State-Preparation/blob/8157f9a654e6f04ac380710700f1b6ce9f7a2ec3/README.md#L26-L28"
+  },
+  "projects/Collective-Phase-Programming.json": {
+    "text": "What is the best excess error coefficient when the message count is a fixed multiple of the square root of the clock size?",
+    "evidence": "https://github.com/GoGoKo699/Collective-Phase-Programming/blob/7b43f47dc7f8731492d8b626cf1b8e6c5b672737/science/clock-alphabet.md#L70-L74"
   },
   "projects/Delayed-Entanglement-Routing.json": {
     "text": "For six equally likely matching requests, one early bit and one retained qubit, what is the maximum mean whole-product squared fidelity with arbitrary late measurements and individual local unitary corrections?",
@@ -154,6 +162,10 @@
   "projects/Particle-Number-Error-Cancellation.json": {
     "text": "What are the optimal real-mask and local-phase costs for exact dephasing cancellation at general finite width on a fixed particle-number sector?",
     "evidence": "https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/8a0ce47093b8b0f4b2525371eea94e6f176afacb/README.md#L90-L90"
+  },
+  "projects/Phase-Gate-Failure-Disturbance.json": {
+    "text": "What is the exact finite success probability for a given failure tolerance when N+1 is not divisible by the number of delayed qubits?",
+    "evidence": "https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/blob/df3aabdf81f45f7b931ea7b13d728b1921768dac/science/result.md#L11-L17"
   },
   "projects/QAOA-Disorder-Relaxation.json": {
     "text": "What is the optimal global first-moment mixing upper bound for random standard QAOA layers on the weighted star?",

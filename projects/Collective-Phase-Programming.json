@@ -1,0 +1,65 @@
+{
+  "id": "Collective-Phase-Programming",
+  "title": "What shared randomness saves in collective phase programming",
+  "repository": "https://github.com/GoGoKo699/Collective-Phase-Programming",
+  "subjects": [
+    "control",
+    "communication"
+  ],
+  "focus": "Programming a collective phase through a finite classical alphabet",
+  "methods": [
+    "shifted grids and interpolation"
+  ],
+  "platforms": [
+    "qubit registers"
+  ],
+  "resources": [
+    "messages and seed size"
+  ],
+  "release": "https://github.com/GoGoKo699/Collective-Phase-Programming/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Collective-Phase-Programming/tree/d89ecfff1bee70ede84ce78580ce8d2c30c7d022",
+  "readme": "https://github.com/GoGoKo699/Collective-Phase-Programming/blob/7b43f47dc7f8731492d8b626cf1b8e6c5b672737/README.md",
+  "aliases": [
+    "classical messages",
+    "half-diamond error",
+    "phase gate programming",
+    "shared randomness"
+  ],
+  "scope": {
+    "text": "The controller knows the angle. The seed stays hidden from the output user. L is fixed, M/n diverges and the input may be entangled with a reference.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Phase-Programming/blob/7b43f47dc7f8731492d8b626cf1b8e6c5b672737/README.md#L3-L15"
+  },
+  "result": {
+    "text": "For a seed with L possible values, the optimal worst-case half-diamond error is asymptotic to (π²/12)(1+2/L²)(n/M)². One shared bit halves the leading error relative to private randomness alone.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Phase-Programming/blob/7b43f47dc7f8731492d8b626cf1b8e6c5b672737/README.md#L3-L15"
+  },
+  "open_question": {
+    "text": "What is the best excess error coefficient when the message count is a fixed multiple of the square root of the clock size?",
+    "evidence": "https://github.com/GoGoKo699/Collective-Phase-Programming/blob/7b43f47dc7f8731492d8b626cf1b8e6c5b672737/science/clock-alphabet.md#L70-L74"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/Quantum-Phase-Programming-Cost.json",
+      "text": "For one deterministic gate from N clock qubits, matching the leading error 1/(4N) requires and suffices that the message count divided by √N diverges, even with shared randomness.",
+      "evidence": "https://github.com/GoGoKo699/Collective-Phase-Programming/blob/7b43f47dc7f8731492d8b626cf1b8e6c5b672737/science/clock-alphabet.md#L1-L74"
+    }
+  ],
+  "referenced_by": [
+    "projects/Quantum-Phase-Programming-Cost.json"
+  ],
+  "sisters": "sisters/signed-slots-after-loss.json",
+  "joint_result": {
+    "text": "For one deterministic gate from N clock qubits, matching the leading error 1/(4N) requires and suffices that the message count divided by √N diverges, even with shared randomness.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Phase-Programming/blob/7b43f47dc7f8731492d8b626cf1b8e6c5b672737/science/clock-alphabet.md#L1-L74"
+  },
+  "summary": {
+    "question": "How much does a shared random seed reduce the worst-case error when programming the same phase on n qubits with M messages?",
+    "answer": "For a seed with L possible values, the optimal worst-case half-diamond error is asymptotic to (π²/12)(1+2/L²)(n/M)². One shared bit halves the leading error relative to private randomness alone.",
+    "limits": "The controller knows the angle. The seed stays hidden from the output user. L is fixed, M/n diverges and the input may be entangled with a reference.",
+    "evidence": "https://github.com/GoGoKo699/Collective-Phase-Programming/blob/7b43f47dc7f8731492d8b626cf1b8e6c5b672737/README.md#L3-L15"
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
+}

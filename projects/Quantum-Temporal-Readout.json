@@ -46,8 +46,5 @@
     "answer": "The parity of a full block can recover the ideal sign even when every proper subset reveals nothing. Interleaved reference blocks calibrate the temporal contrast.",
     "limits": "Trusted product rotations, hidden Pauli masks and fresh reference probes are available. The detector may retain quantum memory and drift.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Temporal-Readout/blob/6cade57da12831aaf9ad42c71fe95d7e990cdc0e/README.md#L3-L10"
-  },
-  "map": [
-    "map/fixed-readouts.json"
-  ]
+  }
 }

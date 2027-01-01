@@ -1,4 +1,5 @@
 {
+  "projects/Noise-Rate-Activated-Sensing.json": "Noise-rate control for sensing",
   "projects/Noisy-Ising-Defect-Floor.json": "Preparing an ordered magnet under noise",
   "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
   "projects/Nonlinear-Diffusion-Entanglement.json": "Entanglement loss under nonlinear diffusion",
@@ -29,6 +30,5 @@
   "projects/Quantum-Energy-Teleportation-Limits.json": "Energy unlocked by remote information",
   "projects/Quantum-Environment-Fast-Forwarding.json": "Simulation of coherent environmental outputs",
   "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget",
-  "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness",
-  "projects/Quantum-First-Detection-Cadence.json": "Detector footprint and time-resolved first detection on an anisotropic torus"
+  "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness"
 }

@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath",
+  "projects/Quantum-Shift-Erasure-Depth.json": "Circuit depth for a lossy shift",
   "projects/Quantum-Shift-Fidelity.json": "Fidelity of a one-site shift at fixed circuit depth",
   "projects/Quantum-Single-Sink-Reset.json": "Static and switched reset through a single vacuum sink",
   "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
@@ -18,6 +20,7 @@
   "projects/Sequential-Bell-Memory.json": "Nonlocality shared by successive observers",
   "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
   "projects/Sparse-Fermion-Cooling.json": "Emptying a chain with fixed losses",
+  "projects/Sparse-Quantum-Clock-Distillation.json": "Distilling coherence from clocks with a shared random spectral mask",
   "projects/Spectator-Leakage-Phase-Threshold.json": "Coherent spectator leakage and phase",
   "projects/Spin-Diffusion-Classicalization.json": "Operational classicalization under spin diffusion",
   "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget",
@@ -27,8 +30,5 @@
   "projects/Superradiant-Pulse-Entanglement.json": "Extracting entanglement across a time cut in a superradiant burst",
   "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
   "projects/Symmetry-Verified-Transport.json": "Whether global charge verification restores useful density-wave information once rejected attempts are paid.",
-  "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
-  "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing",
-  "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records",
-  "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions"
+  "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference"
 }

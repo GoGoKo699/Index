@@ -1,0 +1,44 @@
+{
+  "id": "GHZ-Reference-Loss",
+  "title": "Reading the GHZ sign with lossy distributed references",
+  "repository": "https://github.com/GoGoKo699/GHZ-Reference-Loss",
+  "subjects": [
+    "sensing",
+    "communication"
+  ],
+  "focus": "Reading a GHZ sign with lossy local phase standards",
+  "methods": [
+    "neighboring number-sector interference"
+  ],
+  "platforms": [
+    "optical reference modes"
+  ],
+  "resources": [
+    "photons per site"
+  ],
+  "release": "https://github.com/GoGoKo699/GHZ-Reference-Loss/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/ff6fb0a60d8c9ccab30c164c75827781cbfb3c27/README.md",
+  "aliases": [
+    "distributed phase reference",
+    "entanglement depth",
+    "GHZ sign measurement",
+    "reference photon loss"
+  ],
+  "scope": {
+    "text": "Only the reference suffers loss. The signal and reference share an independent unknown phase at each site. The visibility law assumes transmissivity bounded away from zero.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/ff6fb0a60d8c9ccab30c164c75827781cbfb3c27/README.md#L3-L15"
+  },
+  "result": {
+    "text": "To keep visibility bounded away from zero, the required photon cap per site is of order √(n/d) without loss at depth d. Any fixed positive attenuation with nonzero transmission restores a cap linear in n, even at full depth.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/ff6fb0a60d8c9ccab30c164c75827781cbfb3c27/README.md#L3-L15"
+  },
+  "summary": {
+    "question": "How do attenuation and entanglement depth set the local photon cap needed to read a GHZ sign without a shared phase?",
+    "answer": "To keep visibility bounded away from zero, the required photon cap per site is of order √(n/d) without loss at depth d. Any fixed positive attenuation with nonzero transmission restores a cap linear in n, even at full depth.",
+    "limits": "Only the reference suffers loss. The signal and reference share an independent unknown phase at each site. The visibility law assumes transmissivity bounded away from zero.",
+    "evidence": "https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/ff6fb0a60d8c9ccab30c164c75827781cbfb3c27/README.md#L3-L15"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "Shuffled-Unitary-Learning",
+  "title": "Learning a gate from two shuffled bags",
+  "repository": "https://github.com/GoGoKo699/Shuffled-Unitary-Learning",
+  "subjects": [
+    "learning",
+    "control"
+  ],
+  "focus": "Delayed transposition from scrambled and matched gate examples",
+  "methods": [
+    "four-bag estimation"
+  ],
+  "platforms": [
+    "qubit Choi pairs"
+  ],
+  "resources": [
+    "matched examples and process fidelity"
+  ],
+  "release": "https://github.com/GoGoKo699/Shuffled-Unitary-Learning/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Shuffled-Unitary-Learning/blob/7801bfa6a229eeb6dc04d527e7230ac5cb558f51/README.md",
+  "aliases": [
+    "Choi pairs",
+    "gate transposition",
+    "lost pairing information",
+    "unitary learning"
+  ],
+  "scope": {
+    "text": "The gate acts on one qubit and k ranges from zero to n. Joint operations are unrestricted. Retrieval is deterministic, with no further gate calls. The criterion is normalized Choi overlap.",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Unitary-Learning/blob/7801bfa6a229eeb6dc04d527e7230ac5cb558f51/README.md#L3-L13"
+  },
+  "result": {
+    "text": "Two independently scrambled bags of n Choi pairs each, plus k matched examples, give optimal worst-case process infidelity of order 1/√(n(k+1)) for delayed transposition. A supply of √n matched examples improves the order from n^(−1/2) to n^(−3/4).",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Unitary-Learning/blob/7801bfa6a229eeb6dc04d527e7230ac5cb558f51/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "How much does a matched example improve delayed gate learning from two independently shuffled bags of Choi pairs?",
+    "answer": "Two independently scrambled bags of n Choi pairs each, plus k matched examples, give optimal worst-case process infidelity of order 1/√(n(k+1)) for delayed transposition. A supply of √n matched examples improves the order from n^(−1/2) to n^(−3/4).",
+    "limits": "The gate acts on one qubit and k ranges from zero to n. Joint operations are unrestricted. Retrieval is deterministic, with no further gate calls. The criterion is normalized Choi overlap.",
+    "evidence": "https://github.com/GoGoKo699/Shuffled-Unitary-Learning/blob/7801bfa6a229eeb6dc04d527e7230ac5cb558f51/README.md#L3-L13"
+  },
+  "map": [
+    "map/operator-encodings.json"
+  ]
+}

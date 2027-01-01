@@ -6,6 +6,7 @@
   "projects/Dicke-Preparation-Fidelity.json": "Dicke preparation by local propagation or collective photon detection",
   "projects/Dicke-Rotation-Detection.json": "Repetition cost for lossy Dicke probes",
   "projects/Dicke-Source-Memory.json": "Sequential preparation under charge conservation",
+  "projects/Diffusive-Phase-Memory.json": "Simulating a diffusing phase under adaptive interventions",
   "projects/Diffusive-Quantum-Storage.json": "How much quantum information survives finite-time unobserved local random swaps on a path without interventions?",
   "projects/Directed-Quantum-Transfer-Front.json": "A timed transfer front in a passive chain",
   "projects/Directional-Quantum-Relay-Limits.json": "Passive directional relay transfer frontier",
@@ -29,6 +30,5 @@
   "projects/Fermionic-Reset-Complexity.json": "Dissipative action for fermionic reset",
   "projects/Floquet-Spectrum-Readout.json": "Testing spectral statistics of one drive",
   "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
-  "projects/Four-Quench-Calibration.json": "Hamiltonian and detector calibration at four detunings",
-  "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy"
+  "projects/Four-Quench-Calibration.json": "Hamiltonian and detector calibration at four detunings"
 }

@@ -94,6 +94,42 @@ The optimal worst-pattern failure probability falls as the inverse square root o
 
 **Referenced by** · [How many qubits does a missing reference frame cost when the expected loss stays bounded?](../answers/communication-m-r.md#reference-free-erasure-coding)
 
+## Delayed-Basis-Visibility
+
+**How many quantum levels improve the leading visibility of every delayed basis measurement when clicks may be rare?**
+
+A fixed-factor improvement in leading visibility over classical records requires order log d retained quantum levels for a d-level input. Even one qubit adds log log d up to bounded terms to d times the conditional probability of correct labeling.
+
+**Conditions and limits.** The basis arrives after encoding. The click probability is d raised to minus β for fixed β ≥ 0. Continuous classical records are unlimited and the simulated effects must work for every input.
+
+[Original source](https://github.com/GoGoKo699/Delayed-Basis-Visibility/blob/0a7579cf9e70f01961bffa182157bf77e67ee2d3/README.md#L3-L15) · [Project record](../projects/Delayed-Basis-Visibility.json)
+
+**Terminology** · delayed basis measurement · measurement simulation · quantum compression · rare clicks
+
+## Detected-Jump-Redundancy
+
+**What is the largest half-filled code that corrects two or three identified emissions without intermediate recovery?**
+
+For either two or three identified emissions the largest code stores N − (3/2) log₂ N + O(1) logical qubits. The third emission adds at most a constant redundancy cost.
+
+**Conditions and limits.** The array has Hadamard order, including powers of two. The construction assumes equal independent decay rates, perfect monitoring and no intermediate recovery. Finding the code can be expensive.
+
+[Original source](https://github.com/GoGoKo699/Detected-Jump-Redundancy/blob/90dcd7b50a6fdb2be4e48eeff28b20c9e046d3a6/README.md#L3-L9) · [Project record](../projects/Detected-Jump-Redundancy.json)
+
+**Terminology** · detected jump codes · half filling · quantum error correction · spontaneous emission
+
+## Diffusive-Phase-Memory
+
+**How much persistent classical or quantum memory suffices to simulate a diffusing phase against arbitrary adaptive interventions?**
+
+For N rotations, the minimum classical state count scales as (log N)^(1/3). The minimum quantum dimension scales as (log N)^(1/6), halving the leading bit count.
+
+**Conditions and limits.** Diffusion is fixed and positive. The allowed strategy error is fixed strictly between zero and one. Every persistent record counts. Temporary workspace and known time dependence are free.
+
+[Original source](https://github.com/GoGoKo699/Diffusive-Phase-Memory/blob/1922b8e822eef234f7551237e9ae3ff21aff80fa/README.md#L3-L13) · [Project record](../projects/Diffusive-Phase-Memory.json)
+
+**Terminology** · adaptive interventions · classical memory cost · phase diffusion · quantum process simulation
+
 ## Diffusive-Quantum-Storage
 
 **How much quantum information can survive random exchanges along a chain?**

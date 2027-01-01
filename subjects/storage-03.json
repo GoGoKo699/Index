@@ -1,4 +1,8 @@
 {
+  "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number",
+  "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
+  "projects/Phase-Gate-Failure-Disturbance.json": "Preserving delayed input data when a phase gate fails",
+  "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
   "projects/Quantum-Bargmann-Memory.json": "Signed three-state overlap estimation under unequal coherent memory caps",
   "projects/Quantum-Bath-Memory-Gap.json": "Physical memory for a compressed bath model",
   "projects/Quantum-Bath-Reliability.json": "Simulating independent channel calls without resets",
@@ -26,9 +30,5 @@
   "projects/Quantum-Local-Syndrome-Compression.json": "Local syndrome extraction and sparse-report compression",
   "projects/Quantum-Logical-Y-Readout.json": "Terminal logical Y computation with a fixed-fold report-noise threshold",
   "projects/Quantum-Magic-Batch-Fidelity.json": "Global verification of supplied magic-state batches",
-  "projects/Quantum-Magic-Burst-Routing.json": "Source-aware magic-state factory routing",
-  "projects/Quantum-Majority-Recovery.json": "Recovery from correlated orthogonal faults",
-  "projects/Quantum-Measurement-Retention.json": "Direction reports and whole-sample recovery",
-  "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
-  "projects/Quantum-Memory-Record-Capacity.json": "Quantum storage with delayed records and previews"
+  "projects/Quantum-Magic-Burst-Routing.json": "Source-aware magic-state factory routing"
 }

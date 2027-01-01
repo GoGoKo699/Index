@@ -3,16 +3,16 @@
   "pages": [
     {
       "first": "Bath-Interference-Bound-Entanglement",
-      "last": "Purity-Limited-Quantum-Readout",
+      "last": "Phase-Blind-Work-Extraction",
       "file": "subjects/thermodynamics-01.json"
     },
     {
-      "first": "Quantum-Clock-Calibration-Cost",
-      "last": "Thermal-Exchange-Without-Calibration",
+      "first": "Purity-Limited-Quantum-Readout",
+      "last": "Thermal-Dephasing-Resolution",
       "file": "subjects/thermodynamics-02.json"
     },
     {
-      "first": "Thermal-Fisher-Time-Resolution",
+      "first": "Thermal-Exchange-Without-Calibration",
       "last": "Weak-Drive-Work-Readout",
       "file": "subjects/thermodynamics-03.json"
     }

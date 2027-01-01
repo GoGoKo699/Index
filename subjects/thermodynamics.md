@@ -14,6 +14,7 @@ Choose a question for the answer, conditions and original evidence. A source poi
 
 ## Research questions
 
+- [Can one collective unitary discharge inverted spins when the polarization and Hamiltonian share an unknown axis?](../answers/thermodynamics-a-f.md#blind-spin-inversion)
 - [Can two engines with the same efficiency limit deliver different amounts of work near that limit?](../answers/thermodynamics-a-f.md#catalytic-engine-work)
 - [How much catalyst memory can shorten a battery discharge circuit?](../answers/thermodynamics-a-f.md#catalytic-work-depth)
 - [Can a time-symmetric quantum click record force a classical model to dissipate entropy?](../answers/thermodynamics-a-f.md#classical-cost-of-quantum-clicks)
@@ -98,6 +99,7 @@ Choose a question for the answer, conditions and original evidence. A source poi
 
 Check later work before drawing conclusions about present status.
 
+- [What is the optimal additive work loss, and how much local circuit cost does axis-independent discharge require?](../answers/thermodynamics-a-f.md#blind-spin-inversion)
 - [At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?](../answers/thermodynamics-a-f.md#classical-cost-of-quantum-clicks)
 - [What are the dynamical scaling limit and exact transport coefficient of the interacting spin system at fixed positive dephasing rate?](../answers/dynamics-a-f.md#dephased-spin-transport)
 - [For interacting reset with every mode retained and no pure auxiliary workspace, what is the exact action frontier for three or more modes?](../answers/thermodynamics-a-f.md#fermionic-reset-complexity)

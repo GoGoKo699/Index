@@ -1,6 +1,13 @@
 {
+  "projects/Quantum-Phase-Reference-Routing.json": "Routing without a shared node phase",
+  "projects/Quantum-Polynomial-Dilation-Workspace.json": "Workspace for nonnormal polynomial transformations",
+  "projects/Quantum-Postselection-Reflection.json": "Exact controlled reflection about the range of a postselected source",
+  "projects/Quantum-Precision-Heat-Tradeoff.json": "Heat cost of accurate transformations",
+  "projects/Quantum-Probe-Design.json": "Coherent specimen-to-probe conversion for one detector use",
+  "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system",
   "projects/Quantum-Recurrence-Clock-Correlations.json": "Clock-order and dark-mode leakage in monitored quantum recurrence",
   "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout",
+  "projects/Quantum-Refocusing-Action.json": "Action required to suppress local interactions over time",
   "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
   "projects/Quantum-Repeater-Cut-Law.json": "Heralded entanglement and conditional fidelity with a helper",
   "projects/Quantum-Routing-Bandwidth.json": "Quantum bus bandwidth",
@@ -23,12 +30,5 @@
   "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry",
   "projects/Quantum-Tick-Window.json": "First-tick probability in a prescribed time window",
   "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
-  "projects/Quantum-Trajectory-Reference-Threshold.json": "Unambiguous unknown-angle location sensing with paid bypass reference",
-  "projects/Quantum-Transfer-Staircase.json": "Transfer time with a cap on total interior occupation",
-  "projects/Quantum-Transport-Precision.json": "Precision and throughput in quantum transport",
-  "projects/Quantum-Tree-Phase-Compilation.json": "Native modular-tree synthesis of collective and addressed phases",
-  "projects/Quantum-Weak-Swap-Purification.json": "One-register streaming purity amplification",
-  "projects/Random-Matching-Bilocality.json": "Private matching in entanglement-swapping tests",
-  "projects/Reciprocal-Lossy-Quantum-Transfer.json": "State transfer through reciprocal chains with lossy intermediate sites",
-  "projects/Remote-Entanglement-Delay-Limits.json": "Receiver-universal stationary entanglement frontier under propagation delay"
+  "projects/Quantum-Trajectory-Reference-Threshold.json": "Unambiguous unknown-angle location sensing with paid bypass reference"
 }

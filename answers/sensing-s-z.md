@@ -44,6 +44,18 @@ One dataset estimates all pairs with optimal shot cost logarithmic in system siz
 
 **Referenced by** · [How many local pulses isolate parallel ZZ gates in a dense processor?](../answers/control-m-r.md#quantum-refocusing-pulse-cost)
 
+## Stellar-Closure-Phase
+
+**How many detected photons determine the closure phase around a ring with only nearest-neighbor coherence?**
+
+A ring of m telescopes requires order m² photons. At n/m² tending to c positive and finite, the optimal worst-case mean cosine tends to exp(−1/(2cJ)), with J = 1−√(1−4v²). Calibration and adaptive single-photon measurements achieve the limit.
+
+**Conditions and limits.** Neighbor visibility v is fixed strictly between zero and one half. Independent photons arrive in one stable window and all sites can interfere. Transfer losses and hardware costs are outside the model.
+
+[Original source](https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/f1820b25243cfd419e6ab7d9d9398fea0e879f01/README.md#L3-L13) · [Project record](../projects/Stellar-Closure-Phase.json)
+
+**Terminology** · cycle phase · nearest-neighbor coherence · photon counting · stellar interferometry
+
 ## Stellar-Visibility-Entanglement-Cost
 
 **How much shared entanglement lets distant telescopes measure a faint interference fringe?**

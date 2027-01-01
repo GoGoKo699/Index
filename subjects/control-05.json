@@ -1,4 +1,10 @@
 {
+  "projects/Photonic-Swapping-Fidelity.json": "Resource-resolved hidden-mode-blind swapping and qutrit relay restriction",
+  "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection",
+  "projects/Pure-Link-Swapping-Order.json": "Order of local measurements in a chain of pure entangled links",
+  "projects/QAOA-Disorder-Relaxation.json": "Disorder-limited QAOA relaxation",
+  "projects/Quantum-Atom-Array-Feedback.json": "Atom-array assembly with limited optical feedback",
+  "projects/Quantum-Backpropagation-Frames.json": "Quantum gradient-estimation primitives",
   "projects/Quantum-Battery-Recoverability.json": "Recoverability of battery-driven protected gates",
   "projects/Quantum-Blind-Entanglement-Purification.json": "Blind same-target LOCC purification with heterogeneous inputs",
   "projects/Quantum-Borrowed-Ancilla-Cost.json": "Conserving gates with borrowed ancillas",
@@ -24,11 +30,5 @@
   "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency",
   "projects/Quantum-Energy-Teleportation-Limits.json": "Energy unlocked by remote information",
   "projects/Quantum-Erasure-Recovery-Compiler.json": "Optimal stabilizer recovery compilation after flagged erasure",
-  "projects/Quantum-Exchange-Measurement-Cost.json": "Distributed coherent routing for nondestructive exchange measurement",
-  "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget",
-  "projects/Quantum-Feedback-Work.json": "Work extraction and reset costs for pure and mixed sources",
-  "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness",
-  "projects/Quantum-First-Detection-Cadence.json": "Detector footprint and time-resolved first detection on an anisotropic torus",
-  "projects/Quantum-First-Return-Search.json": "Clean bounded first-return oracle",
-  "projects/Quantum-Flux-Observability.json": "Magnetic-flux discrimination in controlled quantum walks"
+  "projects/Quantum-Exchange-Measurement-Cost.json": "Distributed coherent routing for nondestructive exchange measurement"
 }

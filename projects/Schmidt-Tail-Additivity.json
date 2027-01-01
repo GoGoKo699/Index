@@ -1,0 +1,48 @@
+{
+  "id": "Schmidt-Tail-Additivity",
+  "title": "Can tiny Schmidt tails hide large entropy deficits?",
+  "repository": "https://github.com/GoGoKo699/Schmidt-Tail-Additivity",
+  "subjects": [
+    "mathematics",
+    "communication"
+  ],
+  "focus": "Stability of minimum output entropy near Schmidt rank two",
+  "methods": [
+    "entropy comparison across Schmidt sectors"
+  ],
+  "platforms": [
+    "finite-dimensional channels"
+  ],
+  "resources": [
+    "tail weight and rank"
+  ],
+  "release": "https://github.com/GoGoKo699/Schmidt-Tail-Additivity/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Schmidt-Tail-Additivity/blob/d00efee4295eceb132377d17582d5989d11f60a8/README.md",
+  "aliases": [
+    "additivity violation",
+    "minimum output entropy",
+    "Schmidt rank",
+    "tail entropy"
+  ],
+  "scope": {
+    "text": "Inputs are pure and channels finite. The bound holds for positive δ up to one third and uses external theorems for rank two and unbounded channel examples.",
+    "evidence": "https://github.com/GoGoKo699/Schmidt-Tail-Additivity/blob/d00efee4295eceb132377d17582d5989d11f60a8/README.md#L3-L13"
+  },
+  "result": {
+    "text": "A small tail can hide arbitrarily large violations as the allowed rank grows. If G(r) is the worst deficit at Schmidt rank at most r, then tail mass δ beyond rank two and tail rank at most r give a worst deficit δG(r) up to O(√δ) nats. Vanishing tail entropy restores stability.",
+    "evidence": "https://github.com/GoGoKo699/Schmidt-Tail-Additivity/blob/d00efee4295eceb132377d17582d5989d11f60a8/README.md#L3-L13"
+  },
+  "open_question": {
+    "text": "How fast does the worst entropy deficit grow with Schmidt rank, and what is the sharp remainder in the tail estimate?",
+    "evidence": "https://github.com/GoGoKo699/Schmidt-Tail-Additivity/blob/d00efee4295eceb132377d17582d5989d11f60a8/README.md#L5-L13"
+  },
+  "summary": {
+    "question": "Can a small Schmidt tail beyond rank two hide a large minimum-output entropy deficit?",
+    "answer": "A small tail can hide arbitrarily large violations as the allowed rank grows. If G(r) is the worst deficit at Schmidt rank at most r, then tail mass δ beyond rank two and tail rank at most r give a worst deficit δG(r) up to O(√δ) nats. Vanishing tail entropy restores stability.",
+    "limits": "Inputs are pure and channels finite. The bound holds for positive δ up to one third and uses external theorems for rank two and unbounded channel examples.",
+    "evidence": "https://github.com/GoGoKo699/Schmidt-Tail-Additivity/blob/d00efee4295eceb132377d17582d5989d11f60a8/README.md#L3-L13"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

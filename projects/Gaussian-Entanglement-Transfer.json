@@ -32,8 +32,5 @@
     "answer": "With no communication, two qubit memories retain a vanishing fraction of the input negativity. Three levels at each end preserve a finite fraction.",
     "limits": "The known symmetric squeezed thermal state has fixed positive mean photon number per mode as negativity vanishes. Every trial counts.",
     "evidence": "https://github.com/GoGoKo699/Gaussian-Entanglement-Transfer/blob/f41d72af856d01b61e5402b997d20793f648b6d4/README.md#L3-L12"
-  },
-  "map": [
-    "map/collective-processing.json"
-  ]
+  }
 }

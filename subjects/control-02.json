@@ -1,5 +1,8 @@
 {
+  "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
+  "projects/Delayed-Erasure-Feedback.json": "Classical message transmission over delayed-feedback erasures",
   "projects/Dephasing-Control-Geometry.json": "Optimal population transfer under dephasing",
+  "projects/Detected-Jump-Redundancy.json": "Correcting emissions at known sites without intermediate recovery",
   "projects/Detector-Dead-Time-Metrology.json": "frequency sensing with a blind counter",
   "projects/Dicke-Heralding-Limit.json": "Fluorescence heralding with balanced detectors",
   "projects/Dicke-Preparation-Fidelity.json": "Dicke preparation by local propagation or collective photon detection",
@@ -27,8 +30,5 @@
   "projects/Finite-Clock-Coherence-Testing.json": "Clock alignment, span and mean energy in coherence testing",
   "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning",
   "projects/Flag-Equivariant-Phantom-Codes.json": "Growing-distance CSS codes with logical permutations",
-  "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
-  "projects/Fock-Coherence-Readout.json": "Fock coherence under loss",
-  "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
-  "projects/Forward-Only-Trace-Estimation.json": "Estimating trace magnitude with forward access"
+  "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths"
 }

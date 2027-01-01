@@ -67,5 +67,8 @@
     "answer": "At a fixed nonzero contamination below one and sufficiently large dimension, the required count grows as inverse target risk cubed. For a known clean fraction a at most one half, risk vanishes exactly when both Na² and da diverge.",
     "limits": "Each mixture contains a known fraction of one unknown pure state. The clean test is equally likely to be that state or the maximally mixed background.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/1a814041a43ba8be3c52514afa352068dc8d6576/README.md#L3-L33"
-  }
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
 }

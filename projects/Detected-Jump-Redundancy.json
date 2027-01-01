@@ -1,0 +1,44 @@
+{
+  "id": "Detected-Jump-Redundancy",
+  "title": "How many quantum states survive three identified emissions?",
+  "repository": "https://github.com/GoGoKo699/Detected-Jump-Redundancy",
+  "subjects": [
+    "storage",
+    "control"
+  ],
+  "focus": "Correcting emissions at known sites without intermediate recovery",
+  "methods": [
+    "packing balanced occupation strings"
+  ],
+  "platforms": [
+    "radiating qubits"
+  ],
+  "resources": [
+    "redundancy in logical qubits"
+  ],
+  "release": "https://github.com/GoGoKo699/Detected-Jump-Redundancy/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Detected-Jump-Redundancy/blob/90dcd7b50a6fdb2be4e48eeff28b20c9e046d3a6/README.md",
+  "aliases": [
+    "detected jump codes",
+    "half filling",
+    "quantum error correction",
+    "spontaneous emission"
+  ],
+  "scope": {
+    "text": "The array has Hadamard order, including powers of two. The construction assumes equal independent decay rates, perfect monitoring and no intermediate recovery. Finding the code can be expensive.",
+    "evidence": "https://github.com/GoGoKo699/Detected-Jump-Redundancy/blob/90dcd7b50a6fdb2be4e48eeff28b20c9e046d3a6/README.md#L3-L9"
+  },
+  "result": {
+    "text": "For either two or three identified emissions the largest code stores N − (3/2) log₂ N + O(1) logical qubits. The third emission adds at most a constant redundancy cost.",
+    "evidence": "https://github.com/GoGoKo699/Detected-Jump-Redundancy/blob/90dcd7b50a6fdb2be4e48eeff28b20c9e046d3a6/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "What is the largest half-filled code that corrects two or three identified emissions without intermediate recovery?",
+    "answer": "For either two or three identified emissions the largest code stores N − (3/2) log₂ N + O(1) logical qubits. The third emission adds at most a constant redundancy cost.",
+    "limits": "The array has Hadamard order, including powers of two. The construction assumes equal independent decay rates, perfect monitoring and no intermediate recovery. Finding the code can be expensive.",
+    "evidence": "https://github.com/GoGoKo699/Detected-Jump-Redundancy/blob/90dcd7b50a6fdb2be4e48eeff28b20c9e046d3a6/README.md#L3-L9"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

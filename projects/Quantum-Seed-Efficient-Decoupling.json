@@ -43,5 +43,8 @@
     "answer": "For equal slots the optimal error rises from order 1/n to order √(k/n) after disclosure of k bits. Unequal slots instead contribute the k largest caps in sum plus √k times the Euclidean norm of the rest.",
     "limits": "A bath with memory learns up to k bits before n control slots with fixed total coupling, for k from one through n.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/4a78c137ad55cc4ec9e61d11f42dd32b643c68aa/README.md#L3-L17"
-  }
+  },
+  "map": [
+    "map/quantum-access.json"
+  ]
 }

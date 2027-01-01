@@ -1,22 +1,28 @@
 {
-  "topic": "Signed simulation of phase programs and rotor histories",
-  "shared": "N parallel uses of one qubit phase gate survive independently with probability one half. Noiseless ancillas are available. The goal is exact signed simulation of later adaptive slots. In a separate model, exact simulation of r³ rotor visits at 1/(2r²) turns by signed combinations of classical-memory processors has ln Γ = Θ(r³). A late parity test exceeds the disjoint-loop estimate.",
-  "boundary": "Approximate recovery of a batch of clock states does not itself reproduce every moment exactly. The simulation cost counts the sum of absolute weights. The tester may keep quantum memory. Simulator weights are fixed over whole normalized processors. The result gives neither the exponential base nor a lower bound at constant error.",
+  "topic": "Phase programs with signed weights or limited classical communication",
+  "shared": "N parallel uses of one qubit phase gate survive independently with probability one half. Noiseless ancillas are available. The goal is exact signed simulation of later adaptive slots. In a separate model, exact simulation of r³ rotor visits at 1/(2r²) turns by signed combinations of classical-memory processors has ln Γ = Θ(r³). A late parity test exceeds the disjoint-loop estimate. A separate single-gate task measures a clock and transmits a classical message. One hidden bit saves one label at exact saturation.",
+  "boundary": "Approximate recovery of a batch of clock states does not itself reproduce every moment exactly. The simulation cost counts the sum of absolute weights. The tester may keep quantum memory. Simulator weights are fixed over whole normalized processors. The result gives neither the exponential base nor a lower bound at constant error. The finite-message clock task uses a physical output and no signed weights. It averages over hidden seeds before testing the worst phase.",
   "members": {
+    "projects/Collective-Phase-Programming.json": "For one deterministic gate from N clock qubits, matching the leading error 1/(4N) requires and suffices that the message count divided by √N diverges, even with shared randomness.",
     "projects/Lossy-Phase-Conversion.json": "A coherent tag for initial Dicke weight and the surviving count reveal loss counts without identifying which erased qubits were excited.",
     "projects/Quantum-Phase-Programming-Cost.json": "The minimum weight tends to √e for ⌊√N⌋ slots. A single signed offset used across the entire experiment attains it.",
     "projects/Quantum-Rotor-Memory.json": "Groups early probe strings by final momentum and reads their parity with one late qubit."
   },
   "evidence": {
+    "projects/Collective-Phase-Programming.json": "https://github.com/GoGoKo699/Collective-Phase-Programming/blob/7b43f47dc7f8731492d8b626cf1b8e6c5b672737/science/clock-alphabet.md#L1-L74",
     "projects/Lossy-Phase-Conversion.json": "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/66bc647e8817abe48cc389b02ecc8f90f3fd2f03/science/signed-loss.md#L3-L11",
-    "projects/Quantum-Phase-Programming-Cost.json": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/6ab9ebe35260bb6c3fedcb5b8f0d4c44e8cd2aba/science/signed-loss.md#L3-L5",
+    "projects/Quantum-Phase-Programming-Cost.json": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/9866b622e7b67bb58254a5f09ebc54c8932b9134/science/signed-loss.md#L3-L5",
     "projects/Quantum-Rotor-Memory.json": "https://github.com/GoGoKo699/Quantum-Rotor-Memory/blob/b24ca9e29e76a9255f1d71a4b47ede65c3a3de73/science/rotor-parity.md#L1-L75"
   },
   "readme_cross_references": {
+    "https://github.com/GoGoKo699/Collective-Phase-Programming/blob/7b43f47dc7f8731492d8b626cf1b8e6c5b672737/README.md": [
+      "projects/Quantum-Phase-Programming-Cost.json"
+    ],
     "https://github.com/GoGoKo699/Lossy-Phase-Conversion/blob/66bc647e8817abe48cc389b02ecc8f90f3fd2f03/README.md": [
       "projects/Quantum-Phase-Programming-Cost.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/6ab9ebe35260bb6c3fedcb5b8f0d4c44e8cd2aba/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/9866b622e7b67bb58254a5f09ebc54c8932b9134/README.md": [
+      "projects/Collective-Phase-Programming.json",
       "projects/Lossy-Phase-Conversion.json",
       "projects/Quantum-Rotor-Memory.json"
     ],

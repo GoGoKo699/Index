@@ -49,5 +49,8 @@
     "answer": "An ordinary rectangular pulse gives inverse-delay decay. Reversing its sign halfway makes its integral zero and gives exponential decay. With spare modes the coupling price distinguishes these two regimes.",
     "limits": "The receiver writes passively with calibrated path phases. The long arrival-window limit comes before the large-delay limit.",
     "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/README.md#L3-L59"
-  }
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
 }

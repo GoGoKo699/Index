@@ -69,5 +69,8 @@
     "answer": "At fixed efficiency, positive total variation error below threshold forces quadratic entropy cost in oscillation frequency. At or above threshold the cost eventually vanishes. For rare detections the log-likelihood deficit of low-dissipation rivals reaches order one after order inverse efficiency independent gaps.",
     "limits": "The threshold uses continuous waiting times, fixed positive efficiency and fixed positive total variation error. Classical rivals are finite stationary Markov jump processes with states even under time reversal.",
     "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/f52c845af7a01a628ec8728b57ac447a1a522bb1/README.md#L3-L52"
-  }
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
 }

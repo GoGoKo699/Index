@@ -2,6 +2,20 @@
 
 [All questions in this subject](../subjects/thermodynamics.md) · [All subjects](../README.md)
 
+## Blind-Spin-Inversion
+
+**Can one collective unitary discharge inverted spins when the polarization and Hamiltonian share an unknown axis?**
+
+One fixed unitary limits the worst-axis loss of mean work to a constant independent of the spin count. A nonvanishing loss is unavoidable even for large arrays.
+
+**Conditions and limits.** Polarization has a fixed positive lower bound. Work is mean energy decrease under arbitrary collective unitaries without clean spare spins, measurements or a bath.
+
+[Original source](https://github.com/GoGoKo699/Blind-Spin-Inversion/blob/3af267ef7631215966dae6ddc5c98dd57adff8bc/README.md#L3-L9) · [Project record](../projects/Blind-Spin-Inversion.json)
+
+**Terminology** · collective work extraction · population inversion · spin discharge · unknown Hamiltonian axis
+
+**Open at this revision.** [What is the optimal additive work loss, and how much local circuit cost does axis-independent discharge require?](https://github.com/GoGoKo699/Blind-Spin-Inversion/blob/3af267ef7631215966dae6ddc5c98dd57adff8bc/README.md#L3-L9)
+
 ## Catalytic-Engine-Work
 
 **Can two engines with the same efficiency limit deliver different amounts of work near that limit?**

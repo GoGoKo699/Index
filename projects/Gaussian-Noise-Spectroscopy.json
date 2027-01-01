@@ -1,0 +1,44 @@
+{
+  "id": "Gaussian-Noise-Spectroscopy",
+  "title": "The shortest useful observation time for a general noise spectrum",
+  "repository": "https://github.com/GoGoKo699/Gaussian-Noise-Spectroscopy",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Reconstructing a noise spectrum in a finite observation window",
+  "methods": [
+    "coherent time sampling"
+  ],
+  "platforms": [
+    "quantum sensors"
+  ],
+  "resources": [
+    "duration and independent realizations"
+  ],
+  "release": "https://github.com/GoGoKo699/Gaussian-Noise-Spectroscopy/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Gaussian-Noise-Spectroscopy/blob/57b38e6eeccda27ac2bf07f27349064c1aef73ec/README.md",
+  "aliases": [
+    "coherent time sampling",
+    "Gaussian noise spectroscopy",
+    "Ramsey windows",
+    "Wasserstein distance"
+  ],
+  "scope": {
+    "text": "The unknown spectrum is a probability measure on frequencies from zero to one. A bounded sensor probes independent Gaussian field realizations with ideal control. Classical search can be expensive.",
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Noise-Spectroscopy/blob/57b38e6eeccda27ac2bf07f27349064c1aef73ec/README.md#L3-L15"
+  },
+  "result": {
+    "text": "At fixed duration T the optimal worst-case expected Wasserstein distance decreases only as log log N / log N. At intermediate durations it scales as 1/T. A coherent time register reaches the statistical floor of order 1/√N for T of order √N.",
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Noise-Spectroscopy/blob/57b38e6eeccda27ac2bf07f27349064c1aef73ec/README.md#L3-L15"
+  },
+  "summary": {
+    "question": "What spectral resolution can one bounded sensor attain from N independent Gaussian trajectories of duration T?",
+    "answer": "At fixed duration T the optimal worst-case expected Wasserstein distance decreases only as log log N / log N. At intermediate durations it scales as 1/T. A coherent time register reaches the statistical floor of order 1/√N for T of order √N.",
+    "limits": "The unknown spectrum is a probability measure on frequencies from zero to one. A bounded sensor probes independent Gaussian field realizations with ideal control. Classical search can be expensive.",
+    "evidence": "https://github.com/GoGoKo699/Gaussian-Noise-Spectroscopy/blob/57b38e6eeccda27ac2bf07f27349064c1aef73ec/README.md#L3-L15"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

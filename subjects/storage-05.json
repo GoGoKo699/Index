@@ -1,4 +1,9 @@
 {
+  "projects/Qutrit-Environment-Memory.json": "Exact recovery using sequential qutrit environment memory",
+  "projects/Reference-Free-Erasure-Coding.json": "Frame-independent quantum communication through flagged erasures",
+  "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
+  "projects/Schur-Sampling-Memory.json": "Memory for Schur labels on arbitrary and identical inputs",
+  "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance",
   "projects/Shuffled-Qubit-Purity-Threshold.json": "Entanglement after permutation and loss",
   "projects/Spin-Carrier-Compression.json": "Rotation-covariant compression with physical spins",
   "projects/Spin-Gradient-Error-Correction.json": "Singlet protection under a total perturbation budget",

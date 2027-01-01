@@ -23,6 +23,7 @@ Choose a question for the answer, conditions and original evidence. A source poi
 - [Does approximate degradability imply closeness to an exactly degradable channel?](../answers/mathematics-a-f.md#approximate-degradability-separation)
 - [How many outcome labels preserve the incompatibility threshold of noisy position and Fourier measurements?](../answers/mathematics-a-f.md#fourier-measurement-compression)
 - [Can nearly extremal low-energy correlations identify the moonshine vertex operator algebra?](../answers/mathematics-m-r.md#monster-correlation-rigidity)
+- [Can a small Schmidt tail beyond rank two hide a large minimum-output entropy deficit?](../answers/mathematics-s-z.md#schmidt-tail-additivity)
 - [How many extension-field counts determine the Frobenius polynomial of an abelian variety?](../answers/mathematics-s-z.md#sparse-weil-reconstruction)
 
 ## Connections to other subjects
@@ -115,6 +116,7 @@ Check later work before drawing conclusions about present status.
 - [For a nonzero contraction, how does the minimum dimension of a scalar-uniform approximate dilation depend on defect, polynomial degree and accuracy?](../answers/algorithms-m-r.md#quantum-polynomial-dilation-workspace)
 - [For linear signal and reference copy budgets, what is the limiting optimal probability of identifying missing labels in the phase-mismatch transition windows?](../answers/learning-m-r.md#quantum-reference-coupon-collection)
 - [At Bloch shrinkage 36/(5(1+3√5)), can redesigned messages and an early instrument with classical memory and a noisy residual qubit beat fidelity 41/80 for uniform pair replacement?](../answers/storage-m-r.md#quantum-singleton-metadata-cost)
+- [How fast does the worst entropy deficit grow with Schmidt rank, and what is the sharp remainder in the tail estimate?](../answers/mathematics-s-z.md#schmidt-tail-additivity)
 - [For random fixed-cardinality supports with equal positive amplitudes, at what support size does bipartite von Neumann entropy peak asymptotically?](../answers/communication-s-z.md#subset-states)
 - [Can finite-round local operations and classical communication recover the split tetrahedral phase exactly using one shared qubit pair with larger Schmidt probability 3/4?](../answers/dynamics-s-z.md#tetrahedral-dephasing-threshold)
 

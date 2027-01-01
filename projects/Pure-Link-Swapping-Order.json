@@ -1,0 +1,44 @@
+{
+  "id": "Pure-Link-Swapping-Order",
+  "title": "Closing a pure-link chain from both ends",
+  "repository": "https://github.com/GoGoKo699/Pure-Link-Swapping-Order",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Order of local measurements in a chain of pure entangled links",
+  "methods": [
+    "inward entanglement swaps"
+  ],
+  "platforms": [
+    "quantum repeaters"
+  ],
+  "resources": [
+    "Bell conversion probability"
+  ],
+  "release": "https://github.com/GoGoKo699/Pure-Link-Swapping-Order/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Pure-Link-Swapping-Order/blob/b9cff456948112c53ba05df003f72211c15e5310/README.md",
+  "aliases": [
+    "adaptive relay measurements",
+    "Bell pair distribution",
+    "entanglement swapping",
+    "quantum repeater chain"
+  ],
+  "scope": {
+    "text": "There are n pure links with fixed concurrence c strictly between zero and one. Each relay retires after its measurement in a single sweep. All trials count.",
+    "evidence": "https://github.com/GoGoKo699/Pure-Link-Swapping-Order/blob/b9cff456948112c53ba05df003f72211c15e5310/README.md#L3-L15"
+  },
+  "result": {
+    "text": "Two inward sweeps with a central swap attain success of order cⁿ, optimal in order even for general finite-round local operations and classical communication. Every adaptive one-way sweep achieves at most order cⁿ/√n, and this order is attainable.",
+    "evidence": "https://github.com/GoGoKo699/Pure-Link-Swapping-Order/blob/b9cff456948112c53ba05df003f72211c15e5310/README.md#L3-L15"
+  },
+  "summary": {
+    "question": "Can two inward sweeps distribute exact Bell pairs more reliably than an adaptive one-way sweep on a pure-link chain?",
+    "answer": "Two inward sweeps with a central swap attain success of order cⁿ, optimal in order even for general finite-round local operations and classical communication. Every adaptive one-way sweep achieves at most order cⁿ/√n, and this order is attainable.",
+    "limits": "There are n pure links with fixed concurrence c strictly between zero and one. Each relay retires after its measurement in a single sweep. All trials count.",
+    "evidence": "https://github.com/GoGoKo699/Pure-Link-Swapping-Order/blob/b9cff456948112c53ba05df003f72211c15e5310/README.md#L3-L15"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

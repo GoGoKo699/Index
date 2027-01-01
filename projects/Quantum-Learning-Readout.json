@@ -33,8 +33,5 @@
     "answer": "For dimension d and visibility v, reading each pair jointly reduces the leading risk coefficient by a factor of d+1. Joint readout across pairs gains another factor of d+v.",
     "limits": "The source gives separable input-output pairs with known visibility. Risk is Haar-average gate infidelity.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Readout/blob/14a62feb46bf72fe17cc814190a6bf08c94ea2a4/README.md#L3-L22"
-  },
-  "map": [
-    "map/fixed-readouts.json"
-  ]
+  }
 }

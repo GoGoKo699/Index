@@ -188,6 +188,18 @@ A phase-adjusted GHZ state attains the optimal full-correlation growth rate and 
 
 **Terminology** · equatorial qubit · measurement incompatibility
 
+## Pure-Link-Swapping-Order
+
+**Can two inward sweeps distribute exact Bell pairs more reliably than an adaptive one-way sweep on a pure-link chain?**
+
+Two inward sweeps with a central swap attain success of order cⁿ, optimal in order even for general finite-round local operations and classical communication. Every adaptive one-way sweep achieves at most order cⁿ/√n, and this order is attainable.
+
+**Conditions and limits.** There are n pure links with fixed concurrence c strictly between zero and one. Each relay retires after its measurement in a single sweep. All trials count.
+
+[Original source](https://github.com/GoGoKo699/Pure-Link-Swapping-Order/blob/b9cff456948112c53ba05df003f72211c15e5310/README.md#L3-L15) · [Project record](../projects/Pure-Link-Swapping-Order.json)
+
+**Terminology** · adaptive relay measurements · Bell pair distribution · entanglement swapping · quantum repeater chain
+
 ## Quantum-Adaptivity-Frontier
 
 **How much communication can be saved by measuring after a ternary message arrives?**

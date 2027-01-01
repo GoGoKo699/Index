@@ -2,6 +2,18 @@
 
 [All questions in this subject](../subjects/learning.md) · [All subjects](../README.md)
 
+## Shuffled-Unitary-Learning
+
+**How much does a matched example improve delayed gate learning from two independently shuffled bags of Choi pairs?**
+
+Two independently scrambled bags of n Choi pairs each, plus k matched examples, give optimal worst-case process infidelity of order 1/√(n(k+1)) for delayed transposition. A supply of √n matched examples improves the order from n^(−1/2) to n^(−3/4).
+
+**Conditions and limits.** The gate acts on one qubit and k ranges from zero to n. Joint operations are unrestricted. Retrieval is deterministic, with no further gate calls. The criterion is normalized Choi overlap.
+
+[Original source](https://github.com/GoGoKo699/Shuffled-Unitary-Learning/blob/7801bfa6a229eeb6dc04d527e7230ac5cb558f51/README.md#L3-L13) · [Project record](../projects/Shuffled-Unitary-Learning.json)
+
+**Terminology** · Choi pairs · gate transposition · lost pairing information · unitary learning
+
 ## Spectral-Kurtosis-Hamiltonian-Certification
 
 **How much forward evolution certifies a Hamiltonian when reversal is unavailable?**

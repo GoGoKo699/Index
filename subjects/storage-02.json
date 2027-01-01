@@ -1,4 +1,7 @@
 {
+  "projects/Finite-Cadence-Quantum-Metrology.json": "Frequency precision with a finite menu of correction schedules",
+  "projects/Flag-Equivariant-Phantom-Codes.json": "Growing-distance CSS codes with logical permutations",
+  "projects/Fluorescence-Interference-Codes.json": "First-emission recovery by coherent interference of detector paths",
   "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
   "projects/Gentle-Spectrum-Estimation.json": "Learning spectra while preserving entanglement",
   "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
@@ -27,8 +30,5 @@
   "projects/Noisy-Environment-Feedback.json": "Coherent and classical reporting of environmental errors",
   "projects/Nonclassical-Quantum-Access.json": "Heralded recovery after correlated erasure",
   "projects/One-Qubit-Phase-Program.json": "Delayed exact retrieval of one phase operation",
-  "projects/Partial-Shuffle-Entanglement.json": "Entanglement distribution with hidden routing",
-  "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number",
-  "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
-  "projects/Predictive-Erasure-Memory.json": "Exact predictive-memory law for sequential erasure protection"
+  "projects/Partial-Shuffle-Entanglement.json": "Entanglement distribution with hidden routing"
 }
