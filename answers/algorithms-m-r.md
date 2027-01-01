@@ -76,6 +76,18 @@ A number logarithmic in inverse additive error suffices with a query count linea
 
 **Terminology** · clean qubits · mixed register
 
+## Quantum-Array-Interrogation
+
+**Can a quantum reader recover a Boolean array when routing phases are unknown?**
+
+Static row and column phases allow recovery at fixed success in about half the array size in calls, with a correction of order m^(3/2) √log m for side length m. Arbitrary fresh offsets require nearly the entire array size.
+
+**Conditions and limits.** The input is a supplied forward XOR oracle. The success criterion covers every bit of a worst-case array, and the query count excludes the cost of building the oracle.
+
+[Original source](https://github.com/GoGoKo699/Quantum-Array-Interrogation/blob/9f7e6d06749a2d6f46a3a888526d63b5e43607b6/README.md#L3-L15) · [Project record](../projects/Quantum-Array-Interrogation.json)
+
+**Terminology** · Boolean matrix · oracle interrogation · row and column phases
+
 ## Quantum-Backpropagation-Frames
 
 **How many outcomes suffice for a minimum-variance measurement of a full quantum gradient?**

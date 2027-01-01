@@ -58,6 +58,18 @@ A permutation of ranks in each energy shell maximizes the worst-case probability
 
 **Terminology** · energy shell permutation · thermal spin exchange · unknown temperature ordering
 
+## Thermal-Hotspot-Work
+
+**How much extra free energy does an unknown warm block cost when charging a battery?**
+
+Hiding the warm block among M banks adds ln M to the leading dimensionless free energy requirement. The threshold in standardized excitation moves from √(2βΔ) to √(2βΔ + 2 ln M).
+
+**Conditions and limits.** An isolated engine charges a ground-state battery once. With n spins per block, ln M is o(n^(1/3)) and βΔ divided by ln M approaches a finite positive constant.
+
+[Original source](https://github.com/GoGoKo699/Thermal-Hotspot-Work/blob/1be06beb6e1ab47a79b72721282c92a6bbef3490/README.md#L3-L13) · [Project record](../projects/Thermal-Hotspot-Work.json)
+
+**Terminology** · battery charging · single shot work · unknown hot spot
+
 ## Thermal-Marginal-Rank
 
 **How small can a global state be in rank if every half of its spins looks thermal?**

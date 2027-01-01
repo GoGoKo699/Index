@@ -3,26 +3,26 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Gaussian-Noise-Spectroscopy",
+      "last": "Fourier-Measurement-Compression",
       "file": "subjects/sensing-01.json"
     },
     {
-      "first": "GHZ-Readout-Resolution",
-      "last": "Quantum-Burst-Localization",
+      "first": "Gaussian-Gain-Parity-Readout",
+      "last": "Photon-Parity-Multiplexing",
       "file": "subjects/sensing-02.json"
     },
     {
-      "first": "Quantum-Chirality-Receiver",
-      "last": "Quantum-Phase-Noise-Readout",
+      "first": "Photonic-Cycle-Phase-Cost",
+      "last": "Quantum-Noise-Line-Search",
       "file": "subjects/sensing-03.json"
     },
     {
-      "first": "Quantum-Pilot-Wigner-Readout",
-      "last": "Thermal-Spectral-Detection",
+      "first": "Quantum-Paired-Ramsey-Calibration",
+      "last": "Stellar-Visibility-Entanglement-Cost",
       "file": "subjects/sensing-04.json"
     },
     {
-      "first": "Two-Snapshot-Hamiltonian-Learning",
+      "first": "Streaming-Phase-Reference-Readout",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/sensing-05.json"
     }

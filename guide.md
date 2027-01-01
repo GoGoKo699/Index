@@ -73,3 +73,4 @@ Choose a question, check the assumptions for each case and follow its evidence t
 - [When does a limit on group size leave a gap in optical discrimination?](comparisons/common-path-pair-budget.md)
 - [When does retaining the slot labels let the yield grow with the batch size?](comparisons/shuffled-spin-purity.md)
 - [Which channel tasks benefit from keeping quantum information between calls?](comparisons/block-kraus-purity-models.md)
+- [Why do ten consecutive photons fail to distinguish opposite closure phases on a square?](comparisons/stellar-ring-exposure.md)

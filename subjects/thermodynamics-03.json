@@ -4,6 +4,7 @@
   "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing",
   "projects/Thermal-Exchange-Without-Calibration.json": "Heat exchange under unknown temperature ordering",
   "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
+  "projects/Thermal-Hotspot-Work.json": "Reliable work from an unknown hot block",
   "projects/Thermal-Marginal-Rank.json": "Global rank under thermal subsystem tests",
   "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions",
   "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy",

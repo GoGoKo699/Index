@@ -1,4 +1,7 @@
 {
+  "projects/Thermal-Spin-Dimer-Entanglement.json": "Relative entropy of entanglement of a thermal spin dimer",
+  "projects/Thermal-Teleportation-Limits.json": "When collective thermal entanglement yields fixed one-copy teleportation advantage under different helper access.",
+  "projects/Typical-Bell-Activation.json": "Typical-state Bell activation under local measurement noise",
   "projects/Universal-Entanglement-Readout.json": "Universal entanglement certification",
   "projects/Unordered-Quantum-Packets.json": "unordered packet transmission",
   "projects/Weak-Ising-Gate-Cost.json": "Simulation of disjoint weak remote rotations",

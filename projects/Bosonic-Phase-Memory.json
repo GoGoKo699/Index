@@ -60,6 +60,9 @@
     "limits": "The centered-cell formula concerns symmetric unimodal densities. The cutoff correction concerns independent biased ternary digits and fixed error.",
     "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/dfe7948871975627117ea64e228d1c18c88f1f98/README.md#L3-L127"
   },
+  "map": [
+    "map/symmetry-information.json"
+  ],
   "comparisons": [
     "comparisons/two-oscillator-dephasing-models.json"
   ]

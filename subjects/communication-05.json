@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Heralded-Phase-Reference.json": "Unambiguous phase decisions with exact reference return",
+  "projects/Quantum-Hidden-Source-Pairing.json": "Latent network topology learning with joint access or cut-limited classical communication",
+  "projects/Quantum-Illumination-Feedback.json": "Can one classical phase update yield quantum illumination advantage after all calibration signals count?",
   "projects/Quantum-Illumination-Noise-Tails.json": "Illumination under uncertain brightness",
   "projects/Quantum-Learning-Batch-Threshold.json": "Spatial and interspecimen limits in learning signed Pauli contrasts",
   "projects/Quantum-Learning-Class-Imbalance.json": "When does deployment class imbalance make retaining native quantum training examples strictly better than any classical training record?",
@@ -27,8 +30,5 @@
   "projects/Quantum-Streaming-Memory.json": "How much coherent receiver storage is forced by delayed erasure acknowledgments at the minimum deterministic quantum streaming deadline?",
   "projects/Quantum-Switch-Path-Records.json": "path records in coherent order",
   "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
-  "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
-  "projects/Quantum-Thermal-Correlation-Cost.json": "Thermal reservoir correlation cost for quantum communication",
-  "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
-  "projects/Quantum-Transfer-Staircase.json": "Transfer time with a cap on total interior occupation"
+  "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback"
 }

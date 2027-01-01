@@ -66,6 +66,18 @@ Prior reports help at every intermediate broadcast budget. With phase error 0.1 
 
 **Referenced by** · [How many noisy pairs and reverse bits does it take to distill one Bell pair?](../answers/communication-a-f.md#entanglement-distillation-feedback)
 
+## Noisy-Port-Teleportation
+
+**Can a collective sender measurement overcome independent errors in a port address?**
+
+Optimal entanglement fidelity tends to one quarter. Measuring in one basis achieves the full leading excess over this baseline.
+
+**Conditions and limits.** There are 2^m Bell pairs and m address bits, each flipped with a fixed probability between zero and one half. The receiver returns the uncorrected addressed port and every trial counts.
+
+[Original source](https://github.com/GoGoKo699/Noisy-Port-Teleportation/blob/f255f2bcc5c70326a44741d5b76291b72a73ecd8/README.md#L3-L13) · [Project record](../projects/Noisy-Port-Teleportation.json)
+
+**Terminology** · binary address noise · port based teleportation · uncorrected Bell ports
+
 ## Optical-Detector-Capacity
 
 **Can reading lost light one mode at a time recover the leading quantum communication rate?**
@@ -139,6 +151,18 @@ On a three-colorable graph the correlation cost scales as the fewest edges contr
 [Original source](https://github.com/GoGoKo699/Pauli-Comparison-Correlation-Cost/blob/6505aaf8effe27aa9c9b858b5bb52f1bdd487e23/README.md#L3-L18) · [Project record](../projects/Pauli-Comparison-Correlation-Cost.json)
 
 **Terminology** · real quantum networks
+
+## Pauli-Monitor-Bandwidth
+
+**How many monitor bits are needed to transmit quantum data through uniform Pauli noise?**
+
+Within the clean-qubit ceiling for invisible errors, h additional qubits cost h bits plus the excess of h over the number of visible unpaired phase directions, if positive. Hiding different errors in a two-wire example changes the price from one bit to two.
+
+**Conditions and limits.** The error is uniform on a known Pauli subspace. The monitor sees its coset modulo the invisible subspace and h counts demand beyond clean qubits of the full noise. No further assistance is available.
+
+[Original source](https://github.com/GoGoKo699/Pauli-Monitor-Bandwidth/blob/2544239fee2f562681480447cb6a758646e276c2/README.md#L3-L20) · [Project record](../projects/Pauli-Monitor-Bandwidth.json)
+
+**Terminology** · Clifford encoding · error monitor · Pauli side information
 
 ## Photon-Entanglement-Percolation
 

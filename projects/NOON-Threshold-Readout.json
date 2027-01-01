@@ -59,8 +59,5 @@
     "answer": "With one expected dark event per quadratic detector budget, a two-arm receiver retains more than 0.346 of the loss-normalized contrast. The best uniform one-arm design retains about 0.243.",
     "limits": "The setup uses passive optics, vacuum inputs and independent detector noise. The optimal constant across all passive networks remains open.",
     "evidence": "https://github.com/GoGoKo699/NOON-Threshold-Readout/blob/5abf29d1b4a01ab2edaf6d39c4a84348ccb05454/README.md#L3-L35"
-  },
-  "map": [
-    "map/physical-realization.json"
-  ]
+  }
 }

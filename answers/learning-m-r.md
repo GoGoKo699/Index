@@ -322,6 +322,18 @@ The shot exponent in inverse defect falls from three with one delay to five halv
 
 **Open at this revision.** [Can detailed balance at the maximally mixed state be reconstructed efficiently in large dimension with ideal matched-basis experiments and no ancillary system or control during a shot?](https://github.com/GoGoKo699/Quantum-Detailed-Balance-Readout/blob/b8bf357b9ead3f5699ee1654c2dc44cf3a33b9a4/README.md#L32-L32)
 
+## Quantum-Divisibility-Detection
+
+**How many channel uses detect a hidden violation of continuous CP divisibility?**
+
+For M candidate supports and standardized interaction η, the optimal sum of worst false alarm and worst miss tends to Φ(−c) when √m η equals √(2 log M) plus c. Product states attain the window.
+
+**Conditions and limits.** Independent uses sample phase-flip strings. Support size is at least two and o(log m), log M is subpolynomial in m and product means stay in a compact interior interval. The alternative is a specified signed perturbation.
+
+[Original source](https://github.com/GoGoKo699/Quantum-Divisibility-Detection/blob/fb7fbb76b0bc6ba9799748d5cc45a57ba2211796/README.md#L3-L13) · [Project record](../projects/Quantum-Divisibility-Detection.json)
+
+**Terminology** · correlated dephasing · CP divisibility · hidden Pauli interaction
+
 ## Quantum-Drift-Readout
 
 **How many weak qubits reveal the direction of phase drift between random resets?**
@@ -849,6 +861,18 @@ With fixed copies per reference and uniform priors, optimal classical-record suc
 **References and methods used** · [When is retaining quantum training examples worthwhile for imbalanced classes?](../answers/learning-m-r.md#quantum-learning-class-imbalance)
 
 **Referenced by** · [When is retaining quantum training examples worthwhile for imbalanced classes?](../answers/learning-m-r.md#quantum-learning-class-imbalance)
+
+## Quantum-Rotation-Memory-Test
+
+**How well can a test distinguish persistent from fresh rotations with erasure flags?**
+
+For fixed erasure probability p below one and n calls the smallest probability of accepting fresh rotations scales as n^(3/2) times ((1+3p)/4)^n. One spin-zero probe achieves this order.
+
+**Conditions and limits.** The test accepts every common SU(2) rotation with certainty. Independent Haar rotations form the alternative. Erasures are revealed after each call and private memory is noiseless.
+
+[Original source](https://github.com/GoGoKo699/Quantum-Rotation-Memory-Test/blob/1490d285476334473c85000434271ee318885302/README.md#L3-L13) · [Project record](../projects/Quantum-Rotation-Memory-Test.json)
+
+**Terminology** · erasure flags · Haar random rotations · rotation memory
 
 ## Quantum-Shallow-Circuit-Certification
 

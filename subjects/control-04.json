@@ -1,4 +1,6 @@
 {
+  "projects/Leakage-Limited-Gate-Speed.json": "Gate time under peak leakage and bandwidth constraints",
+  "projects/Linear-Depth-Spin-Cooling.json": "Endpoint cooling without initialized workspace",
   "projects/Local-GHZ-Stabilization.json": "Autonomous local GHZ preparation",
   "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
   "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer",
@@ -17,18 +19,16 @@
   "projects/Noisy-Environment-Feedback.json": "Coherent and classical reporting of environmental errors",
   "projects/Noisy-Ising-Defect-Floor.json": "Preparing an ordered magnet under noise",
   "projects/Noisy-Measurement-Recovery.json": "Exact recovery of a phase-shifted measurement from noisy calibration reports",
+  "projects/Noisy-Port-Teleportation.json": "Port selection with corrupted classical labels",
   "projects/Noisy-Readout-Depth.json": "Metrological readout with noise after each layer",
   "projects/Non-Clifford-Work-Extraction.json": "Reversible majority and T cost of parity-to-work conversion",
   "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
   "projects/NOON-Threshold-Readout.json": "Passive threshold-detector NOON sign sensitivity and cycle-score comparison",
+  "projects/Number-Conserving-Phase-Relay.json": "Phase readout with conserved charge",
   "projects/Odd-Cycle-Trotter-Processing.json": "Exact native pulse count for processed second-order simulation",
   "projects/One-Qubit-Phase-Program.json": "Delayed exact retrieval of one phase operation",
   "projects/Optical-Bell-Measurement-Error.json": "Minimum error for a passive optical Bell analyzer",
   "projects/Oscillator-Gate-Robustness-Cost.json": "Robust oscillator-mediated entangling gates",
   "projects/Parallel-Rydberg-Phase-Crosstalk.json": "Joint phase from simultaneous Rydberg gates",
-  "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number",
-  "projects/Pauli-Error-Certification.json": "testing Hamiltonian errors",
-  "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
-  "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge",
-  "projects/Phase-Gate-Failure-Disturbance.json": "Preserving delayed input data when a phase gate fails"
+  "projects/Particle-Number-Error-Cancellation.json": "Error mitigation at fixed particle number"
 }

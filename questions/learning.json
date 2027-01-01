@@ -179,6 +179,10 @@
     "text": "For three or more independent unencoded Bell pairs with flagged losses at Bob, what is the unrestricted survival threshold for CHSH violation?",
     "evidence": "https://github.com/GoGoKo699/Raw-Bell-Erasure-Activation/blob/b820c3dba6e43169172167782232010a94dec4ca/README.md#L29-L29"
   },
+  "projects/Sparse-Bell-Settings.json": {
+    "text": "How does the limiting violation probability change between the two established degree ranges?",
+    "evidence": "https://github.com/GoGoKo699/Sparse-Bell-Settings/blob/f6450be695b0f0ae2d9a231df28dd367c5471667/README.md#L7-L12"
+  },
   "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": {
     "text": "For certification with a k-local residual and ideal preparation and readout, what is the optimal exponential base in k for the evolution-time bound?",
     "evidence": "https://github.com/GoGoKo699/Spectral-Kurtosis-Hamiltonian-Certification/blob/f95ba14a589c0f810d3e5078c1eabc50aa1aa45d/README.md#L35-L37"

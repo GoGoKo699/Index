@@ -1,7 +1,11 @@
 {
+  "projects/Photonic-Cycle-Phase-Cost.json": "Cycle-phase Fisher information at optimal static threshold-detector density",
+  "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
+  "projects/Quantum-Burst-Localization.json": "Error-free localization of a cyclic burst with unknown states",
   "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals",
   "projects/Quantum-Clock-Calibration-Cost.json": "Finite-reference autonomous timing",
   "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults",
+  "projects/Quantum-Clock-Harmonics.json": "Coherent multiplication of a clock phase",
   "projects/Quantum-Clock-Restart-Limits.json": "Precision and calibrated timing in autonomous clocks under hidden restart faults",
   "projects/Quantum-Clock-Thermal-Reset.json": "Does a finite-rate thermal reset preserve useful quantum clock accuracy under a whole-device activity budget?",
   "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process",
@@ -26,9 +30,5 @@
   "projects/Quantum-Imaging-Calibration.json": "Imaging with nuisance calibration",
   "projects/Quantum-Imaging-Timing.json": "Temporal scheduling for imaging resolution",
   "projects/Quantum-Learning-Readout.json": "Precision loss from measuring supplied unknown-unitary demonstrations within registers/pairs instead of retaining cross-example coherence.",
-  "projects/Quantum-Noise-Line-Search.json": "Feedback for identifying a fluctuating frequency",
-  "projects/Quantum-Paired-Ramsey-Calibration.json": "Native rotation calibration from two shared-fringe Ramsey shots",
-  "projects/Quantum-Passive-Field-Sensing.json": "Passive polynomial sensing with finite-aperture calibration uncertainty",
-  "projects/Quantum-Phase-Drift-Capacity.json": "Capacity limits and weak-signal diagnostics for matched phase laws",
-  "projects/Quantum-Phase-Noise-Readout.json": "Distinguishing weak streams with matched phase noise"
+  "projects/Quantum-Noise-Line-Search.json": "Feedback for identifying a fluctuating frequency"
 }

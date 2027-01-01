@@ -1,4 +1,9 @@
 {
+  "projects/Pauli-Error-Certification.json": "testing Hamiltonian errors",
+  "projects/Pauli-Measurement-Entanglement.json": "Entanglement in a common Pauli detector",
+  "projects/Pauli-Weight-Error-Cancellation.json": "Universal low-weight observable correction",
+  "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge",
+  "projects/Phase-Gate-Failure-Disturbance.json": "Preserving delayed input data when a phase gate fails",
   "projects/Phase-Uncertain-Search-Tradeoff.json": "Directional query costs of phase-uncertain search",
   "projects/Photon-Distillation-Yield-Limits.json": "Photonic resource-state purification",
   "projects/Photon-Feedback-Focusing.json": "Photon cost of wavefront feedback",
@@ -15,6 +20,7 @@
   "projects/Quantum-Bus-Parallelism.json": "Parallel gates through shared buses",
   "projects/Quantum-Capture-Limits.json": "Quantum capture interfaces",
   "projects/Quantum-Channel-Coherentization.json": "Coherent Liouville access from ordinary forward calls to an unknown channel",
+  "projects/Quantum-Clock-Harmonics.json": "Coherent multiplication of a clock phase",
   "projects/Quantum-Coherence-Reuse.json": "What initial mean energy must a reusable phase reference contain for globally accurate preparation of many independent coherent qubits?",
   "projects/Quantum-Coherent-Collisions.json": "Copy-based nonlinear state transformation",
   "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process",
@@ -24,11 +30,5 @@
   "projects/Quantum-Cooling-Geometry.json": "Register reset with distributed cooling contacts",
   "projects/Quantum-Cooling-Strip-Width.json": "Thermal bath width for accurate cooling",
   "projects/Quantum-Current-Speed-Limit.json": "Sustained current across a single bond",
-  "projects/Quantum-Curvature-Readout.json": "Estimating the second phase difference with unknown slope and offset",
-  "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
-  "projects/Quantum-Design-Steering-Cost.json": "State-design preparation under conservation",
-  "projects/Quantum-Dirty-Bus-Phase-Compilation.json": "Smith/Weyl compilation of a dyadic phase layer with dirty bus return",
-  "projects/Quantum-Distributed-Addressed-Phases.json": "Coherent tree compilation sharing addressed and collective table phases",
-  "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss",
-  "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency"
+  "projects/Quantum-Curvature-Readout.json": "Estimating the second phase difference with unknown slope and offset"
 }

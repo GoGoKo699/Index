@@ -1,5 +1,6 @@
 {
   "projects/Schmidt-Tail-Additivity.json": "Stability of minimum output entropy near Schmidt rank two",
+  "projects/Sparse-Bell-Settings.json": "Local completion of sparse singlet correlations",
   "projects/Sparse-Weil-Reconstruction.json": "Reconstruction of Weil polynomials",
   "projects/Spin-Bath-Purity-Threshold.json": "Bath dimension for a rotation-invariant register reset",
   "projects/Stabilizer-Generator-Copy-Threshold.json": "Unambiguous stabilizer direction extraction",

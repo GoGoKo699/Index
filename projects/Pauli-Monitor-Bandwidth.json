@@ -1,0 +1,43 @@
+{
+  "id": "Pauli-Monitor-Bandwidth",
+  "title": "How many monitor bits protect a quantum message?",
+  "repository": "https://github.com/GoGoKo699/Pauli-Monitor-Bandwidth",
+  "subjects": [
+    "communication",
+    "storage"
+  ],
+  "focus": "Compressing an error monitor for exact transmission",
+  "methods": [
+    "Symplectic elimination"
+  ],
+  "platforms": [
+    "Pauli block channel"
+  ],
+  "resources": [
+    "transmitted bits and logical qubits"
+  ],
+  "release": "https://github.com/GoGoKo699/Pauli-Monitor-Bandwidth/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Pauli-Monitor-Bandwidth/blob/2544239fee2f562681480447cb6a758646e276c2/README.md",
+  "aliases": [
+    "Clifford encoding",
+    "error monitor",
+    "Pauli side information"
+  ],
+  "scope": {
+    "text": "The error is uniform on a known Pauli subspace. The monitor sees its coset modulo the invisible subspace and h counts demand beyond clean qubits of the full noise. No further assistance is available.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Monitor-Bandwidth/blob/2544239fee2f562681480447cb6a758646e276c2/README.md#L3-L20"
+  },
+  "result": {
+    "text": "Within the clean-qubit ceiling for invisible errors, h additional qubits cost h bits plus the excess of h over the number of visible unpaired phase directions, if positive. Hiding different errors in a two-wire example changes the price from one bit to two.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Monitor-Bandwidth/blob/2544239fee2f562681480447cb6a758646e276c2/README.md#L3-L20"
+  },
+  "summary": {
+    "question": "How many monitor bits are needed to transmit quantum data through uniform Pauli noise?",
+    "answer": "Within the clean-qubit ceiling for invisible errors, h additional qubits cost h bits plus the excess of h over the number of visible unpaired phase directions, if positive. Hiding different errors in a two-wire example changes the price from one bit to two.",
+    "limits": "The error is uniform on a known Pauli subspace. The monitor sees its coset modulo the invisible subspace and h counts demand beyond clean qubits of the full noise. No further assistance is available.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Monitor-Bandwidth/blob/2544239fee2f562681480447cb6a758646e276c2/README.md#L3-L20"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

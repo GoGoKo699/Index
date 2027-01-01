@@ -1,0 +1,43 @@
+{
+  "id": "Pauli-Measurement-Entanglement",
+  "title": "Entangling a detector for Pauli measurements",
+  "repository": "https://github.com/GoGoKo699/Pauli-Measurement-Entanglement",
+  "subjects": [
+    "control",
+    "learning"
+  ],
+  "focus": "Entanglement in a common Pauli detector",
+  "methods": [
+    "Covariant seed measurement"
+  ],
+  "platforms": [
+    "Qubit registers"
+  ],
+  "resources": [
+    "weight and detector entanglement depth"
+  ],
+  "release": "https://github.com/GoGoKo699/Pauli-Measurement-Entanglement/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Pauli-Measurement-Entanglement/blob/c858f54d43ef7246588c7f2c9d8843238f6100b7/README.md",
+  "aliases": [
+    "joint measurability",
+    "measurement entanglement depth",
+    "Pauli visibility"
+  ],
+  "scope": {
+    "text": "One detector measures a single copy and retains only classical data. Every input must give the correct unbiased noisy marginal. Depth constrains normalized effects.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Measurement-Entanglement/blob/c858f54d43ef7246588c7f2c9d8843238f6100b7/README.md#L3-L12"
+  },
+  "result": {
+    "text": "The exponent improves over separable effects precisely when Pauli weight exceeds half the register in the limiting fraction. No bounded entanglement depth attains that improved exponent.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Measurement-Entanglement/blob/c858f54d43ef7246588c7f2c9d8843238f6100b7/README.md#L3-L12"
+  },
+  "summary": {
+    "question": "When do entangled detector effects improve the visibility exponent for a late Pauli choice?",
+    "answer": "The exponent improves over separable effects precisely when Pauli weight exceeds half the register in the limiting fraction. No bounded entanglement depth attains that improved exponent.",
+    "limits": "One detector measures a single copy and retains only classical data. Every input must give the correct unbiased noisy marginal. Depth constrains normalized effects.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Measurement-Entanglement/blob/c858f54d43ef7246588c7f2c9d8843238f6100b7/README.md#L3-L12"
+  },
+  "map": [
+    "map/fixed-readouts.json"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "Entanglement-Dilution-Bandwidth",
+  "title": "The communication budget for entanglement dilution",
+  "repository": "https://github.com/GoGoKo699/Entanglement-Dilution-Bandwidth",
+  "subjects": [
+    "communication",
+    "control"
+  ],
+  "focus": "Classical messages in entanglement dilution",
+  "methods": [
+    "Schmidt windows"
+  ],
+  "platforms": [
+    "Bipartite pure pairs"
+  ],
+  "resources": [
+    "Bell pairs and transcript length"
+  ],
+  "release": "https://github.com/GoGoKo699/Entanglement-Dilution-Bandwidth/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Dilution-Bandwidth/blob/9bdfc11ebf84bf778ed52f6824d724ea1f163737/README.md",
+  "aliases": [
+    "Bell pair budget",
+    "entanglement dilution",
+    "variable length transcripts"
+  ],
+  "scope": {
+    "text": "The target consists of independent copies of a known pure pair with positive entropy variance. The Bell supply is fixed and interactive transcripts carry no free timing information.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Dilution-Bandwidth/blob/9bdfc11ebf84bf778ed52f6824d724ea1f163737/README.md#L3-L13"
+  },
+  "result": {
+    "text": "Average and fixed bit budgets give the same limiting squared fidelity. It equals the largest standard Gaussian probability of an interval of the normalized bit width below the normalized Bell supply ceiling.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Dilution-Bandwidth/blob/9bdfc11ebf84bf778ed52f6824d724ea1f163737/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "Can rare long transcripts improve entanglement dilution under an average communication cap?",
+    "answer": "Average and fixed bit budgets give the same limiting squared fidelity. It equals the largest standard Gaussian probability of an interval of the normalized bit width below the normalized Bell supply ceiling.",
+    "limits": "The target consists of independent copies of a known pure pair with positive entropy variance. The Bell supply is fixed and interactive transcripts carry no free timing information.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Dilution-Bandwidth/blob/9bdfc11ebf84bf778ed52f6824d724ea1f163737/README.md#L3-L13"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

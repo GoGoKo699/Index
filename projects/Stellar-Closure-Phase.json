@@ -17,28 +17,53 @@
     "detected photons"
   ],
   "release": "https://github.com/GoGoKo699/Stellar-Closure-Phase/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/f1820b25243cfd419e6ab7d9d9398fea0e879f01/README.md",
+  "release_source": "https://github.com/GoGoKo699/Stellar-Closure-Phase/tree/f1820b25243cfd419e6ab7d9d9398fea0e879f01",
+  "readme": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/3b8a78410b674498f66d43a8adb7443930916964/README.md",
   "aliases": [
+    "affine phase drift",
+    "closure phase",
     "cycle phase",
+    "faint windows",
     "nearest-neighbor coherence",
     "photon counting",
-    "stellar interferometry"
+    "random quadratures",
+    "stellar interferometry",
+    "two-port interference"
   ],
   "scope": {
-    "text": "Neighbor visibility v is fixed strictly between zero and one half. Independent photons arrive in one stable window and all sites can interfere. Transfer losses and hardware costs are outside the model.",
-    "evidence": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/f1820b25243cfd419e6ab7d9d9398fea0e879f01/README.md#L3-L13"
+    "text": "The stable model counts photons as the ring grows. The drift model counts independent windows at fixed ring size, window length and neighbor visibility, with ideal spatial interference.",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/3b8a78410b674498f66d43a8adb7443930916964/README.md#L3-L19"
   },
   "result": {
-    "text": "A ring of m telescopes requires order m² photons. At n/m² tending to c positive and finite, the optimal worst-case mean cosine tends to exp(−1/(2cJ)), with J = 1−√(1−4v²). Calibration and adaptive single-photon measurements achieve the limit.",
-    "evidence": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/f1820b25243cfd419e6ab7d9d9398fea0e879f01/README.md#L3-L13"
+    "text": "At fixed ring size and sufficient fixed window length, put r = 1/(εv²) for occupation probability ε and visibility v bounded away from one half. Estimating the angle to error δ up to 1/8 radian costs order r^(3m−2) + r^(2m)/δ² windows.",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/3b8a78410b674498f66d43a8adb7443930916964/science/affine.md#L9-L21"
+  },
+  "references": [
+    {
+      "kind": "uses_method",
+      "project": "projects/Stellar-Fringe-Drift.json",
+      "text": "Uses the two balance laws and shortest schedules for random offsets and slopes to choose which path pairs to interfere within a window.",
+      "evidence": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/3b8a78410b674498f66d43a8adb7443930916964/science/affine.md#L25-L39"
+    }
+  ],
+  "referenced_by": [
+    "projects/Stellar-Fringe-Drift.json"
+  ],
+  "sisters": "sisters/stellar-ring-exposure.json",
+  "joint_result": {
+    "text": "Multiplies random two-port scores before averaging across windows. The first harmonic resolves opposite phases and the second improves precision. A purification bound shows that joint measurements cannot lower the powers.",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/3b8a78410b674498f66d43a8adb7443930916964/science/affine.md#L37-L77"
   },
   "summary": {
-    "question": "How many detected photons determine the closure phase around a ring with only nearest-neighbor coherence?",
-    "answer": "A ring of m telescopes requires order m² photons. At n/m² tending to c positive and finite, the optimal worst-case mean cosine tends to exp(−1/(2cJ)), with J = 1−√(1−4v²). Calibration and adaptive single-photon measurements achieve the limit.",
-    "limits": "Neighbor visibility v is fixed strictly between zero and one half. Independent photons arrive in one stable window and all sites can interfere. Transfer losses and hardware costs are outside the model.",
-    "evidence": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/f1820b25243cfd419e6ab7d9d9398fea0e879f01/README.md#L3-L13"
+    "question": "Can individual photons reveal the phase around a telescope ring even when the atmospheric phases drift?",
+    "answer": "In one stable window the optimal photon count scales as m² for a growing ring of m telescopes. With fresh random offsets and slopes each window and fixed m, multiplying two-port scores within a window matches the best collective powers of inverse occupation probability. They are 2m for a quarter-turn test and 3m−2 for opposite phases.",
+    "limits": "The model allows ideal interference across the array and excludes transfer losses. Visibility is fixed between zero and one half. The drift result requires a sufficiently long fixed window.",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/3b8a78410b674498f66d43a8adb7443930916964/README.md#L3-L19"
   },
   "map": [
     "map/observations-guarantees.json"
+  ],
+  "comparisons": [
+    "comparisons/stellar-ring-exposure.json"
   ]
 }

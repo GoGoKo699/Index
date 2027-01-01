@@ -95,6 +95,7 @@
   "sisters/source-only-temporal-parity.json": "Source-only calibration through temporal parity",
   "sisters/spin-nonlinear.json": "Spin diffusion and nonlinear classicalization",
   "sisters/split-tetrahedral-phase-recovery.json": "Exact reversal with split tetrahedral records",
+  "sisters/stellar-ring-exposure.json": "Exposure length and photon measurements on a drifting ring",
   "sisters/symmetry-erasure.json": "Symmetry memory and physical erasure",
   "sisters/telescope-erasure-readout.json": "Telescope discrimination through a lossy qubit",
   "sisters/threshold-detector-cycle-fisher.json": "Cycle phase information from threshold clicks",

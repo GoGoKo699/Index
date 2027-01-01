@@ -1,0 +1,43 @@
+{
+  "id": "Quantum-Spatial-Noise-Search",
+  "title": "Locating a fluctuating spatial mode",
+  "repository": "https://github.com/GoGoKo699/Quantum-Spatial-Noise-Search",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Detecting and locating a random spatial field",
+  "methods": [
+    "Odd-sector Walsh readout"
+  ],
+  "platforms": [
+    "Spin sensor groups"
+  ],
+  "resources": [
+    "parallel snapshots"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Spatial-Noise-Search/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Spatial-Noise-Search/blob/60f520a555e89ec11776025206efec717af5fd81/README.md",
+  "aliases": [
+    "Gaussian spatial noise",
+    "sensor arrays",
+    "Walsh profiles"
+  ],
+  "scope": {
+    "text": "Equal sensor groups experience one parallel interaction per snapshot. The Gaussian amplitude refreshes independently, variance is known and the null is the identity. The target success is at least two thirds.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Spatial-Noise-Search/blob/60f520a555e89ec11776025206efec717af5fd81/README.md#L3-L13"
+  },
+  "result": {
+    "text": "Detection and identification both require order max(1, m/(n²v)) snapshots for m possible Walsh patterns, n sensors and field variance v. Known-pattern detection removes the factor m from the second term.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Spatial-Noise-Search/blob/60f520a555e89ec11776025206efec717af5fd81/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "Does identifying an unknown fluctuating spatial profile require more snapshots than detection?",
+    "answer": "Detection and identification both require order max(1, m/(n²v)) snapshots for m possible Walsh patterns, n sensors and field variance v. Known-pattern detection removes the factor m from the second term.",
+    "limits": "Equal sensor groups experience one parallel interaction per snapshot. The Gaussian amplitude refreshes independently, variance is known and the null is the identity. The target success is at least two thirds.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Spatial-Noise-Search/blob/60f520a555e89ec11776025206efec717af5fd81/README.md#L3-L13"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

@@ -1,4 +1,5 @@
 {
+  "projects/Quantum-Fluorescence-Markov-Cost.json": "Classical memory needed to reproduce photon arrival times",
   "projects/Quantum-Gauge-Reconstruction.json": "How can temporary Gauss reconstruction preserve local simulation gates while reducing permanent gauge-register width?",
   "projects/Quantum-Group-Escape.json": "How do known algebraic cancellations control optimal calls to unknown unitary generators for random-unitary simulation?",
   "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations",
@@ -29,6 +30,5 @@
   "projects/Quantum-Polarization-Loss-Coding.json": "Orientation-independent coding under polarization-selective loss",
   "projects/Quantum-Polynomial-Dilation-Workspace.json": "Workspace for nonnormal polynomial transformations",
   "projects/Quantum-Postselection-Reflection.json": "Exact controlled reflection about the range of a postselected source",
-  "projects/Quantum-Precision-Limits.json": "Computable multiparameter precision certificates",
-  "projects/Quantum-Program-Composition.json": "Computational composition of unknown Choi programs with heralded exact return"
+  "projects/Quantum-Precision-Limits.json": "Computable multiparameter precision certificates"
 }

@@ -36,8 +36,5 @@
     "answer": "One or two copies cannot distinguish the chosen thermal states. Three suffice through correlations between second and fourth moments.",
     "limits": "The states have equal two-point covariance and each independent batch shares a fresh hidden Haar Gaussian rotation.",
     "evidence": "https://github.com/GoGoKo699/Fermionic-Interaction-Readout/blob/a5430557ed3ece7f85488b27b01f29fa8292f277/README.md#L3-L14"
-  },
-  "map": [
-    "map/collective-processing.json"
-  ]
+  }
 }

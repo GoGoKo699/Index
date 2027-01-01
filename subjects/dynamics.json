@@ -8,31 +8,31 @@
     },
     {
       "first": "Dephasing-Control-Geometry",
-      "last": "Four-Quench-Calibration",
+      "last": "Four-Interval-Noise-Witness",
       "file": "subjects/dynamics-02.json"
     },
     {
-      "first": "Frequency-Selective-Gate-Time",
-      "last": "Noise-Limited-Hamiltonian-Learning",
+      "first": "Four-Quench-Calibration",
+      "last": "Multimode-Dark-Memory",
       "file": "subjects/dynamics-03.json"
     },
     {
-      "first": "Noise-Rate-Activated-Sensing",
-      "last": "Quantum-Field-Chirality-Sensing",
+      "first": "Noise-Assisted-Fermionic-Reset",
+      "last": "Quantum-Energy-Teleportation-Limits",
       "file": "subjects/dynamics-04.json"
     },
     {
-      "first": "Quantum-First-Detection-Cadence",
-      "last": "Quantum-Seed-Efficient-Decoupling",
+      "first": "Quantum-Environment-Fast-Forwarding",
+      "last": "Quantum-Repeater-Memory-Limits",
       "file": "subjects/dynamics-05.json"
     },
     {
-      "first": "Quantum-Sensing-Without-Bath-Resets",
-      "last": "Temporal-Pauli-Correlations",
+      "first": "Quantum-Rotation-Memory-Test",
+      "last": "Sublattice-Disorder-Quantum-Walks",
       "file": "subjects/dynamics-06.json"
     },
     {
-      "first": "Tetrahedral-Dephasing-Threshold",
+      "first": "Superradiant-Pulse-Entanglement",
       "last": "Vacancy-Chirality-Readout",
       "file": "subjects/dynamics-07.json"
     }

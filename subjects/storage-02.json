@@ -28,7 +28,7 @@
   "projects/Majorana-Readout-Compression.json": "Coherent retention of Majorana observables",
   "projects/Measurement-Free-Memory-Cost.json": "Coherent error correction with noisy workspace",
   "projects/Mixed-Bath-Feedback-Recovery.json": "Recovery with partial access to a mixed bath",
+  "projects/Monitored-Clifford-Purification.json": "First purification under observation loss",
   "projects/Monitored-Memory-Control.json": "Capacity-optimal control of a rank-one monitored memory",
-  "projects/Multimode-Dark-Memory.json": "Radiative-rank redundancy and paid encoding for passive vacuum dark memories",
-  "projects/Noisy-Environment-Feedback.json": "Coherent and classical reporting of environmental errors"
+  "projects/Multimode-Dark-Memory.json": "Radiative-rank redundancy and paid encoding for passive vacuum dark memories"
 }

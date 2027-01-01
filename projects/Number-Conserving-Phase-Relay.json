@@ -1,0 +1,43 @@
+{
+  "id": "Number-Conserving-Phase-Relay",
+  "title": "Reading a distant phase with conserved charge",
+  "repository": "https://github.com/GoGoKo699/Number-Conserving-Phase-Relay",
+  "subjects": [
+    "sensing",
+    "control"
+  ],
+  "focus": "Phase readout with conserved charge",
+  "methods": [
+    "Local Walsh transforms"
+  ],
+  "platforms": [
+    "Bounded-charge spin chain"
+  ],
+  "resources": [
+    "interval widths and auxiliary particles"
+  ],
+  "release": "https://github.com/GoGoKo699/Number-Conserving-Phase-Relay/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Number-Conserving-Phase-Relay/blob/7fa070a3d28eb2d6bb82d7f03a14e7e037e1dc9c/README.md",
+  "aliases": [
+    "local charge readout",
+    "particle number conservation",
+    "single excitation phase"
+  ],
+  "scope": {
+    "text": "Each layer costs the width of its widest number-conserving interval gate. Charge per site is bounded, auxiliary locations are known and only final local counts are available.",
+    "evidence": "https://github.com/GoGoKo699/Number-Conserving-Phase-Relay/blob/7fa070a3d28eb2d6bb82d7f03a14e7e037e1dc9c/README.md#L3-L13"
+  },
+  "result": {
+    "text": "Fixed imperfect visibility on an n-site chain requires order n^(1/3) total width. With at most m auxiliary particles this grows to the larger of n^(1/3) and n/(m+1)^(2/3), up to constants.",
+    "evidence": "https://github.com/GoGoKo699/Number-Conserving-Phase-Relay/blob/7fa070a3d28eb2d6bb82d7f03a14e7e037e1dc9c/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "What circuit budget reveals the sign of a single excitation shared between distant sites?",
+    "answer": "Fixed imperfect visibility on an n-site chain requires order n^(1/3) total width. With at most m auxiliary particles this grows to the larger of n^(1/3) and n/(m+1)^(2/3), up to constants.",
+    "limits": "Each layer costs the width of its widest number-conserving interval gate. Charge per site is bounded, auxiliary locations are known and only final local counts are available.",
+    "evidence": "https://github.com/GoGoKo699/Number-Conserving-Phase-Relay/blob/7fa070a3d28eb2d6bb82d7f03a14e7e037e1dc9c/README.md#L3-L13"
+  },
+  "map": [
+    "map/symmetry-information.json"
+  ]
+}

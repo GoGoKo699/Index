@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Thermal-Correlation-Cost.json": "Thermal reservoir correlation cost for quantum communication",
+  "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
+  "projects/Quantum-Transfer-Staircase.json": "Transfer time with a cap on total interior occupation",
   "projects/Quantum-Tree-Phase-Compilation.json": "Native modular-tree synthesis of collective and addressed phases",
   "projects/Quantum-Trine-Flag-Capacity.json": "Trine error flags, syndrome timing and rates across multiple uses",
   "projects/Quantum-Unraveling-Cost.json": "Shared entanglement needed to simulate a diffusive recorded instrument despite free unread parity dephasing.",
@@ -27,8 +30,5 @@
   "projects/Subset-states.json": "Entanglement of sparse superpositions",
   "projects/Superradiant-Pulse-Entanglement.json": "Extracting entanglement across a time cut in a superradiant burst",
   "projects/SWAP-Measurement-Feedback.json": "Reverse communication for distributed SWAP measurements",
-  "projects/Thermal-Cluster-Entanglement.json": "Entanglement localization on a thermal tree",
-  "projects/Thermal-Spin-Dimer-Entanglement.json": "Relative entropy of entanglement of a thermal spin dimer",
-  "projects/Thermal-Teleportation-Limits.json": "When collective thermal entanglement yields fixed one-copy teleportation advantage under different helper access.",
-  "projects/Typical-Bell-Activation.json": "Typical-state Bell activation under local measurement noise"
+  "projects/Thermal-Cluster-Entanglement.json": "Entanglement localization on a thermal tree"
 }

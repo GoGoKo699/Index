@@ -1,0 +1,43 @@
+{
+  "id": "Quantum-Rotation-Memory-Test",
+  "title": "Testing rotation memory through erasures",
+  "repository": "https://github.com/GoGoKo699/Quantum-Rotation-Memory-Test",
+  "subjects": [
+    "learning",
+    "dynamics"
+  ],
+  "focus": "Testing for independent rotations under erasures",
+  "methods": [
+    "Spin-zero probe"
+  ],
+  "platforms": [
+    "Rotating qubits"
+  ],
+  "resources": [
+    "calls and surviving outputs"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Rotation-Memory-Test/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Rotation-Memory-Test/blob/1490d285476334473c85000434271ee318885302/README.md",
+  "aliases": [
+    "erasure flags",
+    "Haar random rotations",
+    "rotation memory"
+  ],
+  "scope": {
+    "text": "The test accepts every common SU(2) rotation with certainty. Independent Haar rotations form the alternative. Erasures are revealed after each call and private memory is noiseless.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Rotation-Memory-Test/blob/1490d285476334473c85000434271ee318885302/README.md#L3-L13"
+  },
+  "result": {
+    "text": "For fixed erasure probability p below one and n calls the smallest probability of accepting fresh rotations scales as n^(3/2) times ((1+3p)/4)^n. One spin-zero probe achieves this order.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Rotation-Memory-Test/blob/1490d285476334473c85000434271ee318885302/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "How well can a test distinguish persistent from fresh rotations with erasure flags?",
+    "answer": "For fixed erasure probability p below one and n calls the smallest probability of accepting fresh rotations scales as n^(3/2) times ((1+3p)/4)^n. One spin-zero probe achieves this order.",
+    "limits": "The test accepts every common SU(2) rotation with certainty. Independent Haar rotations form the alternative. Erasures are revealed after each call and private memory is noiseless.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Rotation-Memory-Test/blob/1490d285476334473c85000434271ee318885302/README.md#L3-L13"
+  },
+  "map": [
+    "map/collective-processing.json"
+  ]
+}

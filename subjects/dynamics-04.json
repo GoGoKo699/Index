@@ -1,4 +1,6 @@
 {
+  "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?",
+  "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM",
   "projects/Noise-Rate-Activated-Sensing.json": "Noise-rate control for sensing",
   "projects/Noisy-Ising-Defect-Floor.json": "Preparing an ordered magnet under noise",
   "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
@@ -24,11 +26,9 @@
   "projects/Quantum-Decay-Fast-Forwarding.json": "Can complete dissipative channels skip long waits when at most k irreversible downward events occur?",
   "projects/Quantum-Dephasing-Threshold.json": "Oracle complexity of dephasing simulation",
   "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations",
+  "projects/Quantum-Divisibility-Detection.json": "A hidden violation of continuous divisibility",
   "projects/Quantum-Drift-Readout.json": "Detecting the sign of phase drift between random resets",
   "projects/Quantum-Dual-Rail-Erasure-Control.json": "Bounded-drive equalization of dual-rail loss",
   "projects/Quantum-Endpoint-Drift-Calibration.json": "Sharp endpoint detuning resolution under causal drift and latency",
-  "projects/Quantum-Energy-Teleportation-Limits.json": "Energy unlocked by remote information",
-  "projects/Quantum-Environment-Fast-Forwarding.json": "Simulation of coherent environmental outputs",
-  "projects/Quantum-Feedback-Budget-Metrology.json": "Monitored metrology under a hard feedback budget",
-  "projects/Quantum-Field-Chirality-Sensing.json": "Reference-free sensing of field handedness"
+  "projects/Quantum-Energy-Teleportation-Limits.json": "Energy unlocked by remote information"
 }

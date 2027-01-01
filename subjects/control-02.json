@@ -1,4 +1,5 @@
 {
+  "projects/Collective-Spin-Readout.json": "Nondemolition readout of every spin through collective optical modes",
   "projects/Collective-Spin-Repair-Cost.json": "What local repair strength can replenish collective-phase probe QFI under persistent independent depolarization despite unrestricted sector-preserving control?",
   "projects/Compact-Spin-Pauli-Locality.json": "Compact representations of spin operators",
   "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
@@ -16,6 +17,7 @@
   "projects/Dissipative-Locality-Accuracy.json": "Reservoir support and stationary target fidelity",
   "projects/Driven-Mechanical-Response-Limits.json": "Driven nonreciprocal mechanical response",
   "projects/Echo-Limited-Quantum-Transfer.json": "Transfer with coherent echoes",
+  "projects/Entanglement-Dilution-Bandwidth.json": "Classical messages in entanglement dilution",
   "projects/Entanglement-Distillation-Feedback.json": "Reverse communication for distilling one Bell pair",
   "projects/Entanglement-Swapping-Horizon.json": "Entanglement across chains of mixed links",
   "projects/Entropy-Controlled-Quantum-Simulation.json": "Entropy resources for noisy-oracle simulation",
@@ -28,7 +30,5 @@
   "projects/Fermionic-Reset-Complexity.json": "Dissipative action for fermionic reset",
   "projects/Fermionic-Work-Threshold.json": "Quartic interactions needed to extract work",
   "projects/Finite-Bath-Coherence-Frontier.json": "Exact coherence–relaxation frontier under finite bath resources",
-  "projects/Finite-Cadence-Quantum-Metrology.json": "Frequency precision with a finite menu of correction schedules",
-  "projects/Finite-Clock-Coherence-Testing.json": "Clock alignment, span and mean energy in coherence testing",
-  "projects/Fixed-Order-Quantum-Switch.json": "Fixed-order coherent switch simulation from delayed-input channel learning"
+  "projects/Finite-Cadence-Quantum-Metrology.json": "Frequency precision with a finite menu of correction schedules"
 }

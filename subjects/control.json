@@ -3,46 +3,46 @@
   "pages": [
     {
       "first": "Adaptive-CHSH-Recycling",
-      "last": "Collective-Spin-Readout",
+      "last": "Collective-Quantum-Programming",
       "file": "subjects/control-01.json"
     },
     {
-      "first": "Collective-Spin-Repair-Cost",
-      "last": "Fixed-Order-Quantum-Switch",
+      "first": "Collective-Spin-Readout",
+      "last": "Finite-Cadence-Quantum-Metrology",
       "file": "subjects/control-02.json"
     },
     {
-      "first": "Flag-Equivariant-Phantom-Codes",
-      "last": "Linear-Depth-Spin-Cooling",
+      "first": "Finite-Clock-Coherence-Testing",
+      "last": "Late-Choice-Phase-Gates",
       "file": "subjects/control-03.json"
     },
     {
-      "first": "Local-GHZ-Stabilization",
-      "last": "Phase-Gate-Failure-Disturbance",
+      "first": "Leakage-Limited-Gate-Speed",
+      "last": "Particle-Number-Error-Cancellation",
       "file": "subjects/control-04.json"
     },
     {
-      "first": "Phase-Uncertain-Search-Tradeoff",
-      "last": "Quantum-Endpoint-Drift-Calibration",
+      "first": "Pauli-Error-Certification",
+      "last": "Quantum-Curvature-Readout",
       "file": "subjects/control-05.json"
     },
     {
-      "first": "Quantum-Energy-Teleportation-Limits",
-      "last": "Quantum-Parity-Under-Erasure",
+      "first": "Quantum-Decay-Fast-Forwarding",
+      "last": "Quantum-Mixing-Depth",
       "file": "subjects/control-06.json"
     },
     {
-      "first": "Quantum-Passive-Field-Sensing",
-      "last": "Quantum-Temporal-Readout",
+      "first": "Quantum-Multicopy-Teleportation",
+      "last": "Quantum-Star-GHZ-Heralding",
       "file": "subjects/control-07.json"
     },
     {
-      "first": "Quantum-Thermometry-Feedback",
-      "last": "Thermal-Reservoir-Rate-Flatness",
+      "first": "Quantum-Switch-Path-Records",
+      "last": "Syndrome-Readout-Self-Calibration",
       "file": "subjects/control-08.json"
     },
     {
-      "first": "Thermalization-Deadline-Limits",
+      "first": "Syndrome-Reversibility-Distance",
       "last": "Weak-Light-Loss-Readout",
       "file": "subjects/control-09.json"
     }

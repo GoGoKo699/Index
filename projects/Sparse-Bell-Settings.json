@@ -1,0 +1,47 @@
+{
+  "id": "Sparse-Bell-Settings",
+  "title": "Bell nonlocality from a sparse table of settings",
+  "repository": "https://github.com/GoGoKo699/Sparse-Bell-Settings",
+  "subjects": [
+    "mathematics",
+    "learning"
+  ],
+  "focus": "Local completion of sparse singlet correlations",
+  "methods": [
+    "Cycle inequalities"
+  ],
+  "platforms": [
+    "Random Bell settings"
+  ],
+  "resources": [
+    "retained setting pairs"
+  ],
+  "release": "https://github.com/GoGoKo699/Sparse-Bell-Settings/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Sparse-Bell-Settings/blob/f6450be695b0f0ae2d9a231df28dd367c5471667/README.md",
+  "aliases": [
+    "partial Bell table",
+    "random bipartite graph",
+    "singlet correlations"
+  ],
+  "scope": {
+    "text": "Each side has n independent uniform spin settings. Each pair is retained independently with probability c/n. The test uses exact probabilities.",
+    "evidence": "https://github.com/GoGoKo699/Sparse-Bell-Settings/blob/f6450be695b0f0ae2d9a231df28dd367c5471667/README.md#L3-L12"
+  },
+  "result": {
+    "text": "At fixed positive mean degree through 1.0001, violating cycles give the limiting probability and a local model remains possible with positive probability. At fixed degree at least 1000 the violation probability tends to one.",
+    "evidence": "https://github.com/GoGoKo699/Sparse-Bell-Settings/blob/f6450be695b0f0ae2d9a231df28dd367c5471667/README.md#L3-L12"
+  },
+  "open_question": {
+    "text": "How does the limiting violation probability change between the two established degree ranges?",
+    "evidence": "https://github.com/GoGoKo699/Sparse-Bell-Settings/blob/f6450be695b0f0ae2d9a231df28dd367c5471667/README.md#L7-L12"
+  },
+  "summary": {
+    "question": "When do sparse singlet correlations rule out every local model?",
+    "answer": "At fixed positive mean degree through 1.0001, violating cycles give the limiting probability and a local model remains possible with positive probability. At fixed degree at least 1000 the violation probability tends to one.",
+    "limits": "Each side has n independent uniform spin settings. Each pair is retained independently with probability c/n. The test uses exact probabilities.",
+    "evidence": "https://github.com/GoGoKo699/Sparse-Bell-Settings/blob/f6450be695b0f0ae2d9a231df28dd367c5471667/README.md#L3-L12"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "Fading-Wigner-Threshold",
+  "title": "When random optical loss preserves Wigner negativity",
+  "repository": "https://github.com/GoGoKo699/Fading-Wigner-Threshold",
+  "subjects": [
+    "dynamics",
+    "sensing"
+  ],
+  "focus": "Wigner negativity after random attenuation",
+  "methods": [
+    "Displaced parity"
+  ],
+  "platforms": [
+    "Optical mode"
+  ],
+  "resources": [
+    "mean energy and photon cutoff"
+  ],
+  "release": "https://github.com/GoGoKo699/Fading-Wigner-Threshold/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Fading-Wigner-Threshold/blob/559e1542ca044c33832b41e6b68d84a65138466b/README.md",
+  "aliases": [
+    "fading channel",
+    "random optical loss",
+    "Wigner negativity"
+  ],
+  "scope": {
+    "text": "One mode undergoes vacuum loss without phase drift. For infinite support no fixed photon cutoff suffices at all energies. A negative value can be tiny and far from the origin.",
+    "evidence": "https://github.com/GoGoKo699/Fading-Wigner-Threshold/blob/559e1542ca044c33832b41e6b68d84a65138466b/README.md#L3-L13"
+  },
+  "result": {
+    "text": "Yes. A positive probability of intensity transmission above one half suffices at any positive mean input energy. With transmission at or below one half almost surely, every averaged output has a nonnegative Wigner function.",
+    "evidence": "https://github.com/GoGoKo699/Fading-Wigner-Threshold/blob/559e1542ca044c33832b41e6b68d84a65138466b/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "Can unreported good transmissions preserve Wigner negativity through random attenuation?",
+    "answer": "Yes. A positive probability of intensity transmission above one half suffices at any positive mean input energy. With transmission at or below one half almost surely, every averaged output has a nonnegative Wigner function.",
+    "limits": "One mode undergoes vacuum loss without phase drift. For infinite support no fixed photon cutoff suffices at all energies. A negative value can be tiny and far from the origin.",
+    "evidence": "https://github.com/GoGoKo699/Fading-Wigner-Threshold/blob/559e1542ca044c33832b41e6b68d84a65138466b/README.md#L3-L13"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

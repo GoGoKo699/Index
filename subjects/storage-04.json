@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Interface-Cost.json": "Compressed memory for delayed measurements",
+  "projects/Quantum-Label-Parity-Memory.json": "Quantum training memory for late label-parity prediction",
   "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
   "projects/Quantum-Local-Syndrome-Compression.json": "Local syndrome extraction and sparse-report compression",
   "projects/Quantum-Logical-Y-Readout.json": "Terminal logical Y computation with a fixed-fold report-noise threshold",
@@ -28,7 +30,5 @@
   "projects/Quantum-Sensing-Beyond-Stabilizers.json": "Global phase estimation after correlated erasure",
   "projects/Quantum-Singleton-Metadata-Cost.json": "Metadata at the quantum Singleton bound",
   "projects/Quantum-Spectral-Memory.json": "Finite-time spectral occupancy, reversible encoders and matched commuting calibration",
-  "projects/Quantum-Streaming-Memory.json": "How much coherent receiver storage is forced by delayed erasure acknowledgments at the minimum deterministic quantum streaming deadline?",
-  "projects/Quantum-Superresolution-Memory.json": "Optical discrimination with coherent memory",
-  "projects/Quantum-Syndrome-Covering-Radius.json": "Sharp logical error from the geometry of partial syndrome measurements"
+  "projects/Quantum-Streaming-Memory.json": "How much coherent receiver storage is forced by delayed erasure acknowledgments at the minimum deterministic quantum streaming deadline?"
 }

@@ -59,6 +59,10 @@
     "text": "How fast does the worst entropy deficit grow with Schmidt rank, and what is the sharp remainder in the tail estimate?",
     "evidence": "https://github.com/GoGoKo699/Schmidt-Tail-Additivity/blob/d00efee4295eceb132377d17582d5989d11f60a8/README.md#L5-L13"
   },
+  "projects/Sparse-Bell-Settings.json": {
+    "text": "How does the limiting violation probability change between the two established degree ranges?",
+    "evidence": "https://github.com/GoGoKo699/Sparse-Bell-Settings/blob/f6450be695b0f0ae2d9a231df28dd367c5471667/README.md#L7-L12"
+  },
   "projects/Subset-states.json": {
     "text": "For random fixed-cardinality supports with equal positive amplitudes, at what support size does bipartite von Neumann entropy peak asymptotically?",
     "evidence": "https://github.com/GoGoKo699/Subset-states/blob/d3729b4d4c5e6f4441da469d626c2d998500cfb8/README.md#L3-L5"

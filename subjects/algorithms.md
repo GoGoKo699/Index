@@ -48,6 +48,7 @@ Choose a question for the answer, conditions and original evidence. A source poi
 - [How many native pulses does a repeated second-order Trotter step require?](../answers/algorithms-m-r.md#odd-cycle-trotter-processing)
 - [How do forward and inverse queries trade off when a marked phase is unknown?](../answers/algorithms-m-r.md#phase-uncertain-search-tradeoff)
 - [How many clean qubits suffice for normalized trace estimation?](../answers/algorithms-m-r.md#purity-efficient-trace-estimation)
+- [Can a quantum reader recover a Boolean array when routing phases are unknown?](../answers/algorithms-m-r.md#quantum-array-interrogation)
 - [How many outcomes suffice for a minimum-variance measurement of a full quantum gradient?](../answers/algorithms-m-r.md#quantum-backpropagation-frames)
 - [How does memory between arrivals affect the cost of measuring the imaginary part of a triple trace?](../answers/algorithms-m-r.md#quantum-bargmann-memory)
 - [What bath size simulates repeated independent uses of a quantum channel against adaptive tests?](../answers/algorithms-m-r.md#quantum-bath-reliability)

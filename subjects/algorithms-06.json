@@ -1,4 +1,5 @@
 {
+  "projects/Temporal-Parity-Memory.json": "Parity inference from weak rotations with limited coherent lifetime",
   "projects/Temporal-Pauli-Correlations.json": "Unknown temporal Pauli character detection with a reusable Bell reference",
   "projects/Tensor-FE-Covariance.json": "Tensor FE Covariance",
   "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing",

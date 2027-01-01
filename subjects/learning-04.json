@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Burst-Localization.json": "Error-free localization of a cyclic burst with unknown states",
+  "projects/Quantum-Channel-Moment-Cost.json": "Cost of predicting repeated channel outputs",
   "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals",
   "projects/Quantum-Classification-Rank-Limits.json": "Classification from clean and contaminated flat-rank quantum training",
   "projects/Quantum-Clustering-Early-Readout.json": "What classical partition information can be released before all native quantum data arrive without reducing optimal final clustering?",
@@ -10,6 +12,7 @@
   "projects/Quantum-Delayed-Syndrome-Decoder.json": "Streaming quantum flags across delayed syndrome",
   "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations",
   "projects/Quantum-Detector-Memory.json": "Simultaneous detector calibration with delayed settings and bounded memory",
+  "projects/Quantum-Divisibility-Detection.json": "A hidden violation of continuous divisibility",
   "projects/Quantum-Drift-Readout.json": "Detecting the sign of phase drift between random resets",
   "projects/Quantum-Echo-Memory-Cost.json": "Memory and confidence for detecting intermittent inverse pairs",
   "projects/Quantum-Ergotropy-Copy-Cost.json": "Ergotropy testing with banded energy coherence",
@@ -27,8 +30,5 @@
   "projects/Quantum-Hidden-Source-Pairing.json": "Latent network topology learning with joint access or cut-limited classical communication",
   "projects/Quantum-Holonomy-Sampling.json": "Geometric-phase estimation from state copies and the single-copy dimension regime",
   "projects/Quantum-Imaging-Calibration.json": "Imaging with nuisance calibration",
-  "projects/Quantum-Imaging-Timing.json": "Temporal scheduling for imaging resolution",
-  "projects/Quantum-Impurity-Feedback.json": "Can a scalar self-consistent impurity response retain conditional quantum computational advantage after all costs and classical shortcuts are counted?",
-  "projects/Quantum-Interface-Cost.json": "Compressed memory for delayed measurements",
-  "projects/Quantum-Kraus-Rank-Testing.json": "Testing depolarization against low Kraus rank"
+  "projects/Quantum-Imaging-Timing.json": "Temporal scheduling for imaging resolution"
 }

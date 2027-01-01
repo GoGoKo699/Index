@@ -1,0 +1,43 @@
+{
+  "id": "Quantum-Divisibility-Detection",
+  "title": "Detecting a hidden violation of quantum divisibility",
+  "repository": "https://github.com/GoGoKo699/Quantum-Divisibility-Detection",
+  "subjects": [
+    "learning",
+    "dynamics"
+  ],
+  "focus": "A hidden violation of continuous divisibility",
+  "methods": [
+    "Moment screening and scan"
+  ],
+  "platforms": [
+    "Phase-flip channel"
+  ],
+  "resources": [
+    "uses and classical scan work"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Divisibility-Detection/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Divisibility-Detection/blob/fb7fbb76b0bc6ba9799748d5cc45a57ba2211796/README.md",
+  "aliases": [
+    "correlated dephasing",
+    "CP divisibility",
+    "hidden Pauli interaction"
+  ],
+  "scope": {
+    "text": "Independent uses sample phase-flip strings. Support size is at least two and o(log m), log M is subpolynomial in m and product means stay in a compact interior interval. The alternative is a specified signed perturbation.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Divisibility-Detection/blob/fb7fbb76b0bc6ba9799748d5cc45a57ba2211796/README.md#L3-L13"
+  },
+  "result": {
+    "text": "For M candidate supports and standardized interaction η, the optimal sum of worst false alarm and worst miss tends to Φ(−c) when √m η equals √(2 log M) plus c. Product states attain the window.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Divisibility-Detection/blob/fb7fbb76b0bc6ba9799748d5cc45a57ba2211796/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "How many channel uses detect a hidden violation of continuous CP divisibility?",
+    "answer": "For M candidate supports and standardized interaction η, the optimal sum of worst false alarm and worst miss tends to Φ(−c) when √m η equals √(2 log M) plus c. Product states attain the window.",
+    "limits": "Independent uses sample phase-flip strings. Support size is at least two and o(log m), log M is subpolynomial in m and product means stay in a compact interior interval. The alternative is a specified signed perturbation.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Divisibility-Detection/blob/fb7fbb76b0bc6ba9799748d5cc45a57ba2211796/README.md#L3-L13"
+  },
+  "map": [
+    "map/noise-diagnostics.json"
+  ]
+}

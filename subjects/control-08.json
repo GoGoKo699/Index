@@ -1,4 +1,10 @@
 {
+  "projects/Quantum-Switch-Path-Records.json": "path records in coherent order",
+  "projects/Quantum-Syndrome-Covering-Radius.json": "Sharp logical error from the geometry of partial syndrome measurements",
+  "projects/Quantum-Syndrome-Feedback.json": "Finite-precision syndrome feedback against a static coherent rotation",
+  "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
+  "projects/Quantum-Temporal-Feedback-Eraser.json": "Environment-assisted qubit recovery with window-limited optical feedback",
+  "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
   "projects/Quantum-Thermometry-Feedback.json": "Adaptive global thermometry",
   "projects/Quantum-Tick-Window.json": "First-tick probability in a prescribed time window",
   "projects/Quantum-Tomography-Disturbance.json": "Cumulative measurement disturbance required for terminal qubit-direction tomography precision.",
@@ -24,11 +30,5 @@
   "projects/Stabilizer-Bell-Copy-Cost.json": "Exact distributed stabilizer Bell localization and copy compiler",
   "projects/Stabilizer-Purification-Thresholds.json": "What minimum number of noisy copies allows universal fidelity improvement of an unknown pure qubit with stabilizer processing, with and without heralding?",
   "projects/Symmetry-Audit-Limits.json": "How finite symmetry audits can certify a three-body interaction against hidden two-local excursions.",
-  "projects/Syndrome-Readout-Self-Calibration.json": "Self-calibrate both directional face-detector assignment rates from ordinary single-round 3D stabilizer toric-code syndrome records.",
-  "projects/Syndrome-Reversibility-Distance.json": "Logical disclosure from syndrome readout",
-  "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
-  "projects/Thermal-Exchange-Without-Calibration.json": "Heat exchange under unknown temperature ordering",
-  "projects/Thermal-Graph-State-Scheduling.json": "Scheduling thermal graph-state preparation",
-  "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
-  "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy"
+  "projects/Syndrome-Readout-Self-Calibration.json": "Self-calibrate both directional face-detector assignment rates from ordinary single-round 3D stabilizer toric-code syndrome records."
 }
