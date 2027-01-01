@@ -37,8 +37,5 @@
     "answer": "One balanced collective homodyne mode permits quadratic Fisher information. Undisplaced photon counting remains at most linear in probe count even with every output available.",
     "limits": "The probes share a frequency. The continuous protocol requires coherent collection from all ports, zero-delay feedback and fast quantum error correction.",
     "evidence": "https://github.com/GoGoKo699/Collective-Homodyne-Metrology/blob/b4cb53f45f4e0598b43d52cd54cc3aec5521fba8/README.md#L3-L12"
-  },
-  "map": [
-    "map/noise-diagnostics.json"
-  ]
+  }
 }

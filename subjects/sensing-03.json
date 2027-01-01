@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Clock-Restart-Limits.json": "Precision and calibrated timing in autonomous clocks under hidden restart faults",
+  "projects/Quantum-Clock-Thermal-Reset.json": "Does a finite-rate thermal reset preserve useful quantum clock accuracy under a whole-device activity budget?",
+  "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process",
   "projects/Quantum-Curvature-Readout.json": "Estimating the second phase difference with unknown slope and offset",
   "projects/Quantum-Dark-Direction-Receiver.json": "Minimax missing-ray estimation and the finite-copy measurement hierarchy",
   "projects/Quantum-Detector-Memory.json": "Simultaneous detector calibration with delayed settings and bounded memory",
@@ -27,8 +30,5 @@
   "projects/Quantum-Precision-Limits.json": "Computable multiparameter precision certificates",
   "projects/Quantum-Probe-Design.json": "Coherent specimen-to-probe conversion for one detector use",
   "projects/Quantum-Readout-Rank-Threshold.json": "Positive-fraction retention in all eight local qutrit Fisher directions",
-  "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout",
-  "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
-  "projects/Quantum-Sensing-Beyond-Stabilizers.json": "Global phase estimation after correlated erasure",
-  "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath"
+  "projects/Quantum-Reference-Free-Readout.json": "Source-only uncalibrated quantum readout"
 }

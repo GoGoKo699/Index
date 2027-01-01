@@ -1,4 +1,5 @@
 {
+  "projects/Dicke-Counting-Entanglement.json": "Entanglement after a partial photon record",
   "projects/Diffusive-Quantum-Storage.json": "How much quantum information survives finite-time unobserved local random swaps on a path without interventions?",
   "projects/Directed-Quantum-Transfer-Front.json": "A timed transfer front in a passive chain",
   "projects/Directional-Quantum-Relay-Limits.json": "Passive directional relay transfer frontier",
@@ -29,6 +30,5 @@
   "projects/Forced-Quantum-Capacity.json": "Quantum transmission certified by two marginal channels",
   "projects/Gaussian-Entanglement-Borrowing.json": "Gaussian joint return at finite mode and photon budgets",
   "projects/Gaussian-Entanglement-Transfer.json": "Transferring weak Gaussian entanglement",
-  "projects/GHZ-Communication-Cost.json": "Classical coordination for multipartite entanglement",
-  "projects/Heralded-Entanglement-Borrowing.json": "Schmidt-spectrum threshold for borrowing entanglement with a returned catalyst"
+  "projects/GHZ-Communication-Cost.json": "Classical coordination for multipartite entanglement"
 }

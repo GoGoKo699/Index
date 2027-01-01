@@ -620,5 +620,21 @@
   "projects/Thermal-Exchange-Without-Calibration.json": "answers/thermodynamics-s-z.md#thermal-exchange-without-calibration",
   "projects/Thermal-Spectral-Detection.json": "answers/learning-s-z.md#thermal-spectral-detection",
   "projects/Thermal-Spin-Dimer-Entanglement.json": "answers/communication-s-z.md#thermal-spin-dimer-entanglement",
-  "projects/Unordered-Quantum-Kicks.json": "answers/dynamics-s-z.md#unordered-quantum-kicks"
+  "projects/Unordered-Quantum-Kicks.json": "answers/dynamics-s-z.md#unordered-quantum-kicks",
+  "projects/Blind-Spin-Inversion.json": "answers/thermodynamics-a-f.md#blind-spin-inversion",
+  "projects/Collective-Phase-Programming.json": "answers/control-a-f.md#collective-phase-programming",
+  "projects/Delayed-Basis-Visibility.json": "answers/storage-a-f.md#delayed-basis-visibility",
+  "projects/Detected-Jump-Redundancy.json": "answers/storage-a-f.md#detected-jump-redundancy",
+  "projects/Diffusive-Phase-Memory.json": "answers/storage-a-f.md#diffusive-phase-memory",
+  "projects/Gaussian-Noise-Spectroscopy.json": "answers/sensing-g-l.md#gaussian-noise-spectroscopy",
+  "projects/GHZ-Reference-Loss.json": "answers/sensing-g-l.md#ghz-reference-loss",
+  "projects/Hidden-Phase-Flip-Metrology.json": "answers/sensing-g-l.md#hidden-phase-flip-metrology",
+  "projects/Phase-Gate-Failure-Disturbance.json": "answers/control-m-r.md#phase-gate-failure-disturbance",
+  "projects/Pure-Link-Swapping-Order.json": "answers/communication-m-r.md#pure-link-swapping-order",
+  "projects/Quantum-Outlier-Memory.json": "answers/learning-m-r.md#quantum-outlier-memory",
+  "projects/Quantum-Refocusing-Action.json": "answers/control-m-r.md#quantum-refocusing-action",
+  "projects/Schmidt-Tail-Additivity.json": "answers/mathematics-s-z.md#schmidt-tail-additivity",
+  "projects/Shuffled-Unitary-Learning.json": "answers/learning-s-z.md#shuffled-unitary-learning",
+  "projects/Sparse-Quantum-Clock-Distillation.json": "answers/dynamics-s-z.md#sparse-quantum-clock-distillation",
+  "projects/Stellar-Closure-Phase.json": "answers/sensing-s-z.md#stellar-closure-phase"
 }

@@ -1,4 +1,6 @@
 {
+  "projects/Moving-Target-Quantum-Search.json": "Identifying the current mark after random redraws",
+  "projects/Multiphoton-Distillation-Threshold.json": "Supply and certification of jointly interfering photons",
   "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM",
   "projects/Noisy-Local-Certification.json": "Certification through noisy local reports",
   "projects/Noisy-Measurement-Recovery.json": "Exact recovery of a phase-shifted measurement from noisy calibration reports",
@@ -28,7 +30,5 @@
   "projects/Quantum-Classification-Rank-Limits.json": "Classification from clean and contaminated flat-rank quantum training",
   "projects/Quantum-Clustering-Early-Readout.json": "What classical partition information can be released before all native quantum data arrive without reducing optimal final clustering?",
   "projects/Quantum-Complement-Phase-Persistence.json": "How long must unknown cyclic phases persist across native quantum specimens to enable sublinear complement sampling?",
-  "projects/Quantum-Conditional-Learning.json": "Conditional prediction from quantum examples",
-  "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded",
-  "projects/Quantum-Counting-Time-Arrow.json": "Time reversal in a thinned count record with background events"
+  "projects/Quantum-Conditional-Learning.json": "Conditional prediction from quantum examples"
 }

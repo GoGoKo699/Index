@@ -32,6 +32,18 @@ For fixed m≥2 sinks, optimal time at fixed survival tolerance scales as N^(2+1
 
 **Referenced by** · [How fast can a single lossy endpoint reset an entire spin chain?](../answers/dynamics-m-r.md#quantum-single-sink-reset)
 
+## Sparse-Quantum-Clock-Distillation
+
+**How many retained spectral lines let a fixed number of sparse clocks supply a large register of coherent qubits?**
+
+For r identical clocks the threshold line count is of order N^(1/r). Far below this scale the best joint fidelity tends to zero. Far above it fidelity tends to one. A Poisson average describes the crossover.
+
+**Conditions and limits.** The same known random mask covers levels zero to N on all copies. The number r ≥ 2 is fixed. The expected line count diverges and the target size diverges more slowly than N². Clocks may be consumed.
+
+[Original source](https://github.com/GoGoKo699/Sparse-Quantum-Clock-Distillation/blob/a7534a6af2c8e9a9a94d69a03cca13bd4ea4b9d4/README.md#L3-L9) · [Project record](../projects/Sparse-Quantum-Clock-Distillation.json)
+
+**Terminology** · coherence conversion · phase standard distillation · quantum clocks · sparse spectra
+
 ## Spin-Diffusion-Classicalization
 
 **When does rotational diffusion make a large spin effectively classical?**

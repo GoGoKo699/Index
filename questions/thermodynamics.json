@@ -1,4 +1,8 @@
 {
+  "projects/Blind-Spin-Inversion.json": {
+    "text": "What is the optimal additive work loss, and how much local circuit cost does axis-independent discharge require?",
+    "evidence": "https://github.com/GoGoKo699/Blind-Spin-Inversion/blob/3af267ef7631215966dae6ddc5c98dd57adff8bc/README.md#L3-L9"
+  },
   "projects/Classical-Cost-of-Quantum-Clicks.json": {
     "text": "At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?",
     "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/f52c845af7a01a628ec8728b57ac447a1a522bb1/README.md#L29-L42"

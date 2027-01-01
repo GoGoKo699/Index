@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Refocusing-Pulse-Cost.json": "Calibrated parallel ZZ compilation at fixed native times",
+  "projects/Quantum-Sensing-Beyond-Stabilizers.json": "Global phase estimation after correlated erasure",
+  "projects/Quantum-Sensing-Without-Bath-Resets.json": "Repeated sensing with persistent finite quantum bath",
   "projects/Quantum-Superresolution-Memory.json": "Optical discrimination with coherent memory",
   "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",
   "projects/Quantum-Temporal-Readout.json": "Causal temporal-parity inference of a source expectation",
@@ -14,6 +17,7 @@
   "projects/Single-Qubit-Noise-Sensing.json": "Weak noise detection from one qubit",
   "projects/Single-Time-Ising-Calibration.json": "Single-time signed reconstruction of an unknown dense Ising graph",
   "projects/Spectral-Kurtosis-Hamiltonian-Certification.json": "Hamiltonian testing under a spectral moment promise",
+  "projects/Stellar-Closure-Phase.json": "Closure phase on a ring with only nearest-neighbor coherence",
   "projects/Stellar-Visibility-Entanglement-Cost.json": "Cost of measuring shared visibility",
   "projects/Streaming-Phase-Reference-Readout.json": "Charge span for exact and near-optimal sequential word readout",
   "projects/Superresolution-Block-Size.json": "Group size for moving-source discrimination",

@@ -50,8 +50,5 @@
     "answer": "For principal eigenangle θ and norm bound Ω, the minimum time is √(θ² + 2πθ) divided by Ω.",
     "limits": "The phase-sensitive gate allows full three-axis control without drift. One multiplicative error affects the entire waveform.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Gain-Robust-Speed-Limits/blob/c71cab758fec1dc574f4c50a1ec7b2365b9dfabc/README.md#L3-L13"
-  },
-  "map": [
-    "map/physical-realization.json"
-  ]
+  }
 }

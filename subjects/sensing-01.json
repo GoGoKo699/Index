@@ -29,6 +29,6 @@
   "projects/Four-Quench-Calibration.json": "Hamiltonian and detector calibration at four detunings",
   "projects/Fourier-Measurement-Compression.json": "Preserving measurement incompatibility",
   "projects/Gaussian-Gain-Parity-Readout.json": "Amplification before parity readout",
-  "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations",
-  "projects/Hidden-Vacancy-Spectroscopy.json": "Inference from hidden vacancies"
+  "projects/Gaussian-Noise-Spectroscopy.json": "Reconstructing a noise spectrum in a finite observation window",
+  "projects/GHZ-Reference-Loss.json": "Reading a GHZ sign with lossy local phase standards"
 }

@@ -137,13 +137,13 @@ For N prior forward queries the optimal worst-case and uniform-average heralded 
 
 **Conditions and limits.** No other retained quantum system or later oracle access. The optimum allows unrestricted classical storage and known operations.
 
-[Original source](https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/153078b728f6196dcda35d6de2f2100e7f933979/README.md#L3-L13) · [Project record](../projects/One-Qubit-Phase-Program.json)
+[Original source](https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/b92e477fe807a741bc33b301c60d27d33d6bde35/README.md#L3-L13) · [Project record](../projects/One-Qubit-Phase-Program.json)
 
 **Terminology** · probabilistic phase gate
 
-**References and methods used** · [Can a quantum program retain an unknown phase gate after probe losses?](../answers/storage-m-r.md#quantum-phase-gate-erasure)
+**References and methods used** · [How much exact delayed phase-gate success is compatible with a bound on damage to the data after rejection?](../answers/control-m-r.md#phase-gate-failure-disturbance) · [Can a quantum program retain an unknown phase gate after probe losses?](../answers/storage-m-r.md#quantum-phase-gate-erasure)
 
-**Referenced by** · [Can a quantum program retain an unknown phase gate after probe losses?](../answers/storage-m-r.md#quantum-phase-gate-erasure)
+**Referenced by** · [How much exact delayed phase-gate success is compatible with a bound on damage to the data after rejection?](../answers/control-m-r.md#phase-gate-failure-disturbance) · [Can a quantum program retain an unknown phase gate after probe losses?](../answers/storage-m-r.md#quantum-phase-gate-erasure)
 
 ## Particle-Number-Error-Cancellation
 

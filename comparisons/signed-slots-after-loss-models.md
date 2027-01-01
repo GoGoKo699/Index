@@ -8,7 +8,7 @@ All calls use a common qubit phase. Erased outputs are flagged. Consider storage
 
 A common offset suffices and the minimum total absolute weight tends to √e even with coherent storage.
 
-[Original evidence](https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/6ab9ebe35260bb6c3fedcb5b8f0d4c44e8cd2aba/README.md#L26-L30) · [Project overview and related results](../answers/control-m-r.md#quantum-phase-programming-cost)
+[Original evidence](https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/9866b622e7b67bb58254a5f09ebc54c8932b9134/README.md#L26-L30) · [Project overview and related results](../answers/control-m-r.md#quantum-phase-programming-cost)
 
 ## Convert delayed channels at a positive rate with vanishing error on the entire batch, using ordinary outputs.
 

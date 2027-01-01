@@ -8,31 +8,31 @@
     },
     {
       "first": "Dephasing-Control-Geometry",
-      "last": "Frequency-Selective-Gate-Time",
+      "last": "Four-Quench-Calibration",
       "file": "subjects/dynamics-02.json"
     },
     {
-      "first": "Gate-Entanglement-Covariance",
-      "last": "Noise-Rate-Activated-Sensing",
+      "first": "Frequency-Selective-Gate-Time",
+      "last": "Noise-Limited-Hamiltonian-Learning",
       "file": "subjects/dynamics-03.json"
     },
     {
-      "first": "Noisy-Ising-Defect-Floor",
-      "last": "Quantum-First-Detection-Cadence",
+      "first": "Noise-Rate-Activated-Sensing",
+      "last": "Quantum-Field-Chirality-Sensing",
       "file": "subjects/dynamics-04.json"
     },
     {
-      "first": "Quantum-Fluorescence-Markov-Cost",
-      "last": "Quantum-Shift-Erasure-Depth",
+      "first": "Quantum-First-Detection-Cadence",
+      "last": "Quantum-Seed-Efficient-Decoupling",
       "file": "subjects/dynamics-05.json"
     },
     {
-      "first": "Quantum-Shift-Fidelity",
-      "last": "Thermal-Markovian-Resolution",
+      "first": "Quantum-Sensing-Without-Bath-Resets",
+      "last": "Temporal-Pauli-Correlations",
       "file": "subjects/dynamics-06.json"
     },
     {
-      "first": "Thermal-Output-Phase-Recovery",
+      "first": "Tetrahedral-Dephasing-Threshold",
       "last": "Vacancy-Chirality-Readout",
       "file": "subjects/dynamics-07.json"
     }

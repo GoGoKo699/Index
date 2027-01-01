@@ -76,6 +76,24 @@ With no initialized workspace the depth grows linearly even with arbitrary borro
 
 **Terminology** · borrowed registers · cyclic shift
 
+## Collective-Phase-Programming
+
+**How much does a shared random seed reduce the worst-case error when programming the same phase on n qubits with M messages?**
+
+For a seed with L possible values, the optimal worst-case half-diamond error is asymptotic to (π²/12)(1+2/L²)(n/M)². One shared bit halves the leading error relative to private randomness alone.
+
+**Conditions and limits.** The controller knows the angle. The seed stays hidden from the output user. L is fixed, M/n diverges and the input may be entangled with a reference.
+
+[Original source](https://github.com/GoGoKo699/Collective-Phase-Programming/blob/7b43f47dc7f8731492d8b626cf1b8e6c5b672737/README.md#L3-L15) · [Project record](../projects/Collective-Phase-Programming.json)
+
+**Terminology** · classical messages · half-diamond error · phase gate programming · shared randomness
+
+**Open at this revision.** [What is the best excess error coefficient when the message count is a fixed multiple of the square root of the clock size?](https://github.com/GoGoKo699/Collective-Phase-Programming/blob/7b43f47dc7f8731492d8b626cf1b8e6c5b672737/science/clock-alphabet.md#L70-L74)
+
+**References and methods used** · [Can measuring the clock before any data arrive minimize the cost of exact phase programming?](../answers/control-m-r.md#quantum-phase-programming-cost)
+
+**Referenced by** · [Can measuring the clock before any data arrive minimize the cost of exact phase programming?](../answers/control-m-r.md#quantum-phase-programming-cost)
+
 ## Collective-Photon-Fidelity
 
 **Can a bright Dicke pulse place all emitted photons in one temporal mode?**

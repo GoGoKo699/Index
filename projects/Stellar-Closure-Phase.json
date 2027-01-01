@@ -1,0 +1,44 @@
+{
+  "id": "Stellar-Closure-Phase",
+  "title": "Closure phase on a ring of telescopes",
+  "repository": "https://github.com/GoGoKo699/Stellar-Closure-Phase",
+  "subjects": [
+    "sensing",
+    "learning"
+  ],
+  "focus": "Closure phase on a ring with only nearest-neighbor coherence",
+  "methods": [
+    "pilot calibration and Fourier measurement"
+  ],
+  "platforms": [
+    "stellar interferometers"
+  ],
+  "resources": [
+    "detected photons"
+  ],
+  "release": "https://github.com/GoGoKo699/Stellar-Closure-Phase/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/f1820b25243cfd419e6ab7d9d9398fea0e879f01/README.md",
+  "aliases": [
+    "cycle phase",
+    "nearest-neighbor coherence",
+    "photon counting",
+    "stellar interferometry"
+  ],
+  "scope": {
+    "text": "Neighbor visibility v is fixed strictly between zero and one half. Independent photons arrive in one stable window and all sites can interfere. Transfer losses and hardware costs are outside the model.",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/f1820b25243cfd419e6ab7d9d9398fea0e879f01/README.md#L3-L13"
+  },
+  "result": {
+    "text": "A ring of m telescopes requires order m² photons. At n/m² tending to c positive and finite, the optimal worst-case mean cosine tends to exp(−1/(2cJ)), with J = 1−√(1−4v²). Calibration and adaptive single-photon measurements achieve the limit.",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/f1820b25243cfd419e6ab7d9d9398fea0e879f01/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "How many detected photons determine the closure phase around a ring with only nearest-neighbor coherence?",
+    "answer": "A ring of m telescopes requires order m² photons. At n/m² tending to c positive and finite, the optimal worst-case mean cosine tends to exp(−1/(2cJ)), with J = 1−√(1−4v²). Calibration and adaptive single-photon measurements achieve the limit.",
+    "limits": "Neighbor visibility v is fixed strictly between zero and one half. Independent photons arrive in one stable window and all sites can interfere. Transfer losses and hardware costs are outside the model.",
+    "evidence": "https://github.com/GoGoKo699/Stellar-Closure-Phase/blob/f1820b25243cfd419e6ab7d9d9398fea0e879f01/README.md#L3-L13"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

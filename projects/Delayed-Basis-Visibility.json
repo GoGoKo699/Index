@@ -1,0 +1,44 @@
+{
+  "id": "Delayed-Basis-Visibility",
+  "title": "How many quantum levels improve every delayed basis measurement?",
+  "repository": "https://github.com/GoGoKo699/Delayed-Basis-Visibility",
+  "subjects": [
+    "storage",
+    "learning"
+  ],
+  "focus": "Simulating later basis measurements with a small coherent memory",
+  "methods": [
+    "Gaussian compression"
+  ],
+  "platforms": [
+    "high-dimensional quantum systems"
+  ],
+  "resources": [
+    "memory dimension and click rate"
+  ],
+  "release": "https://github.com/GoGoKo699/Delayed-Basis-Visibility/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Delayed-Basis-Visibility/blob/0a7579cf9e70f01961bffa182157bf77e67ee2d3/README.md",
+  "aliases": [
+    "delayed basis measurement",
+    "measurement simulation",
+    "quantum compression",
+    "rare clicks"
+  ],
+  "scope": {
+    "text": "The basis arrives after encoding. The click probability is d raised to minus β for fixed β ≥ 0. Continuous classical records are unlimited and the simulated effects must work for every input.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Basis-Visibility/blob/0a7579cf9e70f01961bffa182157bf77e67ee2d3/README.md#L3-L15"
+  },
+  "result": {
+    "text": "A fixed-factor improvement in leading visibility over classical records requires order log d retained quantum levels for a d-level input. Even one qubit adds log log d up to bounded terms to d times the conditional probability of correct labeling.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Basis-Visibility/blob/0a7579cf9e70f01961bffa182157bf77e67ee2d3/README.md#L3-L15"
+  },
+  "summary": {
+    "question": "How many quantum levels improve the leading visibility of every delayed basis measurement when clicks may be rare?",
+    "answer": "A fixed-factor improvement in leading visibility over classical records requires order log d retained quantum levels for a d-level input. Even one qubit adds log log d up to bounded terms to d times the conditional probability of correct labeling.",
+    "limits": "The basis arrives after encoding. The click probability is d raised to minus β for fixed β ≥ 0. Continuous classical records are unlimited and the simulated effects must work for every input.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Basis-Visibility/blob/0a7579cf9e70f01961bffa182157bf77e67ee2d3/README.md#L3-L15"
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

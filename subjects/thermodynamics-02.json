@@ -1,4 +1,5 @@
 {
+  "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout",
   "projects/Quantum-Clock-Calibration-Cost.json": "Finite-reference autonomous timing",
   "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults",
   "projects/Quantum-Clock-Thermal-Reset.json": "Does a finite-rate thermal reset preserve useful quantum clock accuracy under a whole-device activity budget?",
@@ -29,6 +30,5 @@
   "projects/Sparse-Fermion-Cooling.json": "Emptying a chain with fixed losses",
   "projects/Spin-Bath-Purity-Threshold.json": "Bath dimension for a rotation-invariant register reset",
   "projects/Thermal-Bath-Branching-Cost.json": "Reservoir dimension for multilevel cooling",
-  "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing",
-  "projects/Thermal-Exchange-Without-Calibration.json": "Heat exchange under unknown temperature ordering"
+  "projects/Thermal-Dephasing-Resolution.json": "Energy resolution of thermal dephasing"
 }

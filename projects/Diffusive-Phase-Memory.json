@@ -1,0 +1,44 @@
+{
+  "id": "Diffusive-Phase-Memory",
+  "title": "How much memory does phase diffusion require?",
+  "repository": "https://github.com/GoGoKo699/Diffusive-Phase-Memory",
+  "subjects": [
+    "storage",
+    "dynamics"
+  ],
+  "focus": "Simulating a diffusing phase under adaptive interventions",
+  "methods": [
+    "harmonic truncation and positive simulation"
+  ],
+  "platforms": [
+    "qubit rotations"
+  ],
+  "resources": [
+    "persistent register size"
+  ],
+  "release": "https://github.com/GoGoKo699/Diffusive-Phase-Memory/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Diffusive-Phase-Memory/blob/1922b8e822eef234f7551237e9ae3ff21aff80fa/README.md",
+  "aliases": [
+    "adaptive interventions",
+    "classical memory cost",
+    "phase diffusion",
+    "quantum process simulation"
+  ],
+  "scope": {
+    "text": "Diffusion is fixed and positive. The allowed strategy error is fixed strictly between zero and one. Every persistent record counts. Temporary workspace and known time dependence are free.",
+    "evidence": "https://github.com/GoGoKo699/Diffusive-Phase-Memory/blob/1922b8e822eef234f7551237e9ae3ff21aff80fa/README.md#L3-L13"
+  },
+  "result": {
+    "text": "For N rotations, the minimum classical state count scales as (log N)^(1/3). The minimum quantum dimension scales as (log N)^(1/6), halving the leading bit count.",
+    "evidence": "https://github.com/GoGoKo699/Diffusive-Phase-Memory/blob/1922b8e822eef234f7551237e9ae3ff21aff80fa/README.md#L3-L13"
+  },
+  "summary": {
+    "question": "How much persistent classical or quantum memory suffices to simulate a diffusing phase against arbitrary adaptive interventions?",
+    "answer": "For N rotations, the minimum classical state count scales as (log N)^(1/3). The minimum quantum dimension scales as (log N)^(1/6), halving the leading bit count.",
+    "limits": "Diffusion is fixed and positive. The allowed strategy error is fixed strictly between zero and one. Every persistent record counts. Temporary workspace and known time dependence are free.",
+    "evidence": "https://github.com/GoGoKo699/Diffusive-Phase-Memory/blob/1922b8e822eef234f7551237e9ae3ff21aff80fa/README.md#L3-L13"
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

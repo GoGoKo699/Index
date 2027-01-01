@@ -1,0 +1,44 @@
+{
+  "id": "Quantum-Refocusing-Action",
+  "title": "The control action required for a quantum echo",
+  "repository": "https://github.com/GoGoKo699/Quantum-Refocusing-Action",
+  "subjects": [
+    "control",
+    "dynamics"
+  ],
+  "focus": "Action required to suppress local interactions over time",
+  "methods": [
+    "moment-balanced pulse schedules"
+  ],
+  "platforms": [
+    "interacting spins"
+  ],
+  "resources": [
+    "support-weighted control action"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Refocusing-Action/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Refocusing-Action/blob/dc69cc4ed7da3678befc94f5b0d9022455ddb038/README.md",
+  "aliases": [
+    "dynamical decoupling",
+    "polynomial drift",
+    "quantum echo",
+    "support-weighted control"
+  ],
+  "scope": {
+    "text": "All diagonal Pauli interactions through fixed order k ≥ 2 on n spins may drift independently as polynomials of degree at most d. No extra register is available. Ideal instantaneous pulses and unrestricted timing precision are allowed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Refocusing-Action/blob/dc69cc4ed7da3678befc94f5b0d9022455ddb038/README.md#L3-L9"
+  },
+  "result": {
+    "text": "The minimum support-weighted control action scales as (d+1)n^(1+⌊k/2⌋). Local π pulses attain that order, and the lower bound permits entangling controls.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Refocusing-Action/blob/dc69cc4ed7da3678befc94f5b0d9022455ddb038/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "How much support-weighted control action cancels unknown polynomial drift in all diagonal couplings up to fixed order?",
+    "answer": "The minimum support-weighted control action scales as (d+1)n^(1+⌊k/2⌋). Local π pulses attain that order, and the lower bound permits entangling controls.",
+    "limits": "All diagonal Pauli interactions through fixed order k ≥ 2 on n spins may drift independently as polynomials of degree at most d. No extra register is available. Ideal instantaneous pulses and unrestricted timing precision are allowed.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Refocusing-Action/blob/dc69cc4ed7da3678befc94f5b0d9022455ddb038/README.md#L3-L9"
+  },
+  "map": [
+    "map/physical-realization.json"
+  ]
+}

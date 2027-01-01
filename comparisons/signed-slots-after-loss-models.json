@@ -6,7 +6,7 @@
       "project": "projects/Quantum-Phase-Programming-Cost.json",
       "setting": "After N calls at survival one half, simulate ⌊√N⌋ adaptive ideal slots with signed coefficients.",
       "finding": "A common offset suffices and the minimum total absolute weight tends to √e even with coherent storage.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/6ab9ebe35260bb6c3fedcb5b8f0d4c44e8cd2aba/README.md#L26-L30"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/9866b622e7b67bb58254a5f09ebc54c8932b9134/README.md#L26-L30"
     },
     {
       "project": "projects/Lossy-Phase-Conversion.json",

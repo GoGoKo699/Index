@@ -66,6 +66,9 @@
   "routes": [
     "routes/dark-state-storage.json"
   ],
+  "map": [
+    "map/symmetry-information.json"
+  ],
   "comparisons": [
     "comparisons/dark-memory-loss-crossover.json"
   ]

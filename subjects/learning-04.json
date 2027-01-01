@@ -1,4 +1,6 @@
 {
+  "projects/Quantum-Context-Reuse.json": "Sampling a learned cubic-phase query after the prompt is discarded",
+  "projects/Quantum-Counting-Time-Arrow.json": "Time reversal in a thinned count record with background events",
   "projects/Quantum-Dark-Direction-Receiver.json": "Minimax missing-ray estimation and the finite-copy measurement hierarchy",
   "projects/Quantum-Delayed-Syndrome-Decoder.json": "Streaming quantum flags across delayed syndrome",
   "projects/Quantum-Detailed-Balance-Readout.json": "Identifiability of detailed balance from matched-basis observations",
@@ -28,7 +30,5 @@
   "projects/Quantum-Learning-Batch-Threshold.json": "Spatial and interspecimen limits in learning signed Pauli contrasts",
   "projects/Quantum-Learning-Class-Imbalance.json": "When does deployment class imbalance make retaining native quantum training examples strictly better than any classical training record?",
   "projects/Quantum-Learning-Correspondence.json": "Does erasing input-output correspondence destroy learnability of native quantum demonstrations even with unlimited joint readout?",
-  "projects/Quantum-Learning-Dissipation.json": "Causal state learning and work extraction",
-  "projects/Quantum-Learning-Label-Noise.json": "Learning with corrupted labels",
-  "projects/Quantum-Learning-Privacy.json": "Whether locally private quantum training reports preserve a learning advantage over arbitrary private classical reports from the same native examples."
+  "projects/Quantum-Learning-Dissipation.json": "Causal state learning and work extraction"
 }

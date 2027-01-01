@@ -2,6 +2,42 @@
 
 [All questions in this subject](../subjects/sensing.md) · [All subjects](../README.md)
 
+## Gaussian-Noise-Spectroscopy
+
+**What spectral resolution can one bounded sensor attain from N independent Gaussian trajectories of duration T?**
+
+At fixed duration T the optimal worst-case expected Wasserstein distance decreases only as log log N / log N. At intermediate durations it scales as 1/T. A coherent time register reaches the statistical floor of order 1/√N for T of order √N.
+
+**Conditions and limits.** The unknown spectrum is a probability measure on frequencies from zero to one. A bounded sensor probes independent Gaussian field realizations with ideal control. Classical search can be expensive.
+
+[Original source](https://github.com/GoGoKo699/Gaussian-Noise-Spectroscopy/blob/57b38e6eeccda27ac2bf07f27349064c1aef73ec/README.md#L3-L15) · [Project record](../projects/Gaussian-Noise-Spectroscopy.json)
+
+**Terminology** · coherent time sampling · Gaussian noise spectroscopy · Ramsey windows · Wasserstein distance
+
+## GHZ-Reference-Loss
+
+**How do attenuation and entanglement depth set the local photon cap needed to read a GHZ sign without a shared phase?**
+
+To keep visibility bounded away from zero, the required photon cap per site is of order √(n/d) without loss at depth d. Any fixed positive attenuation with nonzero transmission restores a cap linear in n, even at full depth.
+
+**Conditions and limits.** Only the reference suffers loss. The signal and reference share an independent unknown phase at each site. The visibility law assumes transmissivity bounded away from zero.
+
+[Original source](https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/ff6fb0a60d8c9ccab30c164c75827781cbfb3c27/README.md#L3-L15) · [Project record](../projects/GHZ-Reference-Loss.json)
+
+**Terminology** · distributed phase reference · entanglement depth · GHZ sign measurement · reference photon loss
+
+## Hidden-Phase-Flip-Metrology
+
+**What global phase precision survives a bounded number of unannounced sign flips fixed before private randomization?**
+
+Write η = 1−2t/N for up to t hidden π shifts among N calls. If t diverges and η√N tends to positive infinity, optimal global circular risk is asymptotic to (1−η²)/(Nη²). A majority margin of order √N or smaller rules out consistent estimation.
+
+**Conditions and limits.** The adversary fixes the sign pattern before private random assignments. The result addresses π shifts specifically.
+
+[Original source](https://github.com/GoGoKo699/Hidden-Phase-Flip-Metrology/blob/72d234559692b16fd08535f1d464fe9e689f5115/README.md#L3-L9) · [Project record](../projects/Hidden-Phase-Flip-Metrology.json)
+
+**Terminology** · adversarial phase estimation · circular risk · hidden sign flips · spin squeezing
+
 ## Hidden-Vacancy-Spectroscopy
 
 **Can a hidden vacancy reveal interactions that a filled atom array conceals?**

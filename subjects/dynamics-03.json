@@ -1,4 +1,5 @@
 {
+  "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy",
   "projects/Gate-Entanglement-Covariance.json": "Entanglement fluctuations under boundary gates",
   "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
   "projects/GHZ-Stabilization-Speed-Limit.json": "Dissipative state preparation",
@@ -29,6 +30,5 @@
   "projects/Monitored-Memory-Control.json": "Capacity-optimal control of a rank-one monitored memory",
   "projects/Multimode-Dark-Memory.json": "Radiative-rank redundancy and paid encoding for passive vacuum dark memories",
   "projects/Noise-Assisted-Fermionic-Reset.json": "Can bounded total independent dephasing accelerate complete reset of a fixed uniform chain with one boundary sink?",
-  "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM",
-  "projects/Noise-Rate-Activated-Sensing.json": "Noise-rate control for sensing"
+  "projects/Noise-Limited-Hamiltonian-Learning.json": "Hamiltonian learning with unknown SPAM"
 }

@@ -1,4 +1,7 @@
 {
+  "projects/Quantum-Learning-Class-Imbalance.json": "When does deployment class imbalance make retaining native quantum training examples strictly better than any classical training record?",
+  "projects/Quantum-Learning-Correspondence.json": "Does erasing input-output correspondence destroy learnability of native quantum demonstrations even with unlimited joint readout?",
+  "projects/Quantum-Learning-Privacy.json": "Whether locally private quantum training reports preserve a learning advantage over arbitrary private classical reports from the same native examples.",
   "projects/Quantum-Learning-Under-Drift.json": "Causal prediction under hidden refreshes with retained native specimens and one shared Bell pair",
   "projects/Quantum-Memory-Record-Capacity.json": "Quantum storage with delayed records and previews",
   "projects/Quantum-Monitoring-Thresholds.json": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?",
@@ -27,8 +30,5 @@
   "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
   "projects/Quantum-Transfer-Staircase.json": "Transfer time with a cap on total interior occupation",
   "projects/Quantum-Tree-Phase-Compilation.json": "Native modular-tree synthesis of collective and addressed phases",
-  "projects/Quantum-Trine-Flag-Capacity.json": "Trine error flags, syndrome timing and rates across multiple uses",
-  "projects/Quantum-Unraveling-Cost.json": "Shared entanglement needed to simulate a diffusive recorded instrument despite free unread parity dephasing.",
-  "projects/Qutrit-Environment-Memory.json": "Exact recovery using sequential qutrit environment memory",
-  "projects/Random-Matching-Bilocality.json": "Private matching in entanglement-swapping tests"
+  "projects/Quantum-Trine-Flag-Capacity.json": "Trine error flags, syndrome timing and rates across multiple uses"
 }

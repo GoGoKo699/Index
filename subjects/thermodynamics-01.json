@@ -1,6 +1,7 @@
 {
   "projects/Bath-Interference-Bound-Entanglement.json": "Equilibrium pathway interference and bound-entanglement lifetime",
   "projects/Bath-Preserving-Thermometry.json": "Thermometry with sample return",
+  "projects/Blind-Spin-Inversion.json": "Collective spin inversion without an axis reference",
   "projects/Boundary-Calibration-Thermometry.json": "Boundary-calibrated absolute equilibrium thermometry",
   "projects/Catalytic-Engine-Work.json": "Work near a shared efficiency ceiling",
   "projects/Catalytic-Work-Depth.json": "Exact depth and returned-memory tradeoff in catalytic work extraction",
@@ -29,6 +30,5 @@
   "projects/Noise-Limited-Work-Extraction.json": "Work under local noise during extraction",
   "projects/Non-Clifford-Work-Extraction.json": "Reversible majority and T cost of parity-to-work conversion",
   "projects/Noncommuting-Charge-Cooling.json": "Cooling under angular momentum conservation",
-  "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge",
-  "projects/Purity-Limited-Quantum-Readout.json": "Purity as a resource for noisy spin readout"
+  "projects/Phase-Blind-Work-Extraction.json": "phase-blind discharge"
 }

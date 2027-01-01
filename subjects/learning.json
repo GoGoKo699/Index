@@ -3,36 +3,36 @@
   "pages": [
     {
       "first": "Ancilla-Free-Damping-Localization",
-      "last": "Erasure-Hedged-Quantum-Readout",
+      "last": "Erased-Bell-Sampling",
       "file": "subjects/learning-01.json"
     },
     {
-      "first": "Fermionic-Correlation-Readout",
-      "last": "Multiphoton-Distillation-Threshold",
+      "first": "Erasure-Hedged-Quantum-Readout",
+      "last": "Moving-Source-Superresolution",
       "file": "subjects/learning-02.json"
     },
     {
-      "first": "Noise-Limited-Hamiltonian-Learning",
-      "last": "Quantum-Counting-Time-Arrow",
+      "first": "Moving-Target-Quantum-Search",
+      "last": "Quantum-Conditional-Learning",
       "file": "subjects/learning-03.json"
     },
     {
-      "first": "Quantum-Dark-Direction-Receiver",
-      "last": "Quantum-Learning-Privacy",
+      "first": "Quantum-Context-Reuse",
+      "last": "Quantum-Learning-Dissipation",
       "file": "subjects/learning-04.json"
     },
     {
-      "first": "Quantum-Learning-Readout",
-      "last": "Quantum-Superresolution-Memory",
+      "first": "Quantum-Learning-Label-Noise",
+      "last": "Quantum-Spectral-Handedness",
       "file": "subjects/learning-05.json"
     },
     {
-      "first": "Quantum-Syndrome-Feedback",
-      "last": "Trine-Pulse-Memory-Benchmark",
+      "first": "Quantum-Spectral-Readout",
+      "last": "Temporal-Pauli-Correlations",
       "file": "subjects/learning-06.json"
     },
     {
-      "first": "Two-Lag-Generator-Stability",
+      "first": "Tetrahedral-Dephasing-Threshold",
       "last": "Werner-Parity-Readout",
       "file": "subjects/learning-07.json"
     }

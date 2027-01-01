@@ -8,6 +8,7 @@
     "map/reversible-access.json"
   ],
   "projects": {
+    "projects/Collective-Phase-Programming.json": "Programming a collective phase through a finite classical alphabet",
     "projects/Correlated-Quantum-Mixedness-Testing.json": "Mixedness with grouped dependence",
     "projects/Distributed-SWAP-Search.json": "Entanglement cost of searching for an antisymmetric pair",
     "projects/Entanglement-Assistance-Output-Limits.json": "Entanglement-assisted capacity at bounded output dimension",
@@ -24,6 +25,7 @@
     "projects/Quantum-Fluid-Flux-Readout.json": "Coherent groups in flux estimation",
     "projects/Quantum-Hadamard-Powers.json": "Coherent nonlinear state transformations",
     "projects/Quantum-Purification-Memory.json": "Streaming purification and the cost of storing one quantum system",
+    "projects/Quantum-Seed-Efficient-Decoupling.json": "Entropy cost of adaptive-process decoupling",
     "projects/Quantum-Singleton-Metadata-Cost.json": "Metadata at the quantum Singleton bound",
     "projects/Quantum-Switch-Path-Records.json": "path records in coherent order",
     "projects/Quantum-Telescope-Entanglement-Cost.json": "Coherent distributed timestamp recovery",

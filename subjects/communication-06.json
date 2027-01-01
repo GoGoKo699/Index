@@ -1,10 +1,14 @@
 {
+  "projects/Quantum-Unraveling-Cost.json": "Shared entanglement needed to simulate a diffusive recorded instrument despite free unread parity dephasing.",
+  "projects/Qutrit-Environment-Memory.json": "Exact recovery using sequential qutrit environment memory",
+  "projects/Random-Matching-Bilocality.json": "Private matching in entanglement-swapping tests",
   "projects/Raw-Bell-Erasure-Activation.json": "Encoder-free CHSH activation under flagged erasure",
   "projects/Reciprocal-Lossy-Quantum-Transfer.json": "State transfer through reciprocal chains with lossy intermediate sites",
   "projects/Reference-Free-Erasure-Coding.json": "Frame-independent quantum communication through flagged erasures",
   "projects/Remote-Entanglement-Delay-Limits.json": "Receiver-universal stationary entanglement frontier under propagation delay",
   "projects/Remote-Gate-Entanglement-Cost.json": "Distributed quantum-gate implementation",
   "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
+  "projects/Schmidt-Tail-Additivity.json": "Stability of minimum output entropy near Schmidt rank two",
   "projects/Sequential-Bell-Limits.json": "Sequential nonlocality and evidence",
   "projects/Sequential-Bell-Memory.json": "Nonlocality shared by successive observers",
   "projects/Shamir-Network-Leakage.json": "Shamir Network Leakage",
@@ -26,6 +30,5 @@
   "projects/Universal-Entanglement-Readout.json": "Universal entanglement certification",
   "projects/Unordered-Quantum-Packets.json": "unordered packet transmission",
   "projects/Weak-Ising-Gate-Cost.json": "Simulation of disjoint weak remote rotations",
-  "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot",
-  "projects/Werner-Parity-Readout.json": "Werner-sector parity decisions under an explicit coherent carry cap"
+  "projects/Weak-Light-Loss-Readout.json": "Phase readout with a charged herald in a lossy weak-light slot"
 }

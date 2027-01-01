@@ -1,4 +1,7 @@
 {
+  "projects/Hidden-Entropy-Production.json": "Inferring compatible physical reservoir dissipation from device observations",
+  "projects/Hidden-Phase-Flip-Metrology.json": "Global phase estimation with a bounded adversarial count of sign flips",
+  "projects/Hidden-Vacancy-Spectroscopy.json": "Inference from hidden vacancies",
   "projects/Interaction-Free-Discrimination-Rates.json": "Can a fixed pair of known lossy devices be discriminated with exponentially falling absorption, and what safe-input/output geometry controls inverse-query bounds?",
   "projects/Kerr-Phase-Query-Thresholds.json": "Globally consistent nonlinear optical phase estimation",
   "projects/Lattice-Hidden-Metrology.json": "Lattice Hidden Metrology",
@@ -27,8 +30,5 @@
   "projects/Quantum-Burst-Localization.json": "Error-free localization of a cyclic burst with unknown states",
   "projects/Quantum-Chirality-Receiver.json": "Handedness readout with calibrated memory between arrivals",
   "projects/Quantum-Clock-Calibration-Cost.json": "Finite-reference autonomous timing",
-  "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults",
-  "projects/Quantum-Clock-Restart-Limits.json": "Precision and calibrated timing in autonomous clocks under hidden restart faults",
-  "projects/Quantum-Clock-Thermal-Reset.json": "Does a finite-rate thermal reset preserve useful quantum clock accuracy under a whole-device activity budget?",
-  "projects/Quantum-Collision-Memory-Readout.json": "Calibrated hidden-channel readout in a collision process"
+  "projects/Quantum-Clock-Entropy-Limits.json": "Affinity, rate and precision in signed complete-reset clocks with hidden faults"
 }

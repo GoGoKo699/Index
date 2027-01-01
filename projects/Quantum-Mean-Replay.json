@@ -44,8 +44,5 @@
     "answer": "At fixed probability scale, one call per sampler costs inverse squared error overall. Two allowed calls per sampler suffice for inverse-error scaling.",
     "limits": "Exact inverse access is available inside each window, means agree within the stated tolerance and past sources cannot be revisited.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Mean-Replay/blob/4d4687ee917da7dc239ad279c33a8ef7b2d6643c/README.md#L3-L25"
-  },
-  "map": [
-    "map/reversible-access.json"
-  ]
+  }
 }

@@ -705,6 +705,18 @@ For a real gate of dimension 2m tested in m calls with r coherent levels retaine
 
 **Referenced by** · [Can a known spectrum reveal whether a device implements a unitary or its inverse?](../answers/algorithms-m-r.md#quantum-spectral-handedness)
 
+## Quantum-Outlier-Memory
+
+**What memory minimizes abstention when locating one recurring quantum outlier under arbitrary frame changes and zero false accusations?**
+
+For orthogonal emissions from n sources in k shots with m memory levels, set M = min(m,n−1). Minimum abstention is (1+2^(k−1)(n−1)+(2^(k−1)−1)(n−1)/M)/n^k. With ten ports and two shots the optimum falls from 28% with classical records alone to 20% with full memory.
+
+**Conditions and limits.** One anomalous port persists as the common orientation changes. The receiver may process each shot jointly and must never accuse an ordinary source. The displayed formula requires orthogonal emissions.
+
+[Original source](https://github.com/GoGoKo699/Quantum-Outlier-Memory/blob/a507b6ac1e0afa2d2b8bbe0f50c50d8643a5d1b8/README.md#L3-L15) · [Project record](../projects/Quantum-Outlier-Memory.json)
+
+**Terminology** · drifting frames · quantum anomaly detection · quantum memory · unambiguous localization
+
 ## Quantum-Phase-Noise-Readout
 
 **Does joint measurement help distinguish slow phase diffusion from rare resets in weak qubit streams?**

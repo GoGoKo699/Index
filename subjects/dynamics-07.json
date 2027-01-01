@@ -1,4 +1,7 @@
 {
+  "projects/Tetrahedral-Dephasing-Threshold.json": "The classical phase simulation threshold for four-path dephasing",
+  "projects/Tetrahedral-Environment-Erasure.json": "Environment-assisted recovery from tetrahedral product records",
+  "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions",
   "projects/Thermal-Output-Phase-Recovery.json": "Recovering phase information from a thermal collision record",
   "projects/Thermal-Reservoir-Rate-Flatness.json": "Jump diameter, relaxation flatness and whole-ring thermal accuracy",
   "projects/Thermal-Spin-Dimer-Entanglement.json": "Relative entropy of entanglement of a thermal spin dimer",

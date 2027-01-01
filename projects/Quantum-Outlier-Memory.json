@@ -1,0 +1,44 @@
+{
+  "id": "Quantum-Outlier-Memory",
+  "title": "The memory needed to locate one drifting outlier",
+  "repository": "https://github.com/GoGoKo699/Quantum-Outlier-Memory",
+  "subjects": [
+    "learning",
+    "storage"
+  ],
+  "focus": "A moving qubit anomaly identified without false accusations",
+  "methods": [
+    "total spin and regular simplices"
+  ],
+  "platforms": [
+    "qubit sources"
+  ],
+  "resources": [
+    "coherent levels and abstention"
+  ],
+  "release": "https://github.com/GoGoKo699/Quantum-Outlier-Memory/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Quantum-Outlier-Memory/blob/a507b6ac1e0afa2d2b8bbe0f50c50d8643a5d1b8/README.md",
+  "aliases": [
+    "drifting frames",
+    "quantum anomaly detection",
+    "quantum memory",
+    "unambiguous localization"
+  ],
+  "scope": {
+    "text": "One anomalous port persists as the common orientation changes. The receiver may process each shot jointly and must never accuse an ordinary source. The displayed formula requires orthogonal emissions.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Outlier-Memory/blob/a507b6ac1e0afa2d2b8bbe0f50c50d8643a5d1b8/README.md#L3-L15"
+  },
+  "result": {
+    "text": "For orthogonal emissions from n sources in k shots with m memory levels, set M = min(m,n−1). Minimum abstention is (1+2^(k−1)(n−1)+(2^(k−1)−1)(n−1)/M)/n^k. With ten ports and two shots the optimum falls from 28% with classical records alone to 20% with full memory.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Outlier-Memory/blob/a507b6ac1e0afa2d2b8bbe0f50c50d8643a5d1b8/README.md#L3-L15"
+  },
+  "summary": {
+    "question": "What memory minimizes abstention when locating one recurring quantum outlier under arbitrary frame changes and zero false accusations?",
+    "answer": "For orthogonal emissions from n sources in k shots with m memory levels, set M = min(m,n−1). Minimum abstention is (1+2^(k−1)(n−1)+(2^(k−1)−1)(n−1)/M)/n^k. With ten ports and two shots the optimum falls from 28% with classical records alone to 20% with full memory.",
+    "limits": "One anomalous port persists as the common orientation changes. The receiver may process each shot jointly and must never accuse an ordinary source. The displayed formula requires orthogonal emissions.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Outlier-Memory/blob/a507b6ac1e0afa2d2b8bbe0f50c50d8643a5d1b8/README.md#L3-L15"
+  },
+  "map": [
+    "map/causal-cuts.json"
+  ]
+}

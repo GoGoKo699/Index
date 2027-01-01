@@ -1,4 +1,5 @@
 {
+  "projects/Thermal-Exchange-Without-Calibration.json": "Heat exchange under unknown temperature ordering",
   "projects/Thermal-Fisher-Time-Resolution.json": "Finite-time inference of equilibrium SLD Fisher information",
   "projects/Thermal-Marginal-Rank.json": "Global rank under thermal subsystem tests",
   "projects/Thermal-Markovian-Resolution.json": "Thermal memory resolution under scheduled interventions",

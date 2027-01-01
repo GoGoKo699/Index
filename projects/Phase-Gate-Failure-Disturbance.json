@@ -1,0 +1,65 @@
+{
+  "id": "Phase-Gate-Failure-Disturbance",
+  "title": "How much damage can a rejected phase gate avoid?",
+  "repository": "https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance",
+  "subjects": [
+    "control",
+    "storage"
+  ],
+  "focus": "Preserving delayed input data when a phase gate fails",
+  "methods": [
+    "heralded retrieval and recovery"
+  ],
+  "platforms": [
+    "quantum gate programs"
+  ],
+  "resources": [
+    "training calls and conditional channel error"
+  ],
+  "release": "https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/releases/tag/v1.0.0",
+  "release_source": "https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/tree/61445421209c6b48be2018d159321cc0ae6132ef",
+  "readme": "https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/blob/df3aabdf81f45f7b931ea7b13d728b1921768dac/README.md",
+  "aliases": [
+    "conditional failure damage",
+    "delayed gate application",
+    "heralded quantum programming",
+    "probabilistic phase gate retrieval"
+  ],
+  "scope": {
+    "text": "Damage δ ranges from zero to one half in conditional half-diamond distance. All calls precede the parallel data batch and the program may be consumed.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/blob/df3aabdf81f45f7b931ea7b13d728b1921768dac/README.md#L3-L9"
+  },
+  "result": {
+    "text": "With N training calls and m later qubits satisfying N+1=(L+1)m, the optimum success odds are 2L√(δ(1−δ)). Requiring exact data recovery on rejection forces zero success.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/blob/df3aabdf81f45f7b931ea7b13d728b1921768dac/README.md#L3-L9"
+  },
+  "open_question": {
+    "text": "What is the exact finite success probability for a given failure tolerance when N+1 is not divisible by the number of delayed qubits?",
+    "evidence": "https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/blob/df3aabdf81f45f7b931ea7b13d728b1921768dac/science/result.md#L11-L17"
+  },
+  "references": [
+    {
+      "kind": "cites",
+      "project": "projects/One-Qubit-Phase-Program.json",
+      "text": "Tests rejection with an entangled input after rotating coefficient coordinates. At two calls and damage 0.1, the sharp success probability is about 0.40927.",
+      "evidence": "https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/blob/df3aabdf81f45f7b931ea7b13d728b1921768dac/science/qubit-memory.md#L1-L46"
+    }
+  ],
+  "referenced_by": [
+    "projects/One-Qubit-Phase-Program.json"
+  ],
+  "sisters": "sisters/phase-pair-crossover.json",
+  "joint_result": {
+    "text": "Tests rejection with an entangled input after rotating coefficient coordinates. At two calls and damage 0.1, the sharp success probability is about 0.40927.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/blob/df3aabdf81f45f7b931ea7b13d728b1921768dac/science/qubit-memory.md#L1-L46"
+  },
+  "summary": {
+    "question": "How much exact delayed phase-gate success is compatible with a bound on damage to the data after rejection?",
+    "answer": "With N training calls and m later qubits satisfying N+1=(L+1)m, the optimum success odds are 2L√(δ(1−δ)). Requiring exact data recovery on rejection forces zero success.",
+    "limits": "Damage δ ranges from zero to one half in conditional half-diamond distance. All calls precede the parallel data batch and the program may be consumed.",
+    "evidence": "https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/blob/df3aabdf81f45f7b931ea7b13d728b1921768dac/README.md#L3-L9"
+  },
+  "map": [
+    "map/returned-resources.json"
+  ]
+}

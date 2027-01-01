@@ -3,26 +3,26 @@
   "pages": [
     {
       "first": "Anonymous-Bell-Distillation",
-      "last": "Fluorescence-Interference-Codes",
+      "last": "Exact-Heralded-Loss-Capacity",
       "file": "subjects/storage-01.json"
     },
     {
-      "first": "Gaussian-Entanglement-Transfer",
-      "last": "Predictive-Erasure-Memory",
+      "first": "Finite-Cadence-Quantum-Metrology",
+      "last": "Partial-Shuffle-Entanglement",
       "file": "subjects/storage-02.json"
     },
     {
-      "first": "Quantum-Bargmann-Memory",
-      "last": "Quantum-Memory-Record-Capacity",
+      "first": "Particle-Number-Error-Cancellation",
+      "last": "Quantum-Magic-Burst-Routing",
       "file": "subjects/storage-03.json"
     },
     {
-      "first": "Quantum-Memory-Reset-Polarization",
-      "last": "Shareable-Remote-State-Preparation",
+      "first": "Quantum-Majority-Recovery",
+      "last": "Quantum-Weak-Swap-Purification",
       "file": "subjects/storage-04.json"
     },
     {
-      "first": "Shuffled-Qubit-Purity-Threshold",
+      "first": "Qutrit-Environment-Memory",
       "last": "Werner-Parity-Readout",
       "file": "subjects/storage-05.json"
     }

@@ -18,39 +18,46 @@
   ],
   "release": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/tree/80ea5d478fb7ee5688d076785461654ffe6c1c6c",
-  "readme": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/153078b728f6196dcda35d6de2f2100e7f933979/README.md",
+  "readme": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/b92e477fe807a741bc33b301c60d27d33d6bde35/README.md",
   "aliases": [
     "probabilistic phase gate"
   ],
   "scope": {
     "text": "No other retained quantum system or later oracle access. The optimum allows unrestricted classical storage and known operations.",
-    "evidence": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/153078b728f6196dcda35d6de2f2100e7f933979/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/b92e477fe807a741bc33b301c60d27d33d6bde35/README.md#L3-L13"
   },
   "result": {
     "text": "For N prior forward queries the optimal worst-case and uniform-average heralded probabilities both equal 1/(1+sin(π/(N+1))). N parallel calls and N+1 classical labels suffice.",
-    "evidence": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/153078b728f6196dcda35d6de2f2100e7f933979/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/b92e477fe807a741bc33b301c60d27d33d6bde35/README.md#L3-L13"
   },
   "references": [
     {
       "kind": "cites",
+      "project": "projects/Phase-Gate-Failure-Disturbance.json",
+      "text": "Compresses a shifted sine profile into one qubit. The phase correction is applied only on acceptance. The normalized rejected channel has sign-flip probability δ.",
+      "evidence": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/b92e477fe807a741bc33b301c60d27d33d6bde35/science/gentle-retrieval.md#L1-L66"
+    },
+    {
+      "kind": "cites",
       "project": "projects/Quantum-Phase-Gate-Erasure.json",
       "text": "Erasing one arbitrary probe raises the leading one-qubit failure constant strictly above π. Even revealing the erased bit for the converse leaves a lower bound of 3.17246 to five decimal places.",
-      "evidence": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/153078b728f6196dcda35d6de2f2100e7f933979/README.md#L23-L27"
+      "evidence": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/b92e477fe807a741bc33b301c60d27d33d6bde35/README.md#L23-L27"
     }
   ],
   "referenced_by": [
+    "projects/Phase-Gate-Failure-Disturbance.json",
     "projects/Quantum-Phase-Gate-Erasure.json"
   ],
   "sisters": "sisters/phase-pair-crossover.json",
   "joint_result": {
     "text": "The second path eigenvalue penalizes deviations from the optimal lossless charge profile. One missing probe raises the asymptotic failure coefficient above π.",
-    "evidence": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/153078b728f6196dcda35d6de2f2100e7f933979/science/erased-program.md#L3-L42"
+    "evidence": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/b92e477fe807a741bc33b301c60d27d33d6bde35/science/erased-program.md#L3-L42"
   },
   "summary": {
     "question": "How often can one stored qubit and a classical record apply an unknown phase gate exactly to later data?",
     "answer": "For N prior forward queries the optimal worst-case and uniform-average heralded probabilities both equal 1/(1+sin(π/(N+1))). N parallel calls and N+1 classical labels suffice.",
     "limits": "No other retained quantum system or later oracle access. The optimum allows unrestricted classical storage and known operations.",
-    "evidence": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/153078b728f6196dcda35d6de2f2100e7f933979/README.md#L3-L13"
+    "evidence": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/b92e477fe807a741bc33b301c60d27d33d6bde35/README.md#L3-L13"
   },
   "map": [
     "map/causal-cuts.json"

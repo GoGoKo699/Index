@@ -1,0 +1,44 @@
+{
+  "id": "Hidden-Phase-Flip-Metrology",
+  "title": "Phase estimation with hidden sign flips",
+  "repository": "https://github.com/GoGoKo699/Hidden-Phase-Flip-Metrology",
+  "subjects": [
+    "sensing",
+    "control"
+  ],
+  "focus": "Global phase estimation with a bounded adversarial count of sign flips",
+  "methods": [
+    "private assignment and two-stage estimation"
+  ],
+  "platforms": [
+    "phase probes"
+  ],
+  "resources": [
+    "corrupted calls and cyclic risk"
+  ],
+  "release": "https://github.com/GoGoKo699/Hidden-Phase-Flip-Metrology/releases/tag/v1.0.0",
+  "readme": "https://github.com/GoGoKo699/Hidden-Phase-Flip-Metrology/blob/72d234559692b16fd08535f1d464fe9e689f5115/README.md",
+  "aliases": [
+    "adversarial phase estimation",
+    "circular risk",
+    "hidden sign flips",
+    "spin squeezing"
+  ],
+  "scope": {
+    "text": "The adversary fixes the sign pattern before private random assignments. The result addresses π shifts specifically.",
+    "evidence": "https://github.com/GoGoKo699/Hidden-Phase-Flip-Metrology/blob/72d234559692b16fd08535f1d464fe9e689f5115/README.md#L3-L9"
+  },
+  "result": {
+    "text": "Write η = 1−2t/N for up to t hidden π shifts among N calls. If t diverges and η√N tends to positive infinity, optimal global circular risk is asymptotic to (1−η²)/(Nη²). A majority margin of order √N or smaller rules out consistent estimation.",
+    "evidence": "https://github.com/GoGoKo699/Hidden-Phase-Flip-Metrology/blob/72d234559692b16fd08535f1d464fe9e689f5115/README.md#L3-L9"
+  },
+  "summary": {
+    "question": "What global phase precision survives a bounded number of unannounced sign flips fixed before private randomization?",
+    "answer": "Write η = 1−2t/N for up to t hidden π shifts among N calls. If t diverges and η√N tends to positive infinity, optimal global circular risk is asymptotic to (1−η²)/(Nη²). A majority margin of order √N or smaller rules out consistent estimation.",
+    "limits": "The adversary fixes the sign pattern before private random assignments. The result addresses π shifts specifically.",
+    "evidence": "https://github.com/GoGoKo699/Hidden-Phase-Flip-Metrology/blob/72d234559692b16fd08535f1d464fe9e689f5115/README.md#L3-L9"
+  },
+  "map": [
+    "map/observations-guarantees.json"
+  ]
+}

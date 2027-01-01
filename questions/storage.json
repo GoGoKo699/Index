@@ -91,6 +91,10 @@
     "text": "What are the optimal real-mask and local-phase costs for exact dephasing cancellation at general finite width on a fixed particle-number sector?",
     "evidence": "https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/8a0ce47093b8b0f4b2525371eea94e6f176afacb/README.md#L90-L90"
   },
+  "projects/Phase-Gate-Failure-Disturbance.json": {
+    "text": "What is the exact finite success probability for a given failure tolerance when N+1 is not divisible by the number of delayed qubits?",
+    "evidence": "https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/blob/df3aabdf81f45f7b931ea7b13d728b1921768dac/science/result.md#L11-L17"
+  },
   "projects/Quantum-Context-Reuse.json": {
     "text": "For the learned cubic query, how many classical bits suffice and are necessary at intermediate answer counts with mean conditional total variation at most 1/64 on the whole batch?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/ee530c461b70e0aad6cda84280b1d151f9809a7d/README.md#L15-L17"

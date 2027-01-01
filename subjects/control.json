@@ -3,43 +3,48 @@
   "pages": [
     {
       "first": "Adaptive-CHSH-Recycling",
-      "last": "Delayed-Erasure-Feedback",
+      "last": "Compact-Spin-Pauli-Locality",
       "file": "subjects/control-01.json"
     },
     {
-      "first": "Dephasing-Control-Geometry",
-      "last": "Forward-Only-Trace-Estimation",
+      "first": "Delayed-Entanglement-Routing",
+      "last": "Fluorescence-Interference-Codes",
       "file": "subjects/control-02.json"
     },
     {
-      "first": "Four-Interval-Noise-Witness",
-      "last": "Measurement-Free-Memory-Cost",
+      "first": "Fock-Coherence-Readout",
+      "last": "Loop-Phase-Quantum-Transfer",
       "file": "subjects/control-03.json"
     },
     {
-      "first": "Mixed-Bath-Feedback-Recovery",
-      "last": "Quantum-Backpropagation-Frames",
+      "first": "Lossy-Measurement-Compatibility",
+      "last": "Photon-Feedback-Focusing",
       "file": "subjects/control-04.json"
     },
     {
-      "first": "Quantum-Battery-Recoverability",
-      "last": "Quantum-Flux-Observability",
+      "first": "Photonic-Swapping-Fidelity",
+      "last": "Quantum-Exchange-Measurement-Cost",
       "file": "subjects/control-05.json"
     },
     {
-      "first": "Quantum-Frame-Blind-Differential-Sensing",
-      "last": "Quantum-Purification-Memory",
+      "first": "Quantum-Feedback-Budget-Metrology",
+      "last": "Quantum-Phase-Reference-Lifetime",
       "file": "subjects/control-06.json"
     },
     {
-      "first": "Quantum-Recurrence-Clock-Correlations",
-      "last": "Remote-Entanglement-Delay-Limits",
+      "first": "Quantum-Phase-Reference-Routing",
+      "last": "Quantum-Trajectory-Reference-Threshold",
       "file": "subjects/control-07.json"
     },
     {
-      "first": "Remote-Gate-Entanglement-Cost",
-      "last": "Weak-Light-Loss-Readout",
+      "first": "Quantum-Transfer-Staircase",
+      "last": "Transversal-Phase-Resolution",
       "file": "subjects/control-08.json"
+    },
+    {
+      "first": "Transversal-Rotation-Erasure",
+      "last": "Weak-Light-Loss-Readout",
+      "file": "subjects/control-09.json"
     }
   ]
 }

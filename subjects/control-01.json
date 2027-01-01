@@ -8,6 +8,7 @@
   "projects/Ballistic-Front-Phase-Witness.json": "Depth-limited detection of phase interventions at a ballistic front",
   "projects/Batched-Quantum-Table-Lookup.json": "Batched Boolean lookup",
   "projects/Bath-Preserving-Thermometry.json": "Thermometry with sample return",
+  "projects/Blind-Spin-Inversion.json": "Collective spin inversion without an axis reference",
   "projects/Borrowed-Qubit-State-Preparation.json": "State preparation under initialization and gate constraints",
   "projects/Bosonic-Loss-Timing-Correction.json": "Error correction for unobserved loss times in a Kerr memory",
   "projects/Boundary-Memory-Erasure.json": "Reservoir control of protected-memory erasure",
@@ -24,11 +25,10 @@
   "projects/Collective-Emission-Interface-Limits.json": "Collective-emission quantum interfaces",
   "projects/Collective-Fluctuation-Work.json": "Work under symmetry constraints and the role of purity",
   "projects/Collective-Homodyne-Metrology.json": "Frequency sensing with one collective homodyne current",
+  "projects/Collective-Phase-Programming.json": "Programming a collective phase through a finite classical alphabet",
   "projects/Collective-Photon-Fidelity.json": "Single-mode photon-state preparation",
   "projects/Collective-Quantum-Programming.json": "Reflection programming from clean and contaminated specimens",
   "projects/Collective-Spin-Readout.json": "Nondemolition readout of every spin through collective optical modes",
   "projects/Collective-Spin-Repair-Cost.json": "What local repair strength can replenish collective-phase probe QFI under persistent independent depolarization despite unrestricted sector-preserving control?",
-  "projects/Compact-Spin-Pauli-Locality.json": "Compact representations of spin operators",
-  "projects/Delayed-Entanglement-Routing.json": "Routing Bell links after a delayed demand",
-  "projects/Delayed-Erasure-Feedback.json": "Classical message transmission over delayed-feedback erasures"
+  "projects/Compact-Spin-Pauli-Locality.json": "Compact representations of spin operators"
 }

@@ -35,8 +35,5 @@
     "answer": "Four specimens reach 90 percent identification success, while measuring the full training set before designing the experiment requires 1,807.",
     "limits": "The mode has dimension 64 and occupation probability 1/16, with equal detector priors and one detector use.",
     "evidence": "https://github.com/GoGoKo699/Quantum-Probe-Design/blob/0ac46dc1705c9cf02e8e6db890183cbd78d38802/README.md#L3-L15"
-  },
-  "map": [
-    "map/causal-cuts.json"
-  ]
+  }
 }

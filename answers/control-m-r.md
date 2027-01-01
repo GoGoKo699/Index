@@ -76,6 +76,24 @@ The isolated pair excitation history predicts the leading four-atom phase. Delay
 
 **Open at this revision.** [Can an experiment resolve the predicted separation between the Ramsey signal and return-phase zero crossings near 16.07% delay in the phase-only example?](https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk/blob/6cb30f63f0f4f7b12da8f360b3ceebd251e1d2bf/README.md#L26-L28)
 
+## Phase-Gate-Failure-Disturbance
+
+**How much exact delayed phase-gate success is compatible with a bound on damage to the data after rejection?**
+
+With N training calls and m later qubits satisfying N+1=(L+1)m, the optimum success odds are 2L√(δ(1−δ)). Requiring exact data recovery on rejection forces zero success.
+
+**Conditions and limits.** Damage δ ranges from zero to one half in conditional half-diamond distance. All calls precede the parallel data batch and the program may be consumed.
+
+[Original source](https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/blob/df3aabdf81f45f7b931ea7b13d728b1921768dac/README.md#L3-L9) · [Project record](../projects/Phase-Gate-Failure-Disturbance.json)
+
+**Terminology** · conditional failure damage · delayed gate application · heralded quantum programming · probabilistic phase gate retrieval
+
+**Open at this revision.** [What is the exact finite success probability for a given failure tolerance when N+1 is not divisible by the number of delayed qubits?](https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/blob/df3aabdf81f45f7b931ea7b13d728b1921768dac/science/result.md#L11-L17)
+
+**References and methods used** · [How often can one stored qubit and a classical record apply an unknown phase gate exactly to later data?](../answers/storage-m-r.md#one-qubit-phase-program)
+
+**Referenced by** · [How often can one stored qubit and a classical record apply an unknown phase gate exactly to later data?](../answers/storage-m-r.md#one-qubit-phase-program)
+
 ## Photon-Distillation-Yield-Limits
 
 **How many input photons does passive distillation consume to reduce distinguishability error?**
@@ -334,7 +352,7 @@ A phase measurement and a common signed offset attain the coherent optimum. For 
 
 **Conditions and limits.** N identical equatorial qubits encode one unknown phase. Exact statistics use signed weights over repeated adaptive experiments and include entangled inputs.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/6ab9ebe35260bb6c3fedcb5b8f0d4c44e8cd2aba/README.md#L3-L14) · [Project record](../projects/Quantum-Phase-Programming-Cost.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/9866b622e7b67bb58254a5f09ebc54c8932b9134/README.md#L3-L14) · [Project record](../projects/Quantum-Phase-Programming-Cost.json)
 
 **Terminology** · absolute weight · clock qubits · Dicke weight tag · flagged survival · programmable phase gates · signed phase slots · signed simulation
 
@@ -342,9 +360,9 @@ A phase measurement and a common signed offset attain the coherent optimum. For 
 
 - [Can a classical phase estimate replace coherent storage when the data arrive later?](../comparisons/signed-slots-after-loss-models.md)
 
-**References and methods used** · [Can noisy quantum phase gates be stored as clock qubits for future inputs?](../answers/communication-g-l.md#lossy-phase-conversion) · [How many quantum levels reproduce all adaptive visits to a controlled rotor?](../answers/storage-m-r.md#quantum-rotor-memory)
+**References and methods used** · [How much does a shared random seed reduce the worst-case error when programming the same phase on n qubits with M messages?](../answers/control-a-f.md#collective-phase-programming) · [Can noisy quantum phase gates be stored as clock qubits for future inputs?](../answers/communication-g-l.md#lossy-phase-conversion) · [How many quantum levels reproduce all adaptive visits to a controlled rotor?](../answers/storage-m-r.md#quantum-rotor-memory)
 
-**Referenced by** · [Can noisy quantum phase gates be stored as clock qubits for future inputs?](../answers/communication-g-l.md#lossy-phase-conversion) · [How many quantum levels reproduce all adaptive visits to a controlled rotor?](../answers/storage-m-r.md#quantum-rotor-memory)
+**Referenced by** · [How much does a shared random seed reduce the worst-case error when programming the same phase on n qubits with M messages?](../answers/control-a-f.md#collective-phase-programming) · [Can noisy quantum phase gates be stored as clock qubits for future inputs?](../answers/communication-g-l.md#lossy-phase-conversion) · [How many quantum levels reproduce all adaptive visits to a controlled rotor?](../answers/storage-m-r.md#quantum-rotor-memory)
 
 ## Quantum-Purification-Memory
 
@@ -368,6 +386,18 @@ A register of output dimension achieves the optimal leading error. Losing one le
 **References and methods used** · [Can a detector retaining only one qubit reveal a reversal in thermalization order?](../answers/dynamics-m-r.md#quantum-mpemba-readout) · [Can a receiver purify a noisy stream while retaining just one quantum register?](../answers/control-m-r.md#quantum-weak-swap-purification)
 
 **Referenced by** · [Can a detector retaining only one qubit reveal a reversal in thermalization order?](../answers/dynamics-m-r.md#quantum-mpemba-readout) · [Can a receiver purify a noisy stream while retaining just one quantum register?](../answers/control-m-r.md#quantum-weak-swap-purification)
+
+## Quantum-Refocusing-Action
+
+**How much support-weighted control action cancels unknown polynomial drift in all diagonal couplings up to fixed order?**
+
+The minimum support-weighted control action scales as (d+1)n^(1+⌊k/2⌋). Local π pulses attain that order, and the lower bound permits entangling controls.
+
+**Conditions and limits.** All diagonal Pauli interactions through fixed order k ≥ 2 on n spins may drift independently as polynomials of degree at most d. No extra register is available. Ideal instantaneous pulses and unrestricted timing precision are allowed.
+
+[Original source](https://github.com/GoGoKo699/Quantum-Refocusing-Action/blob/dc69cc4ed7da3678befc94f5b0d9022455ddb038/README.md#L3-L9) · [Project record](../projects/Quantum-Refocusing-Action.json)
+
+**Terminology** · dynamical decoupling · polynomial drift · quantum echo · support-weighted control
 
 ## Quantum-Refocusing-Pulse-Cost
 

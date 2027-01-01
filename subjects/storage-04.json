@@ -1,7 +1,12 @@
 {
+  "projects/Quantum-Majority-Recovery.json": "Recovery from correlated orthogonal faults",
+  "projects/Quantum-Measurement-Retention.json": "Direction reports and whole-sample recovery",
+  "projects/Quantum-Memory-Calibration.json": "Paid pre-storage classical calibration for correlated collective memory",
+  "projects/Quantum-Memory-Record-Capacity.json": "Quantum storage with delayed records and previews",
   "projects/Quantum-Memory-Reset-Polarization.json": "Reset banks without a known polarization axis",
   "projects/Quantum-Monitoring-Thresholds.json": "How do finite setting budget and record noise separate one-use coherent-information and all-code capacity activation under destructive monitoring?",
   "projects/Quantum-Oracle-Noise-Rank.json": "Coherent query compilation under low-rank address noise",
+  "projects/Quantum-Outlier-Memory.json": "A moving qubit anomaly identified without false accusations",
   "projects/Quantum-Parallel-Marked-Set.json": "Exact parallel search under flagged port losses",
   "projects/Quantum-Parity-Ancilla-Tradeoff.json": "Depth-optimal nondestructive parity measurement of live data",
   "projects/Quantum-Parity-Under-Erasure.json": "Parity readout with noisy erasure records and limited quantum memory",
@@ -25,10 +30,5 @@
   "projects/Quantum-Timestamped-Entanglement.json": "Memory and phase drift in distillation from timestamped heralds",
   "projects/Quantum-Transient-Detection.json": "Finding a transient change in a qubit stream",
   "projects/Quantum-Trine-Flag-Capacity.json": "Trine error flags, syndrome timing and rates across multiple uses",
-  "projects/Quantum-Weak-Swap-Purification.json": "One-register streaming purity amplification",
-  "projects/Qutrit-Environment-Memory.json": "Exact recovery using sequential qutrit environment memory",
-  "projects/Reference-Free-Erasure-Coding.json": "Frame-independent quantum communication through flagged erasures",
-  "projects/Retarded-Waveguide-Memory.json": "Spectral-window encoding for atom-only storage with retarded propagation",
-  "projects/Schur-Sampling-Memory.json": "Memory for Schur labels on arbitrary and identical inputs",
-  "projects/Shareable-Remote-State-Preparation.json": "Remote preparation with shareable assistance"
+  "projects/Quantum-Weak-Swap-Purification.json": "One-register streaming purity amplification"
 }

@@ -1,4 +1,7 @@
 {
+  "projects/Fock-Coherence-Readout.json": "Fock coherence under loss",
+  "projects/Forward-Only-Oracle-Phase-Cleaning.json": "Forward-only removal of address phases",
+  "projects/Forward-Only-Trace-Estimation.json": "Estimating trace magnitude with forward access",
   "projects/Four-Interval-Noise-Witness.json": "Distinguishing a quantum bath from classical histories",
   "projects/Frequency-Selective-Gate-Time.json": "A selective spin flip with global spectator accuracy",
   "projects/GHZ-Ground-State-Gap.json": "Ground-state protection near GHZ order",
@@ -8,6 +11,7 @@
   "projects/Hamiltonian-Compression-Locality.json": "Local fields on compressed registers with spare qubits",
   "projects/Heralded-Gate-Battery.json": "Exact heralded gates with finite coherent batteries",
   "projects/Heralded-GHZ-Allocation.json": "Allocating a broadcast across lossy GHZ triples",
+  "projects/Hidden-Phase-Flip-Metrology.json": "Global phase estimation with a bounded adversarial count of sign flips",
   "projects/Hopf-ansatz.json": "Geometric state-preparation ansatz",
   "projects/Hopf-Coherent-Updates.json": "Queries, initialization and storage for repeated Hopf updates",
   "projects/Hopf-Frame-Compilation.json": "Compilation of prescribed differential frames",
@@ -26,9 +30,5 @@
   "projects/Linear-Depth-Spin-Cooling.json": "Endpoint cooling without initialized workspace",
   "projects/Local-GHZ-Stabilization.json": "Autonomous local GHZ preparation",
   "projects/Locally-Thermal-Correlation-Cooling.json": "Joint reset using correlations in a locally thermal bath",
-  "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer",
-  "projects/Lossy-Measurement-Compatibility.json": "One detector for all later measurement choices",
-  "projects/Magic-State-Feedforward-Width.json": "Early classical bits for magic-state corrections",
-  "projects/Magnetic-Edge-Resolution.json": "Resolving close magnetic edges",
-  "projects/Measurement-Free-Memory-Cost.json": "Coherent error correction with noisy workspace"
+  "projects/Loop-Phase-Quantum-Transfer.json": "Chiral transfer"
 }
