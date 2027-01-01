@@ -19,21 +19,33 @@
     "classical loss reports"
   ],
   "release": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/0fcd967de9031dc40d81a717456fcb7209830dac/README.md",
+  "release_source": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/tree/0fcd967de9031dc40d81a717456fcb7209830dac",
+  "readme": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/43bf7c58b80a244e418ed1c40c37f40cad8ee688/README.md",
   "aliases": [
     "Bell pair allocation",
+    "conditional entropy",
+    "correlated loss reports",
     "GHZ loss flags",
-    "joint versus separate reports"
+    "joint versus separate reports",
+    "simultaneous reports"
   ],
-  "result": {
+  "scope": {
     "text": "With independent half survival and a quarter broadcast bit per slot, full yield needs one report bit per receiver per slot separately, or about 0.8113 bits total jointly.",
-    "evidence": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/0fcd967de9031dc40d81a717456fcb7209830dac/README.md#L7-L14"
+    "evidence": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/43bf7c58b80a244e418ed1c40c37f40cad8ee688/README.md#L7-L14"
+  },
+  "result": {
+    "text": "For independent slots with a common full-support arrival law, each monitor must send at least the conditional entropy of its flag given the other flag to attain full yield. Each individual minimum is reachable when the other monitor sends its flag entropy.",
+    "evidence": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/43bf7c58b80a244e418ed1c40c37f40cad8ee688/science/correlated-reports.md#L3-L9"
+  },
+  "open_question": {
+    "text": "For correlated arrivals of full support, what is the minimum sum rate of the two simultaneous reports at full yield?",
+    "evidence": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/43bf7c58b80a244e418ed1c40c37f40cad8ee688/science/correlated-reports.md#L3-L9"
   },
   "summary": {
     "question": "Which GHZ slots should a hub use under a broadcast budget after receiving loss reports?",
-    "answer": "Spend one bit on each slot with the highest conditional probability of both arrivals. For fixed reporting rules and an integer budget, no collective hub measurement improves the expected number of exact Bell pairs.",
+    "answer": "Spend one bit on each slot with the highest conditional probability of both arrivals. For correlated arrivals of full support, each monitor needs at least its conditional entropy to attain full yield. Both asymmetric corners are achievable.",
     "limits": "The hub sends a single broadcast. The uplinks carry classical loss information only. All supplied triples count.",
-    "evidence": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/0fcd967de9031dc40d81a717456fcb7209830dac/README.md#L3-L14"
+    "evidence": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/43bf7c58b80a244e418ed1c40c37f40cad8ee688/README.md#L3-L18"
   },
   "map": [
     "map/quantum-access.json"

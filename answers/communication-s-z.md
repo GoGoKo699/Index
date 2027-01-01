@@ -18,13 +18,13 @@ Arbitrarily many observers can each violate CHSH, but the weakest violation must
 
 **Can a shareable state support remote preparation when one-way Bell distillation fails?**
 
-Yes. For a pure qubit target and two interchangeable receiver slots, the optimal asymptotic cost is about 1.585 forward classical bits per target.
+Yes. Two interchangeable slots cost log₂ 3 forward bits per pure qubit at vanishing error. With r slots in dimension d, whole-word trace error ε gives the rate log₂ binom(d+m−1,m) with m = ceil(r(1−ε)).
 
 **Conditions and limits.** The sender knows the target state. Only one receiver needs to be present.
 
-[Original source](https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/07cc4c6811fa273d4d66571188976ed6041613d1/README.md#L3-L11) · [Project record](../projects/Shareable-Remote-State-Preparation.json)
+[Original source](https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/484974ecb946b3714467e130ccbd851dc3614de1/README.md#L3-L15) · [Project record](../projects/Shareable-Remote-State-Preparation.json)
 
-**Terminology** · symmetric extension
+**Terminology** · extendible entanglement · fixed-error staircase · symmetric extension · whole-word error
 
 ## Shuffled-Qubit-Purity-Threshold
 
@@ -52,13 +52,13 @@ The critical fraction is about 8.17042%. Yield vanishes at the boundary, while 9
 
 **How many single-particle Bell pairs per edge deliver one exact pair along a line?**
 
-At 90% success the width grows linearly with the number of links. The total cost grows quadratically. Conditional terminal charge parity determines the finite optimum.
+At 90% success the required width grows linearly in link count and the total number of supplied pairs grows quadratically. At any fixed success target the leading width follows from the overlap of a wrapped Gaussian with its unit translate.
 
 **Conditions and limits.** Local operations conserve particle number. The links use a consistent phase convention with no independent phase standard.
 
-[Original source](https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md#L3-L7) · [Project record](../projects/Single-Particle-Bell-Relay.json)
+[Original source](https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/e6cd750e4c76697abe494a78b051a454e94751a6/README.md#L3-L11) · [Project record](../projects/Single-Particle-Bell-Relay.json)
 
-**Terminology** · critical random graph · line relay · number superselection · phase coherence · relay charge · single-particle entanglement · two-leaf routing
+**Terminology** · critical random graph · line relay · link width · number superselection · phase coherence · relay charge · single-particle entanglement · two-leaf routing · wrapped Gaussian
 
 **Related questions**
 

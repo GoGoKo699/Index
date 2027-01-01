@@ -58,13 +58,15 @@ A Rényi entropy of the target spectrum sets the success threshold. Below it exa
 
 **Which GHZ slots should a hub use under a broadcast budget after receiving loss reports?**
 
-Spend one bit on each slot with the highest conditional probability of both arrivals. For fixed reporting rules and an integer budget, no collective hub measurement improves the expected number of exact Bell pairs.
+Spend one bit on each slot with the highest conditional probability of both arrivals. For correlated arrivals of full support, each monitor needs at least its conditional entropy to attain full yield. Both asymmetric corners are achievable.
 
 **Conditions and limits.** The hub sends a single broadcast. The uplinks carry classical loss information only. All supplied triples count.
 
-[Original source](https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/0fcd967de9031dc40d81a717456fcb7209830dac/README.md#L3-L14) · [Project record](../projects/Heralded-GHZ-Allocation.json)
+[Original source](https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/43bf7c58b80a244e418ed1c40c37f40cad8ee688/README.md#L3-L18) · [Project record](../projects/Heralded-GHZ-Allocation.json)
 
-**Terminology** · Bell pair allocation · GHZ loss flags · joint versus separate reports
+**Terminology** · Bell pair allocation · conditional entropy · correlated loss reports · GHZ loss flags · joint versus separate reports · simultaneous reports
+
+**Open at this revision.** [For correlated arrivals of full support, what is the minimum sum rate of the two simultaneous reports at full yield?](https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/43bf7c58b80a244e418ed1c40c37f40cad8ee688/science/correlated-reports.md#L3-L9)
 
 ## Kerr-Revival-Entanglement
 

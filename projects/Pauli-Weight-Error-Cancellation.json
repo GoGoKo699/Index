@@ -20,15 +20,23 @@
     "signed norm"
   ],
   "release": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/184e459191aec8f6681ab29c8e096d302a3b3310/README.md",
+  "release_source": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/tree/184e459191aec8f6681ab29c8e096d302a3b3310",
+  "readme": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/a24b520168c241b4f43ad8124384767b14478b82/README.md",
   "aliases": [
-    "error mitigation"
+    "edge-transitive graphs",
+    "error mitigation",
+    "maximum cut",
+    "signed Pauli sampling"
   ],
+  "result": {
+    "text": "For all one-site Paulis and the pairs on an edge-transitive graph, the optimal signed norm is 1 + (r²−1)/f, with maximum cut fraction f and r = (3/α−1)/2 at depolarizing retention α. With positive noise the value r² is possible exactly on bipartite graphs.",
+    "evidence": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/a24b520168c241b4f43ad8124384767b14478b82/science/graph-readout.md#L3-L9"
+  },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Particle-Number-Error-Cancellation.json",
-      "evidence": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/184e459191aec8f6681ab29c8e096d302a3b3310/README.md#L72-L72"
+      "evidence": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/a24b520168c241b4f43ad8124384767b14478b82/README.md#L80-L80"
     }
   ],
   "referenced_by": [
@@ -37,13 +45,13 @@
   "sisters": "sisters/sector-phase-cancellation.json",
   "joint_result": {
     "text": "For bounded Pauli weight under independent depolarization, a finite minimax polynomial gives the optimum, which stays bounded at fixed weight as the register grows.",
-    "evidence": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/184e459191aec8f6681ab29c8e096d302a3b3310/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/a24b520168c241b4f43ad8124384767b14478b82/README.md#L3-L17"
   },
   "summary": {
     "question": "Can one correction undo depolarization for every low-weight Pauli observable?",
-    "answer": "A discrete minimax polynomial gives the exact signed sampling cost. For fixed maximum weight it remains bounded as the register grows.",
+    "answer": "A discrete minimax polynomial gives the exact signed cost, bounded at fixed maximum weight as the register grows. For one-site observables and selected pairs, a maximum-cut bound gives the exact cost on edge-transitive graphs.",
     "limits": "The correction cancels one local depolarizing layer and must work before the downstream observable is known.",
-    "evidence": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/184e459191aec8f6681ab29c8e096d302a3b3310/README.md#L3-L5"
+    "evidence": "https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/a24b520168c241b4f43ad8124384767b14478b82/README.md#L3-L9"
   },
   "map": [
     "map/observations-guarantees.json"

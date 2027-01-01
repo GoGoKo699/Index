@@ -30,15 +30,15 @@ Subtract one from the odd half-length of the ring, divide by twice the allowed c
 
 **Can a time-symmetric quantum click record force a classical model to dissipate entropy?**
 
-Below a detector-dependent error threshold the minimum entropy per click grows quadratically with oscillation frequency. At or above it the cost eventually vanishes. For exact simulation with efficiency η decreasing as a power of frequency B, the cost instead has order ηB² per click.
+At fixed efficiency, positive total variation error below threshold forces quadratic entropy cost in oscillation frequency. At or above threshold the cost eventually vanishes. For rare detections the log-likelihood deficit of low-dissipation rivals reaches order one after order inverse efficiency independent gaps.
 
 **Conditions and limits.** The threshold uses continuous waiting times, fixed positive efficiency and fixed positive total variation error. Classical rivals are finite stationary Markov jump processes with states even under time reversal.
 
-[Original source](https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/3b7511248faa91bf698253f73f653732a1081044/README.md#L3-L44) · [Project record](../projects/Classical-Cost-of-Quantum-Clicks.json)
+[Original source](https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/f52c845af7a01a628ec8728b57ac447a1a522bb1/README.md#L3-L52) · [Project record](../projects/Classical-Cost-of-Quantum-Clicks.json)
 
-**Terminology** · binned waiting times · classical simulation · clock resolution · continuous waiting times · elapsed gaps · entropy per click · photon clicks · rare clicks · vanishing detection efficiency · waiting times
+**Terminology** · binned waiting times · classical simulation · clock resolution · continuous waiting times · elapsed gaps · entropy per click · independent gaps · photon clicks · rare clicks · rare detection · relative entropy per gap · vanishing detection efficiency · waiting times
 
-**Open at this revision.** [At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?](https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/3b7511248faa91bf698253f73f653732a1081044/README.md#L21-L34)
+**Open at this revision.** [At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?](https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/f52c845af7a01a628ec8728b57ac447a1a522bb1/README.md#L29-L42)
 
 **References and methods used** · [How much classical memory can one photon count distribution certify?](../answers/dynamics-m-r.md#quantum-fluorescence-markov-cost) · [Can two ways of recording the same qubit clicks require different amounts of classical memory?](../answers/dynamics-m-r.md#quantum-waiting-time-aliasing)
 

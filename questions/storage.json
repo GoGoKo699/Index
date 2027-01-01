@@ -3,6 +3,10 @@
     "text": "With no encoder and a fixed positive mean number of replacements, what is the optimal limiting two-way distillation yield per anonymous batch?",
     "evidence": "https://github.com/GoGoKo699/Anonymous-Bell-Distillation/blob/fb60ab2ff88f561eb95f4ec44ede81bc4bd73406/README.md#L25-L35"
   },
+  "projects/Asynchronous-Photon-Storage.json": {
+    "text": "How does the storage advantage decay if the mode budget binds or the spectrum has rougher contact with the coupling price?",
+    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/science/spectral-threshold.md#L3-L9"
+  },
   "projects/Bosonic-Phase-Memory.json": {
     "text": "What is the exact optimum for an arbitrary multimodal phase density beyond a certified finite-cutoff approximation?",
     "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L119-L123"

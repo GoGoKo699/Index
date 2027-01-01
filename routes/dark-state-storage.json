@@ -15,7 +15,7 @@
     {
       "project": "projects/Multimode-Dark-Memory.json",
       "why": "For N emitters with r collective lowering profiles and N/r growing without bound, the common dark space stores N−o(N) logical qubits for every supplied profile sequence.",
-      "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/5e342730e587f1316f15f5f8fc70c83a0ea00352/README.md#L3-L12"
+      "evidence": "https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/58ca969a3ad11b0fbf2fa05ed4a391accf99829b/README.md#L3-L12"
     },
     {
       "project": "projects/Loss-Limited-Dark-Memory.json",

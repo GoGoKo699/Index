@@ -116,13 +116,15 @@ The leading optimal error is a shortest-path distance between noise signatures. 
 
 **Can shallow local circuits improve the leading fidelity of independent spin rotations for a Dicke target?**
 
-At depth o(L) on a rectangular grid of longest side L, optimal squared fidelity is asymptotic to the probability of exactly k successes in n trials with success probability k/n. This holds even when k varies.
+On a rectangular grid at depth o(L) in the longest side L, independent rotations give the optimal leading squared fidelity for every weight. On a line, sending the farthest outputs first achieves exact preparation in floor(n/2) rounds with one qubit per directed edge per round.
 
-**Conditions and limits.** Depth counts nearest-neighbor communication rounds. Sites start independently given shared randomness. Local computation and finite message size are unrestricted. Preparation is unconditional.
+**Conditions and limits.** Sites start independently given shared randomness and local computation is unrestricted. Depth counts nearest-neighbor communication rounds. The edge cap applies to the line construction.
 
-[Original source](https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/README.md#L3-L23) · [Project record](../projects/Dicke-Preparation-Fidelity.json)
+[Original source](https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/README.md#L3-L31) · [Project record](../projects/Dicke-Preparation-Fidelity.json)
 
-**Terminology** · Dicke state preparation · fixed excitation number · local circuit depth · two-hole preparation
+**Terminology** · Dicke state preparation · farthest-first transmission · fixed excitation number · local circuit depth · single-qubit links · two-hole preparation
+
+**Open at this revision.** [What are the exact fidelity prefactors for constant-error Dicke preparation close to the minimum exact depth on a line?](https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/science/one-wire.md#L15-L17)
 
 **Related questions**
 

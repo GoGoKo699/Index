@@ -18,13 +18,13 @@ No protected memory is needed for the first correction to optimal success. Impro
 
 **Can two separated laboratories recover the entire matching of a batch of Bell pairs?**
 
-For local dimension d with d/n tending to c positive, joint success approaches exp(−1/(8c²)). One classical message attains this above c = 1/e. Below it even interactive local success vanishes.
+When d/n tends to a positive c, global success tends to exp(−1/(8c²)). Local success matches it above c = 1/e and vanishes below. One message attains the separable optimum at every finite size.
 
 **Conditions and limits.** A uniform permutation scrambles one bank of n ideal pairs in a known basis. At equality the ratio alone does not determine the one-way limit.
 
-[Original source](https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/31d1dab745b6bf2724c467037d3294743098f347/README.md#L3-L7) · [Project record](../projects/Bell-Pair-Wiring-Recovery.json)
+[Original source](https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/0ae2631d77bc0ea3d1c18d925ce6ffb187314a59/README.md#L3-L11) · [Project record](../projects/Bell-Pair-Wiring-Recovery.json)
 
-**Terminology** · Bell pair labels · one-way local measurement · permuted entanglement · unknown matching
+**Terminology** · Bell pair labels · interactive local measurement · one-way local measurement · permuted entanglement · separable measurements · unknown matching
 
 **Related questions**
 

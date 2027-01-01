@@ -20,23 +20,34 @@
     "unconditional squared fidelity"
   ],
   "release": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/README.md",
+  "release_source": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/tree/da8573ad6dc3d538336f8e840cabf12119d9d8ec",
+  "readme": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/README.md",
   "aliases": [
     "Dicke state preparation",
+    "farthest-first transmission",
     "fixed excitation number",
     "local circuit depth",
+    "single-qubit links",
     "two-hole preparation"
   ],
-  "result": {
+  "scope": {
     "text": "On a line with filling bounded away from zero and one, the optimum at any depth d has order 1/√(1+max(0,n−2d)).",
-    "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/README.md#L13-L23"
+    "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/README.md#L21-L31"
+  },
+  "result": {
+    "text": "An n-site line needs exactly floor(n/2) rounds for a nontrivial Dicke state even with just one qubit per directed edge per round. A central site prepares the joint state and sends the farthest outputs first. This allows free finite local workspace and computation.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/science/one-wire.md#L3-L17"
+  },
+  "open_question": {
+    "text": "What are the exact fidelity prefactors for constant-error Dicke preparation close to the minimum exact depth on a line?",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/science/one-wire.md#L15-L17"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Dicke-Heralding-Limit.json",
       "text": "The adaptive optical bound ensures that changing the second interferometer cannot improve the limiting overlap.",
-      "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/README.md#L27-L27"
+      "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/README.md#L35-L35"
     }
   ],
   "referenced_by": [
@@ -45,13 +56,13 @@
   "sisters": "sisters/first-photon-dark-memory.json",
   "joint_result": {
     "text": "Counts all two-click outcomes under fixed Walsh mixing, obtaining n/(2(n−1)). A local grid with sublinear depth instead reaches the limiting squared overlap 2 exp(−2).",
-    "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/science/two-click-comparison.md#L1-L42"
+    "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/science/two-click-comparison.md#L1-L42"
   },
   "summary": {
     "question": "Can shallow local circuits improve the leading fidelity of independent spin rotations for a Dicke target?",
-    "answer": "At depth o(L) on a rectangular grid of longest side L, optimal squared fidelity is asymptotic to the probability of exactly k successes in n trials with success probability k/n. This holds even when k varies.",
-    "limits": "Depth counts nearest-neighbor communication rounds. Sites start independently given shared randomness. Local computation and finite message size are unrestricted. Preparation is unconditional.",
-    "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/README.md#L3-L23"
+    "answer": "On a rectangular grid at depth o(L) in the longest side L, independent rotations give the optimal leading squared fidelity for every weight. On a line, sending the farthest outputs first achieves exact preparation in floor(n/2) rounds with one qubit per directed edge per round.",
+    "limits": "Sites start independently given shared randomness and local computation is unrestricted. Depth counts nearest-neighbor communication rounds. The edge cap applies to the line construction.",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/README.md#L3-L31"
   },
   "map": [
     "map/physical-realization.json"

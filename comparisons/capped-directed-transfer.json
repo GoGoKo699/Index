@@ -12,7 +12,7 @@
       "project": "projects/Directed-Quantum-Transfer-Front.json",
       "setting": "Passive one-way dynamics with vacuum loss and amplitude decay rates at most one",
       "finding": "The cap multiplies the limiting first arrival profile. At the uncapped half-arrival deadline p = 1/2 permits only one quarter to arrive.",
-      "evidence": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/78cd6f204ac68b11a692c3098fc94f32ba0620e9/README.md#L3-L34"
+      "evidence": "https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/7119580f084b7b2bc003956f2debe7691115cbc6/README.md#L3-L42"
     }
   ],
   "boundary": "The first statement minimizes time for a fixed target. The second concerns probability near the first arrival and does not determine the timing of later pulses."

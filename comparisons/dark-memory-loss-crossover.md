@@ -8,7 +8,7 @@ Two-level emitters share collective lowering profiles. Inputs are restricted to 
 
 The common kernel gives passive protection against collective emission. The dimension estimate quantifies the redundancy for ideal storage.
 
-[Original evidence](https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/5e342730e587f1316f15f5f8fc70c83a0ea00352/README.md#L26-L37) · [Project overview and related results](../answers/storage-m-r.md#multimode-dark-memory)
+[Original evidence](https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/58ca969a3ad11b0fbf2fa05ed4a391accf99829b/README.md#L34-L45) · [Project overview and related results](../answers/storage-m-r.md#multimode-dark-memory)
 
 ## Independent local amplitude damping also acts on each emitter
 

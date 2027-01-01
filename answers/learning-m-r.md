@@ -904,13 +904,15 @@ One tick of delay lets a qubit and sign bit attain about 0.718438 errors per fli
 
 **How many contaminated training specimens identify a clean quantum source?**
 
-At a fixed nonzero contamination fraction below one and sufficiently large dimension, the optimal training count grows as the inverse cube of target risk.
+At a fixed nonzero contamination below one and sufficiently large dimension, the required count grows as inverse target risk cubed. For a known clean fraction a at most one half, risk vanishes exactly when both Na² and da diverge.
 
 **Conditions and limits.** Each mixture contains a known fraction of one unknown pure state. The clean test is equally likely to be that state or the maximally mixed background.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/486d0e48a4c009cccbda728ff37712e806fb4e3d/README.md#L3-L25) · [Project record](../projects/Quantum-Training-Contamination.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/1a814041a43ba8be3c52514afa352068dc8d6576/README.md#L3-L33) · [Project record](../projects/Quantum-Training-Contamination.json)
 
-**Terminology** · quantum classifiers · training purity · vanishing contamination
+**Terminology** · clean training fraction · quantum classifiers · rare clean examples · training purity · vanishing contamination
+
+**Open at this revision.** [What is the exact risk constant at the boundary where the clean training fraction becomes small?](https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/1a814041a43ba8be3c52514afa352068dc8d6576/science/rare-clean.md#L3-L21)
 
 **References and methods used** · [How many copies of a flat-rank program state implement one unknown reflection?](../answers/algorithms-a-f.md#collective-quantum-programming) · [How does mixture rank affect the benefit of keeping quantum training examples coherent?](../answers/learning-m-r.md#quantum-classification-rank-limits)
 

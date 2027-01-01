@@ -7,6 +7,10 @@
     "text": "What is the best dimension-uniform lower bound on the full diamond distance from the ring channel to exactly degradable channels on the same spaces?",
     "evidence": "https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/README.md#L51-L51"
   },
+  "projects/Asynchronous-Photon-Storage.json": {
+    "text": "How does the storage advantage decay if the mode budget binds or the spectrum has rougher contact with the coupling price?",
+    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/science/spectral-threshold.md#L3-L9"
+  },
   "projects/Bell-Advantage-Budget.json": {
     "text": "How large is the total excess for collective sequential CHSH tests on many dephased pairs?",
     "evidence": "https://github.com/GoGoKo699/Bell-Advantage-Budget/blob/0ffbc242d60f1c662d07471e5877c9f7ee45c75a/README.md#L17-L21"
@@ -82,6 +86,10 @@
   "projects/Fluorescence-Interference-Codes.json": {
     "text": "For arrays larger than nine emitters, what is the largest one-hole code dimension recoverable exactly after a single emission on every detector outcome?",
     "evidence": "https://github.com/GoGoKo699/Fluorescence-Interference-Codes/blob/868085a10eb76d8936cc41ebcbfaa259ebda7b37/README.md#L9-L21"
+  },
+  "projects/Heralded-GHZ-Allocation.json": {
+    "text": "For correlated arrivals of full support, what is the minimum sum rate of the two simultaneous reports at full yield?",
+    "evidence": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/43bf7c58b80a244e418ed1c40c37f40cad8ee688/science/correlated-reports.md#L3-L9"
   },
   "projects/Mixed-Bath-Feedback-Recovery.json": {
     "text": "For the qubit partial-SWAP collision with hidden report replacement, what is the optimum entanglement fidelity attainable with separable effects on the bath and purifier?",

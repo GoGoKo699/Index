@@ -1,4 +1,8 @@
 {
+  "projects/Asynchronous-Photon-Storage.json": {
+    "text": "How does the storage advantage decay if the mode budget binds or the spectrum has rougher contact with the coupling price?",
+    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/science/spectral-threshold.md#L3-L9"
+  },
   "projects/Autonomous-Entanglement-Noise-Floor.json": {
     "text": "For two qubits with local dephasing and strict local-sum engineering, what is the globally optimal prefactor of the square-root stationary infidelity law?",
     "evidence": "https://github.com/GoGoKo699/Autonomous-Entanglement-Noise-Floor/blob/0f529102e171b5cd013c4ab23b429e540385adc1/README.md#L49-L59"
@@ -26,6 +30,10 @@
   "projects/Dicke-Heralding-Limit.json": {
     "text": "What is the exact optimal mean two-hole fidelity at a fixed power-of-two array size under adaptive balanced optics?",
     "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/science/mean-fidelity.md#L1-L71"
+  },
+  "projects/Dicke-Preparation-Fidelity.json": {
+    "text": "What are the exact fidelity prefactors for constant-error Dicke preparation close to the minimum exact depth on a line?",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/science/one-wire.md#L15-L17"
   },
   "projects/Dissipative-Gate-Return-Cost.json": {
     "text": "For the Z gate with exact return of a mixed controller marginal, what is the sharp coefficient of the optimal action cost?",
@@ -82,6 +90,10 @@
   "projects/Hamiltonian-Compression-Locality.json": {
     "text": "How many spare qubits first allow constant mean two-qubit depth for good codes at the prescribed angle and accuracy?",
     "evidence": "https://github.com/GoGoKo699/Hamiltonian-Compression-Locality/blob/2053ad0723ff46f00a52e7731d5659262f2a0cd1/README.md#L64-L66"
+  },
+  "projects/Heralded-GHZ-Allocation.json": {
+    "text": "For correlated arrivals of full support, what is the minimum sum rate of the two simultaneous reports at full yield?",
+    "evidence": "https://github.com/GoGoKo699/Heralded-GHZ-Allocation/blob/43bf7c58b80a244e418ed1c40c37f40cad8ee688/science/correlated-reports.md#L3-L9"
   },
   "projects/Hopf-Coherent-Updates.json": {
     "text": "With few initialized helpers, how far below the full-frame tolerance threshold can a live circuit go at the threshold call order?",

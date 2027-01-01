@@ -12,7 +12,7 @@
       "project": "projects/Single-Particle-Bell-Relay.json",
       "setting": "On G(n,2/n) with two leaves, separate stations keep terminal phase coherence and seek one exact Bell pair.",
       "finding": "Mean success is of order n^(−2/3). On the triangle with leaves, success is 8/32 while feasible records have mass 10/32.",
-      "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md#L15-L19"
+      "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/e6cd750e4c76697abe494a78b051a454e94751a6/README.md#L23-L27"
     }
   ],
   "boundary": "One objective counts all pairs between two pools. The other requires one phase-bearing pair at specified terminals."
