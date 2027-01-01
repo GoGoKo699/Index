@@ -8,8 +8,8 @@
     "evidence": "https://github.com/GoGoKo699/Approximate-Degradability-Separation/blob/2657d58b4217f7ef82c2ab43848ea4eb922b4e7a/README.md#L51-L51"
   },
   "projects/Asynchronous-Photon-Storage.json": {
-    "text": "How does the storage advantage decay if the mode budget binds or the spectrum has rougher contact with the coupling price?",
-    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/science/spectral-threshold.md#L3-L9"
+    "text": "How does the storage advantage decay when the mode budget binds?",
+    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/16b1a9979033c0efb118fe0c508122ad3dff1c76/science/spectral-threshold.md#L3-L9"
   },
   "projects/Bell-Advantage-Budget.json": {
     "text": "How large is the total excess for collective sequential CHSH tests on many dephased pairs?",
@@ -77,7 +77,7 @@
   },
   "projects/Entanglement-Survival-Threshold.json": {
     "text": "How many qubits suffice for recovery with probability bounded away from zero near the depolarizing threshold?",
-    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/da91e080f0f0da50ad915832453f132b196c15e8/README.md#L18-L36"
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/768253e348410c0778009271301d475ca948ff8f/README.md#L18-L36"
   },
   "projects/Exact-Heralded-Loss-Capacity.json": {
     "text": "Is the achievable Gaussian term optimal for exact heralded loss coding with independent channel uses and every trial counted?",

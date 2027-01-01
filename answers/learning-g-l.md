@@ -133,13 +133,13 @@ Weighting data by transmission makes a Laplace transform of the loss law control
 
 **How many binary detector settings are needed to estimate oscillator observables before loss?**
 
-At half transmission three settings attain the optimal copy order while two require exponentially more copies. At 10% transmission four are necessary.
+At half transmission three settings attain the optimal copy order while two require exponentially more copies. At 10% transmission four are necessary. At half transmission, combining up to L received copies before the bit is corrupted divides the detector penalty by L down to the ideal collective order.
 
 **Conditions and limits.** The source has a photon cutoff and the experiment estimates one predetermined bounded observable through known vacuum loss.
 
-[Original source](https://github.com/GoGoKo699/Lossy-Oscillator-Readout/blob/e08940613f21263a34da6a7739ee45f76c9e4206/README.md#L3-L13) · [Project record](../projects/Lossy-Oscillator-Readout.json)
+[Original source](https://github.com/GoGoKo699/Lossy-Oscillator-Readout/blob/c4232a34c33cb028cf7e7f9833fd129ff596e9a0/README.md#L3-L51) · [Project record](../projects/Lossy-Oscillator-Readout.json)
 
-**Terminology** · binary detector settings · bosonic attenuation
+**Terminology** · binary detector settings · bosonic attenuation · grouped binary reports
 
 ## Lossy-SWAP-Entanglement-Certification
 

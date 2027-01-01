@@ -8,12 +8,12 @@
     "projects/Qubit-Channel-Handedness.json": "Optimizes fixed product probes and a noisy first gap for the shared-frame example. The visibility threshold for a strict gain is approximately 0.870698568."
   },
   "evidence": {
-    "projects/Quantum-Chirality-Receiver.json": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md#L37-L43",
+    "projects/Quantum-Chirality-Receiver.json": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md#L37-L43",
     "projects/Quantum-Polarization-Loss-Coding.json": "https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding/blob/70fdb73be3b69d40a67b36748ba27d2b0a7c7d3e/README.md#L3-L30",
     "projects/Qubit-Channel-Handedness.json": "https://github.com/GoGoKo699/Qubit-Channel-Handedness/blob/0f12d00d5fa9bc0345227d4b13abc37c286c2b38/README.md#L16-L20"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md": [
       "projects/Quantum-Polarization-Loss-Coding.json",
       "projects/Qubit-Channel-Handedness.json"
     ],

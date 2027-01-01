@@ -210,7 +210,7 @@ Choose a question for the answer, conditions and original evidence. A source poi
 Check later work before drawing conclusions about present status.
 
 - [With no encoder and a fixed positive mean number of replacements, what is the optimal limiting two-way distillation yield per anonymous batch?](../answers/communication-a-f.md#anonymous-bell-distillation)
-- [How does the storage advantage decay if the mode budget binds or the spectrum has rougher contact with the coupling price?](../answers/storage-a-f.md#asynchronous-photon-storage)
+- [How does the storage advantage decay when the mode budget binds?](../answers/storage-a-f.md#asynchronous-photon-storage)
 - [What is the exact optimum for an arbitrary multimodal phase density beyond a certified finite-cutoff approximation?](../answers/storage-a-f.md#bosonic-phase-memory)
 - [What is the unrestricted transmission rate for independent Fano lines with one helper bit per block in aggregate?](../answers/communication-a-f.md#coherent-erasure-assistance)
 - [Can a general code exceed 7/4 logical qubits per block with independently delivered Fano lines and one classical report bit per block?](../answers/communication-a-f.md#correlated-erasure-capacity)

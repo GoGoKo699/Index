@@ -16,8 +16,7 @@
   "resources": [
     "cross-window beam splitters"
   ],
-  "release": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/tree/d7a5cb7ceb328119f28674edad441ba4c1647622",
+  "release": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout/blob/00297d44b993a492c67bc3ffb7064b8f570fb522/README.md",
   "aliases": [
     "fermion interferometry"

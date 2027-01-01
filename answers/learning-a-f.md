@@ -207,13 +207,13 @@ The authors retain the circuit on the selected branch and withdraw the original 
 
 **How much quantum memory permits an error-free answer after a subspace orientation is revealed?**
 
-The best conclusive probability is zero for m ≤ d/2 and 2−d/m for m above d/2. At m=d/2, allowing errors instead gives guessing success approaching 1/2+1/π.
+The best conclusive probability is zero for m ≤ d/2 and 2−d/m for m above d/2. At m=d/2, allowing errors instead gives guessing success approaching 1/2+1/π. For forced guesses with only L record values, the optimal bias has order min(√(m/d), m√L/d), except that m=L=1 gives zero.
 
-**Conditions and limits.** One d-dimensional specimen encodes a fair bit in complementary maximally mixed half spaces with uniform orientation. The receiver retains m dimensions and a classical record.
+**Conditions and limits.** One d-dimensional specimen encodes a fair bit in complementary maximally mixed half spaces with uniform orientation. The conclusive probability allows an unrestricted classical record.
 
-[Original source](https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/2e51ed708a149ee58dca81e32f6ae7509274a750/README.md#L3-L13) · [Project record](../projects/Delayed-Subspace-Readout.json)
+[Original source](https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/b733ce1059c1889241c71e85651a2f3787616a9c/README.md#L3-L27) · [Project record](../projects/Delayed-Subspace-Readout.json)
 
-**Terminology** · countable classical records · late basis · postmeasurement information · unambiguous subspace discrimination
+**Terminology** · countable classical records · finite classical memory · late basis · postmeasurement information · unambiguous subspace discrimination
 
 **Related questions**
 
@@ -317,13 +317,13 @@ For suitable targets, bounded-copy certification tolerates one erased result per
 
 **Can incomplete Bell records lower the shot cost of recovering exact Pauli symmetries?**
 
-With fixed codimension, yield, gap and confidence, partial records reduce the required shots by a factor of order n. The time to obtain one complete report sets the scale.
+With fixed codimension, yield, gap and confidence, partial records reduce the required shots by a factor of order n. The time to obtain one complete report sets the scale. Replacing separate erasures by one b-site bank that reports jointly with probability q gives shot cost of order n+(k+b)/q at codimension k from 1 through n−1 and fixed gap and confidence.
 
-**Conditions and limits.** Two copies per shot, independent site erasures and no preprocessing. Constants can depend on p. The result is not uniform up to perfect yield.
+**Conditions and limits.** Each shot consumes two copies without preprocessing. For independent site erasures the constants depend on yield. The bank model has a shared outage instead.
 
-[Original source](https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/a0cbe027d0fc240bfca3cb0eba149495cbd315f2/README.md#L3-L19) · [Project record](../projects/Erased-Bell-Sampling.json)
+[Original source](https://github.com/GoGoKo699/Erased-Bell-Sampling/blob/6d3a2501b2c7b2393372de86f0d829c130258af7/README.md#L3-L25) · [Project record](../projects/Erased-Bell-Sampling.json)
 
-**Terminology** · prefix kernel intersection
+**Terminology** · prefix kernel intersection · shared bank outage
 
 **References and methods used** · [How many specimens reveal every exact unsigned Weyl symmetry of a qudit state?](../answers/learning-m-r.md#qudit-stabilizer-learning-cost)
 

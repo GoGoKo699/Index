@@ -16,8 +16,7 @@
   "resources": [
     "retained quantum memory"
   ],
-  "release": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/tree/80ea5d478fb7ee5688d076785461654ffe6c1c6c",
+  "release": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/One-Qubit-Phase-Program/blob/b92e477fe807a741bc33b301c60d27d33d6bde35/README.md",
   "aliases": [
     "probabilistic phase gate"

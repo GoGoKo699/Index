@@ -471,15 +471,15 @@ No nonzero unassisted separable success operation can guarantee that fidelity, e
 
 **How many noisy qubits allow any entanglement to survive just above the depolarizing threshold?**
 
-At visibility 1/3 + δ, equal arms need order 1/δ qubits each. With one qubit on the first arm, the second needs order ln(1/δ)/δ.
+At visibility 1/3 + δ, equal arms need order 1/δ qubits each. With one qubit on the first arm, the second needs order ln(1/δ)/δ. In a separate Pauli model near a dephasing edge, a repetition filter can preserve entanglement in blocks of order transverse error divided by squared boundary excess.
 
 **Conditions and limits.** All sites have independent unflagged noise. Survival alone allows an arbitrarily small success probability.
 
-[Original source](https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/da91e080f0f0da50ad915832453f132b196c15e8/README.md#L3-L36) · [Project record](../projects/Entanglement-Survival-Threshold.json)
+[Original source](https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/768253e348410c0778009271301d475ca948ff8f/README.md#L3-L40) · [Project record](../projects/Entanglement-Survival-Threshold.json)
 
-**Terminology** · depolarizing noise · entanglement annihilation · entanglement breaking
+**Terminology** · depolarizing noise · entanglement annihilation · entanglement breaking · transverse errors
 
-**Open at this revision.** [How many qubits suffice for recovery with probability bounded away from zero near the depolarizing threshold?](https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/da91e080f0f0da50ad915832453f132b196c15e8/README.md#L18-L36)
+**Open at this revision.** [How many qubits suffice for recovery with probability bounded away from zero near the depolarizing threshold?](https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/768253e348410c0778009271301d475ca948ff8f/README.md#L18-L36)
 
 ## Entanglement-Swapping-Horizon
 

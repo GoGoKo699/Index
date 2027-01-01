@@ -21,28 +21,29 @@
   ],
   "release": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/tree/68e58fca1ed2c34afeeb9e0b9cb85cbf4c51ac8a",
-  "readme": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/da91e080f0f0da50ad915832453f132b196c15e8/README.md",
+  "readme": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/768253e348410c0778009271301d475ca948ff8f/README.md",
   "aliases": [
     "depolarizing noise",
     "entanglement annihilation",
-    "entanglement breaking"
+    "entanglement breaking",
+    "transverse errors"
   ],
   "scope": {
     "text": "All sites have independent unflagged noise. Survival alone allows an arbitrarily small success probability.",
-    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/da91e080f0f0da50ad915832453f132b196c15e8/README.md#L3-L36"
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/768253e348410c0778009271301d475ca948ff8f/README.md#L3-L36"
   },
   "result": {
-    "text": "For independent Pauli noise with largest probability 1/2 + δ, balanced survival costs order 1/δ qubits per arm in the interior of a face. On a dephasing edge a single pair can survive.",
-    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/da91e080f0f0da50ad915832453f132b196c15e8/README.md#L3-L16"
+    "text": "In a separate Pauli model near a dephasing edge, a repetition filter can preserve entanglement in blocks of order transverse error divided by squared boundary excess.",
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/768253e348410c0778009271301d475ca948ff8f/science/near-dephasing.md#L1-L17"
   },
   "open_question": {
     "text": "How many qubits suffice for recovery with probability bounded away from zero near the depolarizing threshold?",
-    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/da91e080f0f0da50ad915832453f132b196c15e8/README.md#L18-L36"
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/768253e348410c0778009271301d475ca948ff8f/README.md#L18-L36"
   },
   "summary": {
     "question": "How many noisy qubits allow any entanglement to survive just above the depolarizing threshold?",
-    "answer": "At visibility 1/3 + δ, equal arms need order 1/δ qubits each. With one qubit on the first arm, the second needs order ln(1/δ)/δ.",
+    "answer": "At visibility 1/3 + δ, equal arms need order 1/δ qubits each. With one qubit on the first arm, the second needs order ln(1/δ)/δ. In a separate Pauli model near a dephasing edge, a repetition filter can preserve entanglement in blocks of order transverse error divided by squared boundary excess.",
     "limits": "All sites have independent unflagged noise. Survival alone allows an arbitrarily small success probability.",
-    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/da91e080f0f0da50ad915832453f132b196c15e8/README.md#L3-L36"
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/768253e348410c0778009271301d475ca948ff8f/README.md#L3-L40"
   }
 }

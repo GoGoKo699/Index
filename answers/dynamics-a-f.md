@@ -92,13 +92,13 @@ The thresholds coincide under detailed balance in the resolved-transition model.
 
 **How many photons does a dark ensemble emit after losing a random fraction of its atoms?**
 
-At fixed filling the count law averaged over loss locations is independent of the initial dark state. Below half filling the count remains bounded in distribution. At half filling the count divided by √n converges to a half-normal law of scale √(α(1−α)) for lost fraction α.
+At fixed filling the count law averaged over loss locations is independent of the initial dark state. Below half filling the count remains bounded in distribution. At half filling the count divided by √n converges to a half-normal law of scale √(α(1−α)) for lost fraction α. At half filling, the residual spin sets a random time scale for the final photon. The centered waiting time exhibits Gumbel fluctuations.
 
 **Conditions and limits.** Loss is instantaneous, the limiting lost fraction is strictly between zero and one, and the undriven survivors share one lowering channel.
 
-[Original source](https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/16712dbd7f4be0d4f5ec36f8be90c9e977a8e870/README.md#L3-L27) · [Project record](../projects/Dark-State-Fluorescence.json)
+[Original source](https://github.com/GoGoKo699/Dark-State-Fluorescence/blob/47d5c47f8064c3ac0390b7282bb3b27b79c18c52/README.md#L3-L53) · [Project record](../projects/Dark-State-Fluorescence.json)
 
-**Terminology** · collective decay · singlet breaking · subradiance
+**Terminology** · collective decay · last photon · singlet breaking · subradiance
 
 ## Dephased-Spin-Transport
 

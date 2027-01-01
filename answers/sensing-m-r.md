@@ -129,13 +129,13 @@ A gain of order k is possible precisely when there are order k² pairs with cohe
 
 **Can phase noise models that agree on every three probe times give different frequency precision?**
 
-Optimal local quantum Fisher information has order n min(n,1/p)³ for uniform resets and n min(n³,1/p) for matched Gaussian drift. For np ≥ 1 the ratio has order p⁻².
+Optimal local quantum Fisher information has order n min(n,1/p)³ for uniform resets and n min(n³,1/p) for matched Gaussian drift. For np ≥ 1 the ratio has order p⁻². A multiscale receiver attains the reciprocal information orders as worst-case circular risks over the full frequency circle.
 
-**Conditions and limits.** The initial phase is uniform, reset probability p is positive and at most one half, and the Gaussian increment variance is −2 ln(1−p). This is local estimation with a designed parallel probe.
+**Conditions and limits.** The initial phase is uniform, reset probability p is positive and at most one half, and the Gaussian increment variance is −2 ln(1−p). The probe is parallel and the noise law is known.
 
-[Original source](https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/blob/195819a89a62882596225f890f2a8d50b4d4cfa8/README.md#L3-L12) · [Project record](../projects/Phase-Reset-Frequency-Sensing.json)
+[Original source](https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/blob/87a71e75a4f09b63c6eb06d20305b1b5edd1f7bd/README.md#L3-L20) · [Project record](../projects/Phase-Reset-Frequency-Sensing.json)
 
-**Terminology** · frequency estimation · Gaussian phase diffusion · phase reset
+**Terminology** · frequency estimation · Gaussian phase diffusion · global frequency estimation · phase reset
 
 ## Purity-Limited-Quantum-Readout
 
@@ -153,13 +153,13 @@ At one-quarter flip probability, completely mixed spins retain at most a quarter
 
 **When does quantum memory help identify the handedness of three Bloch vectors?**
 
-For calibrated unital memory a strict gain occurs exactly when the Frobenius norm of the Bloch matrix exceeds one. With drift, rotating the drift relative to the contraction axes can switch a gain on or off.
+For calibrated unital memory a strict gain occurs exactly when the Frobenius norm of the Bloch matrix exceeds one. With drift, rotating the drift relative to the contraction axes can switch a gain on or off. For one use of an uncalibrated unital channel, uniform advantage occurs exactly when the convex hull of possible Bloch matrices lies outside the unit Frobenius ball.
 
 **Conditions and limits.** One specimen of each qubit arrives in order with unknown common orientation and positive absolute triple product. The general test permits filtering before storage and joint readout after the third arrival.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/f320bdc2528459f317b55505040a0c8f254ef89e/README.md#L3-L28) · [Project record](../projects/Quantum-Chirality-Receiver.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/README.md#L3-L75) · [Project record](../projects/Quantum-Chirality-Receiver.json)
 
-**Terminology** · affine qubit channel · channel handedness · first-gap storage · nonunital memory · optical handedness
+**Terminology** · affine qubit channel · channel handedness · first-gap storage · nonunital memory · optical handedness · uncertain unital memory
 
 **References and methods used** · [Can a polarization link carry quantum information when its loss axes change?](../answers/communication-m-r.md#quantum-polarization-loss-coding) · [How many uses of a qubit channel in one hidden frame can reveal its handedness?](../answers/learning-m-r.md#qubit-channel-handedness)
 
@@ -375,13 +375,13 @@ Conditioning on total idler count removes unknown memory brightness from the tar
 
 **What advantage survives when background brightness has a power-law tail?**
 
-For a power-law bound of exponent p, the optimal quantum and coherent errors both decay as N raised to −p. Their ratio favors quantum illumination by a strict constant even when the mean can diverge.
+For a power-law bound of exponent p, the optimal quantum and coherent errors both decay as N raised to −p. Their ratio favors quantum illumination by a strict constant even when the mean can diverge. Under simultaneous mean and second-moment constraints, the quantum error has three regimes, including an interval where both constraints bind.
 
 **Conditions and limits.** The transmitter sends N signal photons across many more modes under fixed reflectivity and an unknown common phase. The background is independent of the preparation.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/a1b481ec39aabf105d6ca8d03b45e4e8dc2d5eab/README.md#L3-L41) · [Project record](../projects/Quantum-Illumination-Noise-Tails.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Illumination-Noise-Tails/blob/f89846cec7a87729e5f4d535a1ef826cd5665fda/README.md#L3-L53) · [Project record](../projects/Quantum-Illumination-Noise-Tails.json)
 
-**Terminology** · background bursts · heavy tails · power-law background · target detection
+**Terminology** · background bursts · heavy tails · power-law background · target detection · two moment bounds
 
 ## Quantum-Imaging-Calibration
 

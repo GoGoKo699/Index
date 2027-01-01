@@ -1,7 +1,7 @@
 {
   "projects/Detector-Dead-Time-Metrology.json": {
     "text": "How do noisy storage and finite gate speeds change the frequency information available from delayed detector records?",
-    "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L16-L18"
+    "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/b11bd3675d7a044d97fb5659f6a9a7d27c87a031/README.md#L16-L18"
   },
   "projects/Finite-Phase-Reference-Tradeoff.json": {
     "text": "As signal count and reference charge span grow equally with no wrong labels allowed, does the ratio of optimal exact-return to disposable abstention tend to one?",

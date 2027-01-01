@@ -20,8 +20,7 @@
     "entropy per click",
     "timing error"
   ],
-  "release": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/releases/tag/v1.2.0",
-  "release_source": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/tree/3b7511248faa91bf698253f73f653732a1081044",
+  "release": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/releases/tag/v1.3.0",
   "readme": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/f52c845af7a01a628ec8728b57ac447a1a522bb1/README.md",
   "aliases": [
     "binned waiting times",

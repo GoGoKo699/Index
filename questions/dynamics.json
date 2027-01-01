@@ -25,7 +25,7 @@
   },
   "projects/Detector-Dead-Time-Metrology.json": {
     "text": "How do noisy storage and finite gate speeds change the frequency information available from delayed detector records?",
-    "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L16-L18"
+    "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/b11bd3675d7a044d97fb5659f6a9a7d27c87a031/README.md#L16-L18"
   },
   "projects/Dicke-Heralding-Limit.json": {
     "text": "What is the exact optimal mean two-hole fidelity at a fixed power-of-two array size under adaptive balanced optics?",
@@ -49,7 +49,7 @@
   },
   "projects/Entanglement-Survival-Threshold.json": {
     "text": "How many qubits suffice for recovery with probability bounded away from zero near the depolarizing threshold?",
-    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/da91e080f0f0da50ad915832453f132b196c15e8/README.md#L18-L36"
+    "evidence": "https://github.com/GoGoKo699/Entanglement-Survival-Threshold/blob/768253e348410c0778009271301d475ca948ff8f/README.md#L18-L36"
   },
   "projects/Fermionic-Nonunitarity-Thresholds.json": {
     "text": "What is the sharp coefficient of the intermediate success exponent, and how does success cross over at smaller asymmetry?",

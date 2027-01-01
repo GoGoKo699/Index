@@ -20,8 +20,10 @@
     "persistent qubit"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/e499f4fceaabb1b0f60367064916411520319779/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/tree/e499f4fceaabb1b0f60367064916411520319779",
+  "readme": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/48a685d6562f44820b1ee05e379c5f1f18558b69/README.md",
   "aliases": [
+    "memory replacement noise",
     "one-qubit memory",
     "quantum Mpemba effect",
     "streaming detection",
@@ -29,17 +31,17 @@
   ],
   "scope": {
     "text": "Each known preparation is tested separately against equilibrium. Processing sublinear groups with only classical records between them misses the reversal. The microscopic relaxation rate is unchanged.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/e499f4fceaabb1b0f60367064916411520319779/README.md#L3-L24"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/48a685d6562f44820b1ee05e379c5f1f18558b69/README.md#L3-L24"
   },
   "result": {
-    "text": "One retained qubit suffices. Its early tilt score approaches 0.944888, above the population score of 0.942632. Later the population score wins even against joint readout.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/e499f4fceaabb1b0f60367064916411520319779/README.md#L3-L24"
+    "text": "Under unflagged replacement with probability c/n per gap, sufficiently large fixed c rules out a nonvanishing reversal for every one-qubit receiver.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/48a685d6562f44820b1ee05e379c5f1f18558b69/science/replacement-limit.md#L1-L17"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Quantum-Purification-Memory.json",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/e499f4fceaabb1b0f60367064916411520319779/README.md#L24-L24"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/48a685d6562f44820b1ee05e379c5f1f18558b69/README.md#L24-L24"
     }
   ],
   "referenced_by": [
@@ -48,13 +50,13 @@
   "sisters": "sisters/one-qubit-purification-noise.json",
   "joint_result": {
     "text": "Compares the accumulated tilt bias with energy counting. One persistent qubit gives both signs of the ordering with margins above 0.00225 for sufficiently large batches.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/e499f4fceaabb1b0f60367064916411520319779/README.md#L16-L24"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/48a685d6562f44820b1ee05e379c5f1f18558b69/README.md#L16-L24"
   },
   "summary": {
     "question": "Can a detector retaining only one qubit reveal a reversal in thermalization order?",
-    "answer": "One retained qubit suffices. Its early tilt score approaches 0.944888, above the population score of 0.942632. Later the population score wins even against joint readout.",
+    "answer": "One retained qubit suffices. Its early tilt score approaches 0.944888, above the population score of 0.942632. Later the population score wins even against joint readout. When the expected number of memory replacements exceeds a finite threshold, no one-qubit receiver retains a nonvanishing reversal.",
     "limits": "Each known preparation is tested separately against equilibrium. Processing sublinear groups with only classical records between them misses the reversal. The microscopic relaxation rate is unchanged.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/e499f4fceaabb1b0f60367064916411520319779/README.md#L3-L24"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/48a685d6562f44820b1ee05e379c5f1f18558b69/README.md#L3-L43"
   },
   "map": [
     "map/causal-cuts.json"

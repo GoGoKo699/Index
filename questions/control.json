@@ -1,7 +1,7 @@
 {
   "projects/Asynchronous-Photon-Storage.json": {
-    "text": "How does the storage advantage decay if the mode budget binds or the spectrum has rougher contact with the coupling price?",
-    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/science/spectral-threshold.md#L3-L9"
+    "text": "How does the storage advantage decay when the mode budget binds?",
+    "evidence": "https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/16b1a9979033c0efb118fe0c508122ad3dff1c76/science/spectral-threshold.md#L3-L9"
   },
   "projects/Autonomous-Entanglement-Noise-Floor.json": {
     "text": "For two qubits with local dephasing and strict local-sum engineering, what is the globally optimal prefactor of the square-root stationary infidelity law?",
@@ -33,7 +33,7 @@
   },
   "projects/Detector-Dead-Time-Metrology.json": {
     "text": "How do noisy storage and finite gate speeds change the frequency information available from delayed detector records?",
-    "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L16-L18"
+    "evidence": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/b11bd3675d7a044d97fb5659f6a9a7d27c87a031/README.md#L16-L18"
   },
   "projects/Dicke-Heralding-Limit.json": {
     "text": "What is the exact optimal mean two-hole fidelity at a fixed power-of-two array size under adaptive balanced optics?",

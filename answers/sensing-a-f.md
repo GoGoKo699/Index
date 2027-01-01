@@ -150,15 +150,15 @@ At the central capacity offset the minimum recoverable fraction of the full flip
 
 **How much frequency information survives a delayed detector report and a hard cap on interventions?**
 
-With at most M interventions per run, optimal Fisher information at zero has the order of the smaller of M and T². A flip swaps the signal into a fresh memory slot and its later timestamp identifies the slot.
+With at most M interventions per run, optimal Fisher information at zero has the order of the smaller of M and T². A flip swaps the signal into a fresh memory slot and its later timestamp identifies the slot. With progressively longer blocks, optimal worst-case squared frequency error over any fixed bounded band has order max(1/M,1/T²) under hard caps.
 
 **Conditions and limits.** Unit-rate Poisson Z flips with one unit of delay and nonextending blindness. Time T includes waits. The construction assumes noiseless storage and instantaneous controls.
 
-[Original source](https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L3-L18) · [Project record](../projects/Detector-Dead-Time-Metrology.json)
+[Original source](https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/b11bd3675d7a044d97fb5659f6a9a7d27c87a031/README.md#L3-L42) · [Project record](../projects/Detector-Dead-Time-Metrology.json)
 
-**Terminology** · delayed detector reports · delayed timestamp · intervention budget · Poisson phase flips · SWAP routing
+**Terminology** · delayed detector reports · delayed timestamp · global frequency estimation · intervention budget · Poisson phase flips · SWAP routing
 
-**Open at this revision.** [How do noisy storage and finite gate speeds change the frequency information available from delayed detector records?](https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/f9ba1c48f0b2c02195e75da6b7c76151222b970f/README.md#L16-L18)
+**Open at this revision.** [How do noisy storage and finite gate speeds change the frequency information available from delayed detector records?](https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/b11bd3675d7a044d97fb5659f6a9a7d27c87a031/README.md#L16-L18)
 
 **References and methods used** · [How many correction intervals preserve Heisenberg precision in noisy sensing?](../answers/sensing-a-f.md#finite-cadence-quantum-metrology)
 
