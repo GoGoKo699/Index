@@ -16,8 +16,7 @@
   "resources": [
     "local dimension"
   ],
-  "release": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/tree/020cdb0b3815a69b1066b22d18801f62bfc04544",
+  "release": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Bell-Wiring-Reliability/blob/26edbd68243e0f86a13f01f0a260f238bc503fca/README.md",
   "aliases": [
     "exponentially rare wiring errors",

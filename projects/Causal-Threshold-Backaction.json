@@ -16,8 +16,7 @@
   "resources": [
     "measurement backaction"
   ],
-  "release": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/releases/tag/v1.4.0",
-  "release_source": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/tree/4e73ee07fa7276b341bca2fdb6b41a10f5721b14",
+  "release": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/releases/tag/v1.5.0",
   "readme": "https://github.com/GoGoKo699/Causal-Threshold-Backaction/blob/7d1df139893897949a7a3abb5f09e409a6079405/README.md",
   "aliases": [
     "collective charge",

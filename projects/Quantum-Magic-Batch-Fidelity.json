@@ -23,8 +23,7 @@
     "consumed batches",
     "Pauli reports"
   ],
-  "release": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/releases/tag/v1.3.0",
-  "release_source": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/tree/d24a1a22aed1444781a9997d435a1f075ae6fe7c",
+  "release": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/releases/tag/v1.4.0",
   "readme": "https://github.com/GoGoKo699/Quantum-Magic-Batch-Fidelity/blob/5222350172a0dd5348896ad45ffa776114c3c4b8/README.md",
   "aliases": [
     "joint fidelity",
