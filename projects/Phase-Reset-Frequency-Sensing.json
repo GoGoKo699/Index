@@ -18,8 +18,7 @@
     "probe ticks",
     "reset probability"
   ],
-  "release": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/tree/195819a89a62882596225f890f2a8d50b4d4cfa8",
+  "release": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/Phase-Reset-Frequency-Sensing/blob/87a71e75a4f09b63c6eb06d20305b1b5edd1f7bd/README.md",
   "aliases": [
     "frequency estimation",

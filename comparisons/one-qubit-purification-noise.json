@@ -18,7 +18,7 @@
       "project": "projects/Quantum-Mpemba-Readout.json",
       "setting": "One ideal qubit accumulates a centered thermal tilt through two parity rotations.",
       "finding": "The early tilt bias reaches 0.944888 to six decimals, above the population score. At the later time even an unrestricted detector loses that advantage.",
-      "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/48a685d6562f44820b1ee05e379c5f1f18558b69/README.md#L16-L24"
+      "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/5d9f40f4db017495445760045f6a087331599f94/README.md#L16-L24"
     }
   ],
   "boundary": "N sets the storage noise in both purification experiments. Only the general purification stream has the stated fixed copy budget. The thermal detector makes two decisions about known states and scores discrimination bias instead of output infidelity."

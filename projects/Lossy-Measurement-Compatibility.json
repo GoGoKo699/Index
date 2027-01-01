@@ -19,29 +19,32 @@
     "parent outcome count"
   ],
   "release": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/44b198d83973baa006262fce50a57b8ed639ddb2/README.md",
+  "release_source": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/tree/44b198d83973baa006262fce50a57b8ed639ddb2",
+  "readme": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/0a32dff1f367c35b69cc05ee855ffe03c665859d/README.md",
   "aliases": [
     "detector inefficiency",
     "joint measurability",
-    "POVM simulation"
+    "parent measurement",
+    "POVM simulation",
+    "weak visibility"
   ],
   "scope": {
-    "text": "The detector fires before the measurement choice. Its record is decoded classically. The bound is asymptotic in dimension d.",
-    "evidence": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/44b198d83973baa006262fce50a57b8ed639ddb2/README.md#L3-L20"
+    "text": "Classical decoding follows a measurement made before the target is announced. The statement is relative and asymptotic in dimension d. Exact finite-dimensional equality remains unresolved.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/0a32dff1f367c35b69cc05ee855ffe03c665859d/README.md#L3-L37"
   },
   "result": {
-    "text": "For fixed visibility p strictly between 1/2 and 1, the optimum approaches d(1−p)^(d−1) with relative error at most order 1/d. A finite parent suffices.",
-    "evidence": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/44b198d83973baa006262fce50a57b8ed639ddb2/README.md#L3-L20"
+    "text": "The optimum is asymptotic to d(1−p)^(d−1) uniformly for visibility p from (1+ε)ln(d)/d to one half, for any fixed positive ε.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/0a32dff1f367c35b69cc05ee855ffe03c665859d/README.md#L3-L37"
   },
   "open_question": {
     "text": "Does the generalized measurement threshold equal the projective threshold exactly at finite dimension?",
-    "evidence": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/44b198d83973baa006262fce50a57b8ed639ddb2/README.md#L18-L20"
+    "evidence": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/0a32dff1f367c35b69cc05ee855ffe03c665859d/README.md#L18-L20"
   },
   "summary": {
-    "question": "At fixed visibility, how efficient can one parent detector be for all finite-outcome measurements?",
-    "answer": "For fixed visibility p strictly between 1/2 and 1, the optimum approaches d(1−p)^(d−1) with relative error at most order 1/d. A finite parent suffices.",
-    "limits": "The detector fires before the measurement choice. Its record is decoded classically. The bound is asymptotic in dimension d.",
-    "evidence": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/44b198d83973baa006262fce50a57b8ed639ddb2/README.md#L3-L20"
+    "question": "How efficient can a common detector be at low visibility for all finite quantum measurements?",
+    "answer": "The optimum is asymptotic to d(1−p)^(d−1) uniformly for visibility p from (1+ε)ln(d)/d to one half, for any fixed positive ε.",
+    "limits": "Classical decoding follows a measurement made before the target is announced. The statement is relative and asymptotic in dimension d. Exact finite-dimensional equality remains unresolved.",
+    "evidence": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/0a32dff1f367c35b69cc05ee855ffe03c665859d/README.md#L3-L37"
   },
   "map": [
     "map/fixed-readouts.json"

@@ -12,7 +12,7 @@ In a finite irreducible real chain, endpoint return probabilities before and aft
 
 With a calibrated short gap the shared prefix cancels in an overlap. For a static nearest-neighbor chain at times one and the golden ratio, trusted product shots suffice without a short physical gap.
 
-[Original evidence](https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/e885f69f6c6d626f56b795a88083469d97c430be/README.md#L3-L26) · [Project overview and related results](../answers/learning-s-z.md#two-snapshot-hamiltonian-learning)
+[Original evidence](https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/cd9b3c753d1932ab69c44f82041d3f113a2b0115/README.md#L3-L26) · [Project overview and related results](../answers/learning-s-z.md#two-snapshot-hamiltonian-learning)
 
 ## Coherent-Replay-Hamiltonian-Learning
 

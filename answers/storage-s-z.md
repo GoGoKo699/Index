@@ -140,15 +140,15 @@ The crossover scale is η(d+1) for contrast η and depth d. Sufficiently far abo
 
 ## Toric-Syndrome-Sampling
 
-**How many noisy stabilizer readings protect a toric memory until trusted final readout?**
+**How fast must the final noisy checks arrive to protect a toric memory?**
 
-Four strips suffice at optimal expected cost of order dK log(dK/δ) until a trusted final readout. With a noisy endpoint and fixed duration, returning the encoded state at 99% fidelity costs order d² log d readings and allows repeat spacing of order 1/(d² log d) for standard checks.
+At fixed storage duration, minimum repeat spacing τ with τd² ln d tending to c gives limiting optimal encoded fidelity exp(−5c/(4D)). Here D is the Bernoulli divergence between reports of opposite signs.
 
-**Conditions and limits.** Independent depolarization and fixed positive report noise. The trusted case requires log(dK/δ) at most a sufficiently small multiple of d. The noisy case uses a correction based on the record.
+**Conditions and limits.** The side length is d. Ordinary checks have independent report errors. The memory experiences independent depolarization and a final Pauli correction uses the record.
 
-[Original source](https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/561fcdc39446d72284b1f9104f0f6c5532cf6db3/README.md#L3-L56) · [Project record](../projects/Toric-Syndrome-Sampling.json)
+[Original source](https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/3e770e910d8d43a6fbf1e663f77605ebbdc76925/README.md#L3-L62) · [Project record](../projects/Toric-Syndrome-Sampling.json)
 
-**Terminology** · noisy terminal syndrome · sparse stabilizer readout · syndrome acquisition · syndrome readout cadence · terminal measurement spacing · toric code
+**Terminology** · encoded fidelity · noisy terminal syndrome · sparse stabilizer readout · syndrome acquisition · syndrome readout cadence · terminal check rate · terminal measurement spacing · toric code
 
 ## Transversal-Phase-Resolution
 

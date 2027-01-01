@@ -8,7 +8,7 @@ The receiver distinguishes two known phase-step laws from weak qubits. Compare t
 
 At leading order joint measurement uses one eighth of the samples.
 
-[Original evidence](https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md#L3-L29) · [Project overview and related results](../answers/learning-m-r.md#quantum-phase-noise-readout)
+[Original evidence](https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/f0ab046371be3bfd9b63d0b2368951a7a330fbf9/README.md#L3-L29) · [Project overview and related results](../answers/learning-m-r.md#quantum-phase-noise-readout)
 
 ## Pure conditional qubits with small excitation probability μ in the specified matched-spectrum experiment
 

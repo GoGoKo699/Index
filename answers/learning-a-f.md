@@ -42,9 +42,9 @@ For conditional error at most 1/n, the leading dimension is n√ln n / ln(1/a). 
 
 **Terminology** · exponentially rare wiring errors · permutation with abstention
 
-**References and methods used** · [How many shots recover a hidden pairing when one side must reset and both sides can exchange classical messages?](../answers/learning-m-r.md#quantum-hidden-source-pairing)
+**References and methods used** · [How many shots identify the matching if local port frames change every b shots?](../answers/learning-m-r.md#quantum-hidden-source-pairing)
 
-**Referenced by** · [How many shots recover a hidden pairing when one side must reset and both sides can exchange classical messages?](../answers/learning-m-r.md#quantum-hidden-source-pairing)
+**Referenced by** · [How many shots identify the matching if local port frames change every b shots?](../answers/learning-m-r.md#quantum-hidden-source-pairing)
 
 ## Boundary-Population-Hamiltonian-Learning
 
@@ -205,17 +205,15 @@ The authors retain the circuit on the selected branch and withdraw the original 
 
 ## Delayed-Spin-Memory
 
-**When does one noisy qubit improve readout of a spin axis disclosed after storage?**
+**When does a noisy qubit improve delayed spin readout?**
 
-For m equally likely axes and unital noise, the optimal bias is the larger of one and the Frobenius norm of the Bloch matrix, divided by √m. For amplitude damping, an advantage over classical storage occurs exactly above survival 1/3. At survival 2/5 a tilted encoder raises four-axis bias from 0.5 to about 0.52223.
+A quadratic optimization over the Bloch ball gives the optimal bias for every calibrated qubit channel. Amplitude damping helps exactly above survival one third. At survival 2/5 the optimal four-axis bias is about 0.52223.
 
-**Conditions and limits.** One specimen, at least four irreducible anticommuting axes, a known memory channel, unlimited classical records and an answer on every trial. The later information is a classical label.
+**Conditions and limits.** One specimen, at least four equally likely irreducible anticommuting axes, unlimited classical records and a required answer on every trial. The later information is a classical label.
 
-[Original source](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/bf37b09f12b28cf9afef7a1dcf8740c7cc5361d1/README.md#L3-L15) · [Project record](../projects/Delayed-Spin-Memory.json)
+[Original source](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/4bc8affd7e0130a932ab176903489fe8ce6f85fb/README.md#L3-L19) · [Project record](../projects/Delayed-Spin-Memory.json)
 
-**Terminology** · amplitude damping threshold · anticommuting spin axes · Bloch matrix singular values · delayed spin readout · late classical label · quantum memory
-
-**Open at this revision.** [What is the optimal bias for uniform axes above the amplitude-damping threshold?](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/bf37b09f12b28cf9afef7a1dcf8740c7cc5361d1/science/damping.md#L3-L5)
+**Terminology** · affine qubit channel · amplitude damping threshold · anticommuting spin axes · Bloch ball · Bloch matrix singular values · delayed spin readout · late classical label · quantum memory
 
 **Related questions**
 
@@ -227,15 +225,15 @@ For m equally likely axes and unital noise, the optimal bias is the larger of on
 
 ## Delayed-Subspace-Readout
 
-**How much quantum memory permits an error-free answer after a subspace orientation is revealed?**
+**How does removing the classical record affect error-free subspace readout?**
 
-The best conclusive probability is zero for m ≤ d/2 and 2−d/m for m above d/2. At m=d/2, allowing errors instead gives guessing success approaching 1/2+1/π. For forced guesses with only L record values, the optimal bias has order min(√(m/d), m√L/d), except that m=L=1 gives zero.
+With quantum dimension m below input dimension d, forbidding all classical storage gives optimal acceptance 2 max(0,m−1−d/2)/d. With unrestricted records, acceptance is zero through half dimension and 2−d/m above it.
 
-**Conditions and limits.** One d-dimensional specimen encodes a fair bit in complementary maximally mixed half spaces with uniform orientation. The conclusive probability allows an unrestricted classical record.
+**Conditions and limits.** One specimen encodes a fair bit in complementary maximally mixed half spaces with uniform orientation. The receiver learns the orientation after storage and may abstain.
 
-[Original source](https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/b733ce1059c1889241c71e85651a2f3787616a9c/README.md#L3-L27) · [Project record](../projects/Delayed-Subspace-Readout.json)
+[Original source](https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/64ab1f869125aa3f1d3ec63b0baef98cb4fc3a7d/README.md#L3-L33) · [Project record](../projects/Delayed-Subspace-Readout.json)
 
-**Terminology** · countable classical records · finite classical memory · late basis · postmeasurement information · unambiguous subspace discrimination
+**Terminology** · countable classical records · finite classical memory · late basis · no classical label · postmeasurement information · unambiguous readout · unambiguous subspace discrimination
 
 **Related questions**
 

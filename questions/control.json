@@ -25,7 +25,7 @@
   },
   "projects/Delayed-Entanglement-Routing.json": {
     "text": "For six equally likely matching requests, one early bit and one retained qubit, what is the maximum mean whole-product squared fidelity with arbitrary late measurements and individual local unitary corrections?",
-    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/057b02bffa33d08756cf87223a75f3a814ba3cc9/README.md#L59-L71"
+    "evidence": "https://github.com/GoGoKo699/Delayed-Entanglement-Routing/blob/ebf5491cfb9feac60b78c5d0f126ab23164dd884/README.md#L59-L71"
   },
   "projects/Delayed-Erasure-Feedback.json": {
     "text": "What is the best average decoding success over all quantum protocols with five qubit slots, feedback delay four and erasure probability one half?",
@@ -125,7 +125,7 @@
   },
   "projects/Lossy-Measurement-Compatibility.json": {
     "text": "Does the generalized measurement threshold equal the projective threshold exactly at finite dimension?",
-    "evidence": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/44b198d83973baa006262fce50a57b8ed639ddb2/README.md#L18-L20"
+    "evidence": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/0a32dff1f367c35b69cc05ee855ffe03c665859d/README.md#L18-L20"
   },
   "projects/Measurement-Free-Memory-Cost.json": {
     "text": "With 40% loss per wait and a 50% alarm rate, what detector sensitivity suffices for arbitrarily accurate finite-duration storage using zero internal T gates?",

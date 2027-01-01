@@ -30,21 +30,21 @@ At fixed relative blur s = σ/k and with many complete blocks, the limiting visi
 
 - [What does 37.08% visibility mean when both detector blur and reference loss matter?](../comparisons/ghz-reference-and-count.md)
 
-**References and methods used** · [How do loss, entanglement depth and detector blur limit a GHZ sign measurement without a shared phase?](../answers/sensing-g-l.md#ghz-reference-loss)
+**References and methods used** · [How does a mean photon budget limit GHZ sign readout at full reference depth?](../answers/sensing-g-l.md#ghz-reference-loss)
 
-**Referenced by** · [How do loss, entanglement depth and detector blur limit a GHZ sign measurement without a shared phase?](../answers/sensing-g-l.md#ghz-reference-loss)
+**Referenced by** · [How does a mean photon budget limit GHZ sign readout at full reference depth?](../answers/sensing-g-l.md#ghz-reference-loss)
 
 ## GHZ-Reference-Loss
 
-**How do loss, entanglement depth and detector blur limit a GHZ sign measurement without a shared phase?**
+**How does a mean photon budget limit GHZ sign readout at full reference depth?**
 
-At depth d, the photon cap per site for fixed visibility scales as √(n/d) without loss. Fixed positive attenuation with nonzero transmission restores a linear cost. A local sign measurement still attains the limiting fraction for one blurred count, about 37.08% of the reference optimum when blur is half the block size. A mean budget gives a separate linear small-budget law at depth at most n/2.
+At mean b photons per site, optimal visibility has order min(1, η^(n/2)√b + b/(1+n(1−η)/η)). At depth at most n/2 the small-budget law is linear. The full-depth term can instead scale as √b.
 
-**Conditions and limits.** Independent local phases rotate each intact signal and its reference together. Only the reference suffers loss. The cap scaling assumes transmission bounded away from zero. The count fraction concerns many complete blocks.
+**Conditions and limits.** The n intact signals each share a local unknown phase with their reference. Independent loss affects the reference with transmission η bounded away from zero. A hard cap and a mean constraint give different laws.
 
-[Original source](https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/cf481415506554f16a34c90dd815d422f8457de6/README.md#L3-L34) · [Project record](../projects/GHZ-Reference-Loss.json)
+[Original source](https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/649fd24ec8470ce469092ed6a129e98bcf62852c/README.md#L3-L40) · [Project record](../projects/GHZ-Reference-Loss.json)
 
-**Terminology** · blurred total count · distributed phase reference · entanglement depth · GHZ sign measurement · local phase averaging · mean photon budget · neutral bits · reference photon loss
+**Terminology** · blurred total count · distributed phase reference · entanglement depth · full depth reference · GHZ sign measurement · local phase averaging · mean photon budget · mean photon number · neutral bits · reference photon loss
 
 **Related questions**
 

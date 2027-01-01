@@ -8,7 +8,7 @@ Each oscillator has N levels. Independently, each use is unchanged or completely
 
 The largest joint logical dimension is √(2N) + O(1).
 
-[Original evidence](https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L30-L40) · [Project overview and related results](../answers/storage-a-f.md#bosonic-phase-memory)
+[Original evidence](https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/dfe7948871975627117ea64e228d1c18c88f1f98/README.md#L30-L40) · [Project overview and related results](../answers/storage-a-f.md#bosonic-phase-memory)
 
 ## Many independent uses with the same hard number cutoff
 

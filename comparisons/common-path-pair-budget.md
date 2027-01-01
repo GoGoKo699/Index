@@ -8,7 +8,7 @@ Compare one moving Gaussian source with two sources separated by four intensity 
 
 Adjacent pairs attain 61.0600% limiting success in the worst case. Measurements on the other photons can guide the choices without improving that limit.
 
-[Original evidence](https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md#L10-L32) · [Project overview and related results](../answers/sensing-m-r.md#moving-source-superresolution)
+[Original evidence](https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/f08f54be69b2e9f3bb76efb3da917085c7e953c5/README.md#L10-L32) · [Project overview and related results](../answers/sensing-m-r.md#moving-source-superresolution)
 
 ## Equally spaced photons with Brownian centroid motion of root-mean-square displacement 2σ/√n per gap. All photons may enter pairs.
 

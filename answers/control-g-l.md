@@ -152,14 +152,14 @@ For a prescribed positive domain wall, optimal worst-input mixing takes a factor
 
 ## Lossy-Measurement-Compatibility
 
-**At fixed visibility, how efficient can one parent detector be for all finite-outcome measurements?**
+**How efficient can a common detector be at low visibility for all finite quantum measurements?**
 
-For fixed visibility p strictly between 1/2 and 1, the optimum approaches d(1−p)^(d−1) with relative error at most order 1/d. A finite parent suffices.
+The optimum is asymptotic to d(1−p)^(d−1) uniformly for visibility p from (1+ε)ln(d)/d to one half, for any fixed positive ε.
 
-**Conditions and limits.** The detector fires before the measurement choice. Its record is decoded classically. The bound is asymptotic in dimension d.
+**Conditions and limits.** Classical decoding follows a measurement made before the target is announced. The statement is relative and asymptotic in dimension d. Exact finite-dimensional equality remains unresolved.
 
-[Original source](https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/44b198d83973baa006262fce50a57b8ed639ddb2/README.md#L3-L20) · [Project record](../projects/Lossy-Measurement-Compatibility.json)
+[Original source](https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/0a32dff1f367c35b69cc05ee855ffe03c665859d/README.md#L3-L37) · [Project record](../projects/Lossy-Measurement-Compatibility.json)
 
-**Terminology** · detector inefficiency · joint measurability · POVM simulation
+**Terminology** · detector inefficiency · joint measurability · parent measurement · POVM simulation · weak visibility
 
-**Open at this revision.** [Does the generalized measurement threshold equal the projective threshold exactly at finite dimension?](https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/44b198d83973baa006262fce50a57b8ed639ddb2/README.md#L18-L20)
+**Open at this revision.** [Does the generalized measurement threshold equal the projective threshold exactly at finite dimension?](https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/0a32dff1f367c35b69cc05ee855ffe03c665859d/README.md#L18-L20)

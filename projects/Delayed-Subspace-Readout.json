@@ -20,24 +20,30 @@
   ],
   "release": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/tree/6f62f8400ee8d6d9537335bf201859254823a07a",
-  "readme": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/b733ce1059c1889241c71e85651a2f3787616a9c/README.md",
+  "readme": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/64ab1f869125aa3f1d3ec63b0baef98cb4fc3a7d/README.md",
   "aliases": [
     "countable classical records",
     "finite classical memory",
     "late basis",
+    "no classical label",
     "postmeasurement information",
+    "unambiguous readout",
     "unambiguous subspace discrimination"
   ],
+  "scope": {
+    "text": "One specimen encodes a fair bit in complementary maximally mixed half spaces with uniform orientation. The receiver learns the orientation after storage and may abstain.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/64ab1f869125aa3f1d3ec63b0baef98cb4fc3a7d/README.md#L3-L33"
+  },
   "result": {
-    "text": "For forced guesses with only L record values, the optimal bias has order min(√(m/d), m√L/d), except that m=L=1 gives zero.",
-    "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/b733ce1059c1889241c71e85651a2f3787616a9c/science/finite-record.md#L1-L17"
+    "text": "With quantum dimension m below input dimension d, forbidding all classical storage gives optimal acceptance 2 max(0,m−1−d/2)/d. With unrestricted records, acceptance is zero through half dimension and 2−d/m above it.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/64ab1f869125aa3f1d3ec63b0baef98cb4fc3a7d/README.md#L3-L33"
   },
   "references": [
     {
       "kind": "uses_method",
       "project": "projects/Late-Support-Quantum-Compression.json",
       "text": "Use the branch scores for qubit return to test how the classical record changes exact attainment.",
-      "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/b733ce1059c1889241c71e85651a2f3787616a9c/README.md#L21-L21"
+      "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/64ab1f869125aa3f1d3ec63b0baef98cb4fc3a7d/README.md#L21-L21"
     }
   ],
   "referenced_by": [
@@ -46,13 +52,13 @@
   "sisters": "sisters/arbitrary-plane-recovery.json",
   "joint_result": {
     "text": "Shows why finite records can approach both worst-plane guarantees uniformly. In four dimensions with two memory levels even a countable record cannot attain either optimum.",
-    "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/b733ce1059c1889241c71e85651a2f3787616a9c/science/record-size.md#L1-L48"
+    "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/64ab1f869125aa3f1d3ec63b0baef98cb4fc3a7d/science/record-size.md#L1-L48"
   },
   "summary": {
-    "question": "How much quantum memory permits an error-free answer after a subspace orientation is revealed?",
-    "answer": "The best conclusive probability is zero for m ≤ d/2 and 2−d/m for m above d/2. At m=d/2, allowing errors instead gives guessing success approaching 1/2+1/π. For forced guesses with only L record values, the optimal bias has order min(√(m/d), m√L/d), except that m=L=1 gives zero.",
-    "limits": "One d-dimensional specimen encodes a fair bit in complementary maximally mixed half spaces with uniform orientation. The conclusive probability allows an unrestricted classical record.",
-    "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/b733ce1059c1889241c71e85651a2f3787616a9c/README.md#L3-L27"
+    "question": "How does removing the classical record affect error-free subspace readout?",
+    "answer": "With quantum dimension m below input dimension d, forbidding all classical storage gives optimal acceptance 2 max(0,m−1−d/2)/d. With unrestricted records, acceptance is zero through half dimension and 2−d/m above it.",
+    "limits": "One specimen encodes a fair bit in complementary maximally mixed half spaces with uniform orientation. The receiver learns the orientation after storage and may abstain.",
+    "evidence": "https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/64ab1f869125aa3f1d3ec63b0baef98cb4fc3a7d/README.md#L3-L33"
   },
   "map": [
     "map/causal-cuts.json"

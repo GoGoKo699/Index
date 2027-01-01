@@ -30,17 +30,17 @@ Quartic suppression of one-loss infidelity requires eight photons with a total c
 
 ## Bosonic-Phase-Memory
 
-**How accurately can one oscillator preserve a quantum register under phase noise?**
+**How does an unobserved phase rotation limit storage in a single oscillator?**
 
-Optimal entanglement fidelity equals the phase probability in one centered angular cell. Minimum half-diamond error is its complement.
+For symmetric densities decreasing away from a known center, optimal entanglement fidelity is the probability in one centered cell of width 2π divided by the logical dimension. A separate law for biased Cantor phases gives a Gaussian second-order correction in log energy.
 
-**Conditions and limits.** The phase density is symmetric and nonincreasing away from its known center. Divide the circle into as many equal cells as the logical dimension.
+**Conditions and limits.** The centered-cell formula concerns symmetric unimodal densities. The cutoff correction concerns independent biased ternary digits and fixed error.
 
-[Original source](https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L3-L16) · [Project record](../projects/Bosonic-Phase-Memory.json)
+[Original source](https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/dfe7948871975627117ea64e228d1c18c88f1f98/README.md#L3-L127) · [Project record](../projects/Bosonic-Phase-Memory.json)
 
-**Terminology** · hard cutoff · number dephasing · phase noise · two oscillators
+**Terminology** · angular cell · biased Cantor digits · hard cutoff · number dephasing · phase noise · two oscillators
 
-**Open at this revision.** [What is the exact optimum for an arbitrary multimodal phase density beyond a certified finite-cutoff approximation?](https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L119-L123)
+**Open at this revision.** [What is the exact optimum for an arbitrary multimodal phase density beyond a certified finite-cutoff approximation?](https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/dfe7948871975627117ea64e228d1c18c88f1f98/README.md#L119-L123)
 
 **Related questions**
 

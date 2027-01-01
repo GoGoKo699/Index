@@ -17,8 +17,7 @@
   "resources": [
     "intervention budget"
   ],
-  "release": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/releases/tag/v1.1.0",
-  "release_source": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/tree/f9ba1c48f0b2c02195e75da6b7c76151222b970f",
+  "release": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/releases/tag/v1.2.0",
   "readme": "https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/b11bd3675d7a044d97fb5659f6a9a7d27c87a031/README.md",
   "aliases": [
     "delayed detector reports",

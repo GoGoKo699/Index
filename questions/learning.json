@@ -11,10 +11,6 @@
     "text": "What is the optimal query count for full process tomography when the maximum parallel block size k exceeds the square of the channel output dimension?",
     "evidence": "https://github.com/GoGoKo699/Coherent-Block-Process-Tomography/blob/10c37fa287b5f602ad488b71f91864ba05bf3675/README.md#L38-L40"
   },
-  "projects/Delayed-Spin-Memory.json": {
-    "text": "What is the optimal bias for uniform axes above the amplitude-damping threshold?",
-    "evidence": "https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/bf37b09f12b28cf9afef7a1dcf8740c7cc5361d1/science/damping.md#L3-L5"
-  },
   "projects/Entanglement-Breaking-Query-Threshold.json": {
     "text": "For the promised unital channel pair in dimension 3n, how many calls achieve constant confidence when both bases are arbitrary, fixed and unknown?",
     "evidence": "https://github.com/GoGoKo699/Entanglement-Breaking-Query-Threshold/blob/0e702687d3b732d181da8215a438060d46ed9226/README.md#L3-L11"
@@ -25,7 +21,7 @@
   },
   "projects/Lossy-Measurement-Compatibility.json": {
     "text": "Does the generalized measurement threshold equal the projective threshold exactly at finite dimension?",
-    "evidence": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/44b198d83973baa006262fce50a57b8ed639ddb2/README.md#L18-L20"
+    "evidence": "https://github.com/GoGoKo699/Lossy-Measurement-Compatibility/blob/0a32dff1f367c35b69cc05ee855ffe03c665859d/README.md#L18-L20"
   },
   "projects/Moving-Target-Quantum-Search.json": {
     "text": "What is the optimal success coefficient with a measured bank and an independently moving mark?",
@@ -97,7 +93,7 @@
   },
   "projects/Quantum-Hidden-Source-Pairing.json": {
     "text": "How many shots are necessary to identify the full pairing at weak visibility using port-local temporal quantum memory and two-way classical communication?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/2c44b3f2c8d22ce1a03f97dea40cdb7a867395b1/README.md#L12-L15"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing/blob/94e1851289e21e2eb2fd2427e5a90f3e3a8f7db9/README.md#L12-L15"
   },
   "projects/Quantum-Interface-Cost.json": {
     "text": "What is the optimal common accuracy for delayed local X or Z measurement of five input qubits with two retained qubits and free classical storage?",
@@ -127,9 +123,13 @@
     "text": "What is the exact leading constant in the required initial purity for weight-one Pauli detection at retained coefficient 1/2 without resets?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Learning-Without-Resets/blob/f814f1e2df0b8e4a83df3b97bc1b50a0e1cd89b1/README.md#L40-L57"
   },
+  "projects/Quantum-Mpemba-Readout.json": {
+    "text": "What is the exact replacement coefficient at which a one-qubit receiver loses the nonvanishing reversal?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/5d9f40f4db017495445760045f6a087331599f94/science/replacement-limit.md#L3-L9"
+  },
   "projects/Quantum-Phase-Noise-Readout.json": {
     "text": "What success probability can a receiver achieve by buffering qubits and measuring them individually after later arrivals?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md#L13-L17"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/f0ab046371be3bfd9b63d0b2368951a7a330fbf9/README.md#L13-L17"
   },
   "projects/Quantum-Predictive-Work-Hierarchy.json": {
     "text": "How much does doubling coherent memory dimension raise optimal mean work for noncommuting signals from a randomly switching, temporally correlated source bit?",
@@ -161,7 +161,7 @@
   },
   "projects/Quantum-Tracking-Latency.json": {
     "text": "What is the exact optimal error per rare flip when a one-tick delay is allowed but only classical memory survives?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/c9e340270a287d229a1466679c0080e73e1df07d/README.md#L7-L13"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Tracking-Latency/blob/81ddcb6a4d766cd17ce51008eb04cd2140e8aa9c/README.md#L7-L13"
   },
   "projects/Quantum-Training-Contamination.json": {
     "text": "What is the exact risk constant at the boundary where the clean training fraction becomes small?",

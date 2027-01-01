@@ -9,13 +9,13 @@
     "projects/Qubit-Channel-Handedness.json": "Optimizes fixed product probes and a noisy first gap for the shared-frame example. The visibility threshold for a strict gain is approximately 0.870698568."
   },
   "evidence": {
-    "projects/Delayed-Spin-Memory.json": "https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/bf37b09f12b28cf9afef7a1dcf8740c7cc5361d1/science/damping.md#L3-L7",
+    "projects/Delayed-Spin-Memory.json": "https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/4bc8affd7e0130a932ab176903489fe8ce6f85fb/science/damping.md#L3-L7",
     "projects/Quantum-Chirality-Receiver.json": "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/14301f71467482a8d10ce7c60809b59cb5a84852/README.md#L35-L49",
     "projects/Quantum-Polarization-Loss-Coding.json": "https://github.com/GoGoKo699/Quantum-Polarization-Loss-Coding/blob/70fdb73be3b69d40a67b36748ba27d2b0a7c7d3e/README.md#L3-L30",
     "projects/Qubit-Channel-Handedness.json": "https://github.com/GoGoKo699/Qubit-Channel-Handedness/blob/0f12d00d5fa9bc0345227d4b13abc37c286c2b38/README.md#L16-L20"
   },
   "readme_cross_references": {
-    "https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/bf37b09f12b28cf9afef7a1dcf8740c7cc5361d1/README.md": [
+    "https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/4bc8affd7e0130a932ab176903489fe8ce6f85fb/README.md": [
       "projects/Quantum-Chirality-Receiver.json"
     ],
     "https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/14301f71467482a8d10ce7c60809b59cb5a84852/README.md": [

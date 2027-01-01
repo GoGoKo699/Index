@@ -16,8 +16,7 @@
   "resources": [
     "block size"
   ],
-  "release": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/releases/tag/v1.0.0",
-  "release_source": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/tree/abb4d2714fa8fa6a1f1e6534cf441f57f43ec0f8",
+  "release": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/releases/tag/v1.1.0",
   "readme": "https://github.com/GoGoKo699/GHZ-Readout-Resolution/blob/0df91ece2d510c9c47f0fd195ce419218b2cf3e1/README.md",
   "aliases": [
     "block size",

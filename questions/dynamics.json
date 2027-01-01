@@ -5,7 +5,7 @@
   },
   "projects/Bosonic-Phase-Memory.json": {
     "text": "What is the exact optimum for an arbitrary multimodal phase density beyond a certified finite-cutoff approximation?",
-    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/1b1a69d61fab06db33bbedcdca1e6cf524c13073/README.md#L119-L123"
+    "evidence": "https://github.com/GoGoKo699/Bosonic-Phase-Memory/blob/dfe7948871975627117ea64e228d1c18c88f1f98/README.md#L119-L123"
   },
   "projects/Classical-Cost-of-Quantum-Clicks.json": {
     "text": "At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?",
@@ -119,13 +119,17 @@
     "text": "Can two thermal generators with three equal exit rates and one exceptional exit share the sampled channel and all count laws yet have different hot currents?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/5cd938adabbd7ba263a8e86b5395b85802eb9c72/science/triple.md#L172-L186"
   },
+  "projects/Quantum-Mpemba-Readout.json": {
+    "text": "What is the exact replacement coefficient at which a one-qubit receiver loses the nonvanishing reversal?",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Mpemba-Readout/blob/5d9f40f4db017495445760045f6a087331599f94/science/replacement-limit.md#L3-L9"
+  },
   "projects/Quantum-Phase-Drift-Capacity.json": {
     "text": "How many carriers are needed to estimate phase-drift redundancy to prescribed relative accuracy for stationary independent increments?",
     "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/05c18e27cb8de4e30282086613d6daefded0563c/README.md#L13-L19"
   },
   "projects/Quantum-Phase-Noise-Readout.json": {
     "text": "What success probability can a receiver achieve by buffering qubits and measuring them individually after later arrivals?",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/2d5675144b5f71db9c538062079010b9cd966541/README.md#L13-L17"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/f0ab046371be3bfd9b63d0b2368951a7a330fbf9/README.md#L13-L17"
   },
   "projects/Quantum-Repeater-Memory-Limits.json": {
     "text": "For depolarizing memory lifetime growing linearly with chain length, where is the transition out of exponential rate suppression across all allowed repeater scheduling policies?",

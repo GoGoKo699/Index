@@ -24,34 +24,36 @@
   ],
   "release": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/releases/tag/v1.3.0",
   "release_source": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/tree/2c81673df1bde3dbb2f4e75c7ffff351e2ecc21a",
-  "readme": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/e885f69f6c6d626f56b795a88083469d97c430be/README.md",
+  "readme": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/cd9b3c753d1932ab69c44f82041d3f113a2b0115/README.md",
   "aliases": [
     "centered jitter",
     "Hamiltonian learning",
     "local coefficient recovery",
     "state preparation and measurement errors",
+    "symmetric timing errors",
     "timing jitter",
+    "uncalibrated clocks",
     "unmatched clocks"
   ],
   "scope": {
-    "text": "Two separately centered clock laws of equal variance can give identical channels for distinct one-site fields. For a single static field, symmetric small jitter allows phase recovery on a calibrated branch.",
-    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/e885f69f6c6d626f56b795a88083469d97c430be/science/different-clocks.md#L3-L19"
+    "text": "The static chain has bounded local terms. Errors are independent between calls, the nominal gap is calibrated and product preparations and single-qubit measurements are trusted.",
+    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/cd9b3c753d1932ab69c44f82041d3f113a2b0115/README.md#L3-L90"
   },
   "result": {
-    "text": "On a bounded nearest-neighbor chain, O(ε⁻² log(n/δ)) trusted product Pauli shots still suffice with independent timing errors from one unknown law. This needs a sufficiently short known gap and small bounded jitter within the static evolution.",
-    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/e885f69f6c6d626f56b795a88083469d97c430be/science/matched-jitter.md#L5-L7"
+    "text": "Yes for sufficiently small symmetric jitter. Two nearby forward settings on a bounded chain retain inverse-square shot scaling in the target accuracy. Equal means and variances alone can hide distinct single-site fields.",
+    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/cd9b3c753d1932ab69c44f82041d3f113a2b0115/README.md#L3-L90"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Noise-Limited-Hamiltonian-Learning.json",
-      "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/e885f69f6c6d626f56b795a88083469d97c430be/README.md#L26-L26"
+      "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/cd9b3c753d1932ab69c44f82041d3f113a2b0115/README.md#L26-L26"
     },
     {
       "kind": "uses_method",
       "project": "projects/Two-Lag-Generator-Stability.json",
       "text": "Uses the balanced comparison at two fixed times to estimate the local terms from product shots.",
-      "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/e885f69f6c6d626f56b795a88083469d97c430be/README.md#L5-L5"
+      "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/cd9b3c753d1932ab69c44f82041d3f113a2b0115/README.md#L5-L5"
     }
   ],
   "referenced_by": [
@@ -61,13 +63,13 @@
   "sisters": "sisters/two-snapshot-fixed-patch-spam.json",
   "joint_result": {
     "text": "For the static chain, trusted product measurements recover all couplings in O(ε⁻² log(n/δ)) shots. A separate patch result identifies gain ratios under a singular gap and confinement.",
-    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/e885f69f6c6d626f56b795a88083469d97c430be/README.md#L3-L26"
+    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/cd9b3c753d1932ab69c44f82041d3f113a2b0115/README.md#L3-L26"
   },
   "summary": {
-    "question": "Can two fixed forward evolutions identify all local Hamiltonian couplings?",
-    "answer": "Two settings recover the local short-time response despite a common unknown unitary prefix. With different timing laws, equal means and variances can leave distinct fields indistinguishable even on one site.",
-    "limits": "The interaction pattern has known bounded degree. Product preparations and single-qubit readout are used with a calibrated time gap.",
-    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/e885f69f6c6d626f56b795a88083469d97c430be/README.md#L3-L24"
+    "question": "Can two clocks with different unknown timing laws still identify all local couplings?",
+    "answer": "Yes for sufficiently small symmetric jitter. Two nearby forward settings on a bounded chain retain inverse-square shot scaling in the target accuracy. Equal means and variances alone can hide distinct single-site fields.",
+    "limits": "The static chain has bounded local terms. Errors are independent between calls, the nominal gap is calibrated and product preparations and single-qubit measurements are trusted.",
+    "evidence": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/cd9b3c753d1932ab69c44f82041d3f113a2b0115/README.md#L3-L90"
   },
   "routes": [
     "routes/hamiltonian-access.json"

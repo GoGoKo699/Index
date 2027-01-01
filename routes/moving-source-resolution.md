@@ -6,7 +6,7 @@ The scaling of resolvable separation and the limiting probability of a correct d
 
 With bounded speed and random uniform arrival times, disjoint pairs attain separation of order N^(−1/2) at fixed error. Adaptive individual measurements attain order N^(−2/5).
 
-[Original evidence](https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md#L16-L32) · [Project overview and related results](../answers/sensing-m-r.md#moving-source-superresolution)
+[Original evidence](https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/f08f54be69b2e9f3bb76efb3da917085c7e953c5/README.md#L16-L32) · [Project overview and related results](../answers/sensing-m-r.md#moving-source-superresolution)
 
 ## Superresolution-Block-Size
 

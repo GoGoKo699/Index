@@ -19,21 +19,28 @@
     "photons"
   ],
   "release": "https://github.com/GoGoKo699/Moving-Source-Superresolution/releases/tag/v1.2.0",
-  "readme": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md",
+  "release_source": "https://github.com/GoGoKo699/Moving-Source-Superresolution/tree/fc3a0465fab6056d77fc9b3938311b5e3bb99687",
+  "readme": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/f08f54be69b2e9f3bb76efb3da917085c7e953c5/README.md",
   "aliases": [
     "centroid drift",
+    "coarse camera clock",
+    "partial timestamps",
     "random arrival times",
     "two source resolution"
   ],
+  "scope": {
+    "text": "A Gaussian source of width σ moves on a fixed path at speed bounded by L. Arrival times are independent and uniform. Coarse bins have width h.",
+    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/f08f54be69b2e9f3bb76efb3da917085c7e953c5/README.md#L3-L57"
+  },
   "result": {
-    "text": "At bounded speed and random arrival times, separation scales as N^(−1/4) with position detection, N^(−2/5) with adaptive individual measurements and N^(−1/2) with pairs.",
-    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md#L16-L32"
+    "text": "With M exact times among N arrivals, the optimal separation scale is max(σ/√N, min(Lh, σ/√M)). With exact timing disjoint pairs reach order N^(−1/2) and adaptive individual measurements reach order N^(−2/5).",
+    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/f08f54be69b2e9f3bb76efb3da917085c7e953c5/README.md#L3-L57"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Superresolution-Block-Size.json",
-      "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md#L14-L14"
+      "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/f08f54be69b2e9f3bb76efb3da917085c7e953c5/README.md#L14-L14"
     }
   ],
   "referenced_by": [
@@ -42,13 +49,13 @@
   "sisters": "sisters/common-path-pair-budget.json",
   "joint_result": {
     "text": "Compares adjacent arrivals and declares two emitters on an antisymmetric outcome. Provides a common distribution of allowed paths for the two hypotheses.",
-    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md#L10-L14"
+    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/f08f54be69b2e9f3bb76efb3da917085c7e953c5/README.md#L10-L14"
   },
   "summary": {
-    "question": "Do photon pairs improve resolution when a source moves along an unknown path?",
-    "answer": "With precise timestamps and bounded speed, disjoint pairs reach resolution of order N^(−1/2). Adaptive individual measurements reach N^(−2/5). Rounding arrival times to bins of width h changes the optimal scale to max(σ/√N, Lh) at speed bound L.",
-    "limits": "Arrival times are independent and uniform, the Gaussian width is known and the motion path is fixed before the arrivals. Binning discards the order within each bin.",
-    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/fc3a0465fab6056d77fc9b3938311b5e3bb99687/README.md#L3-L32"
+    "question": "How many precise photon timestamps offset a coarse clock for a moving source?",
+    "answer": "With M exact times among N arrivals, the optimal separation scale is max(σ/√N, min(Lh, σ/√M)). With exact timing disjoint pairs reach order N^(−1/2) and adaptive individual measurements reach order N^(−2/5).",
+    "limits": "A Gaussian source of width σ moves on a fixed path at speed bounded by L. Arrival times are independent and uniform. Coarse bins have width h.",
+    "evidence": "https://github.com/GoGoKo699/Moving-Source-Superresolution/blob/f08f54be69b2e9f3bb76efb3da917085c7e953c5/README.md#L3-L57"
   },
   "routes": [
     "routes/moving-source-resolution.json"
