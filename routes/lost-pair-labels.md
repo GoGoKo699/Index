@@ -22,9 +22,9 @@ Under the same noise with fresh uniform matching and a separate K-message alphab
 
 ## Bell-Pair-Wiring-Recovery
 
-Reconstruct every hidden match at once. With dimension proportional to the number of pairs, one-way and joint limits agree above ratio 1/e.
+For a uniform hidden permutation, one message attains the optimal separable success at every finite size. Above dimension ratio 1/e it also reaches the joint limit.
 
-[Original evidence](https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/31d1dab745b6bf2724c467037d3294743098f347/README.md#L3-L7) · [Project overview and related results](../answers/learning-a-f.md#bell-pair-wiring-recovery)
+[Original evidence](https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/0ae2631d77bc0ea3d1c18d925ce6ffb187314a59/README.md#L3-L11) · [Project overview and related results](../answers/learning-a-f.md#bell-pair-wiring-recovery)
 
 **Terminology** · anonymous entanglement · Bell nonlocality · distillation yield · lost pair labels · unknown permutation
 

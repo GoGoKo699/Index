@@ -14,6 +14,6 @@ At fixed positive p and q the transfer time is ⌈q/p⌉ n/2 + O(n^(1/3)). Even 
 
 The cap multiplies the limiting first arrival profile. At the uncapped half-arrival deadline p = 1/2 permits only one quarter to arrive.
 
-[Original evidence](https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/78cd6f204ac68b11a692c3098fc94f32ba0620e9/README.md#L3-L34) · [Project overview and related results](../answers/dynamics-a-f.md#directed-quantum-transfer-front)
+[Original evidence](https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/7119580f084b7b2bc003956f2debe7691115cbc6/README.md#L3-L42) · [Project overview and related results](../answers/dynamics-a-f.md#directed-quantum-transfer-front)
 
 [Structured record](../comparisons/capped-directed-transfer.json) · [All questions and methods](../guide.md)

@@ -6,13 +6,15 @@
 
 **How does pulse shape affect quantum storage when the paths have different delays?**
 
-Reversing the sign of half a rectangular pulse makes its time integral zero. The coherent advantage then decays exponentially in the allowed differential delay. The ordinary rectangle has inverse-delay decay.
+An ordinary rectangular pulse gives inverse-delay decay. Reversing its sign halfway makes its integral zero and gives exponential decay. With spare modes the coupling price distinguishes these two regimes.
 
 **Conditions and limits.** The receiver writes passively with calibrated path phases. The long arrival-window limit comes before the large-delay limit.
 
-[Original source](https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d5772080ffbbf961948c5f4b54a4f728e49830a6/README.md#L3-L51) · [Project record](../projects/Asynchronous-Photon-Storage.json)
+[Original source](https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/README.md#L3-L59) · [Project record](../projects/Asynchronous-Photon-Storage.json)
 
-**Terminology** · arrival time · path mismatch · time bins · zero-area pulses
+**Terminology** · arrival time · coupling price · differential delay · path mismatch · spectral threshold · time bins · zero-area pulses
+
+**Open at this revision.** [How does the storage advantage decay if the mode budget binds or the spectrum has rougher contact with the coupling price?](https://github.com/GoGoKo699/Asynchronous-Photon-Storage/blob/d125b4520bb2f880b8ed0f98783eb456568f0e82/science/spectral-threshold.md#L3-L9)
 
 ## Bosonic-Loss-Timing-Correction
 

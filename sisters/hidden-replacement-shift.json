@@ -10,7 +10,7 @@
   "evidence": {
     "projects/Chern-Number-from-Snapshots.json": "https://github.com/GoGoKo699/Chern-Number-from-Snapshots/blob/4e99f98b7e660d1100c4bb38c097c27e74136f12/science/noisy-snapshots.md#L3-L23",
     "projects/Chiral-Index-Under-Noise.json": "https://github.com/GoGoKo699/Chiral-Index-Under-Noise/blob/d0a601a9843d47f1d0259997a887bd9952bab07d/science/noisy-snapshots.md#L3-L18",
-    "projects/Quantum-Shift-Erasure-Depth.json": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/cdfce94615852e56f0720c8c8bbbd68b4ef25841/science/hidden-replacements.md#L3-L5"
+    "projects/Quantum-Shift-Erasure-Depth.json": "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/471cd5e3808d03876e1056ff4c6d6497af887d46/science/hidden-replacements.md#L3-L5"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Chern-Number-from-Snapshots/blob/4e99f98b7e660d1100c4bb38c097c27e74136f12/README.md": [
@@ -20,7 +20,7 @@
       "projects/Chern-Number-from-Snapshots.json",
       "projects/Quantum-Shift-Erasure-Depth.json"
     ],
-    "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/cdfce94615852e56f0720c8c8bbbd68b4ef25841/README.md": [
+    "https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/471cd5e3808d03876e1056ff4c6d6497af887d46/README.md": [
       "projects/Chiral-Index-Under-Noise.json"
     ]
   }

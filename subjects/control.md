@@ -294,6 +294,7 @@ Choose a question for the answer, conditions and original evidence. A source poi
 
 Check later work before drawing conclusions about present status.
 
+- [How does the storage advantage decay if the mode budget binds or the spectrum has rougher contact with the coupling price?](../answers/storage-a-f.md#asynchronous-photon-storage)
 - [For two qubits with local dephasing and strict local-sum engineering, what is the globally optimal prefactor of the square-root stationary infidelity law?](../answers/control-a-f.md#autonomous-entanglement-noise-floor)
 - [What is the optimal simultaneous T count for K quantum addresses querying a dense N-bit table?](../answers/control-a-f.md#batched-quantum-table-lookup)
 - [At error 1/64, can every n-qubit target be prepared at constant T-depth with O(√N) borrowed wires, O(√N) T gates and O(N/n) total gates for N = 2ⁿ?](../answers/control-a-f.md#borrowed-qubit-state-preparation)
@@ -301,6 +302,7 @@ Check later work before drawing conclusions about present status.
 - [What is the best average decoding success over all quantum protocols with five qubit slots, feedback delay four and erasure probability one half?](../answers/communication-a-f.md#delayed-erasure-feedback)
 - [How do noisy storage and finite gate speeds change the frequency information available from delayed detector records?](../answers/sensing-a-f.md#detector-dead-time-metrology)
 - [What is the exact optimal mean two-hole fidelity at a fixed power-of-two array size under adaptive balanced optics?](../answers/dynamics-a-f.md#dicke-heralding-limit)
+- [What are the exact fidelity prefactors for constant-error Dicke preparation close to the minimum exact depth on a line?](../answers/control-a-f.md#dicke-preparation-fidelity)
 - [For the Z gate with exact return of a mixed controller marginal, what is the sharp coefficient of the optimal action cost?](../answers/control-a-f.md#dissipative-gate-return-cost)
 - [For the certified five-qubit Gibbs target with global coherent control, which inverse temperatures strictly between 0.01 and 2.4 permit genuine dissipative stationarity?](../answers/control-a-f.md#dissipative-locality-accuracy)
 - [What is the minimum perfect transfer time on a lossless dispersionless line when the peak population decay rate times the one-way flight time is below ln 2?](../answers/control-a-f.md#echo-limited-quantum-transfer)
@@ -315,6 +317,7 @@ Check later work before drawing conclusions about present status.
 - [Can adjacent two-qubit terms alone attain the optimal mixing time of order n/√ε for near-GHZ stabilization on long even chains?](../answers/dynamics-g-l.md#ghz-stabilization-speed-limit)
 - [For the five-qubit witness with strictly local jumps and unrestricted global coherent control, which inverse temperatures between 1/100 and 12/5 permit genuine dissipative stationarity?](../answers/thermodynamics-g-l.md#gibbs-cancellation-obstruction)
 - [How many spare qubits first allow constant mean two-qubit depth for good codes at the prescribed angle and accuracy?](../answers/control-g-l.md#hamiltonian-compression-locality)
+- [For correlated arrivals of full support, what is the minimum sum rate of the two simultaneous reports at full yield?](../answers/communication-g-l.md#heralded-ghz-allocation)
 - [With few initialized helpers, how far below the full-frame tolerance threshold can a live circuit go at the threshold call order?](../answers/algorithms-g-l.md#hopf-coherent-updates)
 - [Can complete Hopf frames be compiled at constant T-depth under all simultaneous resource bounds of Theorem 2?](../answers/control-g-l.md#hopf-frame-compilation)
 - [For a lossless bus with finite control switching slopes, what is the optimal gate duration?](../answers/control-g-l.md#hot-quantum-bus-speed-limit)

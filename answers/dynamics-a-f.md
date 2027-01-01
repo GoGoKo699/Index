@@ -164,13 +164,13 @@ For n strictly above 4(k−1), the optimal probability is k!/n^(k−1), attained
 
 **How do unequal local decay limits affect the arrival time of a quantum state on a passive directed chain?**
 
-The mean reciprocal rate cap sets the propagation time per link. The root mean square of those reciprocals sets the scale of the arrival width, so two chains with the same mean delay can have different widths.
+The average reciprocal rate sets the propagation time per link, and the root mean square sets the width scale for uniformly bounded rates. The Gaussian front persists more generally if no single reciprocal cap contributes a macroscopic fraction of that width.
 
-**Conditions and limits.** The local caps are calibrated and bounded away from zero and infinity. The model allows programmed nearest-neighbor couplings and vacuum loss ports.
+**Conditions and limits.** The passive chain uses calibrated positive local decay caps, programmed nearest-neighbor couplings and vacuum loss ports.
 
-[Original source](https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/78cd6f204ac68b11a692c3098fc94f32ba0620e9/README.md#L3-L21) · [Project record](../projects/Directed-Quantum-Transfer-Front.json)
+[Original source](https://github.com/GoGoKo699/Directed-Quantum-Transfer-Front/blob/7119580f084b7b2bc003956f2debe7691115cbc6/README.md#L3-L29) · [Project record](../projects/Directed-Quantum-Transfer-Front.json)
 
-**Terminology** · arrival width · inhomogeneous decay · one-way state transfer · partial launch
+**Terminology** · arrival width · inhomogeneous decay · one-way state transfer · partial launch · slow sender · variable rate caps
 
 **Related questions**
 

@@ -18,19 +18,27 @@
     "shareability"
   ],
   "release": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/07cc4c6811fa273d4d66571188976ed6041613d1/README.md",
+  "release_source": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/tree/07cc4c6811fa273d4d66571188976ed6041613d1",
+  "readme": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/484974ecb946b3714467e130ccbd851dc3614de1/README.md",
   "aliases": [
-    "symmetric extension"
+    "extendible entanglement",
+    "fixed-error staircase",
+    "symmetric extension",
+    "whole-word error"
   ],
   "scope": {
-    "text": "With two interchangeable receiver slots and a known pure qubit target, optimal asymptotic forward communication costs log₂ 3 bits per target.",
-    "evidence": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/07cc4c6811fa273d4d66571188976ed6041613d1/README.md#L3-L11"
+    "text": "For vanishing error, a known pure qubit target and two interchangeable slots, the optimum is log₂ 3 forward bits per target.",
+    "evidence": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/484974ecb946b3714467e130ccbd851dc3614de1/README.md#L3-L11"
+  },
+  "result": {
+    "text": "At worst-case whole-word trace error ε, the least forward rate is log₂ binom(d+m−1,m) for m = ceil(r(1−ε)) and r interchangeable receiver slots. For two qubit slots the rate drops to one bit at ε = 1/2.",
+    "evidence": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/484974ecb946b3714467e130ccbd851dc3614de1/science/fixed-error.md#L3-L20"
   },
   "summary": {
     "question": "Can a shareable state support remote preparation when one-way Bell distillation fails?",
-    "answer": "Yes. For a pure qubit target and two interchangeable receiver slots, the optimal asymptotic cost is about 1.585 forward classical bits per target.",
+    "answer": "Yes. Two interchangeable slots cost log₂ 3 forward bits per pure qubit at vanishing error. With r slots in dimension d, whole-word trace error ε gives the rate log₂ binom(d+m−1,m) with m = ceil(r(1−ε)).",
     "limits": "The sender knows the target state. Only one receiver needs to be present.",
-    "evidence": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/07cc4c6811fa273d4d66571188976ed6041613d1/README.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Shareable-Remote-State-Preparation/blob/484974ecb946b3714467e130ccbd851dc3614de1/README.md#L3-L15"
   },
   "map": [
     "map/quantum-access.json"

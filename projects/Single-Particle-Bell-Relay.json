@@ -17,30 +17,32 @@
   ],
   "release": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/tree/6a39bd8e5136da413c438c38ba7cb47569417b4b",
-  "readme": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md",
+  "readme": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/e6cd750e4c76697abe494a78b051a454e94751a6/README.md",
   "aliases": [
     "critical random graph",
     "line relay",
+    "link width",
     "number superselection",
     "phase coherence",
     "relay charge",
     "single-particle entanglement",
-    "two-leaf routing"
+    "two-leaf routing",
+    "wrapped Gaussian"
   ],
   "scope": {
     "text": "Local operations conserve particle number. The links use a consistent phase convention with no independent phase standard.",
-    "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/e6cd750e4c76697abe494a78b051a454e94751a6/README.md#L3-L7"
   },
   "result": {
-    "text": "At 90% success the width grows linearly with the number of links. The total cost grows quadratically. Conditional terminal charge parity determines the finite optimum.",
-    "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md#L3-L7"
+    "text": "For equal independent link inputs and width divided by chain length approaching c, the success limit is the overlap of a Gaussian of variance c/4 wrapped with period two and its unit translate. The 90% coefficient is about 2.062.",
+    "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/e6cd750e4c76697abe494a78b051a454e94751a6/science/width-curve.md#L3-L23"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Photon-Entanglement-Percolation.json",
       "text": "Adaptive local measurements and a one-leaf filter turn those alternatives into a usable Bell pair. Relay totals turn graph orientations into coherent alternatives.",
-      "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md#L17-L19"
+      "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/e6cd750e4c76697abe494a78b051a454e94751a6/README.md#L25-L27"
     }
   ],
   "referenced_by": [
@@ -49,13 +51,13 @@
   "sisters": "sisters/leaf-bell-routing.json",
   "joint_result": {
     "text": "Adaptive local measurements preserve the two leaf odds. A one-leaf filter extracts twice the smaller mass in each record.",
-    "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/science/leaf-routing.md#L3-L11"
+    "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/e6cd750e4c76697abe494a78b051a454e94751a6/science/leaf-routing.md#L3-L11"
   },
   "summary": {
     "question": "How many single-particle Bell pairs per edge deliver one exact pair along a line?",
-    "answer": "At 90% success the width grows linearly with the number of links. The total cost grows quadratically. Conditional terminal charge parity determines the finite optimum.",
+    "answer": "At 90% success the required width grows linearly in link count and the total number of supplied pairs grows quadratically. At any fixed success target the leading width follows from the overlap of a wrapped Gaussian with its unit translate.",
     "limits": "Local operations conserve particle number. The links use a consistent phase convention with no independent phase standard.",
-    "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/e6cd750e4c76697abe494a78b051a454e94751a6/README.md#L3-L11"
   },
   "map": [
     "map/symmetry-information.json"

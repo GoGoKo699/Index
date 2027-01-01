@@ -9,18 +9,18 @@
   },
   "evidence": {
     "projects/Dicke-Heralding-Limit.json": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/science/mean-fidelity.md#L1-L71",
-    "projects/Dicke-Preparation-Fidelity.json": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/science/two-click-comparison.md#L1-L42",
-    "projects/Spin-Wave-Dark-Codes.json": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/science/first-photon-memory.md#L1-L26"
+    "projects/Dicke-Preparation-Fidelity.json": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/science/two-click-comparison.md#L1-L42",
+    "projects/Spin-Wave-Dark-Codes.json": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/20a785c8136a4ada5838ee56a0e59f12954d5a5f/science/first-photon-memory.md#L1-L26"
   },
   "readme_cross_references": {
     "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/README.md": [
       "projects/Dicke-Preparation-Fidelity.json",
       "projects/Spin-Wave-Dark-Codes.json"
     ],
-    "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/README.md": [
+    "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/README.md": [
       "projects/Dicke-Heralding-Limit.json"
     ],
-    "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/README.md": [
+    "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/20a785c8136a4ada5838ee56a0e59f12954d5a5f/README.md": [
       "projects/Dicke-Heralding-Limit.json"
     ]
   }

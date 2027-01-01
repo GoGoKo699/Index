@@ -14,6 +14,6 @@ Linear Bell yield is possible above mean degree two and impossible with nonvanis
 
 Mean success is of order n^(−2/3). On the triangle with leaves, success is 8/32 while feasible records have mass 10/32.
 
-[Original evidence](https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/9a94a585a0a10e19746605fe1c14f6c9ae7ae48f/README.md#L15-L19) · [Project overview and related results](../answers/communication-s-z.md#single-particle-bell-relay)
+[Original evidence](https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/e6cd750e4c76697abe494a78b051a454e94751a6/README.md#L23-L27) · [Project overview and related results](../answers/communication-s-z.md#single-particle-bell-relay)
 
 [Structured record](../comparisons/leaf-bell-routing.json) · [All questions and methods](../guide.md)

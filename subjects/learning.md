@@ -281,6 +281,7 @@ Check later work before drawing conclusions about present status.
 - [For an independent Boolean stream with unknown address probabilities bounded below by b, how does optimal sample cost depend on diamond error for one coherent oracle call?](../answers/algorithms-m-r.md#quantum-stream-flattening)
 - [In the 4-to-1 telescope experiment, what is the exact limiting success probability with only classical information retained between the two exposure halves?](../answers/sensing-m-r.md#quantum-superresolution-memory)
 - [What is the exact optimal error per rare flip when a one-tick delay is allowed but only classical memory survives?](../answers/learning-m-r.md#quantum-tracking-latency)
+- [What is the exact risk constant at the boundary where the clean training fraction becomes small?](../answers/learning-m-r.md#quantum-training-contamination)
 - [Can a linear versus square-root copy separation be proved for reproducing two conditional trajectory outputs when the assignment of probabilities to labels is hidden versus known?](../answers/algorithms-m-r.md#quantum-trajectory-cloning-cost)
 - [Are the two-exposure upper bounds attainable for sites partitioned into groups of bounded size?](../answers/sensing-m-r.md#ramsey-pattern-readout)
 - [For three or more independent unencoded Bell pairs with flagged losses at Bob, what is the unrestricted survival threshold for CHSH violation?](../answers/communication-m-r.md#raw-bell-erasure-activation)

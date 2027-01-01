@@ -18,24 +18,26 @@
   ],
   "release": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/releases/tag/v1.0.0",
   "release_source": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/tree/7c2f035a75a1cb5b2934c49769465d7a4d82a411",
-  "readme": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/README.md",
+  "readme": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/20a785c8136a4ada5838ee56a0e59f12954d5a5f/README.md",
   "aliases": [
-    "collision zeros"
+    "collision zeros",
+    "switching loss",
+    "time-dependent illumination"
   ],
   "scope": {
-    "text": "At least 2d two-level emitters, Fourier band, equal rates on its complement and no drive, absorption or exchange.",
-    "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/README.md#L3-L19"
+    "text": "On a ring of at least 2d emitters a contiguous band of d dark modes supports exactly F_(d+2) states including the vacuum. Static loss and time-dependent illumination give different lifetimes.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/20a785c8136a4ada5838ee56a0e59f12954d5a5f/README.md#L3-L25"
   },
   "result": {
-    "text": "A contiguous dark band of d modes supports exactly Fibonacci F_(d+2) states including the vacuum. At six sites and d = 3, a generic small perturbation lowers five to four.",
-    "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/README.md#L3-L19"
+    "text": "For a specified one-excitation dark state with at least two dark directions, three illumination settings give zero overlap by time 6 log(3)/δ², with survival 1/27. No fixed allowed rate matrix gives zero overlap at finite time.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/20a785c8136a4ada5838ee56a0e59f12954d5a5f/science/switching-loss.md#L3-L18"
   },
   "references": [
     {
       "kind": "cites",
       "project": "projects/Dicke-Heralding-Limit.json",
       "text": "For N ≥ 4k−2 and k ≥ 2, exactly 2k−2 quantum memory levels across the first photon delay suffice and are necessary for the full dark-state heralding yield 1/binom(N,k).",
-      "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/science/first-photon-memory.md#L3-L26"
+      "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/20a785c8136a4ada5838ee56a0e59f12954d5a5f/science/first-photon-memory.md#L3-L26"
     }
   ],
   "referenced_by": [
@@ -44,13 +46,13 @@
   "sisters": "sisters/first-photon-dark-memory.json",
   "joint_result": {
     "text": "Uses the double zeros of the dark-state polynomial to constrain compressed effects to affine diagonals.",
-    "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/science/first-photon-memory.md#L1-L26"
+    "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/20a785c8136a4ada5838ee56a0e59f12954d5a5f/science/first-photon-memory.md#L1-L26"
   },
   "summary": {
     "question": "How many states of the emitter array are invisible to all bright modes on a ring?",
     "answer": "A contiguous dark band of d modes supports exactly Fibonacci F_(d+2) states including the vacuum. At six sites and d = 3, a generic small perturbation lowers five to four.",
-    "limits": "At least 2d two-level emitters, Fourier band, equal rates on its complement and no drive, absorption or exchange.",
-    "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/README.md#L3-L19"
+    "limits": "The count uses a contiguous Fourier band and at least 2d emitters. Switching illumination can destroy the one-excitation overlap in finite time even though a constant rate matrix retains positive overlap.",
+    "evidence": "https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/20a785c8136a4ada5838ee56a0e59f12954d5a5f/README.md#L3-L25"
   },
   "map": [
     "map/symmetry-information.json"

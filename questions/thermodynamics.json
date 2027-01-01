@@ -1,7 +1,7 @@
 {
   "projects/Classical-Cost-of-Quantum-Clicks.json": {
     "text": "At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?",
-    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/3b7511248faa91bf698253f73f653732a1081044/README.md#L21-L34"
+    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/f52c845af7a01a628ec8728b57ac447a1a522bb1/README.md#L29-L42"
   },
   "projects/Dephased-Spin-Transport.json": {
     "text": "What are the dynamical scaling limit and exact transport coefficient of the interacting spin system at fixed positive dephasing rate?",

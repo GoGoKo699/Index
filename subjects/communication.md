@@ -237,6 +237,7 @@ Check later work before drawing conclusions about present status.
 
 - [With no encoder and a fixed positive mean number of replacements, what is the optimal limiting two-way distillation yield per anonymous batch?](../answers/communication-a-f.md#anonymous-bell-distillation)
 - [What is the best dimension-uniform lower bound on the full diamond distance from the ring channel to exactly degradable channels on the same spaces?](../answers/mathematics-a-f.md#approximate-degradability-separation)
+- [How does the storage advantage decay if the mode budget binds or the spectrum has rougher contact with the coupling price?](../answers/storage-a-f.md#asynchronous-photon-storage)
 - [How large is the total excess for collective sequential CHSH tests on many dephased pairs?](../answers/communication-a-f.md#bell-advantage-budget)
 - [What is the unrestricted transmission rate for independent Fano lines with one helper bit per block in aggregate?](../answers/communication-a-f.md#coherent-erasure-assistance)
 - [What is the exact regularized success base for the ternary example of collective input-blind extraction?](../answers/communication-a-f.md#collective-input-blind-extraction)
@@ -256,6 +257,7 @@ Check later work before drawing conclusions about present status.
 - [Is the achievable Gaussian term optimal for exact heralded loss coding with independent channel uses and every trial counted?](../answers/communication-a-f.md#exact-heralded-loss-capacity)
 - [As signal count and reference charge span grow equally with no wrong labels allowed, does the ratio of optimal exact-return to disposable abstention tend to one?](../answers/communication-a-f.md#finite-phase-reference-tradeoff)
 - [For arrays larger than nine emitters, what is the largest one-hole code dimension recoverable exactly after a single emission on every detector outcome?](../answers/storage-a-f.md#fluorescence-interference-codes)
+- [For correlated arrivals of full support, what is the minimum sum rate of the two simultaneous reports at full yield?](../answers/communication-g-l.md#heralded-ghz-allocation)
 - [For the qubit partial-SWAP collision with hidden report replacement, what is the optimum entanglement fidelity attainable with separable effects on the bath and purifier?](../answers/storage-m-r.md#mixed-bath-feedback-recovery)
 - [Can nonlinear processing of measured flip flags match the message cost of a joint environment measurement?](../answers/sensing-m-r.md#monitored-phase-estimation)
 - [What is the exact optimum with a separable detector in the biased four-error partial-SWAP example with hidden replacement?](../answers/storage-m-r.md#noisy-environment-feedback)

@@ -17,26 +17,29 @@
     "classical message"
   ],
   "release": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/releases/tag/v1.0.0",
-  "readme": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/31d1dab745b6bf2724c467037d3294743098f347/README.md",
+  "release_source": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/tree/31d1dab745b6bf2724c467037d3294743098f347",
+  "readme": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/0ae2631d77bc0ea3d1c18d925ce6ffb187314a59/README.md",
   "aliases": [
     "Bell pair labels",
+    "interactive local measurement",
     "one-way local measurement",
     "permuted entanglement",
+    "separable measurements",
     "unknown matching"
   ],
   "scope": {
     "text": "A uniform permutation scrambles one bank of n ideal pairs in a known basis. At equality the ratio alone does not determine the one-way limit.",
-    "evidence": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/31d1dab745b6bf2724c467037d3294743098f347/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/0ae2631d77bc0ea3d1c18d925ce6ffb187314a59/README.md#L3-L7"
   },
   "result": {
-    "text": "For local dimension d with d/n tending to c positive, joint success approaches exp(−1/(8c²)). One classical message attains this above c = 1/e. Below it even interactive local success vanishes.",
-    "evidence": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/31d1dab745b6bf2724c467037d3294743098f347/README.md#L3-L7"
+    "text": "For a uniformly permuted bank of Bell pairs, one message attains the optimum among separable measurements at every finite size. The interactive optimum is 3/4 for three qubit pairs.",
+    "evidence": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/0ae2631d77bc0ea3d1c18d925ce6ffb187314a59/science/interactive-limit.md#L3-L24"
   },
   "summary": {
     "question": "Can two separated laboratories recover the entire matching of a batch of Bell pairs?",
-    "answer": "For local dimension d with d/n tending to c positive, joint success approaches exp(−1/(8c²)). One classical message attains this above c = 1/e. Below it even interactive local success vanishes.",
+    "answer": "When d/n tends to a positive c, global success tends to exp(−1/(8c²)). Local success matches it above c = 1/e and vanishes below. One message attains the separable optimum at every finite size.",
     "limits": "A uniform permutation scrambles one bank of n ideal pairs in a known basis. At equality the ratio alone does not determine the one-way limit.",
-    "evidence": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/31d1dab745b6bf2724c467037d3294743098f347/README.md#L3-L7"
+    "evidence": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/0ae2631d77bc0ea3d1c18d925ce6ffb187314a59/README.md#L3-L11"
   },
   "routes": [
     "routes/lost-pair-labels.json"

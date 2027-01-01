@@ -82,13 +82,13 @@ Either waiting or swapping the two least-damped levels once halfway through stor
 
 **How much quantum information can a dark space store under collective emission?**
 
-With N emitters and r independent radiation profiles, the worst redundancy is asymptotic to half of r times the base-two logarithm of the ratio N to r.
+For N emitters and r radiation profiles, worst-case redundancy across all sectors is asymptotic to (r/2) log₂(N/r) qubits. Requiring a single excitation number gives ((r+1)/2) log₂(N/r) + O(r).
 
 **Conditions and limits.** The ratio of emitter count to profile rank tends to infinity. Couplings may be uneven and rank may grow.
 
-[Original source](https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/5e342730e587f1316f15f5f8fc70c83a0ea00352/README.md#L3-L12) · [Project record](../projects/Multimode-Dark-Memory.json)
+[Original source](https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/58ca969a3ad11b0fbf2fa05ed4a391accf99829b/README.md#L3-L20) · [Project record](../projects/Multimode-Dark-Memory.json)
 
-**Terminology** · collective absorption · collective decay · dark states
+**Terminology** · collective absorption · collective decay · dark states · fixed excitation number · stationary dark code
 
 **Related questions**
 
@@ -167,13 +167,13 @@ One shared classical choice of local signs keeps signed sampling cost bounded as
 
 **Can one correction undo depolarization for every low-weight Pauli observable?**
 
-A discrete minimax polynomial gives the exact signed sampling cost. For fixed maximum weight it remains bounded as the register grows.
+A discrete minimax polynomial gives the exact signed cost, bounded at fixed maximum weight as the register grows. For one-site observables and selected pairs, a maximum-cut bound gives the exact cost on edge-transitive graphs.
 
 **Conditions and limits.** The correction cancels one local depolarizing layer and must work before the downstream observable is known.
 
-[Original source](https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/184e459191aec8f6681ab29c8e096d302a3b3310/README.md#L3-L5) · [Project record](../projects/Pauli-Weight-Error-Cancellation.json)
+[Original source](https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/a24b520168c241b4f43ad8124384767b14478b82/README.md#L3-L9) · [Project record](../projects/Pauli-Weight-Error-Cancellation.json)
 
-**Terminology** · error mitigation
+**Terminology** · edge-transitive graphs · error mitigation · maximum cut · signed Pauli sampling
 
 **References and methods used** · [Can coordinated local corrections reduce the cost of undoing dephasing?](../answers/storage-m-r.md#particle-number-error-cancellation)
 

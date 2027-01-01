@@ -144,13 +144,13 @@ With full channel error ε in diamond norm and generator norm at most B, worst-c
 
 **Can two fixed forward evolutions identify all local Hamiltonian couplings?**
 
-Two settings recover the local short-time response even when a single long evolution aliases distinct Hamiltonians. Classical reconstruction cancels a shared unknown unitary prefix.
+Two settings recover the local short-time response despite a common unknown unitary prefix. With different timing laws, equal means and variances can leave distinct fields indistinguishable even on one site.
 
 **Conditions and limits.** The interaction pattern has known bounded degree. Product preparations and single-qubit readout are used with a calibrated time gap.
 
-[Original source](https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/2c81673df1bde3dbb2f4e75c7ffff351e2ecc21a/README.md#L3-L16) · [Project record](../projects/Two-Snapshot-Hamiltonian-Learning.json)
+[Original source](https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/e885f69f6c6d626f56b795a88083469d97c430be/README.md#L3-L24) · [Project record](../projects/Two-Snapshot-Hamiltonian-Learning.json)
 
-**Terminology** · Hamiltonian learning · local coefficient recovery · state preparation and measurement errors · timing jitter
+**Terminology** · centered jitter · Hamiltonian learning · local coefficient recovery · state preparation and measurement errors · timing jitter · unmatched clocks
 
 **Related questions**
 

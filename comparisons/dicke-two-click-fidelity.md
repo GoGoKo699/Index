@@ -8,7 +8,7 @@ Compare unconditional squared fidelity with the symmetric state on all unordered
 
 The product-state constant gives a limiting fidelity of 2 exp(−2).
 
-[Original evidence](https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/da8573ad6dc3d538336f8e840cabf12119d9d8ec/README.md#L3-L27) · [Project overview and related results](../answers/control-a-f.md#dicke-preparation-fidelity)
+[Original evidence](https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/README.md#L3-L35) · [Project overview and related results](../answers/control-a-f.md#dicke-preparation-fidelity)
 
 ## Two emissions with complete balanced optics and site phases chosen from the record.
 

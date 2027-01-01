@@ -38,11 +38,11 @@ At integrated perturbation 0.01 per spin a large register can store 0.90 logical
 
 A contiguous dark band of d modes supports exactly Fibonacci F\_(d+2) states including the vacuum. At six sites and d = 3, a generic small perturbation lowers five to four.
 
-**Conditions and limits.** At least 2d two-level emitters, Fourier band, equal rates on its complement and no drive, absorption or exchange.
+**Conditions and limits.** The count uses a contiguous Fourier band and at least 2d emitters. Switching illumination can destroy the one-excitation overlap in finite time even though a constant rate matrix retains positive overlap.
 
-[Original source](https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/d68fc14dfad1350c964f4867d9d346511bf27c27/README.md#L3-L19) · [Project record](../projects/Spin-Wave-Dark-Codes.json)
+[Original source](https://github.com/GoGoKo699/Spin-Wave-Dark-Codes/blob/20a785c8136a4ada5838ee56a0e59f12954d5a5f/README.md#L3-L25) · [Project record](../projects/Spin-Wave-Dark-Codes.json)
 
-**Terminology** · collision zeros
+**Terminology** · collision zeros · switching loss · time-dependent illumination
 
 **References and methods used** · [How often can balanced detection herald an exact k-hole Dicke state?](../answers/dynamics-a-f.md#dicke-heralding-limit)
 
@@ -142,13 +142,13 @@ The crossover scale is η(d+1) for contrast η and depth d. Sufficiently far abo
 
 **How many noisy stabilizer readings protect a toric memory until trusted final readout?**
 
-At side length d and storage time proportional to K, four strips achieve the optimal expected count of order dK log(dK/δ) for entanglement infidelity δ. Adaptive timing and check choices obey the same lower bound.
+Four strips suffice at optimal expected cost of order dK log(dK/δ) until a trusted final readout. With a noisy endpoint and fixed duration, returning the encoded state at 99% fidelity costs order d² log d readings and allows repeat spacing of order 1/(d² log d) for standard checks.
 
-**Conditions and limits.** Independent depolarization, fixed positive report noise, bounded check weight and a free perfect terminal syndrome are assumed. The matching rate requires log(dK/δ) at most a sufficiently small multiple of d.
+**Conditions and limits.** Independent depolarization and fixed positive report noise. The trusted case requires log(dK/δ) at most a sufficiently small multiple of d. The noisy case uses a correction based on the record.
 
-[Original source](https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/2afd723103a2b63329a9086d45b3d31da2d52e9e/README.md#L3-L29) · [Project record](../projects/Toric-Syndrome-Sampling.json)
+[Original source](https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/561fcdc39446d72284b1f9104f0f6c5532cf6db3/README.md#L3-L56) · [Project record](../projects/Toric-Syndrome-Sampling.json)
 
-**Terminology** · noisy terminal syndrome · sparse stabilizer readout · syndrome acquisition · toric code
+**Terminology** · noisy terminal syndrome · sparse stabilizer readout · syndrome acquisition · syndrome readout cadence · terminal measurement spacing · toric code
 
 ## Transversal-Phase-Resolution
 

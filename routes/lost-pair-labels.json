@@ -26,8 +26,8 @@
     },
     {
       "project": "projects/Bell-Pair-Wiring-Recovery.json",
-      "why": "Reconstruct every hidden match at once. With dimension proportional to the number of pairs, one-way and joint limits agree above ratio 1/e.",
-      "evidence": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/31d1dab745b6bf2724c467037d3294743098f347/README.md#L3-L7"
+      "why": "For a uniform hidden permutation, one message attains the optimal separable success at every finite size. Above dimension ratio 1/e it also reaches the joint limit.",
+      "evidence": "https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/0ae2631d77bc0ea3d1c18d925ce6ffb187314a59/README.md#L3-L11"
     }
   ]
 }

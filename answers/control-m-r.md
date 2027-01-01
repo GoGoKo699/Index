@@ -401,25 +401,25 @@ Clean reusable helpers improve optimal exact transfer time over equally many unk
 
 **What does leaking part of a random control schedule cost?**
 
-With no disclosure the optimal process error scales as 1/n. Worst-case disclosure of up to k bits before the run raises the minimax error to order √(k/n) for one through n bits.
+For equal slots the optimal error rises from order 1/n to order √(k/n) after disclosure of k bits. Unequal slots instead contribute the k largest caps in sum plus √k times the Euclidean norm of the rest.
 
-**Conditions and limits.** A bath with memory interacts over n Pauli control slots at fixed total coupling with a uniform bound per slot.
+**Conditions and limits.** A bath with memory learns up to k bits before n control slots with fixed total coupling, for k from one through n.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/d1a931263ec0da43a65879d1786f71888bf7255a/README.md#L3-L9) · [Project record](../projects/Quantum-Seed-Efficient-Decoupling.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/4a78c137ad55cc4ec9e61d11f42dd32b643c68aa/README.md#L3-L17) · [Project record](../projects/Quantum-Seed-Efficient-Decoupling.json)
 
-**Terminology** · Pauli frame
+**Terminology** · control schedule disclosure · Pauli frame · unequal slot strengths
 
 ## Quantum-Shift-Erasure-Depth
 
 **How does independently flagged loss change the depth of a one-site shift on a full ring?**
 
-The minimum depth equals log n divided by −log(1−p), up to an additive constant. Reverse SWAP sequences fill surviving runs.
+The minimum depth is log n divided by −log(1−p), up to an additive constant. Inside that window the optimal half-diamond error at depth d and local dimension q is 1 − exp(−(1−q⁻²)np(1−p)^(d+1)) + o(1).
 
 **Conditions and limits.** The controller knows the erasure mask before the circuit. There are no spare sites. Loss probability p lies strictly between zero and one and channel error is fixed.
 
-[Original source](https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/cdfce94615852e56f0720c8c8bbbd68b4ef25841/README.md#L3-L7) · [Project record](../projects/Quantum-Shift-Erasure-Depth.json)
+[Original source](https://github.com/GoGoKo699/Quantum-Shift-Erasure-Depth/blob/471cd5e3808d03876e1056ff4c6d6497af887d46/README.md#L3-L11) · [Project record](../projects/Quantum-Shift-Erasure-Depth.json)
 
-**Terminology** · Bell window test · erasure flag · hidden replacement mask · nearest neighbor depth · noisy qubit shift · qudit shift · SWAP schedule
+**Terminology** · Bell window test · erasure flag · flagged erasure runs · hidden replacement mask · nearest neighbor depth · noisy qubit shift · Poisson crossover · qudit shift · SWAP schedule
 
 **References and methods used** · [Can local measurements recover a chiral index despite unknown preparation and readout errors?](../answers/learning-a-f.md#chiral-index-under-noise)
 

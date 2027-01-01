@@ -245,6 +245,7 @@ Check later work before drawing conclusions about present status.
 - [What are the dynamical scaling limit and exact transport coefficient of the interacting spin system at fixed positive dephasing rate?](../answers/dynamics-a-f.md#dephased-spin-transport)
 - [How do noisy storage and finite gate speeds change the frequency information available from delayed detector records?](../answers/sensing-a-f.md#detector-dead-time-metrology)
 - [What is the exact optimal mean two-hole fidelity at a fixed power-of-two array size under adaptive balanced optics?](../answers/dynamics-a-f.md#dicke-heralding-limit)
+- [What are the exact fidelity prefactors for constant-error Dicke preparation close to the minimum exact depth on a line?](../answers/control-a-f.md#dicke-preparation-fidelity)
 - [At fixed error, how many logical qubits can be stored optimally at intermediate times under unobserved adjacent random swaps on a path?](../answers/storage-a-f.md#diffusive-quantum-storage)
 - [For the Z gate with exact return of a mixed controller marginal, what is the sharp coefficient of the optimal action cost?](../answers/control-a-f.md#dissipative-gate-return-cost)
 - [For the certified five-qubit Gibbs target with global coherent control, which inverse temperatures strictly between 0.01 and 2.4 permit genuine dissipative stationarity?](../answers/control-a-f.md#dissipative-locality-accuracy)

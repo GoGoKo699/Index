@@ -23,22 +23,25 @@
     "hidden seed min-entropy"
   ],
   "release": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/releases/tag/v1.3.0",
-  "readme": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/d1a931263ec0da43a65879d1786f71888bf7255a/README.md",
+  "release_source": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/tree/d1a931263ec0da43a65879d1786f71888bf7255a",
+  "readme": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/4a78c137ad55cc4ec9e61d11f42dd32b643c68aa/README.md",
   "aliases": [
-    "Pauli frame"
+    "control schedule disclosure",
+    "Pauli frame",
+    "unequal slot strengths"
   ],
   "scope": {
     "text": "A bath with memory interacts over n Pauli control slots at fixed total coupling with a uniform bound per slot.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/d1a931263ec0da43a65879d1786f71888bf7255a/README.md#L3-L9"
+    "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/4a78c137ad55cc4ec9e61d11f42dd32b643c68aa/README.md#L3-L17"
   },
   "result": {
-    "text": "With no disclosure the optimal process error scales as 1/n. Worst-case disclosure of up to k bits before the run raises the minimax error to order √(k/n) for one through n bits.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/d1a931263ec0da43a65879d1786f71888bf7255a/README.md#L3-L9"
+    "text": "For k disclosed bits, let H sum the k largest coupling caps and V sum the squares of the rest. The worst process distance has order H + √(kV) at fixed total budget, with known caps and arbitrary disclosure before the run.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/4a78c137ad55cc4ec9e61d11f42dd32b643c68aa/science/unequal-slots.md#L3-L7"
   },
   "summary": {
     "question": "What does leaking part of a random control schedule cost?",
-    "answer": "With no disclosure the optimal process error scales as 1/n. Worst-case disclosure of up to k bits before the run raises the minimax error to order √(k/n) for one through n bits.",
-    "limits": "A bath with memory interacts over n Pauli control slots at fixed total coupling with a uniform bound per slot.",
-    "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/d1a931263ec0da43a65879d1786f71888bf7255a/README.md#L3-L9"
+    "answer": "For equal slots the optimal error rises from order 1/n to order √(k/n) after disclosure of k bits. Unequal slots instead contribute the k largest caps in sum plus √k times the Euclidean norm of the rest.",
+    "limits": "A bath with memory learns up to k bits before n control slots with fixed total coupling, for k from one through n.",
+    "evidence": "https://github.com/GoGoKo699/Quantum-Seed-Efficient-Decoupling/blob/4a78c137ad55cc4ec9e61d11f42dd32b643c68aa/README.md#L3-L17"
   }
 }

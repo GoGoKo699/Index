@@ -9,7 +9,7 @@
   },
   "projects/Classical-Cost-of-Quantum-Clicks.json": {
     "text": "At fixed detection efficiency and positive total variation error below threshold, what is the sharp quadratic prefactor of classical entropy production per click?",
-    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/3b7511248faa91bf698253f73f653732a1081044/README.md#L21-L34"
+    "evidence": "https://github.com/GoGoKo699/Classical-Cost-of-Quantum-Clicks/blob/f52c845af7a01a628ec8728b57ac447a1a522bb1/README.md#L29-L42"
   },
   "projects/Collective-Input-Blind-Extraction.json": {
     "text": "What is the exact regularized success base for the ternary example of collective input-blind extraction?",
@@ -30,6 +30,10 @@
   "projects/Dicke-Heralding-Limit.json": {
     "text": "What is the exact optimal mean two-hole fidelity at a fixed power-of-two array size under adaptive balanced optics?",
     "evidence": "https://github.com/GoGoKo699/Dicke-Heralding-Limit/blob/4b8991b6b0dde97cf7a4c46fa81e6197d094a472/science/mean-fidelity.md#L1-L71"
+  },
+  "projects/Dicke-Preparation-Fidelity.json": {
+    "text": "What are the exact fidelity prefactors for constant-error Dicke preparation close to the minimum exact depth on a line?",
+    "evidence": "https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/187006033e6368256d934ce0a1a00750aa1c7ed3/science/one-wire.md#L15-L17"
   },
   "projects/Diffusive-Quantum-Storage.json": {
     "text": "At fixed error, how many logical qubits can be stored optimally at intermediate times under unobserved adjacent random swaps on a path?",

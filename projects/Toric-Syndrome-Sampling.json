@@ -19,26 +19,29 @@
     "trusted final syndrome"
   ],
   "release": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/releases/tag/v1.1.0",
-  "readme": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/2afd723103a2b63329a9086d45b3d31da2d52e9e/README.md",
+  "release_source": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/tree/2afd723103a2b63329a9086d45b3d31da2d52e9e",
+  "readme": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/561fcdc39446d72284b1f9104f0f6c5532cf6db3/README.md",
   "aliases": [
     "noisy terminal syndrome",
     "sparse stabilizer readout",
     "syndrome acquisition",
+    "syndrome readout cadence",
+    "terminal measurement spacing",
     "toric code"
   ],
   "scope": {
     "text": "Independent depolarization, fixed positive report noise, bounded check weight and a free perfect terminal syndrome are assumed. The matching rate requires log(dK/δ) at most a sufficiently small multiple of d.",
-    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/2afd723103a2b63329a9086d45b3d31da2d52e9e/README.md#L3-L29"
+    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/561fcdc39446d72284b1f9104f0f6c5532cf6db3/README.md#L3-L29"
   },
   "result": {
-    "text": "At a fixed positive storage time, restoring the encoded state with only a final Pauli chosen from noisy records costs order d² log(d/δ) expected readings. This counts terminal repeats, for infidelity δ up to 0.1 with log(d/δ) at most a sufficiently small multiple of d.",
-    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/2afd723103a2b63329a9086d45b3d31da2d52e9e/science/paid-endpoint.md#L5-L13"
+    "text": "With fixed positive storage time, noisy final reports and only ordinary stars and faces, the largest feasible spacing between readings of a given generator is of order 1/(d² log d) for 99% encoded fidelity.",
+    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/561fcdc39446d72284b1f9104f0f6c5532cf6db3/science/last-window.md#L3-L3"
   },
   "summary": {
     "question": "How many noisy stabilizer readings protect a toric memory until trusted final readout?",
-    "answer": "At side length d and storage time proportional to K, four strips achieve the optimal expected count of order dK log(dK/δ) for entanglement infidelity δ. Adaptive timing and check choices obey the same lower bound.",
-    "limits": "Independent depolarization, fixed positive report noise, bounded check weight and a free perfect terminal syndrome are assumed. The matching rate requires log(dK/δ) at most a sufficiently small multiple of d.",
-    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/2afd723103a2b63329a9086d45b3d31da2d52e9e/README.md#L3-L29"
+    "answer": "Four strips suffice at optimal expected cost of order dK log(dK/δ) until a trusted final readout. With a noisy endpoint and fixed duration, returning the encoded state at 99% fidelity costs order d² log d readings and allows repeat spacing of order 1/(d² log d) for standard checks.",
+    "limits": "Independent depolarization and fixed positive report noise. The trusted case requires log(dK/δ) at most a sufficiently small multiple of d. The noisy case uses a correction based on the record.",
+    "evidence": "https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/561fcdc39446d72284b1f9104f0f6c5532cf6db3/README.md#L3-L56"
   },
   "map": [
     "map/physical-realization.json"
